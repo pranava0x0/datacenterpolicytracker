@@ -1,0 +1,27 @@
+{
+  "findings": [
+    {
+      "severity": "fixed",
+      "path": "scripts/revalidate.py",
+      "line": 524,
+      "problem": "Rows with no cache entry lowered coverage but were omitted from unchecked_urls, leaving the LLM worklist empty on a never-fetched cache.",
+      "reproduction": "Call build_report(enumerate_sources(), {}, cache_dir, stale=[]); rows_total is positive and urls_checked is zero, but the prior unchecked_urls value was empty.",
+      "recommendation": "Keep the explicit no-cache unchecked entry and its regression test so coverage and the remediation worklist remain aligned."
+    }
+  ],
+  "verified_invariants": [
+    "Project SiteUpdate records keep their own source_url in the schema, and refresh.py writes a site's matching update source_url to actions.json rather than replacing it with the project source.",
+    "TariffParameter has an element-level source_url and verbatim field; revalidation now associates the verbatim with that exact URL (or the tariff primary source when omitted).",
+    "The civic projection retains each raw record's source_url (with documented fallbacks) and does not mutate the source URL fields.",
+    "Enumeration remains derived from refresh.PAYLOAD_FILES; no parallel payload registry was introduced."
+  ],
+  "news_traceability_recommendation": "Continue treating a project update's source_url as distinct evidence. Its URL is preserved in refresh-generated actions; revalidation now identifies it as a source rather than a generic resource. Add quote matching only if SiteUpdate gains a verbatim field, not for curator-written titles or summaries.",
+  "tests": {
+    "command": "/Users/pranava/Projects/data center community benefits/.venv/bin/python -m pytest tests/test_revalidate.py -q",
+    "result": "49 passed; 1 environment urllib3 LibreSSL warning",
+    "additional_checks": [
+      "python -m py_compile scripts/revalidate.py",
+      "git diff --check"
+    ]
+  }
+}

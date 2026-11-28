@@ -69,6 +69,21 @@ def test_operator_and_site_evidence_urls_are_in_scope(tmp_path: Path) -> None:
         ("campus", "https://town.test/map", "resource")]
 
 
+def test_project_update_and_tariff_element_keep_their_own_evidence(tmp_path: Path) -> None:
+    (tmp_path / "projects.json").write_text(json.dumps({"projects": [{
+        "id": "campus", "source_url": "https://town.test/announcement",
+        "updates": [{"source_url": "https://town.test/vote"}]}]}))
+    (tmp_path / "tariffs.json").write_text(json.dumps({"tariffs": [{
+        "id": "tariff", "source_url": "https://utility.test/summary",
+        "parameters": {"term": {"source_url": "https://puc.test/order",
+                                  "verbatim": "The customer shall pay a minimum bill."}}}]}))
+    rows = rv.enumerate_sources(tmp_path, ["projects", "tariffs"])
+    by_url = {r["url"]: r for r in rows}
+    assert by_url["https://town.test/vote"]["role"] == "source"
+    assert by_url["https://puc.test/order"]["role"] == "source"
+    assert by_url["https://puc.test/order"]["quotes"] == ["The customer shall pay a minimum bill."]
+
+
 def test_filter_by_kind_list_and_id():
     rows = rv.enumerate_sources()
     assert {r["kind"] for r in rv.filter_rows(rows, only="claims")} >= {"claims"}
@@ -224,6 +239,15 @@ def test_empty_cache_is_not_a_clean_pass(tmp_path, monkeypatch, capsys):
     # a lowered threshold lets partial coverage pass
     assert rv.main(["--cached", "--fail-on-dead", "--min-coverage", "0"],
                    fetcher=nofetch, cache_dir=tmp_path / "c") == 0
+
+
+def test_absent_cache_entries_are_reported_as_unchecked(tmp_path, monkeypatch):
+    _seed(tmp_path, monkeypatch)
+    rows = rv.enumerate_sources()
+    report = rv.build_report(rows, {}, tmp_path / "cache", stale=[])
+    assert report["urls_checked"] == 0
+    assert [(item["id"], item["error"]) for item in report["unchecked_urls"]] == [
+        ("c0", "no cached check"), ("c1", "no cached check")]
 
 
 def test_full_coverage_has_no_banner(tmp_path, monkeypatch, capsys):
