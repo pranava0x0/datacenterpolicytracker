@@ -1,0 +1,1 @@
+{"id": "google-mayes-county-ok", "action": "updated", "changes": {"claimed_investment_usd": null}, "source_url": "https://datacenters.google/locations/oklahoma/", "verbatim": "Since the Mayes County, Oklahoma data center was built in 2007, Google has invested more than $15 billion in the state.", "checked_at": "2026-11-28", "reason": "Statewide investment is not campus capex."}
