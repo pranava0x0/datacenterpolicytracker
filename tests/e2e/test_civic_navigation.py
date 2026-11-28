@@ -96,6 +96,9 @@ def test_international_news_source_is_visible_on_site_and_updates(page, base_url
     page.locator('#civic-update-kind').select_option('action')
     expect(page.locator('#civic-updates')).to_contain_text('Event date')
     link = page.locator(f'#civic-updates a[href="{filing}"]')
+    rows = page.locator('#civic-updates > li')
     while not link.count() and page.locator('#civic-updates-more').is_visible():
+        count = rows.count()
         page.locator('#civic-updates-more').click()
+        expect(rows).not_to_have_count(count)
     expect(link).to_be_visible()
