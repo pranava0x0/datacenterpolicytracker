@@ -10594,6 +10594,15 @@ function intlSiteCard(p, hTag = "h3") {
   ].filter(Boolean);
   if (figs.length) li.append(el("p", "cba-value", figs.join(" · ")));
   if (p.notes) li.append(el("p", "cba-summary", p.notes));
+  if (p.updates?.length) {
+    const updates = el("ul", "world-site-updates");
+    for (const update of p.updates) {
+      const item = el("li");
+      item.append(el("p", null, `${formatAsOf(update.date)} · ${update.title}`), sourceLine(update));
+      updates.append(item);
+    }
+    li.append(updates);
+  }
   for (const c of d.claims.filter((c) => c.project_id === p.id)) {
     li.append(quoteBlock(c.statement, c.statement_lang, c.statement_translation), sourceLine(c));
   }

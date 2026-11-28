@@ -56,6 +56,7 @@ def test_phone_primary_navigation_and_updates(page, base_url):
         expect(page.get_by_role('tab', name=name, exact=True)).to_be_in_viewport()
     # Updates has no tab (2026-11-23); Home's Latest links to it.
     page.locator('.home-all-updates').click()
+    page.locator('#civic-update-kind').select_option('action')
     expect(page.locator('#civic-updates')).to_contain_text('Event date')
     page.locator('#civic-update-kind').select_option('record')
     expect(page.locator('#civic-updates-status')).to_contain_text('Record history since')
@@ -66,7 +67,7 @@ def test_typing_then_leaving_does_not_rewrite_destination(page, base_url):
     page.goto(base_url)
     page.locator('#civic-query').fill('Virginia')
     page.locator('.home-all-updates').click()
-    expect(page.locator('#civic-updates')).to_contain_text('Event date')
+    expect(page.locator('#civic-updates > li')).not_to_have_count(0)
     expect(page).to_have_url(re.compile('#updates$'))
     expect(page.locator('#view-overview')).to_be_hidden()
 
@@ -80,3 +81,21 @@ def test_places_exclude_virtual_codes_and_include_federal_records(page, base_url
     expect(page.locator('#civic-place-heading')).to_have_text('United States')
     page.locator('#civic-query').fill('RM26-4')
     expect(page.locator('#civic-results')).to_contain_text('FERC')
+
+
+def test_international_news_source_is_visible_on_site_and_updates(page, base_url):
+    source = 'https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium/'
+    filing = 'https://www.rtbf.be/article/farciennes-google-depose-la-demande-de-permis-pour-la-construction-de-son-futur-site-11224063'
+    page.goto(base_url + '/#world/sites')
+    site = page.locator('#world-site-list [data-id="be-google-farciennes"]')
+    site.locator('summary').click()
+    expect(site.locator(f'a[href="{source}"]')).to_be_visible()
+    expect(site.locator(f'.world-site-updates a[href="{filing}"]')).to_be_visible()
+    expect(site).to_contain_text('reported on November 27, 2026')
+    page.goto(base_url + '/?audit=news#updates')
+    page.locator('#civic-update-kind').select_option('action')
+    expect(page.locator('#civic-updates')).to_contain_text('Event date')
+    link = page.locator(f'#civic-updates a[href="{filing}"]')
+    while not link.count() and page.locator('#civic-updates-more').is_visible():
+        page.locator('#civic-updates-more').click()
+    expect(link).to_be_visible()

@@ -4405,10 +4405,10 @@
       "subdivision": "BE-WAL",
       "status": "announced",
       "announced_year": 2023,
-      "source_lang": "fr",
-      "source_url": "https://www.rtbf.be/article/farciennes-google-depose-la-demande-de-permis-pour-la-construction-de-son-futur-site-11224063",
-      "source_title": "RTBF — Farciennes: Google dépose la demande de permis (6 Jul 2023)",
-      "notes": "A different site from St. Ghislain and Feluy. The record holds only the permit filing. A press report of a later ministerial refusal of Sambre water for cooling carries no article date and is held until a dated source is found.",
+      "source_lang": "en",
+      "source_url": "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium/",
+      "source_title": "Data Center Dynamics — Farciennes construction halt reported November 27, 2026",
+      "notes": "A different site from St. Ghislain and Feluy. The original tracked event is the July 6, 2023 permit filing. DCD and TechZine reported on November 27, 2026 that regional officials had halted work after construction continued despite revocation of an amended permit. Google maintains that its original air-cooled permit remains valid. The reports do not establish a new legal status or a verified calendar date for the halt.",
       "updates": [
         {
           "date": "2023-07-06",
@@ -4420,7 +4420,7 @@
           "source_title": "RTBF — Farciennes: Google dépose la demande de permis"
         }
       ],
-      "captured_at": "2026-10-19"
+      "captured_at": "2026-11-28"
     },
     {
       "id": "gb-google-thurrock-arena-essex",

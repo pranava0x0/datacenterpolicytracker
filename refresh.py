@@ -1082,6 +1082,12 @@ def _write_home(payloads, *, pretty: bool) -> int:
                 source = getattr(update, "source_url", None) or source
             action["source_url"] = str(source)
     international = payloads["international"]
+    for project in international.projects:
+        for update in project.updates or []:
+            if not update.upcoming and update.date <= today:
+                actions.append({"date": update.date.isoformat(), "type": "Site", "subtype": update.kind,
+                                "title": update.title, "place": project.country,
+                                "href": f"#country/{project.country}", "source_url": str(update.source_url)})
     for bucket, label, date_fields in [("policies", "Policy", ("date",)), ("moratoriums", "Moratorium", ("enacted_date",)), ("rate_cases", "Rate case", ("decided_date", "filed_date"))]:
         for record in getattr(international, bucket):
             event_date = next((getattr(record, field, None) for field in date_fields if getattr(record, field, None)), None)
