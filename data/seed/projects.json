@@ -3331,45 +3331,17 @@
       "lat": 32.3526,
       "lon": -90.8779,
       "status": "announced",
-      "announced_year": 2026,
+      "announced_year": 2025,
       "claimed_investment_usd": 3000000000,
       "claimed_jobs": 200,
-      "notes": "Part of April 9 2026 $12B central Mississippi expansion announcement, alongside Madison County ($11B) and Hinds County / Clinton ($1B). Brings AWS Mississippi total commitment to $25B / 2,000+ jobs. Per a dedicated Amazon Newsroom release (aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment): at least 200 new jobs at the data center campus, plus 300+ additional FTE positions in the Warren County community overall.",
-      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
-      "source_title": "Amazon Newsroom — $25 billion Mississippi data centers (Apr 9 2026)",
+      "notes": "Amazon announced at least $3B for a Warren County campus on November 20, 2025. The announcement projects at least 200 campus jobs plus more than 300 additional full-time-equivalent positions in the Warren County community. Amazon also committed $150,000 to a Warren County Community Fund administered by ChangeX, with grants up to $10,000. The original campus announcement predates Amazon’s March 2026 pledge signature; the April 9, 2026 release reports a later statewide investment update.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+      "source_title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
       "captured_at": "2026-11-28",
       "offtaker": "AWS",
-      "ratepayer": {
-        "status": "contested",
-        "summary": "Amazon affirms it pays 100% of grid infrastructure costs for the Warren County/Vicksburg campus under its Entergy Mississippi agreement, but a May 2026 Synapse Energy Economics report (commissioned by Earthjustice and Environmental Advocates Mississippi) estimates Entergy Mississippi residential customers have already paid roughly $38M (about $10.60/month) toward investments serving Amazon's Mississippi data centers; Entergy and Amazon dispute the finding and project customer bills roughly 16% lower by 2030.",
-        "evidence_claim_id": "amazon-vicksburg-energy-pay-100pct-2026",
-        "assessed_at": "2026-06-11",
-        "principles": {
-          "new_generation": {
-            "status": "met",
-            "note": "Amazon's April 2026 Mississippi announcement explicitly states it pays 100% of all energy infrastructure costs at the Vicksburg campus."
-          },
-          "delivery_infra": {
-            "status": "not_met",
-            "note": "Synapse Energy Economics (May 2026) estimates ~$38M in data-center-related infrastructure costs already charged to Entergy Mississippi residential customers across Amazon's Mississippi campuses including this site; Amazon maintains it pays the full cost of the power and infrastructure it uses."
-          },
-          "separate_rate": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no separate rate filing or utility agreement captured for this site."
-          },
-          "local_jobs": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no site-specific local hiring or workforce commitment captured."
-          },
-          "grid_resilience": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no site-specific grid coordination or backup commitment captured."
-          }
-        }
-      },
-      "announced_date": "2026-04-09",
+      "announced_date": "2025-11-20",
       "at_a_glance": {
-        "community_grants": "$3B Warren County investment — lasting community opportunities",
+        "community_grants": "$150,000 Warren County Community Fund committed; grants up to $10,000",
         "energy": "100% electricity cost coverage claimed (Entergy Mississippi) — contested by May 2026 Synapse ratepayer report"
       },
       "serving_utility": "Entergy Mississippi",
@@ -3383,6 +3355,14 @@
           "upcoming": false,
           "source_url": "https://governorreeves.ms.gov/?p=1566",
           "source_title": "Governor Tate Reeves — Amazon $3 billion Warren County data center announcement"
+        },
+        {
+          "date": "2026-04-09",
+          "kind": "news",
+          "title": "Amazon publishes a statewide Mississippi investment update",
+          "upcoming": false,
+          "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+          "source_title": "Amazon Newsroom — $25 billion Mississippi data centers"
         },
         {
           "date": "2026-09-16",

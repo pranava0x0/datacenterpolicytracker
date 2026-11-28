@@ -1,0 +1,34 @@
+{
+  "project_id": "amazon-vicksburg-ms",
+  "archived_at": "2026-11-28",
+  "reason": "The original November 20, 2025 announcement predates Amazon’s March 2026 signature, so the site is outside the pledge cohort. Underlying claims and community responses remain published.",
+  "previous_announced_date": "2026-04-09",
+  "previous_ratepayer": {
+    "status": "contested",
+    "summary": "Amazon affirms it pays 100% of grid infrastructure costs for the Warren County/Vicksburg campus under its Entergy Mississippi agreement, but a May 2026 Synapse Energy Economics report (commissioned by Earthjustice and Environmental Advocates Mississippi) estimates Entergy Mississippi residential customers have already paid roughly $38M (about $10.60/month) toward investments serving Amazon's Mississippi data centers; Entergy and Amazon dispute the finding and project customer bills roughly 16% lower by 2030.",
+    "evidence_claim_id": "amazon-vicksburg-energy-pay-100pct-2026",
+    "assessed_at": "2026-06-11",
+    "principles": {
+      "new_generation": {
+        "status": "met",
+        "note": "Amazon's April 2026 Mississippi announcement explicitly states it pays 100% of all energy infrastructure costs at the Vicksburg campus."
+      },
+      "delivery_infra": {
+        "status": "not_met",
+        "note": "Synapse Energy Economics (May 2026) estimates ~$38M in data-center-related infrastructure costs already charged to Entergy Mississippi residential customers across Amazon's Mississippi campuses including this site; Amazon maintains it pays the full cost of the power and infrastructure it uses."
+      },
+      "separate_rate": {
+        "status": "partial",
+        "note": "Covered by Amazon's national pledge; no separate rate filing or utility agreement captured for this site."
+      },
+      "local_jobs": {
+        "status": "partial",
+        "note": "Covered by Amazon's national pledge; no site-specific local hiring or workforce commitment captured."
+      },
+      "grid_resilience": {
+        "status": "partial",
+        "note": "Covered by Amazon's national pledge; no site-specific grid coordination or backup commitment captured."
+      }
+    }
+  }
+}

@@ -4942,6 +4942,22 @@
       "source_url": "https://cdn.openai.com/pdf/milam-county-data-center-community-compact.pdf",
       "source_title": "OpenAI and SB Energy — Milam County Data Center Community Compact (November 9, 2026)",
       "captured_at": "2026-11-15"
+    },
+    {
+      "id": "amazon-vicksburg-community-fund-commitment-2025",
+      "company_slug": "amazon",
+      "project_id": "amazon-vicksburg-ms",
+      "theme": "community_grants",
+      "statement": "We’re committing $150,000 to this fund, which will be managed and administered by the nonprofit ChangeX.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+      "source_title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
+      "captured_at": "2026-11-28",
+      "published_at": "2025-11-20",
+      "metric": {
+        "value": 150000,
+        "unit": "usd",
+        "kind": "community_fund_commitment"
+      }
     }
   ]
 }
