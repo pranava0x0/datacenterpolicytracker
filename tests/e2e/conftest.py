@@ -7,6 +7,7 @@ relative paths via Playwright's `page.goto("/")`.
 from __future__ import annotations
 
 import http.server
+import json
 import socket
 import sys
 import threading
@@ -16,6 +17,15 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs"
+
+
+@pytest.fixture(scope="session")
+def election_counts() -> dict[str, int]:
+    """Live directory totals grow when a race gains a reported winner."""
+    data = json.loads((DOCS / "data/elections.json").read_text())
+    races = sum(bool(record.get("result", {}).get("winner")) for record in data["races"])
+    measures = len(data["measures"])
+    return {"races": races, "measures": measures, "total": races + measures}
 
 
 def _free_port() -> int:

@@ -48,7 +48,7 @@ def test_map_filters_and_canonical_records(page: Page, base_url: str, width: int
     expect(page.locator(".site-footer")).not_to_contain_text("Company claims")
 
 
-def test_original_index_file_loads_data_and_modules_offline(page: Page) -> None:
+def test_original_index_file_loads_data_and_modules_offline(page: Page, election_counts) -> None:
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.context.set_offline(True)
@@ -56,7 +56,7 @@ def test_original_index_file_loads_data_and_modules_offline(page: Page) -> None:
     expect(page.locator(".co-card").first).to_be_visible()
     expect(page.locator("#meta")).not_to_contain_text("Couldn't load")
     page.click("#tab-elections")
-    expect(page.locator(".election-row")).to_have_count(54)
+    expect(page.locator(".election-row")).to_have_count(election_counts["total"])
     page.click("#tab-moratoriums")
     page.click("#subtab-mor-map")
     expect(page.locator("#jurisdiction-map-svg")).to_be_visible()
@@ -146,7 +146,7 @@ def test_map_path_click_and_pan(page: Page, base_url: str) -> None:
     expect(page.locator("#jurisdiction-map-detail")).to_contain_text("Texas")
 
 
-def test_native_preview_uses_classic_assets_when_json_and_modules_are_blocked(page: Page) -> None:
+def test_native_preview_uses_classic_assets_when_json_and_modules_are_blocked(page: Page, election_counts) -> None:
     def serve_preview(route) -> None:
         relative = urlparse(route.request.url).path.lstrip("/") or "index.html"
         path = ROOT / "docs" / relative
@@ -159,7 +159,7 @@ def test_native_preview_uses_classic_assets_when_json_and_modules_are_blocked(pa
 
     page.route("http://preview.invalid/**", serve_preview)
     page.goto("http://preview.invalid/#elections")
-    expect(page.locator(".election-row")).to_have_count(54)
+    expect(page.locator(".election-row")).to_have_count(election_counts["total"])
     expect(page.locator("#meta")).not_to_contain_text("Couldn't load")
     page.click("#tab-moratoriums")
     page.click("#subtab-mor-map")

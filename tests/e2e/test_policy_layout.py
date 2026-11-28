@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 @pytest.mark.parametrize('width', [375, 1366])
-def test_summary_strips_stay_visible_and_headings_keep_ink(page: Page, base_url: str, width: int) -> None:
+def test_summary_strips_stay_visible_and_headings_keep_ink(page: Page, base_url: str, width: int, election_counts) -> None:
     page.set_viewport_size({'width': width, 'height': 812})
     page.goto(base_url + '/#policies')
     expect(page.locator('#policy-stats .rp-stat')).to_have_count(4)
@@ -30,7 +30,7 @@ def test_summary_strips_stay_visible_and_headings_keep_ink(page: Page, base_url:
             assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
     expect(page.locator('#subtab-pol-influence')).to_have_count(0)
     page.click('#tab-elections')
-    expect(page.locator('.election-row')).to_have_count(54)
+    expect(page.locator('.election-row')).to_have_count(election_counts['total'])
     expect(page.locator('#elections-stats')).to_have_count(0)
     ink = page.evaluate('getComputedStyle(document.documentElement).getPropertyValue("--text").trim()')
     heading_color = page.locator('#view-elections h2').evaluate('e => getComputedStyle(e).color')
