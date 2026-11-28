@@ -52,7 +52,7 @@ Projects missing required fields based on status:
 - **meta-huntsville-al** (operational): power_mw
 - **meta-kansas-city-mo** (operational): power_mw
 - **meta-kuna-id** (operational): power_mw
-- **meta-los-lunas-nm** (operational): power_mw
+- **meta-los-lunas-nm** (operational): claimed_investment_usd, power_mw
 - **meta-mesa-az** (operational): power_mw
 - **meta-new-albany-oh** (operational): power_mw
 - **meta-prineville-or** (operational): power_mw
