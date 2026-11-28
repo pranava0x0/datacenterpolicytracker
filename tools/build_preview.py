@@ -16,6 +16,7 @@ Run this on every new commit / PR (see CLAUDE.md → "Launch / preview ritual").
 """
 from __future__ import annotations
 import logging
+import json
 import re
 import sys
 from pathlib import Path
@@ -59,6 +60,10 @@ def build() -> Path:
     appjs = appjs.replace("import(modulePath)", "Promise.resolve(window.__ELECTION_VIEW__)")
     geography = (DOCS / "jurisdiction-map.js").read_text().replace("export function ", "function ")
     geography_js = "window.__JURISDICTION_MAP__ = (() => {\n" + geography + "\nreturn {mount};\n})();"
+    plans_js = "window.__DCB_PLANS_HTML__ = " + json.dumps((DOCS / "community-benefits.html").read_text()) + ";"
+    (DOCS / "community-benefits.html.js").write_text(
+        "// Generated from community-benefits.html by tools/build_preview.py.\n" + plans_js + "\n"
+    )
     if "import(mapModulePath)" not in appjs:
         raise SystemExit("Jurisdiction map import changed — update build_preview.py.")
     appjs = appjs.replace("import(mapModulePath)", "Promise.resolve(window.__JURISDICTION_MAP__)")
@@ -86,6 +91,7 @@ def build() -> Path:
         f"<script>\n{esc(guide_js)}\n</script>\n"
         f"<script>\n{esc(election_js)}\n</script>\n"
         f"<script>\n{esc(geography_js)}\n</script>\n"
+        f"<script>\n{esc(plans_js)}\n</script>\n"
         f"<script>\n{esc(appjs)}\n</script>\n"
     )
     out = html.replace("</body>", inline + "</body>")
@@ -136,6 +142,10 @@ def verify() -> int:
         page.locator("#subtab-cba-evidence").click()
         page.wait_for_selector("#impact-evidence-rule", timeout=8000)
         checks["evidence_checks"] = page.locator("#subpane-cba-evidence .guide-clause").count()
+        page.locator("#subtab-ben-plans").click()
+        page.wait_for_selector("#ben-plans .bp-picker", timeout=8000)
+        checks["community_plans"] = page.locator("#ben-plans article").count()
+        checks["editable_plan_downloads"] = page.get_by_role("button", name="draft (.txt)", exact=False).count()
         b.close()
     fatal = [e for e in errors if not any(k in e for k in
              ("leaflet", "html2pdf", "cdnjs", "unpkg", "Failed to load resource"))]

@@ -602,3 +602,7 @@ Follow-up: Community benefits became a tab with Agreements, Plans and Compare.
 A new `plans_rural` task covers the inline plans. Budgets were re-measured.
 Only regressions and drops of more than one were written, so the
 layout-sensitive swipes keep one unit of headroom.
+
+### 2026-11-28 — accuracy and preview fixes
+
+All 462 browser tests passed, including the three device interaction-budget runs. Refreshed `uat/interaction_costs.json` from those runs. The default reader-task interaction counts are unchanged; no budget was raised. Added direct browser checks for federal/virtual place destinations and for Community benefits → Plans → editable text download in portable, raw-file and native previews. At 390×844 and 1366×900, current moratorium extensions and Minneapolis's ended state render without page overflow. Broader Community benefits density/navigation changes remain choices for the owner.

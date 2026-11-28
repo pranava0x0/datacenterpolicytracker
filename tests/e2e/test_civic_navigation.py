@@ -69,3 +69,14 @@ def test_typing_then_leaving_does_not_rewrite_destination(page, base_url):
     expect(page.locator('#civic-updates')).to_contain_text('Event date')
     expect(page).to_have_url(re.compile('#updates$'))
     expect(page.locator('#view-overview')).to_be_hidden()
+
+
+def test_places_exclude_virtual_codes_and_include_federal_records(page, base_url):
+    page.goto(base_url + '/?browse=places#overview')
+    expect(page.locator('#civic-places')).to_contain_text('United States')
+    assert 'US-US' not in page.locator('#civic-places').inner_text()
+    assert 'US-XX' not in page.locator('#civic-places').inner_text()
+    page.locator('#civic-places').get_by_role('link', name='United States', exact=True).click()
+    expect(page.locator('#civic-place-heading')).to_have_text('United States')
+    page.locator('#civic-query').fill('RM26-4')
+    expect(page.locator('#civic-results')).to_contain_text('FERC')

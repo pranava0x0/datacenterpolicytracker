@@ -5310,11 +5310,21 @@ function loadPlans() {
   const root = document.getElementById("ben-plans");
   if (!root || root.dataset.loaded === "1") return _plansPromise;
   if (!_plansPromise) {
-    _plansPromise = fetch("community-benefits.html")
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.text();
-      })
+    _plansPromise = (async () => {
+      if (typeof window.__DCB_PLANS_HTML__ === "string") return window.__DCB_PLANS_HTML__;
+      if (location.protocol !== "file:") {
+        try {
+          const response = await fetch("community-benefits.html");
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return await response.text();
+        } catch (error) {
+          if (!canUsePreviewFiles()) throw error;
+        }
+      }
+      await loadPreviewScript("community-benefits.html.js");
+      if (typeof window.__DCB_PLANS_HTML__ !== "string") throw new Error("Missing preview plans");
+      return window.__DCB_PLANS_HTML__;
+    })()
       .then((html) => {
         const doc = new DOMParser().parseFromString(html, "text/html");
         const main = doc.querySelector("main");
@@ -11008,6 +11018,11 @@ function civicPlaceRecords(code, r) {
   if (code.includes('/')) { const [region, ...local] = code.split('/'); return civicPlaceRecords(region, r) && [r.raw.city, r.raw.jurisdiction, r.raw.locality].includes(local.join('/')); }
   return code.startsWith('US-') ? r.country === 'US' && r.region === code.slice(3) : r.country === code;
 }
+function civicPlaceCode(r) {
+  if (r.country !== 'US') return r.country;
+  if (r.region === 'XX') return '';
+  return STATE_NAMES[r.region] ? `US-${r.region}` : 'US';
+}
 async function civicRenderSearch() {
   const serial = ++civic.serial;
   const active = civic.params.toString() !== '';
@@ -11024,12 +11039,13 @@ async function civicRenderSearch() {
   const place = civic.params.get('place');
   const browsePlaces = civic.params.get('browse') === 'places';
   const matching = civic.records.filter(r => (!kind || r.kind === kind) && (!place || civicPlaceRecords(place, r)) && terms.every(t => r.search.includes(t)));
-  const places = [...new Set(civic.records.filter(r => r.kind !== 'company').map(r => r.country === 'US' ? (r.region ? `US-${r.region}` : '') : r.country))].filter(Boolean).sort((a,b) => civicPlaceName(a).localeCompare(civicPlaceName(b)));
+  const places = [...new Set(civic.records.filter(r => r.kind !== 'company').map(civicPlaceCode))].filter(Boolean).sort((a,b) => civicPlaceName(a).localeCompare(civicPlaceName(b)));
   if (query) {
     for (const r of civic.records) {
       const locality = r.raw.city || (['city', 'county', 'municipal', 'local'].includes(r.raw.jurisdiction_type || r.raw.scope) ? r.raw.jurisdiction : '');
-      if (!locality || !locality.toLocaleLowerCase().includes(query)) continue;
-      const key = `${r.country === 'US' ? `US-${r.region}` : r.country}/${locality}`;
+      const region = civicPlaceCode(r);
+      if (!region || (r.country === 'US' && region === 'US') || !locality || !locality.toLocaleLowerCase().includes(query)) continue;
+      const key = `${region}/${locality}`;
       if (!places.includes(key)) places.push(key);
     }
   }

@@ -1,6 +1,7 @@
 """The local HTML preview needs its data and lazy modules bundled together."""
 
 from pathlib import Path
+from urllib.parse import urlparse
 
 import pytest
 from playwright.sync_api import Page, expect
@@ -8,6 +9,38 @@ from playwright.sync_api import Page, expect
 from tools import build_preview
 
 pytestmark = pytest.mark.e2e
+
+
+@pytest.mark.parametrize("mode", ["portable", "file", "native"])
+def test_plans_and_editable_download_work_without_html_fetch(page: Page, tmp_path: Path, monkeypatch, mode: str) -> None:
+    monkeypatch.setattr(build_preview, "OUT_DIR", tmp_path)
+    monkeypatch.setattr(build_preview, "OUT", tmp_path / "dashboard.html")
+    preview = build_preview.build()
+    page.set_viewport_size({"width": 375, "height": 812})
+    if mode == "native":
+        def serve(route) -> None:
+            relative = urlparse(route.request.url).path.lstrip("/") or "index.html"
+            path = build_preview.DOCS / relative
+            if relative == "community-benefits.html":
+                route.abort()
+            elif path.is_file():
+                route.fulfill(path=str(path))
+            else:
+                route.fulfill(status=404)
+        page.route("http://preview.invalid/**", serve)
+        url = "http://preview.invalid/#benefits/plans"
+    else:
+        page.context.set_offline(True)
+        url = (preview if mode == "portable" else build_preview.DOCS / "index.html").as_uri() + "#benefits/plans"
+    page.goto(url)
+    expect(page.locator("#ben-plans .bp-picker")).to_be_visible()
+    expect(page.locator("#ben-plans article")).to_have_count(4)
+    with page.expect_download() as download:
+        page.locator("#ben-plans article").first.get_by_role("button", name="draft (.txt)", exact=False).click()
+    text = Path(download.value.path()).read_text()
+    assert "https://pranava0x0.github.io/datacenterpolicytracker/community-benefits.html#rural" in text
+    assert "https://" in text
+    assert not page.evaluate("document.documentElement.scrollWidth > innerWidth")
 
 
 @pytest.mark.parametrize("width", [375, 1366])
