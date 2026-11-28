@@ -1680,16 +1680,16 @@
       "enacted_date": "2026-05-21",
       "effective_date": "2026-05-21",
       "duration_months": 6,
-      "duration_description": "6 months; expired Nov. 21, 2026. On November 12, 2026 the City Council passed replacement data center regulations 7-6; Mayor Jacob Frey vetoed them on November 19, 2026. On November 20, 2026 the override failed 7-5 (nine votes needed), so the moratorium lapsed with no replacement regulations; city attorneys said the earliest the council can add new regulations is Dec. 17.",
+      "duration_description": "Ended November 21, 2026; six-month pause. The council failed to override the mayor’s veto of replacement regulations on November 20 and took a procedural step toward a new December 17 vote.",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "energy"
       ],
-      "summary": "Minneapolis enacted a 6-month moratorium (May 2026) on new data center permits while assessing grid impact and environmental justice concerns. Triggered by proposed data centers in neighborhoods with existing industrial burden. Supported by environmental justice groups, residents, and climate advocates. City planning to establish equity guidelines ensuring DCs don't concentrate in low-income communities. Explores renewable energy mandates and community benefit agreements for future projects.",
-      "source_url": "https://www.datacenterbans.com/",
-      "source_title": "DatacenterBans.com",
-      "captured_at": "2026-11-25",
+      "summary": "Minneapolis enacted a six-month pause on new data center permits in May 2026. It ended on November 21, 2026. The council failed to override the mayor’s veto of replacement regulations on November 20, then took a procedural step allowing another proposal to reach a vote by December 17. No replacement regulations are recorded here as adopted.",
+      "source_url": "https://www.cbsnews.com/minnesota/news/minneapolis-city-council-fails-to-override-mayor-frey-vetoes-police-chief-data-centers/",
+      "source_title": "CBS Minnesota — Minneapolis council fails to override veto, November 20, 2026",
+      "captured_at": "2026-11-28",
       "resources": [
         {
           "url": "https://datacenterbans.com/",
@@ -1720,7 +1720,8 @@
           "title": "CBS Minnesota — council fails to override Frey's vetoes, moves to fast-track new data center rules"
         }
       ],
-      "state_code": "MN"
+      "state_code": "MN",
+      "lifted_date": "2026-11-21"
     },
     {
       "id": "minnesota-state-hf4888-2026",
@@ -5031,7 +5032,7 @@
       "enacted_date": "2026-05-26",
       "effective_date": "2026-05-26",
       "duration_months": 30,
-      "duration_description": "Originally 6 months from May 26, 2026; applies above 5 MW. On Monday, November 23, 2026 the City Council unanimously extended it, after council member Kent Lee amended the 12-month proposal to 24 months (WGLT, November 24). The new end date was not stated.",
+      "duration_description": "Extended by 24 months on November 23, 2026; originally 6 months from May 26, 2026 for proposals above 5 MW. The City Council unanimously adopted the extension after amending a 12-month proposal. The exact new end date was not stated.",
       "power_threshold_mw": 5,
       "key_reasons": [
         "energy",
@@ -6202,7 +6203,7 @@
       "status": "enacted",
       "enacted_date": "2026-07-27",
       "duration_months": 10,
-      "duration_description": "120 days from the July 27, 2026 vote; on Tuesday, November 17, 2026 the City Council voted to adopt a six-month extension (KPTV, November 18). The new end date was not stated.",
+      "duration_description": "Extended by 6 months on November 17, 2026; originally 120 days from the July 27, 2026 vote. The vote count and exact new end date were not stated.",
       "key_reasons": [],
       "summary": "Hillsboro City Council voted on Monday, July 27, 2026 to approve a 120-day temporary moratorium on new data centers while the city reviews its land-use rules. KVAL's report, published that same Monday, says the council voted that day. On Tuesday, November 17, 2026, after nearly a dozen people spoke, the council voted to adopt a six-month extension of the land use moratorium on data centers (KPTV, November 18); the vote count and new end date were not reported.",
       "source_url": "https://kval.com/news/local/hillsboro-pauses-new-data-centers-issuing-120-day-temporary-moratorium",
