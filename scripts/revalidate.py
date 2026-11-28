@@ -104,7 +104,7 @@ def _records(payload: dict) -> Iterator["tuple[str, dict]"]:
         if isinstance(val, list) and val and all(isinstance(x, dict) for x in val):
             for rec in val:
                 yield key, rec
-        elif isinstance(val, dict) and val.get("source_url"):
+        elif isinstance(val, dict) and (val.get("source_url") or key == "brief"):
             yield key, val
 
 
@@ -138,7 +138,7 @@ def enumerate_sources(seed_dir: Optional[Path] = None,
             continue
         payload = json.loads(path.read_text(encoding="utf-8"))
         for list_key, rec in _records(payload):
-            rid = rec.get("id") or rec.get("slug") or rec.get("name") or "?"
+            rid = rec.get("id") or rec.get("slug") or rec.get("code") or rec.get("name") or list_key
             if name == "elections":
                 by_url: dict = {}
                 for evidence in _election_quotes(rec):
@@ -156,6 +156,12 @@ def enumerate_sources(seed_dir: Optional[Path] = None,
                 ]
             primary = rec.get("source_url") or rec.get("dedicated_page_url")
             evidence_urls = {primary} if primary else set()
+            if list_key == "countries":
+                for context in rec.get("context") or []:
+                    if context.get("source_url") and context.get("verbatim"):
+                        url = context["source_url"]
+                        evidence_urls.add(url)
+                        quotes_by_url.setdefault(url, []).append(context["verbatim"])
             if list_key == "projects":
                 evidence_urls.update(
                     update["source_url"] for update in rec.get("updates") or []

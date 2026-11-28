@@ -92,6 +92,21 @@ def test_filter_by_kind_list_and_id():
     assert one and all(r["id"] == rows[0]["id"] for r in one)
 
 
+def test_country_context_and_brief_keep_distinct_provenance(tmp_path: Path) -> None:
+    (tmp_path / "international.json").write_text(json.dumps({"countries": [
+        {"code": "BE", "context": [{"source_url": "https://be.test/grid", "verbatim": "Reserved capacity"}]},
+        {"code": "FI", "context": [{"source_url": "https://fi.test/grid", "verbatim": "Power consumption"}]},
+    ]}))
+    (tmp_path / "tariffs.json").write_text(json.dumps({"tariffs": [], "brief": {
+        "paragraphs": [{"sources": [{"url": "https://puc.test/brief"}]}]}}))
+    rows = rv.enumerate_sources(tmp_path, ["international", "tariffs"])
+    assert [(r["id"], r["url"], r["quotes"]) for r in rows] == [
+        ("BE", "https://be.test/grid", ["Reserved capacity"]),
+        ("FI", "https://fi.test/grid", ["Power consumption"]),
+        ("brief", "https://puc.test/brief", []),
+    ]
+
+
 def test_election_result_and_candidate_quotes_keep_separate_sources(tmp_path):
     (tmp_path / "elections.json").write_text(json.dumps({
         "calendar": {"statement": "Election day", "source_url": "https://calendar.test/"},
