@@ -1,0 +1,14 @@
+{
+  "total_urls": 2120,
+  "attempted_unique_urls": 2120,
+  "completed_urls": 2120,
+  "classes": {
+    "live": 1842,
+    "blocked": 274,
+    "redirected": 3,
+    "dead": 1
+  },
+  "initial_sweep_elapsed_seconds": 336,
+  "supplemental_urls": 3,
+  "complete": true
+}

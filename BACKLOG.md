@@ -17,19 +17,7 @@ else is reference:
 **Conventions.** Priority is in bold: **high**, **medium**, **low**. Delete an
 item when it ships; git history is the done log. A lead about one place,
 company or site goes under that unit's heading in §3
-(`#### state:GA`, `#### site:meta-los-lunas-nm
-- (2026-11-23) Cited Meta page (Oct 2021) says "nearly $2 billion", "more
-  than 400 operational jobs", "1,100 construction workers on site at peak"
-  and "over $2.3 million in grants and donations" since 2017. The record's
-  $2.5B, claimed_jobs 1,500 (ops + construction summed) and "$4.9M+ since
-  2019 / 210+ grants" are not on it; find their source or rescope.
-- (2026-11-23) Expansion: KOB (undated) says Los Lunas Village Council
-  approved a partnership with tax incentives requiring Meta to invest $350M
-  by year 10, and Meta bought nearly 500 adjacent acres. Needs a dated
-  source (Albuquerque Business First, 2026-03-17 link) before recording.
-
-#### company:meta`, `#### site:<project-id>`). The daily
-- **medium (2026-11-04):** Governor and PSC D3/D5 results/statements added. Both D5 candidates state cost-responsibility protections; no policy difference is inferred from party. Further county-race coverage remains open.
+(`#### state:GA`, `#### company:meta`, `#### site:<project-id>`). The daily
 routine greps those headings, so a lead filed anywhere else never gets worked.
 Dated re-checks ("the Oct 6 hearing") don't go in this file. Add them to the
 review ledger with `scripts/refresh_queue.py --mark … --follow-up` and they
@@ -388,6 +376,7 @@ come first, then locations, companies and sites.
   final vote unknown); Alachua and Orange counties (votes only to draft).
 
 #### state:GA — Georgia
+- **medium (2026-11-04):** Governor and PSC D3/D5 results/statements added. Both D5 candidates state cost-responsibility protections; no policy difference is inferred from party. Further county-race coverage remains open.
 - (2026-10-21) Effingham/OpenAI: the policy record's key
   term 'Electricity rates will not go up for residents because of this
   project' and its '$20 billion, four-building campus' phrasing were not found
@@ -920,6 +909,12 @@ come first, then locations, companies and sites.
 - "Future Is for Everyone Fund" ($1B): company-wide, no site to attach.
 - Honest gap: tax_revenue. Meta executives don't quote tax figures.
 
+#### site:meta-los-lunas-nm
+- (2026-11-23) Expansion: KOB (undated) says Los Lunas Village Council
+  approved a partnership with tax incentives requiring Meta to invest $350M
+  by year 10, and Meta bought nearly 500 adjacent acres. Needs a dated
+  source (Albuquerque Business First, 2026-03-17 link) before recording.
+
 #### company:microsoft
 - (2026-11-09) Site leads not added: Lowell Township MI (WOOD TV page gives no absolute date; Microsoft asked the developer to pause) and a proposed 490-acre Mecklenburg County VA campus (unverified).
 - **medium (2026-11-07):** Silver Springs has a company construction update
@@ -1095,7 +1090,6 @@ come first, then locations, companies and sites.
 - The 400 jobs figure isn't on the cited page.
 
 #### site:google-mayes-county-ok
-- (2026-10-19 validation) $15B and $12M are Oklahoma-wide per Google page. → Scope the figures.
 - The 800 jobs figure isn't on the cited datacenters.google page.
 
 #### site:google-michigan-city-in
@@ -1327,13 +1321,6 @@ come first, then locations, companies and sites.
 #### site:meta-eagle-mountain-ut
 - (2026-10-19 validation) $3B is Meta's total Utah investment per Utah Business. → Scope the figure.
 
-#### site:amazon-vicksburg-ms
-- (2026-11-28) claimed_jobs 200 confirmed on Amazon's Warren County release
-  (aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment,
-  Nov 20 2025). Lead: `announced_date` is 2026-04-09, but that release and
-  the governor's are dated Nov 20 2025; `source_url` is the April statewide
-  page. Curated call: re-date and re-cite (affects pledge eligibility).
-
 #### site:oracle-abilene-tx
 - (2026-10-19 validation) gpu_count 450,000 vs Network World ~400,000 GB200. → Reconcile.
 
@@ -1493,6 +1480,14 @@ come first, then locations, companies and sites.
 
 ## 4. Product and UX
 
+- **Owner choices from the 2026-11-28 audit.** (A) Compact the Community
+  benefits opening statistics so the first agreement appears sooner on a phone.
+  (B) Distinguish community plans from county/state agreement drafts, or
+  consolidate them under Plans while preserving existing links. (C) Add
+  field-level source scope and date provenance in record details. A and B are
+  presentation work; C first needs an agreed data contract. Pending owner choice;
+  do not add scores or imply that a reachable source verifies every field.
+
 
 - **Querétaro evidence follow-up (2026-10-14).** The planning guide attributes
   the 2023 assessment's estimated generator emissions and a registry image (concession
@@ -1624,6 +1619,21 @@ navigation.
 ---
 
 ## 6. Data model and schema
+
+- **Full evidence audit follow-up (2026-11-28).** All 2,112 approved URLs and
+  eight additional citations/news URLs were freshly attempted. The remaining
+  evidence work is explicit in [the audit ledger](notes/refresh/2026-11-28/README.md):
+  127 unmatched quotation checks (97 policy, 16 claim, seven international,
+  seven election); 274 script-blocked URLs; 135 quoted statements without
+  readable automated evidence; and 158 numeric fields whose number was absent
+  from the extracted citations. Numeric absence is a lead, not an error verdict.
+  Prioritize the owning legislature/docket and preserve exact scope, units,
+  currency and event-date provenance. One New Mexico PDF had host DNS failure
+  but was readable through the web tool; no HTTP 404/410 was confirmed. **high**
+- **Direct company-summary citations (2026-11-28).** Twenty-one profiles have
+  no direct citation row, although they may link to sourced claims. Establish
+  which source supports each summary before treating that text as verified.
+  See `records.csv` in the audit ledger. **medium**
 
 - **v7 (2026-11-16) migrated the tariff element taxonomy** from the Jan 2025
   LBL brief's 17 elements to the Aug 2026 update's 18 elements + 12

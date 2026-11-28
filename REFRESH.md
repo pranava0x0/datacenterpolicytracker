@@ -1416,3 +1416,15 @@ The Power Costs brief (`brief` in data/seed/tariffs.json) is curated prose with 
 ### 2026-11-17 — agreements and local cases in plan drafts
 
 Check the most recent dated event separately from the original agreement. The Olkaria letter starts its clock at definitive agreements; the power company still described the project as being designed two years later. At Pecém, the prosecutors’ announcement explains what they requested; the October interim decision answers a different question. Cite both events in the downloadable plan.
+
+### 2026-11-28 — audit coverage and news provenance
+
+Expected every unchecked citation to appear on the remediation worklist. A URL absent from the cache reduced the coverage total but was omitted from `unchecked_urls`; the reporter skipped missing entries. Keep absent-cache rows explicit and match each tariff provision against its own source URL, including provisions called sub-elements in LBL's taxonomy.
+
+Expected a bounded November news shelf to produce recent, publishable updates. It produced two tracked-site leads, one relying on an accessible roundup whose original reporting was blocked; an eight-query run also exceeded its six-query cap. Keep candidates separate from seed, save all original news URLs, and distinguish an as-of construction report from a dated commissioning event. Prefer a source index before repeating keyword batches.
+
+A follow-up of four page fetches and zero searches found the November 27 Farciennes report through DCD's dated index. The second report corroborated the news; neither established the halt day. Retain both URLs and the original permit-filing URL, and do not convert publication into an event date.
+
+Expected preview adapters to share one filename convention. The existing adapter test assumes `*.preview.js` is generated from JavaScript, while inline Plans is an HTML document. The HTML adapter is `community-benefits.html.js`, with a parity check against its source document; the portable preview embeds the same content and verifies its editable downloads.
+
+The completed source inventory also exposed country profiles all using `?` as an audit id and the dated Power Costs brief being skipped. Use each country's ISO code, match its context quotations on their own URLs, and enumerate the brief's nested citations. One additional Berkeley Lab PDF entered the fresh URL pass. A news report's publication date does not establish the underlying halt day; Farciennes keeps the report as a site citation and its halt date unknown.

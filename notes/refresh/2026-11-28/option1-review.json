@@ -1,0 +1,46 @@
+{
+  "findings": [
+    {
+      "severity": "P1",
+      "path": "tools/build_preview.py",
+      "line": 64,
+      "problem": "The new file-preview fallback loads docs/community-benefits.html.js, but the builder creates it as an untracked working-tree file. It is absent from the repository while app.js depends on it for file:// and failed-fetch preview fallback.",
+      "reproduction": "On a clean checkout, run the Plans offline/native-preview tests without first running build_preview.py: test_preview_plans_adapter_contains_current_document opens a missing file, and a file:// Plans tab cannot load its fallback script.",
+      "recommendation": "Treat the adapter like the other committed docs preview adapters: generate it, add it to version control, and keep the parity test. Alternatively, make the fallback self-contained rather than requiring a generated sibling asset."
+    }
+  ],
+  "verified": [
+    "Mayes and Los Lunas no longer treat statewide investment totals as site capex; the retained notes identify the scope.",
+    "Vicksburg's corrected November 2025 announcement date deterministically removes its pre-pledge site assessment; the prior assessment is retained in the dated review artifact.",
+    "The new Vicksburg $150,000 claim is a verbatim first-party Amazon quotation with project linkage and publication date.",
+    "Minneapolis records the moratorium as lifted on the calculated expiry date and does not present replacement regulations as adopted.",
+    "The civic-place change excludes virtual XX records and gives federal/unassigned US records a United States bucket."
+  ],
+  "scope": "Reviewed option-1 working-tree changes and correction/prior-observation evidence; did not modify application code or seed data.",
+  "resolution": {
+    "commit": "774b924",
+    "action": "Generated HTML adapter is committed alongside loader and parity test.",
+    "verification": "20 final preview/map/place tests passed after committing the adapter; portable, file and native Plans downloads work."
+  },
+  "news_followup_review": {
+    "status": "actionable finding",
+    "findings": [
+      {
+        "severity": "P1",
+        "path": "data/seed/international.json",
+        "line": 4423,
+        "problem": "The SiteUpdate date is explicitly the article publication date, but SiteUpdate models it as an event date and Updates renders every action as \u2018Event date\u2019. The UI therefore states Nov. 27 as the halt date despite the record saying the halt day is unknown.",
+        "reproduction": "Open #updates after refresh; the Farciennes item renders \u2018Event date \u00b7 2026-11-27\u2019. The International site card likewise presents the bare date beside the halt report.",
+        "recommendation": "Represent the date provenance explicitly (for example a publication-date kind) and render \u2018Published Nov. 27, 2026\u2019 for this news item; do not overload the event-date field when the event date is unknown."
+      }
+    ],
+    "verified": [
+      "The international action copies the stored update source_url into actions.json and links to the country route.",
+      "intlSiteCard renders each stored update with its own visible source link.",
+      "The Farciennes status remains announced, and its text says no new legal status or halt date is established."
+    ]
+  },
+  "news_followup_resolution": {
+    "action": "Removed the publication-dated site event. The dated report is now the current site source, while the original permit filing retains its own source link. No new action day or project/legal status was inferred."
+  }
+}

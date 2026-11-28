@@ -1,0 +1,118 @@
+{
+  "audit_date": "2026-11-28",
+  "limits": {
+    "search_query_cap": 6,
+    "search_queries_used": 8,
+    "page_fetch_cap": 10,
+    "page_fetches_used": 10,
+    "notes": "Search cap was exceeded inadvertently: two batches of four queries were issued. Ten page fetch attempts were made, including blocked original-source attempts. No seed, source code, judgments, or generated output was changed."
+  },
+  "leads": [
+    {
+      "existing_project_id": "google-goochland-va",
+      "proposed_site_name": "Google West Creek Business Park campus (under evaluation)",
+      "company_slug": "google",
+      "place": "Goochland County, Virginia, United States",
+      "published_at": "2026-11-02",
+      "event_date": "2026-10-27",
+      "summary": "Google is evaluating a potential West Creek campus and has submitted no plans. The county dates the public project statement and agreement to release the NDA to October 27, 2026.",
+      "source_url": "https://www.goochlandva.us/1499/Google",
+      "source_title": "Goochland County — Google project and NDA disclosure",
+      "verbatim_evidence": "Google has not submitted any plans to the County.",
+      "additional_source_url": "https://www.axios.com/local/richmond/2026/11/02/google-data-center-pushback-goochland-henrico",
+      "confidence": "high",
+      "not_verified": [],
+      "additional_verbatim_evidence": [
+        "On October 27, 2026, Google released a public statement regarding their interest in property in West Creek and both the County and Google agree to release the NDA."
+      ],
+      "parent_verified_at": "2026-11-28",
+      "disposition": "Already tracked primary-source evidence; retained secondary news URL for traceability, no seed change.",
+      "followup_disposition": "duplicate_evidence_only",
+      "followup_note": "The project, public statement date (2026-10-27), due-diligence phase, and no-plans-submitted fact are already in data/seed/projects.json; do not treat this as a new site-news development."
+    },
+    {
+      "existing_project_id": "aws-new-carlisle-in",
+      "proposed_site_name": "Project Rainier north campus, New Carlisle",
+      "company_slug": "amazon",
+      "place": "New Carlisle, Indiana, United States",
+      "published_at": "2026-11-10",
+      "event_date": null,
+      "summary": "A Daily South Bend local-news roundup reported that seven of nine buildings on AWS's northern campus were complete and running AI models; construction and commissioning at the other sites remained ongoing. The roundup attributes the operational update to an AWS vice president and separately cites the South Bend Tribune and InkFreeNews.",
+      "source_url": "https://dailysouthbend.com/local-news/editions/11-10-2026",
+      "source_title": "Daily South Bend — Amazon's data center is about half built, and Notre Dame beat No. 1 Miami",
+      "verbatim_evidence": "“Seven of nine on the northern campus are done and running AI models, an AWS vice president said.”",
+      "additional_source_url": null,
+      "confidence": "medium",
+      "not_verified": [
+        "The cited South Bend Tribune article (https://www.southbendtribune.com/story/news/local/2026/11/09/amazon-prepares-to-start-sbn-210-16-buildings-already-complete/91359900007/) was blocked from fetching; the cited InkFreeNews article (https://www.inkfreenews.com/2026/11/09/amazon-to-begin-construction-on-final-st-joseph-county-data-center-campus/) returned 403. The accessible roundup's excerpt is exact, but the underlying reporting and AWS statement were not independently fetched.",
+        "Building operations are an as-of report, not a verified November 9 commissioning event."
+      ],
+      "parent_verified_at": "2026-11-28"
+    },
+    {
+      "existing_project_id": "be-google-farciennes",
+      "proposed_site_name": "Google data centre, Farciennes",
+      "company_slug": "google",
+      "place": "Farciennes, Hainaut, Belgium",
+      "published_at": "2026-11-27",
+      "event_date": null,
+      "summary": "DCD reported on Nov. 27 that construction at Google’s Farciennes site had been halted after the Walloon Region found work was continuing despite the permit revocation. TechZine independently reported that regional officials forced the halt; DCD said about 300 workers were on site when it happened.",
+      "source_url": "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium/",
+      "source_title": "Data Center Dynamics — Construction paused at Google data center in Farciennes, Belgium",
+      "verbatim_evidence": "“Within days of Greenpeace revealing that construction had continued, a senior official with the Walloon region, Raphael Stokis, said that the project had been forced to a halt.”",
+      "additional_source_url": "https://www.techzine.eu/news/infrastructure/146102/regional-authority-halts-belgian-google-data-center-construction/",
+      "additional_source_title": "TechZine Global — Regional authority halts Belgian Google data center construction",
+      "additional_verbatim_evidence": "“Now, the Walloon Region has forced a halt to the project.”",
+      "confidence": "high",
+      "not_verified": [
+        "The underlying Walloon government halt notice or order was not fetched. Event date is left null because the sources did not state the calendar date of the halt explicitly."
+      ],
+      "disposition": "Parent verified both reports and linked the latest report as the site source. The original permit filing remains cited in the stored timeline. No new event date or legal/project status is inferred."
+    }
+  ],
+  "searches_without_hits": [
+    "The initial search pass had no other high-confidence, in-scope tracked-site development with fetched exact evidence. The no-search follow-up index sweep found the Farciennes construction halt recorded above; remaining Nov. 17–28 index headlines reviewed were not eligible tracked-site leads."
+  ],
+  "followup_attempts": [
+    {
+      "indexes_checked": [
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/",
+          "source_title": "Data Center Dynamics — News",
+          "result": "Fetched; Nov. 27 headline identified Google Farciennes halt. Other in-window headlines reviewed were outside tracked in-scope operators/sites or not site developments."
+        },
+        {
+          "url": "https://www.aboutamazon.com/news/aws",
+          "source_title": "Amazon — AWS newsroom index",
+          "result": "Fetched; Nov. 18 item was a broad community roundup, with no site-specific headline selected for article follow-up."
+        }
+      ],
+      "articles_fetched": [
+        {
+          "url": "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium/",
+          "result": "Exact Nov. 27 report fetched; says construction was halted after work continued despite revoked permit."
+        },
+        {
+          "url": "https://www.techzine.eu/news/infrastructure/146102/regional-authority-halts-belgian-google-data-center-construction/",
+          "result": "Exact Nov. 27 report fetched; corroborates official halt; says about 300 workers were on site."
+        }
+      ],
+      "site_cross_checks": [
+        {
+          "site_id": "google-goochland-va",
+          "result": "Found in data/seed/projects.json; existing Oct. 27 statement and evaluation phase make this duplicate evidence."
+        },
+        {
+          "site_id": "be-google-farciennes",
+          "result": "Found in data/seed/international.json as Google data centre, Farciennes; the Nov. 27 halt is a later site development."
+        }
+      ],
+      "constraints": {
+        "search_queries_used": 0,
+        "page_fetches_used": 4,
+        "maximum_page_fetches": 4,
+        "maximum_tool_calls": 5
+      }
+    }
+  ]
+}
