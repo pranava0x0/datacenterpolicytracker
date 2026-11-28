@@ -24,7 +24,7 @@
         "Utility capital investment over $1,000,000 requires the data center to provide financial security",
         "Transmission built specifically to serve a data center is not initially treated as backbone transmission for cost allocation"
       ],
-      "summary": "Introduced on February 18, 2026, Alaska SB250 would have required Regulatory Commission approval of utility service contracts for large data centers, financial security for utility capital investment above $1 million, and a host-municipality community benefit agreement with a waste-heat recovery assessment. It also required a decommissioning plan and excluded data-center-specific transmission from initial shared backbone cost allocation. The bill passed the Senate and reached the House Community and Regional Affairs Committee, but did not become law before the session ended.",
+      "summary": "Introduced on February 18, 2026, Alaska SB250 would have required Regulatory Commission approval of utility service contracts for large data centers, financial security for utility capital investment above $1 million, and a host-municipality community benefit agreement with a waste-heat recovery assessment. It also required a decommissioning plan and excluded data-center-specific transmission from initial shared backbone cost allocation. The bill passed the Senate and reached the House Community and Regional Affairs Committee, but did not become law before the session ended. Source check, November 28, 2026: 6 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
       "source_title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
       "resources": [
@@ -204,7 +204,7 @@
         "cryptocurrency mining explicitly excluded",
         "oversight shifted to Dept. of Finance and Administration"
       ],
-      "summary": "Arkansas Act 548 of 2025 (HB1444) revised the state's qualified-data-center sales and use tax exemption program: it lowered the standard qualified-data-center investment threshold from $500 million to $100 million, created a new 'Qualified Large Data Center' tier requiring at least $2 billion in investment within ten years and at least $3 million in aggregate annualized compensation to Arkansas-based workers over the two calendar years following the calendar year operations begin, broadened exempt equipment/services to include construction-related services and electricity consumption, explicitly excluded cryptocurrency mining from eligibility, and shifted program administration from the Arkansas Economic Development Commission to the Department of Finance and Administration (with AEDC still performing a cost-benefit analysis). Governor Sanders signed it April 10, 2025, effective July 1, 2025.",
+      "summary": "Arkansas Act 548 of 2025 (HB1444) revised the state's qualified-data-center sales and use tax exemption program: it lowered the standard qualified-data-center investment threshold from $500 million to $100 million, created a new 'Qualified Large Data Center' tier requiring at least $2 billion in investment within ten years and at least $3 million in aggregate annualized compensation to Arkansas-based workers over the two calendar years following the calendar year operations begin, broadened exempt equipment/services to include construction-related services and electricity consumption, explicitly excluded cryptocurrency mining from eligibility, and shifted program administration from the Arkansas Economic Development Commission to the Department of Finance and Administration (with AEDC still performing a cost-benefit analysis). Governor Sanders signed it April 10, 2025, effective July 1, 2025. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2025%2F2025R&id=hb1444",
       "source_title": "Arkansas State Legislature — HB1444 (2025) bill detail",
       "resources": [
@@ -300,7 +300,7 @@
         "The bill would require the commission, beginning with the 2029 integrated energy policy report, and in subsequent biennial reports thereafter as determined by the commission, to include an assessment of electrical load trends for data centers, as provided.",
         "The bill would exempt a publicly funded research facility, public safety facility, publicly funded national security facility, publicly owned facility, or other utility facility, as provided, from the above-described provisions."
       ],
-      "summary": "Signed by Gov. Newsom Sept. 21, 2026 as part of a seven-bill data center package, AB 1577 creates a first-in-the-nation state registry requiring data centers to report location, size, power usage effectiveness, backup-generator fuel use, expected energy consumption and noise levels, with the California Energy Commission publishing aggregated results and tracking load trends starting in 2029.",
+      "summary": "Signed by Gov. Newsom Sept. 21, 2026 as part of a seven-bill data center package, AB 1577 creates a first-in-the-nation state registry requiring data centers to report location, size, power usage effectiveness, backup-generator fuel use, expected energy consumption and noise levels, with the California Energy Commission publishing aggregated results and tracking load trends starting in 2029. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1577",
       "source_title": "CalMatters Digital Democracy — AB 1577: Data centers: reporting",
       "resources": [
@@ -761,7 +761,7 @@
         "A future 'Georgia Community Compact' will translate community priorities into specific commitments with an annual independent public audit",
         "$20 billion, four-building campus at the Savannah Gateway Industrial Hub near Rincon"
       ],
-      "summary": "OpenAI announced $80 million in community benefits (schools, public safety, healthcare, workforce training, housing, veterans services, small business support) plus up to $71 million in Codex credits for Georgia students, tied to its $20 billion 'Project Camellia' data center campus near Rincon in Effingham County. OpenAI commits to paying the full cost of the 3.2 GW Georgia Power infrastructure so residential rates don't rise, and plans a forthcoming 'Georgia Community Compact' with an annual independent audit to formalize specific commitments, so the framework is announced but not yet a finalized, itemized agreement. Later developments: WSB-TV reported on August 27, 2026 that the Georgia Public Service Commission approved the Georgia Power-OpenAI contract, which includes up to 1,000 MW of flexible demand response; on September 21, 2026 the Southern Environmental Law Center sued the Effingham County Industrial Development Authority on behalf of One Hundred Miles and residents, alleging Open Meetings Act and Open Records Act violations. On November 6, 2026 residents filed a separate suit in Effingham County State Court against OpenAI, the development authority and county officials, alleging the project and its land deal were kept secret; the allegations are unproven.",
+      "summary": "OpenAI announced $80 million in community benefits (schools, public safety, healthcare, workforce training, housing, veterans services, small business support) plus up to $71 million in Codex credits for Georgia students, tied to its $20 billion 'Project Camellia' data center campus near Rincon in Effingham County. OpenAI commits to paying the full cost of the 3.2 GW Georgia Power infrastructure so residential rates don't rise, and plans a forthcoming 'Georgia Community Compact' with an annual independent audit to formalize specific commitments, so the framework is announced but not yet a finalized, itemized agreement. Later developments: WSB-TV reported on August 27, 2026 that the Georgia Public Service Commission approved the Georgia Power-OpenAI contract, which includes up to 1,000 MW of flexible demand response; on September 21, 2026 the Southern Environmental Law Center sued the Effingham County Industrial Development Authority on behalf of One Hundred Miles and residents, alleging Open Meetings Act and Open Records Act violations. On November 6, 2026 residents filed a separate suit in Effingham County State Court against OpenAI, the development authority and county officials, alleging the project and its land deal were kept secret; the allegations are unproven. Source check, November 28, 2026: 6 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
       "source_title": "OpenAI — Building AI infrastructure with the Effingham County community",
       "resources": [
@@ -895,7 +895,7 @@
         "Sponsored by Sen. Matt Brass",
         "Passed the Senate March 6, 2026"
       ],
-      "summary": "Georgia's SB 410 would have repealed the state sales tax exemption for new (but not existing) data centers. It passed the Senate on March 6, 2026 but, per Inside Climate News, 'failed to advance after crossing over to the House', leaving Georgia's data center tax exemption fully in force; Gov. Kemp has been a vocal supporter of keeping the incentive.",
+      "summary": "Georgia's SB 410 would have repealed the state sales tax exemption for new (but not existing) data centers. It passed the Senate on March 6, 2026 but, per Inside Climate News, 'failed to advance after crossing over to the House', leaving Georgia's data center tax exemption fully in force; Gov. Kemp has been a vocal supporter of keeping the incentive. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://www.datacenterdynamics.com/en/news/georgia-senate-passes-bill-to-suspend-data-center-tax-exemptions/",
       "source_title": "Data Center Dynamics — Georgia Senate passes bill to suspend data center tax exemptions",
       "resources": [
@@ -1013,7 +1013,7 @@
         "The $750 million, 250-acre expansion required 50 new jobs with an annual wage of $80,000, excluding fringe benefits.",
         "The city estimated an $8.1 million return to the city and school system and an additional $8–10 million for local schools when the second campus was complete."
       ],
-      "summary": "Huntsville announced Meta’s North Huntsville expansion agreement on December 30, 2021. The city described road and sewer improvements, a 50-job requirement with $80,000 annual wages, and projected school revenue from the $750 million second-campus expansion. The announcement does not state the agreement’s exact approval date.",
+      "summary": "Huntsville announced Meta’s North Huntsville expansion agreement on December 30, 2021. The city described road and sewer improvements, a 50-job requirement with $80,000 annual wages, and projected school revenue from the $750 million second-campus expansion. The announcement does not state the agreement’s exact approval date. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.huntsvilleal.gov/data-center-expansion-to-benefit-north-huntsville-local-schools/",
       "source_title": "City of Huntsville, AL — Data center expansion to benefit North Huntsville, local schools",
       "related_project_ids": [
@@ -1121,7 +1121,7 @@
         "advance notice of water use required",
         "cost-recovery electric rate structures required"
       ],
-      "summary": "Idaho House Bill 897 would have limited the state's sales tax exemption for new data center facilities to server equipment only, phased out eligibility for the large capital investment property tax exemption, required new data centers to take electric service under cost-recovery rate structures, and required advance notice of water use. It passed the House 68-0-2 on March 23, 2026 and, as amended, the Senate 34-0-1 on April 1, 2026, but was returned to the House for a concurrence vote on the Senate amendments and never received final House concurrence or a Governor's signature before the session's provisions lapsed.",
+      "summary": "Idaho House Bill 897 would have limited the state's sales tax exemption for new data center facilities to server equipment only, phased out eligibility for the large capital investment property tax exemption, required new data centers to take electric service under cost-recovery rate structures, and required advance notice of water use. It passed the House 68-0-2 on March 23, 2026 and, as amended, the Senate 34-0-1 on April 1, 2026, but was returned to the House for a concurrence vote on the Senate amendments and never received final House concurrence or a Governor's signature before the session's provisions lapsed. Source check, November 28, 2026: 4 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0897/",
       "source_title": "Idaho State Legislature — House Bill 897 (2026) status page",
       "resources": [
@@ -1161,7 +1161,7 @@
         "cost allocation and financial security requirements",
         "dispute resolution process"
       ],
-      "summary": "Idaho House Bill 911 establishes a regulatory framework for utilities serving 'new large loads' of electricity — defined as any increase of 50 MW or more at a single service entrance, covering data centers among other large consumers. Utilities must submit service contracts for Idaho Public Utilities Commission approval, including a 'no harm test' to ensure existing ratepayers are not adversely affected, along with requirements for cost allocation, financial security, and dispute resolution. It passed the House 65-3-2 on March 20, 2026, the Senate 34-1-0 on March 30, 2026, and was signed by Governor Little on April 10, 2026 as Session Law Chapter 335, effective July 1, 2026.",
+      "summary": "Idaho House Bill 911 establishes a regulatory framework for utilities serving 'new large loads' of electricity — defined as any increase of 50 MW or more at a single service entrance, covering data centers among other large consumers. Utilities must submit service contracts for Idaho Public Utilities Commission approval, including a 'no harm test' to ensure existing ratepayers are not adversely affected, along with requirements for cost allocation, financial security, and dispute resolution. It passed the House 65-3-2 on March 20, 2026, the Senate 34-1-0 on March 30, 2026, and was signed by Governor Little on April 10, 2026 as Session Law Chapter 335, effective July 1, 2026. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
       "source_title": "Idaho State Legislature — House Bill 911 (2026) status page",
       "resources": [
@@ -1261,7 +1261,7 @@
         "The host county or city determines how the contributions are allocated and used.",
         "The payment provision in HEA 1210 Section 100 took effect July 1, 2026."
       ],
-      "summary": "HEA 1210 Section 100, effective July 1, 2026, requires qualifying data-center users to make quarterly local payments of not more than 1% of the state sales/use taxes not paid on their electricity bills for the duration of their IEDC certificate. It applies when both the local development permit and the specific transaction award certificate are issued after June 30, 2026. The host county or city determines how the contributions are allocated and used.",
+      "summary": "HEA 1210 Section 100, effective July 1, 2026, requires qualifying data-center users to make quarterly local payments of not more than 1% of the state sales/use taxes not paid on their electricity bills for the duration of their IEDC certificate. It applies when both the local development permit and the specific transaction award certificate are issued after June 30, 2026. The host county or city determines how the contributions are allocated and used. Source check, November 28, 2026: 4 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.in.gov/dor/files/legislative-synopsis-2026.pdf",
       "source_title": "Indiana Department of Revenue — Legislative Synopsis 2026, IC 6-2.5-15-15.5 / HEA 1210 Section 100 (printed page 14)",
       "resources": [
@@ -1339,7 +1339,7 @@
         "developers must pay full and fair share of state/local/school taxes",
         "developers must engage in public discussions with local community leaders on job opportunities"
       ],
-      "summary": "Gov. Andy Beshear's EO 2026-494, effective Aug. 6, 2026, directs that data center developers in Kentucky demonstrate three commitments: (I) no detrimental impact on ratepayers or the environment — an energy plan to the Energy and Environment Cabinet showing no added ratepayer costs, a PSC bar on shifting data-center costs to other ratepayers, and Cabinet denial of permits harming air/water/wetlands/natural resources; (II) paying full state, local, and school taxes; and (III) building a 'meaningful relationship with the community' through public engagement on local job opportunities. The order states it does not affect local jurisdictions' own decisions on data center operations.",
+      "summary": "Gov. Andy Beshear's EO 2026-494, effective Aug. 6, 2026, directs that data center developers in Kentucky demonstrate three commitments: (I) no detrimental impact on ratepayers or the environment — an energy plan to the Energy and Environment Cabinet showing no added ratepayer costs, a PSC bar on shifting data-center costs to other ratepayers, and Cabinet denial of permits harming air/water/wetlands/natural resources; (II) paying full state, local, and school taxes; and (III) building a 'meaningful relationship with the community' through public engagement on local job opportunities. The order states it does not affect local jurisdictions' own decisions on data center operations. Source check, November 28, 2026: 5 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
       "source_title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
       "resources": [
@@ -1408,7 +1408,7 @@
         "Eligibility requires Louisiana Economic Development certification and a sworn attestation of at least 50 new direct, permanent Louisiana jobs and at least $200 million of new Louisiana capital investment between July 1, 2024 and July 1, 2029.",
         "Signed June 19, 2024; effective July 1, 2024, according to the legislature’s bill history."
       ],
-      "summary": "Louisiana Act 730 creates a 20-year sales/use tax rebate, renewable to 30 years, for certified data centers investing at least $200 million and creating at least 50 permanent jobs. The governor signed the act on June 19, 2024; it became effective July 1, 2024.",
+      "summary": "Louisiana Act 730 creates a 20-year sales/use tax rebate, renewable to 30 years, for certified data centers investing at least $200 million and creating at least 50 permanent jobs. The governor signed the act on June 19, 2024; it became effective July 1, 2024. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://louisianai.com/incentives",
       "source_title": "LouisianAI — Louisiana Data Center Tax Incentives: Act 730, PILOTs, ITEP",
       "resources": [
@@ -1628,7 +1628,7 @@
         "PSC registration requirement",
         "cost-shift protection for residential ratepayers"
       ],
-      "summary": "Maryland's Utility RELIEF Act, signed by Governor Moore on May 12, 2026 (Chapter 353), is the omnibus vehicle the 2026 General Assembly used to carry its energy and data-center policy. Reporting on the signed law states it requires large-load customers such as data centers to register with the Public Service Commission and to pay for the grid infrastructure upgrades needed to connect and serve them — through a separate data-center rate class, long-term contracts, or direct payment — rather than shifting those costs onto residential ratepayers. The bill's formal legislative synopsis foregrounds its broader utility-assistance and renewable-energy titles (transferring the electric universal service program, a nonprofit renewable-energy loan program, solar interconnection changes); the data-center cost-shift provisions are documented in Maryland news coverage of the signed law.",
+      "summary": "Maryland's Utility RELIEF Act, signed by Governor Moore on May 12, 2026 (Chapter 353), is the omnibus vehicle the 2026 General Assembly used to carry its energy and data-center policy. Reporting on the signed law states it requires large-load customers such as data centers to register with the Public Service Commission and to pay for the grid infrastructure upgrades needed to connect and serve them — through a separate data-center rate class, long-term contracts, or direct payment — rather than shifting those costs onto residential ratepayers. The bill's formal legislative synopsis foregrounds its broader utility-assistance and renewable-energy titles (transferring the electric universal service program, a nonprofit renewable-energy loan program, solar interconnection changes); the data-center cost-shift provisions are documented in Maryland news coverage of the signed law. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://thedailyrecord.com/2026/06/15/maryland-energy-law-data-centers-grid-upgrades/",
       "source_title": "The Daily Record — Maryland's new energy law intertwines with data center boom",
       "resources": [
@@ -1727,7 +1727,7 @@
         "'Tens of millions of dollars' in local tax revenue since arriving in Memphis in March 2024, expected to exceed $100 million by the following year",
         "Hundreds of permanent jobs in greater Memphis and across Tennessee"
       ],
-      "summary": "xAI's own 'Our Commitment to Memphis' page pledges roughly $135 million in local infrastructure (two MLGW substations, $35M and $20M) and a water recycling plant (north of $80M) to protect the Memphis Aquifer, alongside tax revenue (tens of millions to date, projected to exceed $100 million within a year) and hundreds of permanent jobs. This is a company-published, site-specific pledge page rather than a government-negotiated agreement; no formal CBA with the City of Memphis was found.",
+      "summary": "xAI's own 'Our Commitment to Memphis' page pledges roughly $135 million in local infrastructure (two MLGW substations, $35M and $20M) and a water recycling plant (north of $80M) to protect the Memphis Aquifer, alongside tax revenue (tens of millions to date, projected to exceed $100 million within a year) and hundreds of permanent jobs. This is a company-published, site-specific pledge page rather than a government-negotiated agreement; no formal CBA with the City of Memphis was found. Source check, November 28, 2026: 4 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://x.ai/memphis/our-commitment",
       "source_title": "xAI — Our Commitment to Memphis",
       "related_project_ids": [
@@ -2078,7 +2078,7 @@
         "Preserves 10-year Class 17 tax treatment (0.9% taxable valuation rate) for qualified dedicated communications infrastructure",
         "Applies retroactively to tax years beginning after December 31, 2024"
       ],
-      "summary": "Montana's HB 424, signed by Gov. Gianforte May 13, 2025, extends and revises the state's Class 17 reduced-valuation property tax treatment for qualified data centers — pushing the construction-window deadline to 2037, broadening eligible on-site generation/storage equipment, and applying retroactively to 2025.",
+      "summary": "Montana's HB 424, signed by Gov. Gianforte May 13, 2025, extends and revises the state's Class 17 reduced-valuation property tax treatment for qualified data centers — pushing the construction-window deadline to 2037, broadening eligible on-site generation/storage equipment, and applying retroactively to 2025. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
       "source_title": "Montana Free Press — Capitol Tracker 2025, HB 424",
       "resources": [
@@ -2139,7 +2139,7 @@
         "The Task Force shall submit an annual report on or before February 15 describing Task Force activities, findings, and recommendations to the Governor, the General Assembly, the North Carolina Utilities Commission, the North Carolina Rural Electrification Authority, and the public.",
         "and WHEREAS, the emergence of artificial intelligence and the associated need to power data centers, increased loads from manufacturing and other heavy industry, growing population, and new sources of electricity demand have prompted new questions about how the state should maintain an adequate, reliable, affordable, and clean electricity supply;"
       ],
-      "summary": "Gov. Josh Stein's EO 23, signed Aug. 26, 2025, establishes a 30-member North Carolina Energy Policy Task Force to recommend policies managing rising electricity demand while maintaining affordability, reliability, and emissions reductions. The order's text explicitly cites data centers as a driver of new demand, requires 'Large Load Data Center Electricity Customers' as a represented stakeholder category, and directs a Load Growth Subcommittee to address 'the growing energy needs of data centers and heavy industry' and to avoid unfairly raising ratepayer costs or creating stranded assets. It does not impose data-center-specific permitting/siting requirements itself.",
+      "summary": "Gov. Josh Stein's EO 23, signed Aug. 26, 2025, establishes a 30-member North Carolina Energy Policy Task Force to recommend policies managing rising electricity demand while maintaining affordability, reliability, and emissions reductions. The order's text explicitly cites data centers as a driver of new demand, requires 'Large Load Data Center Electricity Customers' as a represented stakeholder category, and directs a Load Growth Subcommittee to address 'the growing energy needs of data centers and heavy industry' and to avoid unfairly raising ratepayer costs or creating stranded assets. It does not impose data-center-specific permitting/siting requirements itself. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://governor.nc.gov/executive-order-no-23-establishing-north-carolina-energy-policy-task-force/open",
       "source_title": "Executive Order No. 23 (Governor Josh Stein, State of North Carolina) — Establishing the North Carolina Energy Policy Task Force",
       "resources": [
@@ -2357,7 +2357,7 @@
         "Public Regulation Commission enforcement authority, including shutdown power",
         "motivated by Project Jupiter data center microgrid"
       ],
-      "summary": "New Mexico Senate Bill 235, the 'Microgrid Oversight Act' sponsored by Sen. Jeff Steinborn, would have given the state Public Regulation Commission oversight of large (20 MW+) microgrids, including the power to shut down non-compliant projects, and imposed a renewable-portfolio ramp for such microgrids (40% renewable initially, 50% by 2030, 80% by 2040, and 100% zero-carbon energy by 2045). It was introduced after Sen. Steinborn learned that data-center microgrids planned for New Mexico — including the roughly $165 billion, 700-900 MW gas-fired microgrid for the 'Project Jupiter' data center in Doña Ana County — would collectively generate two to three times the electricity the entire state currently consumes. The Senate passed it 22-20 on February 15, 2026, but the House failed to act before the session ended, and it never reached the Governor.",
+      "summary": "New Mexico Senate Bill 235, the 'Microgrid Oversight Act' sponsored by Sen. Jeff Steinborn, would have given the state Public Regulation Commission oversight of large (20 MW+) microgrids, including the power to shut down non-compliant projects, and imposed a renewable-portfolio ramp for such microgrids (40% renewable initially, 50% by 2030, 80% by 2040, and 100% zero-carbon energy by 2045). It was introduced after Sen. Steinborn learned that data-center microgrids planned for New Mexico — including the roughly $165 billion, 700-900 MW gas-fired microgrid for the 'Project Jupiter' data center in Doña Ana County — would collectively generate two to three times the electricity the entire state currently consumes. The Senate passed it 22-20 on February 15, 2026, but the House failed to act before the session ended, and it never reached the Governor. Source check, November 28, 2026: 4 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
       "source_title": "Microgrid Knowledge — Microgrid Renewable Portfolio Standard Approved by NM Senate",
       "resources": [
@@ -2429,7 +2429,7 @@
         "Regulated utilities are explicitly barred from owning new behind-the-meter generation facilities",
         "Effective date: August 14, 2025 (per the official Ohio House bill page)"
       ],
-      "summary": "Ohio HB 15, effective August 14, 2025, authorizes large power users including data centers to build their own behind-the-meter 'self-power' generation (e.g. gas or fuel-cell) on-site rather than drawing solely from the grid, while barring regulated utilities from owning that new generation themselves. AEP Ohio and Amazon subsequently used the provision for a 73 MW Bloom Energy fuel-cell array in Hilliard.",
+      "summary": "Ohio HB 15, effective August 14, 2025, authorizes large power users including data centers to build their own behind-the-meter 'self-power' generation (e.g. gas or fuel-cell) on-site rather than drawing solely from the grid, while barring regulated utilities from owning that new generation themselves. AEP Ohio and Amazon subsequently used the provision for a 73 MW Bloom Energy fuel-cell array in Hilliard. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://ohiohouse.gov/legislation/136/hb15",
       "source_title": "Ohio House of Representatives — House Bill 15 (136th General Assembly)",
       "resources": [
@@ -2533,7 +2533,7 @@
         "OpenAI Academies established as \"the backbone of regional workforce development,\" first academy launched in Abilene",
         "In Wisconsin specifically, partners commit to invest a minimum of $175 million in local infrastructure upgrades and water restoration projects"
       ],
-      "summary": "OpenAI's Stargate Community plan is a locally-tailored, company-wide framework announced in the year following the January 2025 Stargate Project launch, anchored on paying its own way on energy costs, low-water-use cooling (illustrated at the Abilene, TX site), and OpenAI Academies for regional workforce development (first launched in Abilene). A Wisconsin-specific commitment names a $175 million minimum infrastructure/water-restoration investment by project partners.",
+      "summary": "OpenAI's Stargate Community plan is a locally-tailored, company-wide framework announced in the year following the January 2025 Stargate Project launch, anchored on paying its own way on energy costs, low-water-use cooling (illustrated at the Abilene, TX site), and OpenAI Academies for regional workforce development (first launched in Abilene). A Wisconsin-specific commitment names a $175 million minimum infrastructure/water-restoration investment by project partners. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://openai.com/index/stargate-community/",
       "source_title": "OpenAI — Stargate Community",
       "captured_at": "2026-09-23",
@@ -2724,7 +2724,7 @@
         "SB Energy has also committed to a $40 million Community Benefits Agreement to support the surrounding Ohio communities.",
         "OpenAI has agreed to build on SB Energy’s originally announced $40 million community benefits fund with an incremental $40 million designed to support local priorities, including affordable energy, job creation and workforce development, and community and economic development."
       ],
-      "summary": "SB Energy and OpenAI each committed $40 million ($80M combined) in community benefit/grant funds for Pike County, Ohio communities around the PORTS-Pike Technology Campus, a DOE Portsmouth Site data center partnership announced March 20, 2026. SB Energy is separately funding 100% of the ~$4.2 billion grid upgrade with AEP Ohio so the cost is not passed to Ohio ratepayers. Job estimates vary by source (DOE fact sheet: 10,000+ construction/2,000+ operations; PORTS campus site: 35,000 construction/2,500 operations).",
+      "summary": "SB Energy and OpenAI each committed $40 million ($80M combined) in community benefit/grant funds for Pike County, Ohio communities around the PORTS-Pike Technology Campus, a DOE Portsmouth Site data center partnership announced March 20, 2026. SB Energy is separately funding 100% of the ~$4.2 billion grid upgrade with AEP Ohio so the cost is not passed to Ohio ratepayers. Job estimates vary by source (DOE fact sheet: 10,000+ construction/2,000+ operations; PORTS campus site: 35,000 construction/2,500 operations). Source check, November 28, 2026: a term is supported by a separate resource, rather than the primary citation. Original wording retained pending evidence review.",
       "source_url": "https://www.energy.gov/articles/fact-sheet-department-energy-ensuring-affordable-energy-access-ohio-while-powering-future",
       "source_title": "U.S. Department of Energy — Fact Sheet: DOE Ensuring Affordable Energy Access in Ohio While Powering the Future of AI",
       "resources": [
@@ -2831,7 +2831,7 @@
         "\"Explain benefits clearly\" on jobs and tax revenue in plain terms",
         "\"Follow through on commitments\" via documented obligations and assigned accountability"
       ],
-      "summary": "Prologis published an eight-point 'Responsible Data Center Development Commitments' framework on August 10, 2026, covering ratepayer-fair-share power planning, responsible/closed-loop water use, backup-power transparency, a net-zero-2040-linked environmental design standard, neighbor-conscious site design, regular community engagement, plain-language benefit communication, and documented accountability — framed against the company's 40-year real-estate track record.",
+      "summary": "Prologis published an eight-point 'Responsible Data Center Development Commitments' framework on August 10, 2026, covering ratepayer-fair-share power planning, responsible/closed-loop water use, backup-power transparency, a net-zero-2040-linked environmental design standard, neighbor-conscious site design, regular community engagement, plain-language benefit communication, and documented accountability — framed against the company's 40-year real-estate track record. Source check, November 28, 2026: 8 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
       "source_title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
       "captured_at": "2026-09-23",
@@ -2951,7 +2951,7 @@
         "A 55-decibel noise cap and on-site well and waste treatment. The developer describes closed-loop cooling with no evaporative cooling.",
         "$7 billion data center project (Oracle/OpenAI)"
       ],
-      "summary": "After Saline Township denied rezoning, Related Digital sued. An October 2025 consent judgment provided for $4 million for farmland preservation, $2 million for community investment, $8 million for fire services and a separate decommissioning fund. Of roughly 200 preserved acres, 47.5 are wetlands protected by an easement rather than reserved for agriculture. Initial reporting said site water would not be used for cooling; the developer later described a closed-loop system without evaporative cooling. In February 2026 a judge denied a resident’s motion to intervene; that ruling did not decide the open-meetings challenge on its merits.",
+      "summary": "After Saline Township denied rezoning, Related Digital sued. An October 2025 consent judgment provided for $4 million for farmland preservation, $2 million for community investment, $8 million for fire services and a separate decommissioning fund. Of roughly 200 preserved acres, 47.5 are wetlands protected by an easement rather than reserved for agriculture. Initial reporting said site water would not be used for cooling; the developer later described a closed-loop system without evaporative cooling. In February 2026 a judge denied a resident’s motion to intervene; that ruling did not decide the open-meetings challenge on its merits. Source check, November 28, 2026: 8 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
       "source_title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
       "resources": [
@@ -3269,7 +3269,7 @@
         "Cooling water scarcity area designation for Eastern Virginia Groundwater Management Area",
         "Directs advocacy for assigning PJM Reliability Backstop Procurement costs to the data-center large loads causing those costs"
       ],
-      "summary": "Gov. Abigail Spanberger's EO 22, signed Sept. 18, 2026, directs the Office of the Chief Energy Officer to implement a five-pillar 'Virginia Data Center Accountability Framework' covering community engagement, environmental protection, affordability, clean energy/grid reliability, and workforce. It bans state-agency NDAs on data center projects, excludes new data centers of 25 MW or more from VEDP's Business Ready Sites/expedited-permitting programs, directs DEQ to develop noise rules and a cooling-water-scarcity-area designation (naming the Eastern Virginia Groundwater Management Area), and directs engagement with the SCC/PJM to shield ratepayers from data-center-driven grid costs. It also creates a rapid-response AI Task Force. It rescinds Youngkin's EO 30 (2024) and Executive Directive 5 (2023).",
+      "summary": "Gov. Abigail Spanberger's EO 22, signed Sept. 18, 2026, directs the Office of the Chief Energy Officer to implement a five-pillar 'Virginia Data Center Accountability Framework' covering community engagement, environmental protection, affordability, clean energy/grid reliability, and workforce. It bans state-agency NDAs on data center projects, excludes new data centers of 25 MW or more from VEDP's Business Ready Sites/expedited-permitting programs, directs DEQ to develop noise rules and a cooling-water-scarcity-area designation (naming the Eastern Virginia Groundwater Management Area), and directs engagement with the SCC/PJM to shield ratepayers from data-center-driven grid costs. It also creates a rapid-response AI Task Force. It rescinds Youngkin's EO 30 (2024) and Executive Directive 5 (2023). Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
       "source_title": "Executive Order 22 (2026) — Establishing New Nation-Leading Standards and Initiatives to Implement the Virginia Data Center Accountability Framework and Responding to Unprecedented Risk from Artificial Intelligence",
       "resources": [
@@ -3418,7 +3418,7 @@
         "findings/policy recommendations due to Governor by December 1, 2025",
         "cites JLARC estimate that data center sales/use tax exemptions saved beneficiaries over $100 million in 2017-2019 biennium"
       ],
-      "summary": "Gov. Bob Ferguson's EO 25-05, signed Feb. 3, 2025, directs the Washington Department of Revenue to establish and lead a multi-stakeholder Data Center Workgroup to evaluate data centers' impacts on the state's economy, tax revenue, energy use, and environment, and to develop policy recommendations balancing industry growth, tax needs, energy constraints, and sustainability. Findings and recommendations were due to the Governor by December 1, 2025 (the workgroup released a preliminary report on that date, which informed subsequent legislation).",
+      "summary": "Gov. Bob Ferguson's EO 25-05, signed Feb. 3, 2025, directs the Washington Department of Revenue to establish and lead a multi-stakeholder Data Center Workgroup to evaluate data centers' impacts on the state's economy, tax revenue, energy use, and environment, and to develop policy recommendations balancing industry growth, tax needs, energy constraints, and sustainability. Findings and recommendations were due to the Governor by December 1, 2025 (the workgroup released a preliminary report on that date, which informed subsequent legislation). Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://governor.wa.gov/sites/default/files/exe_order/25-05%20-%20Data%20Center%20Workgroup.pdf",
       "source_title": "Executive Order 25-05 — Data Center Workgroup (Governor Bob Ferguson, State of Washington)",
       "resources": [
@@ -3574,7 +3574,7 @@
         "renewable generation must be co-located with the data center it serves",
         "reclamation bonds for abandoned projects"
       ],
-      "summary": "Wisconsin AB 840 (2025-2026 session), introduced January 9, 2026 by a group of GOP legislators, would have directed the Public Service Commission to ensure new electric infrastructure costs for a data center are borne by that facility rather than other ratepayers, required data centers above 100 MW demand or 20 GWh consumption to use closed-loop cooling or another system using no more water than a closed-loop system and report annual water use to the DNR, required any renewable generation facility primarily serving a data center's load to be sited at the data center itself, and required reclamation bonds for abandoned projects. The Assembly passed the bill 53-44 on January 20, 2026, but the Senate failed to concur on March 23, 2026, and it did not become law.",
+      "summary": "Wisconsin AB 840 (2025-2026 session), introduced January 9, 2026 by a group of GOP legislators, would have directed the Public Service Commission to ensure new electric infrastructure costs for a data center are borne by that facility rather than other ratepayers, required data centers above 100 MW demand or 20 GWh consumption to use closed-loop cooling or another system using no more water than a closed-loop system and report annual water use to the DNR, required any renewable generation facility primarily serving a data center's load to be sited at the data center itself, and required reclamation bonds for abandoned projects. The Assembly passed the bill 53-44 on January 20, 2026, but the Senate failed to concur on March 23, 2026, and it did not become law. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
       "source_title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
       "resources": [
@@ -4082,7 +4082,7 @@
         "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure in connection with the Industrial Revenue Bonds, which shall include termination of the respective Leases",
         "the County shall have the right to seek payment for unpaid amounts listed in Exhibit B from the Guarantor"
       ],
-      "summary": "Doña Ana County and the Project Jupiter developer entities (four Red Chiles LLCs and Yucca Growth Infrastructure, with Green Chile Ventures as guarantor) executed this Community Benefits Agreement on November 12, 2025, as an inducement for the county's industrial revenue bonds of up to $165 billion. Exhibit B sets dated payments for workforce development, a county community fund, a desalination RFP, community-college connectivity, habitat restoration and county projects, and Exhibit A commits to a closed-loop cooling design with capped potable water use and developer-paid microgrid energy that does not affect existing customers' costs. The county's only remedy for a missed term is its rights under the project leases, including lease termination, plus a claim on the guarantor for unpaid Exhibit B amounts; there is no separate claim for damages or specific performance. The agreement names the developer entities, not Oracle; Oracle describes itself as the project's tenant, and this is a separate instrument from the PILOT/IRB record.",
+      "summary": "Doña Ana County and the Project Jupiter developer entities (four Red Chiles LLCs and Yucca Growth Infrastructure, with Green Chile Ventures as guarantor) executed this Community Benefits Agreement on November 12, 2025, as an inducement for the county's industrial revenue bonds of up to $165 billion. Exhibit B sets dated payments for workforce development, a county community fund, a desalination RFP, community-college connectivity, habitat restoration and county projects, and Exhibit A commits to a closed-loop cooling design with capped potable water use and developer-paid microgrid energy that does not affect existing customers' costs. The county's only remedy for a missed term is its rights under the project leases, including lease termination, plus a claim on the guarantor for unpaid Exhibit B amounts; there is no separate claim for damages or specific performance. The agreement names the developer entities, not Oracle; Oracle describes itself as the project's tenant, and this is a separate instrument from the PILOT/IRB record. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://cms2.revize.com/revize/donaanacounty/Documents/About%20Us/Economic%20Development%20Projects/Community%20Benefits%20Agreement%20(CBA)%20Executed.pdf",
       "source_title": "Doña Ana County — Project Jupiter Community Benefits Agreement (executed Nov 12, 2025) (PDF)",
       "resources": [
@@ -5047,7 +5047,7 @@
         "The order also directs the City's Engineering Department to incorporate an extended review period of at least five business days into its permitting process during the study.",
         "The executive order does not suspend, delay, restrict, or interfere with Council action."
       ],
-      "summary": "Mayor Paul Young announced on October 9, 2026 an executive order establishing a 90-day expert study on regulating large and hyperscale data centers, covering land use, infrastructure, air quality, water, energy and utility costs, and noise. The order adds a permit review period of at least five business days for the Engineering Department and requires three community sessions. It runs alongside the City Council's moratorium ordinances and does not pause permits or Council action.",
+      "summary": "Mayor Paul Young announced on October 9, 2026 an executive order establishing a 90-day expert study on regulating large and hyperscale data centers, covering land use, infrastructure, air quality, water, energy and utility costs, and noise. The order adds a permit review period of at least five business days for the Engineering Department and requires three community sessions. It runs alongside the City Council's moratorium ordinances and does not pause permits or Council action. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
       "source_title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
       "related_moratorium_id": "memphis-city-2026-10",
@@ -5109,7 +5109,7 @@
         "The definition covers facilities capable of consuming at least 50 MW, with stated manufacturing, research, education and medical-care exceptions.",
         "ESD must develop guidance for local negotiations covering community funds, infrastructure, labor and reporting; DPS must consider grid-cost protections."
       ],
-      "summary": "Executive Order 62 pauses covered DEC approvals pending the state environmental review. It directs ESD to develop a Community Investment Framework and DPS to consider grid-cost protections.",
+      "summary": "Executive Order 62 pauses covered DEC approvals pending the state environmental review. It directs ESD to develop a Community Investment Framework and DPS to consider grid-cost protections. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
       "source_title": "New York Governor — Executive Order 62 (July 14, 2026)",
       "captured_at": "2026-11-06",
@@ -5143,7 +5143,7 @@
         "The governor directs projects to bear electrical infrastructure costs, avoid using water needed by communities and report electricity and water use.",
         "The announcement calls for TCEQ to report compliance by October 19 and states an intention to seek legislative removal of data-center financial incentives."
       ],
-      "summary": "The September 21 directive conditions TCEQ permits and state regulatory approvals on electricity and water audits. It requires cost responsibility, reporting and protection of community water supplies. Ending financial incentives was proposed for future legislation.",
+      "summary": "The September 21 directive conditions TCEQ permits and state regulatory approvals on electricity and water audits. It requires cost responsibility, reporting and protection of community water supplies. Ending financial incentives was proposed for future legislation. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://gov.texas.gov/news/post/governor-abbott-directs-tceq-to-halt-data-center-permits",
       "source_title": "Texas Governor — Governor Abbott Directs TCEQ To Halt Data Center Permits (September 21, 2026)",
       "captured_at": "2026-11-06",
@@ -5170,7 +5170,7 @@
         "The city says its March 5, 2026 ordinance disallows new data-center uses throughout its zoning districts.",
         "The city identifies the measure as Ordinance 26-0-12, amending UDO chapters 200 and 400."
       ],
-      "summary": "Fayetteville’s official information page states that its March 5 ordinance prohibits additional data centers across the city’s zoning districts. This is a continuing zoning restriction rather than a temporary pause.",
+      "summary": "Fayetteville’s official information page states that its March 5 ordinance prohibits additional data centers across the city’s zoning districts. This is a continuing zoning restriction rather than a temporary pause. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
       "source_title": "City of Fayetteville — Data Center Discussion, new-facility zoning restriction",
       "captured_at": "2026-11-06",
@@ -5197,7 +5197,7 @@
         "Special-exception approval applies to data-center uses in the Industrial Park (IP), General Industry (GI), and Mineral Resources–Heavy Industry (MR-HI) zoning districts.",
         "A separate grandfathering resolution allows certain applications accepted before February 12, 2025 to continue without special-exception approval."
       ],
-      "summary": "Loudoun’s Board of Supervisors approved its Phase 1 data-center plan and zoning amendments on March 18, 2025. The amendments require special-exception approval in three industrial districts, with a separate grandfathering resolution for certain earlier applications. This zoning rule is distinct from the county’s proposed pause on legislative applications.",
+      "summary": "Loudoun’s Board of Supervisors approved its Phase 1 data-center plan and zoning amendments on March 18, 2025. The amendments require special-exception approval in three industrial districts, with a separate grandfathering resolution for certain earlier applications. This zoning rule is distinct from the county’s proposed pause on legislative applications. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.loudoun.gov/6221/Phase-1-Project-Plan-for-Data-Center-Sta",
       "source_title": "Loudoun County — Phase 1 Data Center Standards and Locations (CPAM-2024-0001 / ZOAM-2024-0001)",
       "captured_at": "2026-11-06",
@@ -5234,7 +5234,7 @@
         "Minor Utilities are no larger than 10,000 square feet, with low peak electrical demand and water use, and allowed in all zoning districts.",
         "Hearing notices go to properties within 100 feet of the site; Board meetings are public."
       ],
-      "summary": "Raleigh requires major data centers to obtain a special-use permit in two industrial districts. These existing zoning rules are separate from its October 2026 application pause; the city FAQ does not give their enactment date.",
+      "summary": "Raleigh requires major data centers to obtain a special-use permit in two industrial districts. These existing zoning rules are separate from its October 2026 application pause; the city FAQ does not give their enactment date. Source check, November 28, 2026: 4 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
       "source_title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
       "captured_at": "2026-11-06",
@@ -5271,7 +5271,7 @@
         "Site-specific benefits may include land dedication or impact fees and must be related and roughly proportional to the development's impacts.",
         "Default under the agreement may lead to revocation of the conditional-use permit."
       ],
-      "summary": "St. Louis added comprehensive data-center zoning rules, effective September 17. Major facilities require a Public Impact Agreement addressing site-specific impacts, with public comment and approval by both city boards before a building permit. The ordinance sets zoning and operating conditions rather than a moratorium.",
+      "summary": "St. Louis added comprehensive data-center zoning rules, effective September 17. Major facilities require a Public Impact Agreement addressing site-specific impacts, with public comment and approval by both city boards before a building permit. The ordinance sets zoning and operating conditions rather than a moratorium. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative//Ordinances/BOAPdf/72181.pdf",
       "source_title": "City of St. Louis — Ordinance 72181, Chapter 26.77",
       "resources": [
@@ -5371,7 +5371,7 @@
         "A 180-day municipal curative-amendment process addresses data-center and accessory uses in the zoning ordinance.",
         "During the process, the township is protected from substantive-validity challenges to the affected zoning provisions."
       ],
-      "summary": "Hazle Township adopted a curative-amendment resolution on June 8 after declaring portions of its zoning ordinance substantively invalid concerning data centers and accessory uses. The resolution begins a 180-day process to revise those provisions.",
+      "summary": "Hazle Township adopted a curative-amendment resolution on June 8 after declaring portions of its zoning ordinance substantively invalid concerning data centers and accessory uses. The resolution begins a 180-day process to revise those provisions. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://www.hazletownship.com/images/2026_Meeting_Minutes_SupervisorsJuneJulyAugust.pdf",
       "source_title": "Hazle Township data-center curative-amendment process — Resolution 2026-16",
       "captured_at": "2026-11-07"
@@ -5398,7 +5398,7 @@
         "Temporary land-use regulation defines data centers and directs a study of zoning classifications and development standards.",
         "The ordinance establishes a 180-day term from effectiveness."
       ],
-      "summary": "Clearfield adopted a temporary land-use regulation on September 8 to define data centers and study zoning classifications and development standards. The operative text establishes the study and its duration.",
+      "summary": "Clearfield adopted a temporary land-use regulation on September 8 to define data centers and study zoning classifications and development standards. The operative text establishes the study and its duration. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "source_url": "https://clearfield.city/wp-content/uploads/2026/09/2026O-13-Ordinance-Establishing-a-temporary-land-use-Data-Center.pdf",
       "source_title": "Clearfield temporary data-center land-use study — Ordinance 2026-13",
       "captured_at": "2026-11-07",
@@ -5429,7 +5429,7 @@
         "An April 1 extension continues the overlay through February 11, 2027.",
         "Development applications undergo interim review while the city studies zoning amendments."
       ],
-      "summary": "Cincinnati established an interim development-control overlay on February 11 for new and expanded data centers in six zoning districts. It extended the overlay on April 1 through February 11, 2027 while it develops zoning amendments.",
+      "summary": "Cincinnati established an interim development-control overlay on February 11 for new and expanded data centers in six zoning districts. It extended the overlay on April 1 through February 11, 2027 while it develops zoning amendments. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.cincinnati-oh.gov/planning/idc-89",
       "source_title": "Cincinnati data-center interim development-control overlay — Interim Development Control Overlay 89",
       "captured_at": "2026-11-07"
@@ -5457,7 +5457,7 @@
         "National future-campus demand-flexibility program; local arrangements remain to be finalized.",
         "Effingham pilot: full infrastructure and electric-service costs paid by OpenAI, with up to 1,000 MW flexible demand response."
       ],
-      "summary": "OpenAI launched a national future-campus flexibility program. Effingham is its pilot; broader site arrangements will vary and remain to be finalized.",
+      "summary": "OpenAI launched a national future-campus flexibility program. Effingham is its pilot; broader site arrangements will vary and remain to be finalized. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://openai.com/index/grid-protectors-program/",
       "source_title": "OpenAI — Introducing the Grid Protectors Program",
       "related_project_ids": [
@@ -5496,7 +5496,7 @@
         "Up to $5 million in additional infrastructure assistance.",
         "Separate one-time water-tower/sewer contribution; amount not disclosed."
       ],
-      "summary": "QTS and Lancium announced an agreement with Turkey for $10.5 million in payments through 2032, up to $5 million in additional infrastructure assistance and a separate water-tower/sewer contribution. The campus is outside city limits.",
+      "summary": "QTS and Lancium announced an agreement with Turkey for $10.5 million in payments through 2032, up to $5 million in additional infrastructure assistance and a separate water-tower/sewer contribution. The campus is outside city limits. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/",
       "source_title": "QTS — QTS / Lancium – Turkey infrastructure and community agreement",
       "related_project_ids": [
@@ -5537,7 +5537,7 @@
         "$14 million for pre-weatherization repairs serving more than 800 eligible homes.",
         "Home assessments determine eligibility and improvements; program is not a universal bill credit."
       ],
-      "summary": "QTS announced a household repair and energy-efficiency program with Georgia Power and community partners. It addresses structural, health and safety barriers that can prevent households from accessing weatherization improvements.",
+      "summary": "QTS announced a household repair and energy-efficiency program with Georgia Power and community partners. It addresses structural, health and safety barriers that can prevent households from accessing weatherization improvements. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://q.com/news/qts-invests-14-million-in-energy-efficiency-program-to-help-lower-energy-costs-for-fayette-county-households/",
       "source_title": "QTS — QTS Fayette County Community Resilience Program",
       "related_project_ids": [
@@ -5576,7 +5576,7 @@
         "$11.5 million QTS contribution plus donated land for permanent Station 93.",
         "Groundbreaking October 13, 2026; completion expected spring 2028."
       ],
-      "summary": "QTS contributes $11.5 million and nine acres for a permanent Fire Station 93 near Veterans Parkway and Highway 54. Construction began October 13, 2026, with completion expected in spring 2028.",
+      "summary": "QTS contributes $11.5 million and nine acres for a permanent Fire Station 93 near Veterans Parkway and Highway 54. Construction began October 13, 2026, with completion expected in spring 2028. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://q.com/news/fire-department-breaks-ground-on-new-station-93/",
       "source_title": "QTS — QTS contribution for Fayetteville Fire Station 93",
       "related_project_ids": [
@@ -5607,7 +5607,7 @@
         "Public advisory process addressing reliable energy without burdening ratepayers, water resources, land use and local economic benefits.",
         "Meetings include opportunities for public comment; the committee recommends state policy actions."
       ],
-      "summary": "Governor Kotek convened an advisory committee to recommend data-center siting and development policy addressing electricity costs, water, energy, land use and local economic benefits. It conducts public meetings and develops recommendations.",
+      "summary": "Governor Kotek convened an advisory committee to recommend data-center siting and development policy addressing electricity costs, water, energy, land use and local economic benefits. It conducts public meetings and develops recommendations. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-convenes-statewide-data-center-advisory-committee",
       "source_title": "Governor Kotek Convenes Statewide Data Center Advisory Committee",
       "resources": [

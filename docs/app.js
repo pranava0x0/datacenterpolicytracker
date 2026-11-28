@@ -763,6 +763,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Sub-tab strips are static markup on five views; wire them before any view
   // renders. (v5 shipped with this only reached via the Pledge renderer, so
   // the new strips switched by URL but ignored clicks.)
+  wireNavigationMenus();
   wireSubtabs();
   wireBtn("policy-heat-abroad", () => openWorldPrinciple("heat_reuse"));
   wireBtn("mor-retry", () => loadMoratoriumPane(_activeSubtab.mor));
@@ -874,20 +875,20 @@ const COUNTRY_DEEP_LINK = /^#country\/[A-Za-z]{2}$/;
 function scrollTabIntoView(tabEl) {
   const bar = tabEl.closest(".tabbar");
   if (!bar) return;
-  const tabLeft = tabEl.offsetLeft - bar.offsetLeft;
-  const tabRight = tabLeft + tabEl.offsetWidth;
-  if (tabLeft < bar.scrollLeft) {
-    bar.scrollLeft = tabLeft - 12;
-  } else if (tabRight > bar.scrollLeft + bar.clientWidth) {
-    bar.scrollLeft = tabRight - bar.clientWidth + 12;
-  }
+  const tab = tabEl.closest(".nav-item") || tabEl;
+  const rect = tab.getBoundingClientRect(), bounds = bar.getBoundingClientRect();
+  if (rect.left < bounds.left) bar.scrollLeft += rect.left - bounds.left - 8;
+  else if (rect.right > bounds.right) bar.scrollLeft += rect.right - bounds.right + 8;
 }
 
 function wireTabs() {
   for (const v of VIEWS) {
     document
       .getElementById(v.tab)
-      .addEventListener("click", () => activateView(v.name));
+      .addEventListener("click", (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+        event.preventDefault(); closeNavigationMenus(); activateView(v.name);
+      });
   }
   if (!window._dcbPopWired) {
     window._dcbPopWired = true;
@@ -1316,7 +1317,8 @@ function activateView(name) {
   for (const v of VIEWS) {
     const isActive = v.name === target.name;
     const tabEl = document.getElementById(v.tab);
-    tabEl.setAttribute("aria-selected", String(isActive));
+    if (isActive) tabEl.setAttribute("aria-current", "page");
+    else tabEl.removeAttribute("aria-current");
     document.getElementById(v.section).hidden = !isActive;
     // Scroll the active tab into view within the tabbar (important on mobile
     // where the bar overflows horizontally). scrollIntoView scrolls the page;
@@ -3814,9 +3816,9 @@ function renderAgreementCard(p, { compact = false } = {}) {
   const src = `<p class="cba-src"><a href="${escapeAttr(String(p.source_url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(p.source_title)} ↗</a></p>`;
   li.innerHTML = `
     <header class="cba-head">
+      <h3 class="cba-title">${escapeHtml(p.title)}</h3>
       <span class="badge ${POLICY_STATUS_BADGE_CLASS[p.status] || ""}">${escapeHtml(AGREEMENT_STATUS_LABELS[p.status] || p.status)}</span>
       <span class="cba-kind">${escapeHtml(kind)}</span>
-      <h3 class="cba-title">${escapeHtml(p.title)}</h3>
       <p class="cba-facts">${facts.map(escapeHtml).join(" · ")}</p>
     </header>
     ${value}
@@ -5354,7 +5356,10 @@ function loadPlans() {
           const target = document.getElementById(a.dataset.planAnchor);
           if (!target) return;
           e.preventDefault();
-          target.scrollIntoView({ behavior: "smooth", block: "start" });
+          const heading = target.querySelector("h2, h3") || target;
+          heading.tabIndex = -1;
+          heading.focus({ preventScroll: true });
+          heading.scrollIntoView({ behavior: "instant", block: "start" });
         });
       })
       .catch((err) => {
@@ -5370,8 +5375,81 @@ function loadPlans() {
 }
 
 function selectUserSubtab(group, key) {
+  const owner = Object.keys(VIEW_SUBTAB_GROUP).find(view => VIEW_SUBTAB_GROUP[view] === group)
+    || (group === "cba" ? "benefits" : group === "rp-sites" ? "ratepayer" : null);
+  if (owner && state.activeView !== owner) activateView(owner);
+  if (group === "cba") setActiveSubtab("ben", "agreements");
   if (group === "world") state.pendingCountry = null;
   setActiveSubtab(group, key);
+}
+
+function closeNavigationMenus() {
+  for (const menu of document.querySelectorAll(".nav-submenu")) menu.hidden = true;
+  for (const button of document.querySelectorAll(".nav-menu-toggle")) button.setAttribute("aria-expanded", "false");
+}
+
+function wireNavigationMenus() {
+  for (const view of VIEWS) {
+    const groups = Object.entries(SUBTAB_GROUPS).filter(([group]) =>
+      VIEW_SUBTAB_GROUP[view.name] === group || (view.name === "benefits" && group === "cba")
+      || (view.name === "ratepayer" && group === "rp-sites"));
+    if (!groups.length) continue;
+    const tab = document.getElementById(view.tab);
+    const item = el("div", "nav-item");
+    tab.before(item); item.append(tab);
+    const toggle = el("button", "nav-menu-toggle");
+    toggle.id = `nav-more-${view.name}`; toggle.type = "button";
+    toggle.setAttribute("aria-label", `${tab.textContent.trim()} sections`);
+    toggle.setAttribute("aria-expanded", "false");
+    const menu = el("div", "nav-submenu"); menu.id = `nav-menu-${view.name}`; menu.hidden = true;
+    toggle.setAttribute("aria-controls", menu.id);
+    item.append(toggle); document.querySelector(".topbar").append(menu);
+    for (const [group, keys] of groups) {
+      const strip = document.getElementById(`subtab-${group}-${keys[0]}`)?.closest('[role="tablist"]');
+      if (!strip) continue;
+      strip.className = "nav-submenu-group";
+      strip.setAttribute("aria-orientation", "vertical");
+      menu.append(strip);
+    }
+    const section = document.getElementById(view.section);
+    if (!section.querySelector(".rp-stats, .hero-status")) {
+      const source = menu.querySelector(".subtab-count[id]");
+      if (source) {
+        const line = el("p", "hero-status");
+        line.dataset.countSource = source.id;
+        line.dataset.countLabel = tab.textContent.trim().toLowerCase();
+        section.querySelector(".hero")?.after(line);
+      }
+    }
+    toggle.addEventListener("click", () => {
+      const opening = menu.hidden;
+      closeNavigationMenus();
+      if (!opening) return;
+      menu.hidden = false; toggle.setAttribute("aria-expanded", "true");
+      const anchor = toggle.getBoundingClientRect();
+      menu.style.top = `${Math.min(anchor.bottom + 4, window.innerHeight - 160)}px`;
+      menu.style.left = `${Math.max(8, Math.min(anchor.left, window.innerWidth - menu.offsetWidth - 8))}px`;
+    });
+    toggle.addEventListener("keydown", event => {
+      if (event.key === "Escape") { closeNavigationMenus(); return; }
+      if (event.key !== "ArrowDown") return;
+      event.preventDefault(); if (menu.hidden) toggle.click();
+      menu.querySelector('[aria-selected="true"], .subtab')?.focus();
+    });
+    menu.addEventListener("click", event => {
+      if (!event.target.closest(".subtab")) return;
+      closeNavigationMenus(); toggle.focus({preventScroll: true});
+    });
+    menu.addEventListener("keydown", event => {
+      if (event.key !== "Escape") return;
+      event.preventDefault(); closeNavigationMenus(); toggle.focus({preventScroll: true});
+    });
+  }
+  document.addEventListener("click", event => {
+    if (!event.target.closest(".nav-submenu, .nav-menu-toggle")) closeNavigationMenus();
+  });
+  window.addEventListener("resize", closeNavigationMenus);
+  window.addEventListener("popstate", closeNavigationMenus);
 }
 
 function wireSubtabs() {
@@ -5402,7 +5480,7 @@ function wireSubtabs() {
       btn.addEventListener("click", () => selectUserSubtab(group, key));
       // Arrow keys move between tabs in a tablist, per the ARIA pattern.
       btn.addEventListener("keydown", (e) => {
-        const delta = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        const delta = ["ArrowRight", "ArrowDown"].includes(e.key) ? 1 : ["ArrowLeft", "ArrowUp"].includes(e.key) ? -1 : 0;
         if (!delta) return;
         e.preventDefault();
         const next = keys[(keys.indexOf(key) + delta + keys.length) % keys.length];
@@ -5422,6 +5500,8 @@ function setSubtabCount(id, n) {
   // Same rule as setAccCount: an empty cohort reads "0", not blank. A blank
   // pill on one tab beside numbers on the others reads as a broken tab.
   el.textContent = Number.isFinite(n) ? String(n) : "";
+  const line = document.querySelector(`[data-count-source="${id}"]`);
+  if (line) line.textContent = Number.isFinite(n) ? `${n} ${line.dataset.countLabel}` : "Not stated";
 }
 
 function goToPledgeTarget(name) {
@@ -6029,6 +6109,7 @@ function showThemeQuotes(theme, focusSlug, opts = {}) {
         const fig = c.metric ? `<span class="tq-fig">${escapeHtml(formatMetric(c.metric))}</span>` : "";
         return `<li class="tq-quote">
           <blockquote class="claim-quote">${escapeHtml(c.statement)}</blockquote>
+          ${c.review_note ? `<p class="source-review-note">${escapeHtml(c.review_note)}</p>` : ""}
           <p class="tq-meta">${fig}<span>${escapeHtml(where)}</span> · <span>${escapeHtml(formatAsOf(when))}</span> ·
             <a href="${escapeAttr(c.source_url)}" target="_blank" rel="noopener">${escapeHtml(c.source_title || "Source")} ↗</a></p>
         </li>`;
@@ -6221,6 +6302,7 @@ function showMatrixTooltip(cellEl, slug, theme) {
   tooltip.innerHTML = `
     <span class="mtt-theme" style="--theme-color:var(--theme-${escapeAttr(theme)})">${escapeHtml(THEME_LABELS[theme] || theme)}</span>
     <p class="mtt-quote">${escapeHtml(stmt)}</p>
+    ${claim.review_note ? `<p class="source-review-note">${escapeHtml(claim.review_note)}</p>` : ""}
     <span class="mtt-hint">Click to read the quotes</span>
   `;
   tooltip.hidden = false;
@@ -6478,6 +6560,7 @@ function renderClaimCard(c) {
 
   li.appendChild(meta);
   li.appendChild(quote);
+  if (c.review_note) li.appendChild(el("p", "source-review-note", c.review_note));
   li.appendChild(source);
   if (c.delivered) li.appendChild(renderDeliveredPanel(c.delivered));
   return li;
@@ -9238,7 +9321,9 @@ function rpCardSourcesHtml(p) {
         `<a href="${escapeAttr(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} ↗</a>`
     )
     .join('<span class="rp-src-sep"> · </span>');
-  return `<div class="rp-card-sources"><span class="rp-sources-label">Sources:</span> ${anchors}</div>`;
+  const claim = rp?.evidence_claim_id ? state.claims.find(c => c.id === rp.evidence_claim_id) : null;
+  const note = claim?.review_note ? `<p class="source-review-note">${escapeHtml(claim.review_note)}</p>` : "";
+  return `<div class="rp-card-sources"><span class="rp-sources-label">Sources:</span> ${anchors}${note}</div>`;
 }
 
 // Per-claim audit trail: every claim tied to this site, each linked to its own
@@ -10204,10 +10289,12 @@ function autoSummarizeClaims(claims) {
   const withMetric = claims.filter((c) => c.metric);
   if (withMetric.length > 0) {
     // Show up to 2 metric strings joined by " · ".
-    const top = withMetric.slice(0, 2).map((c) => formatMetric(c.metric));
-    return top.join(" · ");
+    const shown = withMetric.slice(0, 2);
+    const top = shown.map((c) => formatMetric(c.metric));
+    return top.join(" · ") + (shown.some(c => c.review_note) ? " (source not reverified)" : "");
   }
   // Fall back to a truncated first claim's statement.
+  if (claims[0].review_note) return "Source not reverified";
   const stmt = claims[0].statement;
   const max = 90;
   return stmt.length > max ? stmt.slice(0, max).trim() + "…" : stmt;
@@ -10469,6 +10556,7 @@ function sourceLine(r) {
   a.target = "_blank";
   a.rel = "noopener noreferrer";
   p.append(a);
+  if (r.review_note) p.append(el("span", "source-review-note", r.review_note));
   if (r.source_lang && r.source_lang !== "en") {
     p.append(el("span", "muted", ` · in ${LANGUAGE_NAMES[r.source_lang] || r.source_lang}`));
   }

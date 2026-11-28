@@ -1,0 +1,3331 @@
+{
+  "audit_date": "2026-11-28",
+  "limits": {
+    "original_number_absent_in_readable_citations": 158,
+    "original_citations_unreadable": 20,
+    "total_fields_reviewed": 178,
+    "external_requests_used": 12,
+    "external_request_cap": 12,
+    "method": "Reviewed seed records, linked claims, and available .revalidate_cache extracted text; lexical matches were checked for scope, unit, and category. No further external requests were made. Every proposed verification/correction was checked against extracted text for its cited exact URL; unmatched excerpts were downgraded to unresolved.",
+    "parent_supplemental_source_reads": 1
+  },
+  "dispositions": [
+    {
+      "dataset": "projects",
+      "record_id": "google-hermantown-mn",
+      "field": "claimed_investment_usd",
+      "old_value": "650000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
+        "https://www.northernnewsnow.com/2026/07/07/hermantown-city-council-approves-data-center-reimbursements/",
+        "https://hermantownmn.com/project/",
+        "https://www.mprnews.org/story/2026/10/31/hermantown-approves-controversial-google-data-center-during-late-night-meeting"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-hermantown-mn",
+      "field": "acreage",
+      "old_value": "403.0",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
+        "https://www.northernnewsnow.com/2026/07/07/hermantown-city-council-approves-data-center-reimbursements/",
+        "https://hermantownmn.com/project/",
+        "https://www.mprnews.org/story/2026/10/31/hermantown-approves-controversial-google-data-center-during-late-night-meeting"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-pine-island-mn",
+      "field": "acreage",
+      "old_value": "480.0",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
+        "https://www.constructiondive.com/news/judge-halts-google-data-center-project/822152/",
+        "https://mprnews.org/story/2026/10/11/rochester-business-group-backs-googles-controversial-pine-island-data-center"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-sand-springs-ok",
+      "field": "claimed_jobs",
+      "old_value": "1000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-sand-springs-ok",
+      "field": "acreage",
+      "old_value": "827",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-wilbarger-tx",
+      "field": "claimed_jobs",
+      "old_value": "50",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-wilbarger-county/",
+        "https://www.prnewswire.com/news-releases/aes-announces-landmark-agreements-with-google-in-texas-302695111.html"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-blakely-ga",
+      "field": "claimed_investment_usd",
+      "old_value": "700000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/qts-targets-two-data-center-campuses-in-georgia/",
+        "https://www.wtvy.com/2026/08/11/blakely-approves-agreement-with-qts-data-centers-related-proposed-facility/",
+        "https://q.com/data-centers/blakely/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-blakely-ga",
+      "field": "power_mw",
+      "old_value": "1400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/qts-targets-two-data-center-campuses-in-georgia/",
+        "https://www.wtvy.com/2026/08/11/blakely-approves-agreement-with-qts-data-centers-related-proposed-facility/",
+        "https://q.com/data-centers/blakely/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://q.com/data-centers/blakely/",
+        "verbatim_excerpt": "“potential gross capacity of 1,400 MW”",
+        "scope": "QTS Blakely campus",
+        "unit": "MW",
+        "currency": null,
+        "job_category": null,
+        "as_stated": null
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-clinton-ia",
+      "field": "claimed_investment_usd",
+      "old_value": "10000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.clintonherald.com/news/local_news/clinton-city-council-considering-data-center-moratorium/article_525da494-9a5c-4940-8456-dec2e25a4b4a.html",
+        "https://q.com/data-centers/clinton/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-east-windsor-nj",
+      "field": "claimed_investment_usd",
+      "old_value": "600000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
+        "https://q.com/data-centers/east-windsor/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-east-windsor-nj",
+      "field": "claimed_jobs",
+      "old_value": "400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
+        "https://q.com/data-centers/east-windsor/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-east-windsor-nj",
+      "field": "power_mw",
+      "old_value": "70",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
+        "https://q.com/data-centers/east-windsor/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-east-windsor-nj",
+      "field": "acreage",
+      "old_value": "52",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
+        "https://q.com/data-centers/east-windsor/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-fayetteville-ga",
+      "field": "acreage",
+      "old_value": "313",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/qts-files-to-expand-fayetteville-data-center-campus-in-georgia/",
+        "https://q.com/data-centers/fayetteville/",
+        "https://thecitizen.com/?p=246504",
+        "https://www.atlantanewsfirst.com/2026/07/13/records-raise-questions-about-georgias-largest-data-center-its-water-use/",
+        "https://atlantatribune.com/2026/07/16/data-center-in-fayetteville-investigated-for-water-usage/",
+        "https://thecitizen.com/2025/11/15/qts-unveils-new-multi-use-path-as-part-of-expanding-community-partnership-in-fayetteville/",
+        "https://q.com/news/qts-invests-14-million-in-energy-efficiency-program-to-help-lower-energy-costs-for-fayette-county-households/",
+        "https://q.com/news/fire-department-breaks-ground-on-new-station-93/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-van-wert-oh",
+      "field": "claimed_jobs",
+      "old_value": "1700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/qts-behind-van-wert-ohio-mega-site-acquisition-announces-10-billion-data-center-campus/",
+        "https://q.com/data-centers/van-wert/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "crusoe-cheyenne-wy",
+      "field": "power_mw",
+      "old_value": "2700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.wyomingnews.com/news/local_news/crusoe-pulls-out-of-project-jade-data-center/article_b9a8bde9-21c0-4e8a-9051-9154b91bf0eb.html",
+        "https://cowboystatedaily.com/2026/05/11/cheyenne-data-center-surge-prompts-push-for-12-month-moratorium/",
+        "https://www.wyomingnews.com/news/local_news/city-council-votes-down-proposed-12-month-data-center-moratorium/article_f24f76a1-f4af-4aec-9a8c-71a598f66d33.html",
+        "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+        "https://tallgrass.com/newsroom/press-releases/Crusoe"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-richland-la",
+      "field": "claimed_jobs",
+      "old_value": "8500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+        "https://datacenters.atmeta.com/richland-parish-data-center/",
+        "https://www.knoe.com/2025/08/20/louisiana-public-service-commission-approves-settlement-meta-data-center-gas-plant/",
+        "https://web.archive.org/web/20260515231825/https://datacenters.atmeta.com/richland-parish-data-center/",
+        "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
+        "https://web.archive.org/web/20251224070843/https://datacenters.atmeta.com/wp-content/uploads/2024/12/Metas-Richland-Parish-Data-Center.pdf"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-richland-la",
+      "field": "power_mw",
+      "old_value": "5000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+        "https://datacenters.atmeta.com/richland-parish-data-center/",
+        "https://www.knoe.com/2025/08/20/louisiana-public-service-commission-approves-settlement-meta-data-center-gas-plant/",
+        "https://web.archive.org/web/20260515231825/https://datacenters.atmeta.com/richland-parish-data-center/",
+        "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
+        "https://web.archive.org/web/20251224070843/https://datacenters.atmeta.com/wp-content/uploads/2024/12/Metas-Richland-Parish-Data-Center.pdf"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-richland-la",
+      "field": "acreage",
+      "old_value": "3650",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+        "https://datacenters.atmeta.com/richland-parish-data-center/",
+        "https://www.knoe.com/2025/08/20/louisiana-public-service-commission-approves-settlement-meta-data-center-gas-plant/",
+        "https://web.archive.org/web/20260515231825/https://datacenters.atmeta.com/richland-parish-data-center/",
+        "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
+        "https://web.archive.org/web/20251224070843/https://datacenters.atmeta.com/wp-content/uploads/2024/12/Metas-Richland-Parish-Data-Center.pdf"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-la-porte-in",
+      "field": "claimed_jobs",
+      "old_value": "600",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-expands-plans-for-la-porte-indiana-data-center-campus/",
+        "https://local.microsoft.com/blog/microsoft-breaks-ground-on-la-porte-datacenter-project/",
+        "https://local.microsoft.com/blog/from-robotics-to-community-meal-resources-investing-in-northern-indiana-one-project-at-a-time/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-la-porte-in",
+      "field": "acreage",
+      "old_value": "1000.0",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-expands-plans-for-la-porte-indiana-data-center-campus/",
+        "https://local.microsoft.com/blog/microsoft-breaks-ground-on-la-porte-datacenter-project/",
+        "https://local.microsoft.com/blog/from-robotics-to-community-meal-resources-investing-in-northern-indiana-one-project-at-a-time/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "ms-mt-pleasant-wi",
+      "field": "claimed_investment_usd",
+      "old_value": "7000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://news.microsoft.com/source/2024/05/08/microsoft-announces-3-3-billion-investment-in-wisconsin-to-spur-artificial-intelligence-innovation-and-economic-growth/",
+        "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
+        "https://www.wpr.org/news/microsoft-fewer-data-centers-sprawling-mount-pleasant-campus",
+        "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+        "https://www.jtirregulars.com/2026/05/microsofts-mount-pleasant-data-center.html",
+        "https://www.datacenterdynamics.com/en/news/microsoft-ceo-says-fairwater-data-center-site-is-going-live-ahead-of-schedule/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "ms-mt-pleasant-wi",
+      "field": "acreage",
+      "old_value": "1300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://news.microsoft.com/source/2024/05/08/microsoft-announces-3-3-billion-investment-in-wisconsin-to-spur-artificial-intelligence-innovation-and-economic-growth/",
+        "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
+        "https://www.wpr.org/news/microsoft-fewer-data-centers-sprawling-mount-pleasant-campus",
+        "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+        "https://www.jtirregulars.com/2026/05/microsofts-mount-pleasant-data-center.html",
+        "https://www.datacenterdynamics.com/en/news/microsoft-ceo-says-fairwater-data-center-site-is-going-live-ahead-of-schedule/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-pecos-tx",
+      "field": "power_mw",
+      "old_value": "2000.0",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.theenergymag.com/news/2026-06-22/microsoft-2-gigawatt-ai-data-center-west-texas-onsite-gas",
+        "https://blogs.microsoft.com/blog/2026/06/22/powering-the-next-wave-of-ai-expanding-capacity-with-our-new-datacenter-in-pecos/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-prineville-or",
+      "field": "claimed_jobs",
+      "old_value": "350",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
+        "https://www.bendsource.com/news/localnews/prineville-wants-more-out-of-its-next-data-center-deal/",
+        "https://web.archive.org/web/20251119082825/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Metas-Prineville-Data-Center.pdf"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-prineville-or",
+      "field": "acreage",
+      "old_value": "470",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
+        "https://www.bendsource.com/news/localnews/prineville-wants-more-out-of-its-next-data-center-deal/",
+        "https://web.archive.org/web/20251119082825/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Metas-Prineville-Data-Center.pdf"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-newton-ga",
+      "field": "claimed_investment_usd",
+      "old_value": "1500000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2026/04/operating-responsibly-at-the-stanton-springs-data-center/",
+        "https://datacenters.atmeta.com/2021/03/hello-georgia/",
+        "https://www.myheraldreview.com/free_access/their-water-taps-ran-dry-when-meta-built-next-door/article_977dc88a-b171-4a91-8043-8770ec35d1c5.html",
+        "https://www.wsbtv.com/news/local/north-georgia-neighbors-say-data-center-responsible-dirty-well-water/YERXGUYXHVAGPIAPQJ6ILVC4BQ/",
+        "https://web.archive.org/web/20260610195205/https://datacenters.atmeta.com/wp-content/uploads/2025/12/Meta-Stanton-Springs-Data-Center.pdf",
+        "https://datacenters.atmeta.com/asset/stanton-springs-data-center-info-sheet/"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-newton-ga",
+      "field": "power_mw",
+      "old_value": "1120",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2026/04/operating-responsibly-at-the-stanton-springs-data-center/",
+        "https://datacenters.atmeta.com/2021/03/hello-georgia/",
+        "https://www.myheraldreview.com/free_access/their-water-taps-ran-dry-when-meta-built-next-door/article_977dc88a-b171-4a91-8043-8770ec35d1c5.html",
+        "https://www.wsbtv.com/news/local/north-georgia-neighbors-say-data-center-responsible-dirty-well-water/YERXGUYXHVAGPIAPQJ6ILVC4BQ/",
+        "https://web.archive.org/web/20260610195205/https://datacenters.atmeta.com/wp-content/uploads/2025/12/Meta-Stanton-Springs-Data-Center.pdf",
+        "https://datacenters.atmeta.com/asset/stanton-springs-data-center-info-sheet/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-newton-ga",
+      "field": "acreage",
+      "old_value": "416",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2026/04/operating-responsibly-at-the-stanton-springs-data-center/",
+        "https://datacenters.atmeta.com/2021/03/hello-georgia/",
+        "https://www.myheraldreview.com/free_access/their-water-taps-ran-dry-when-meta-built-next-door/article_977dc88a-b171-4a91-8043-8770ec35d1c5.html",
+        "https://www.wsbtv.com/news/local/north-georgia-neighbors-say-data-center-responsible-dirty-well-water/YERXGUYXHVAGPIAPQJ6ILVC4BQ/",
+        "https://web.archive.org/web/20260610195205/https://datacenters.atmeta.com/wp-content/uploads/2025/12/Meta-Stanton-Springs-Data-Center.pdf",
+        "https://datacenters.atmeta.com/asset/stanton-springs-data-center-info-sheet/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-the-dalles-or",
+      "field": "claimed_investment_usd",
+      "old_value": "1800000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/oregon/",
+        "https://opb.org/article/2026/01/23/the-dalles-mayor-data-center-google",
+        "https://web.archive.org/web/20260514182255/https://datacenters.google/locations/oregon/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-the-dalles-or",
+      "field": "acreage",
+      "old_value": "190",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/oregon/",
+        "https://opb.org/article/2026/01/23/the-dalles-mayor-data-center-google",
+        "https://web.archive.org/web/20260514182255/https://datacenters.google/locations/oregon/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-council-bluffs-ia",
+      "field": "claimed_investment_usd",
+      "old_value": "5000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/iowa/",
+        "https://web.archive.org/web/20260527091612/https://datacenters.google/locations/iowa/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-council-bluffs-ia",
+      "field": "claimed_jobs",
+      "old_value": "400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/iowa/",
+        "https://web.archive.org/web/20260527091612/https://datacenters.google/locations/iowa/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-council-bluffs-ia",
+      "field": "acreage",
+      "old_value": "1185",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/iowa/",
+        "https://web.archive.org/web/20260527091612/https://datacenters.google/locations/iowa/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-mesa-az",
+      "field": "power_mw",
+      "old_value": "400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.gpec.org/news/press-releases/google-mesa-data-center-groundbreaking/",
+        "https://azbex.com/?p=84977",
+        "https://www.aztechcouncil.org/google-announces-new-commitment-to-arizona-breaks-ground-on-600m-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-mesa-az",
+      "field": "acreage",
+      "old_value": "187",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.gpec.org/news/press-releases/google-mesa-data-center-groundbreaking/",
+        "https://azbex.com/?p=84977",
+        "https://www.aztechcouncil.org/google-announces-new-commitment-to-arizona-breaks-ground-on-600m-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "ms-quincy-wa",
+      "field": "acreage",
+      "old_value": "270",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://local.microsoft.com/blog/understanding-microsoft-datacenters-in-central-washington/",
+        "https://www.grantpud.org/blog/commission-recap-1-27-2026-rate-increase-approved"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "ms-goodyear-az",
+      "field": "power_mw",
+      "old_value": "480",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blogs.microsoft.com/on-the-issues/2019/07/30/building-world-class-sustainable-datacenters-and-investing-in-solar-power-in-arizona/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "ms-goodyear-az",
+      "field": "acreage",
+      "old_value": "300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blogs.microsoft.com/on-the-issues/2019/07/30/building-world-class-sustainable-datacenters-and-investing-in-solar-power-in-arizona/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-loudoun-va",
+      "field": "claimed_investment_usd",
+      "old_value": "91500000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
+        "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+        "https://www.mcguirewoods.com/client-resources/alerts/2025/4/loudoun-county-eliminates-by-right-use-for-data-centers-increasing-development-hurdles/",
+        "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
+        "https://www.aboutamazon.com/news/aws/amazon-data-center-investment-community-impact"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-loudoun-va",
+      "field": "claimed_jobs",
+      "old_value": "20700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
+        "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+        "https://www.mcguirewoods.com/client-resources/alerts/2025/4/loudoun-county-eliminates-by-right-use-for-data-centers-increasing-development-hurdles/",
+        "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
+        "https://www.aboutamazon.com/news/aws/amazon-data-center-investment-community-impact"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-loudoun-va",
+      "field": "power_mw",
+      "old_value": "1500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
+        "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+        "https://www.mcguirewoods.com/client-resources/alerts/2025/4/loudoun-county-eliminates-by-right-use-for-data-centers-increasing-development-hurdles/",
+        "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
+        "https://www.aboutamazon.com/news/aws/amazon-data-center-investment-community-impact"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-new-carlisle-in",
+      "field": "power_mw",
+      "old_value": "2200",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.insideindianabusiness.com/articles/amazon-web-services-plans-11b-data-center-campus-near-south-bend",
+        "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+        "https://www.wvpe.org/wvpe-news/2025-05-29/state-investigates-nearby-well-failures-as-amazon-gm-build",
+        "https://www.wvpe.org/wvpe-news/2025-08-14/amazon-looking-to-resubmit-idem-application-after-contractors-unauthorized-wetland-impact",
+        "https://www.wsbt.com/news/local/amazon-data-center-dewater-water-pump-gallons-nespodziany-ditch-concerns-community-farmers-fields-crops-request-tabled-discussion-review-clarification-new-carlisle-st-joseph-county-indiana",
+        "https://nwindianabusiness.com/community/business-news/amazon-breaks-ground-on-11b-data-center-campus/67604/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-new-carlisle-in",
+      "field": "gpu_count",
+      "old_value": "500000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.insideindianabusiness.com/articles/amazon-web-services-plans-11b-data-center-campus-near-south-bend",
+        "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+        "https://www.wvpe.org/wvpe-news/2025-05-29/state-investigates-nearby-well-failures-as-amazon-gm-build",
+        "https://www.wvpe.org/wvpe-news/2025-08-14/amazon-looking-to-resubmit-idem-application-after-contractors-unauthorized-wetland-impact",
+        "https://www.wsbt.com/news/local/amazon-data-center-dewater-water-pump-gallons-nespodziany-ditch-concerns-community-farmers-fields-crops-request-tabled-discussion-review-clarification-new-carlisle-st-joseph-county-indiana",
+        "https://nwindianabusiness.com/community/business-news/amazon-breaks-ground-on-11b-data-center-campus/67604/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached source context did not support the numeric field at its exact record scope.",
+      "next_evidence_needed": "Exact source excerpt naming the record, numeric value, and unit/scope."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-new-carlisle-in",
+      "field": "acreage",
+      "old_value": "1200",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.insideindianabusiness.com/articles/amazon-web-services-plans-11b-data-center-campus-near-south-bend",
+        "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+        "https://www.wvpe.org/wvpe-news/2025-05-29/state-investigates-nearby-well-failures-as-amazon-gm-build",
+        "https://www.wvpe.org/wvpe-news/2025-08-14/amazon-looking-to-resubmit-idem-application-after-contractors-unauthorized-wetland-impact",
+        "https://www.wsbt.com/news/local/amazon-data-center-dewater-water-pump-gallons-nespodziany-ditch-concerns-community-farmers-fields-crops-request-tabled-discussion-review-clarification-new-carlisle-st-joseph-county-indiana",
+        "https://nwindianabusiness.com/community/business-news/amazon-breaks-ground-on-11b-data-center-campus/67604/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-cumberland-pa",
+      "field": "power_mw",
+      "old_value": "1920",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
+        "https://www.amazoninnovationinpa.com/salem-township-innovation-campus/",
+        "https://www.amazoninnovationinpa.com/wp-content/uploads/2026/11/Salem-Township-CBA-One-Pager.pdf",
+        "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-expands-nuclear-energy-relationship-amazon"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-abilene-tx",
+      "field": "gpu_count",
+      "old_value": "450000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://openai.com/index/announcing-the-stargate-project/",
+        "https://epoch.ai/blog/openai-stargate-where-the-us-sites-stand",
+        "https://openai.com/index/stargate-community/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached source context did not support the numeric field at its exact record scope.",
+      "next_evidence_needed": "Exact source excerpt naming the record, numeric value, and unit/scope."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-abilene-tx",
+      "field": "acreage",
+      "old_value": "1100",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://openai.com/index/announcing-the-stargate-project/",
+        "https://epoch.ai/blog/openai-stargate-where-the-us-sites-stand",
+        "https://openai.com/index/stargate-community/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "oracle-abilene-tx",
+      "field": "power_mw",
+      "old_value": "1200",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
+        "https://www.oracle.com/news/announcement/openai-selects-oracle-cloud-infrastructure-to-extend-microsoft-azure-ai-platform-2024-06-11/",
+        "https://www.bangordailynews.com/2025/09/23/nation/openai-and-oracle-show-off-stargate-ai-data-center-in-texas-and-plan-five-more-elsewhere/",
+        "https://www.datacenterdynamics.com/en/news/openai-and-oracle-to-deploy-450000-gb200-gpus-at-stargate-abilene-data-center/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
+        "verbatim_excerpt": "“Abilene facility will provide 1.2 gigawatts of power when completed”",
+        "scope": "Oracle Abilene facility",
+        "unit": "MW",
+        "currency": null,
+        "job_category": null,
+        "as_stated": "1.2 gigawatts"
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "oracle-abilene-tx",
+      "field": "gpu_count",
+      "old_value": "450000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
+        "https://www.oracle.com/news/announcement/openai-selects-oracle-cloud-infrastructure-to-extend-microsoft-azure-ai-platform-2024-06-11/",
+        "https://www.bangordailynews.com/2025/09/23/nation/openai-and-oracle-show-off-stargate-ai-data-center-in-texas-and-plan-five-more-elsewhere/",
+        "https://www.datacenterdynamics.com/en/news/openai-and-oracle-to-deploy-450000-gb200-gpus-at-stargate-abilene-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "oracle-abilene-tx",
+      "field": "acreage",
+      "old_value": "1100",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
+        "https://www.oracle.com/news/announcement/openai-selects-oracle-cloud-infrastructure-to-extend-microsoft-azure-ai-platform-2024-06-11/",
+        "https://www.bangordailynews.com/2025/09/23/nation/openai-and-oracle-show-off-stargate-ai-data-center-in-texas-and-plan-five-more-elsewhere/",
+        "https://www.datacenterdynamics.com/en/news/openai-and-oracle-to-deploy-450000-gb200-gpus-at-stargate-abilene-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "xai-memphis-tn",
+      "field": "power_mw",
+      "old_value": "300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://x.ai/blog/colossus",
+        "https://memphischamber.com/economic-development/xai/",
+        "https://www.mealeys.com/mealeys/mealeys-artificial-intelligence/articles/2355484/naacp-files-intent-to-sue-alleging-caa-violations-at-memphis-xai-data-center-",
+        "https://www.memphisflyer.com/shelby-county-health-department-grants-air-permit-for-xai-turbines",
+        "https://www.newser.com/story/387356/lawsuit-communities-at-risk-from-xais-illegal-toxins.html",
+        "https://www.ibtimes.co.uk/judge-allows-naacp-lawsuit-against-xai-turbines-1826961",
+        "https://www.actionnews5.com/2026/04/09/xai-pauses-plans-build-water-recycling-plant-memphis/",
+        "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "xai-memphis-tn",
+      "field": "gpu_count",
+      "old_value": "230000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://x.ai/blog/colossus",
+        "https://memphischamber.com/economic-development/xai/",
+        "https://www.mealeys.com/mealeys/mealeys-artificial-intelligence/articles/2355484/naacp-files-intent-to-sue-alleging-caa-violations-at-memphis-xai-data-center-",
+        "https://www.memphisflyer.com/shelby-county-health-department-grants-air-permit-for-xai-turbines",
+        "https://www.newser.com/story/387356/lawsuit-communities-at-risk-from-xais-illegal-toxins.html",
+        "https://www.ibtimes.co.uk/judge-allows-naacp-lawsuit-against-xai-turbines-1826961",
+        "https://www.actionnews5.com/2026/04/09/xai-pauses-plans-build-water-recycling-plant-memphis/",
+        "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached source context did not support the numeric field at its exact record scope.",
+      "next_evidence_needed": "Exact source excerpt naming the record, numeric value, and unit/scope."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "xai-memphis-tn",
+      "field": "acreage",
+      "old_value": "785",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://x.ai/blog/colossus",
+        "https://memphischamber.com/economic-development/xai/",
+        "https://www.mealeys.com/mealeys/mealeys-artificial-intelligence/articles/2355484/naacp-files-intent-to-sue-alleging-caa-violations-at-memphis-xai-data-center-",
+        "https://www.memphisflyer.com/shelby-county-health-department-grants-air-permit-for-xai-turbines",
+        "https://www.newser.com/story/387356/lawsuit-communities-at-risk-from-xais-illegal-toxins.html",
+        "https://www.ibtimes.co.uk/judge-allows-naacp-lawsuit-against-xai-turbines-1826961",
+        "https://www.actionnews5.com/2026/04/09/xai-pauses-plans-build-water-recycling-plant-memphis/",
+        "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "wonder-valley-box-elder-ut",
+      "field": "claimed_investment_usd",
+      "old_value": "100000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
+        "https://www.sltrib.com/news/politics/2026/05/06/utah-voters-file-referendum/",
+        "https://www.heraldextra.com/news/2026/may/20/renderings-show-vision-for-massive-data-center-proposed-in-utah-but-permits-could-take-years/",
+        "https://www.kuer.org/politics-government/2026-05-28/box-elder-county-rejects-data-center-referendums-but-opponents-arent-giving-up",
+        "https://www.sltrib.com/news/environment/2026/05/29/utah-governor-issues-order-protect",
+        "https://www.kpcw.org/state-regional/2026-06-01/utah-leaders-to-increase-standards-walk-back-data-center-footprint",
+        "https://www.deseret.com/utah/2026/06/03/box-elder-county-data-center-foes-sue-to-reverse-decision-stalling-their-efforts-against-project/",
+        "https://sltrib.com/news/2026/07/29/oleary-box-elder-county-data",
+        "https://utahnewsdispatch.com/2026/05/04/box-elder-commissioners-approve-data-center/",
+        "https://www.deseret.com/utah/2026/05/12/everything-about-utah-stratos-project-data-center/",
+        "https://kutv.com/news/local/kevin-oleary-rushing-data-center-because-of-competition",
+        "https://www.kpcw.org/state-regional/2026-05-11/box-elder-residents-organize-against-stratos-data-center"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-cedar-rapids-ia",
+      "field": "claimed_investment_usd",
+      "old_value": "1750000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.alliantenergy.com/news/news-center/2025/02/021225-qtsannouncementcr",
+        "https://q.com/data-centers/cedar-rapids/",
+        "https://www.thegazette.com/news/data-center-project-pitched-as-win-for-jobs-rates-in-iowa/article_6ba03ef8-81a2-4215-ba6c-d92188174b31.html",
+        "https://corridorbusiness.com/qts-data-center-project-will-put-cedar-rapids-on-cutting-edge-leaders-say-after-site-tour/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://www.thegazette.com/news/data-center-project-pitched-as-win-for-jobs-rates-in-iowa/article_6ba03ef8-81a2-4215-ba6c-d92188174b31.html",
+        "verbatim_excerpt": "“anticipated private investment has risen to $1.75 billion”",
+        "scope": "QTS Cedar Rapids campus; anticipated private investment",
+        "unit": "USD",
+        "currency": "USD",
+        "job_category": null,
+        "as_stated": null
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-cedar-rapids-ia",
+      "field": "power_mw",
+      "old_value": "1050",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.alliantenergy.com/news/news-center/2025/02/021225-qtsannouncementcr",
+        "https://q.com/data-centers/cedar-rapids/",
+        "https://www.thegazette.com/news/data-center-project-pitched-as-win-for-jobs-rates-in-iowa/article_6ba03ef8-81a2-4215-ba6c-d92188174b31.html",
+        "https://corridorbusiness.com/qts-data-center-project-will-put-cedar-rapids-on-cutting-edge-leaders-say-after-site-tour/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://www.thegazette.com/news/data-center-project-pitched-as-win-for-jobs-rates-in-iowa/article_6ba03ef8-81a2-4215-ba6c-d92188174b31.html",
+        "verbatim_excerpt": "“campus will ultimately use about 1,050 megawatts of power from Alliant Energy”",
+        "scope": "QTS Cedar Rapids campus",
+        "unit": "MW",
+        "currency": null,
+        "job_category": null,
+        "as_stated": null
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-dane-county-wi",
+      "field": "claimed_investment_usd",
+      "old_value": "12000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://dailyreporter.com/2025/11/18/qts-12b-union-data-center-dane-county/",
+        "https://www.wmtv15news.com/2026/01/07/petition-limit-deforest-annexation-processes-fails-village-board-meeting",
+        "https://www.channel3000.com/news/doa-opposes-qts-deforest-data-center-proposal/article_2b107732-43ab-42dd-9865-be2f5785417c.html",
+        "https://www.wkow.com/news/top-stories/village-of-deforest-board-unanimously-rejects-annexation-tied-to-qts-data-center/article_99466eb5-860f-4072-af23-4bd063bce2e9.html",
+        "https://web.archive.org/web/20260519044626/https://q.com/news/qts-advances-plans-for-state-of-the-art-data-center-campus-and-announces-50-million-community-commitment-for-dane-county/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-dane-county-wi",
+      "field": "power_mw",
+      "old_value": "750",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://dailyreporter.com/2025/11/18/qts-12b-union-data-center-dane-county/",
+        "https://www.wmtv15news.com/2026/01/07/petition-limit-deforest-annexation-processes-fails-village-board-meeting",
+        "https://www.channel3000.com/news/doa-opposes-qts-deforest-data-center-proposal/article_2b107732-43ab-42dd-9865-be2f5785417c.html",
+        "https://www.wkow.com/news/top-stories/village-of-deforest-board-unanimously-rejects-annexation-tied-to-qts-data-center/article_99466eb5-860f-4072-af23-4bd063bce2e9.html",
+        "https://web.archive.org/web/20260519044626/https://q.com/news/qts-advances-plans-for-state-of-the-art-data-center-campus-and-announces-50-million-community-commitment-for-dane-county/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-van-buren-mi",
+      "field": "power_mw",
+      "old_value": "1000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-reliability-michigan/",
+        "https://www.michiganpublic.org/transportation-infrastructure/2026-10-02/google-data-center-michigan-van-buren-township",
+        "https://www.yahoo.com/news/articles/van-buren-township-approves-google-020330778.html",
+        "https://planetdetroit.org/2026/03/google-dte-data-center-van-buren/",
+        "https://michiganadvance.com/2026/03/17/google-and-dte-announce-van-buren-township-data-center-agreement-commit-to-contested-case-hearing/"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-cheyenne-wy",
+      "field": "acreage",
+      "old_value": "3620",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+        "https://cowboystatedaily.com/2026/06/09/in-emotional-city-council-meeting-cheyenne-weighs-record-microsoft-annexation/",
+        "https://cowboystatedaily.com/2026/06/23/cheyenne-oks-huge-microsoft-annexation-rejects-50m-community-benefits-deal/",
+        "https://www.wyomingnews.com/news/local_news/cheyenne-city-council-approves-microsofts-3-460-acre-annexation-after-hours-of-public-debate/article_ed2cfdf9-0e25-455f-a17d-3ceac92e91eb.html",
+        "https://oilcity.news/community/wyoming-community-2/2026/04/14/microsoft-plans-massive-3200-acre-expansion-of-cheyenne-data-centers/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-lordstown-oh",
+      "field": "claimed_investment_usd",
+      "old_value": "3000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://openai.com/index/five-new-stargate-sites/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-lordstown-oh",
+      "field": "claimed_jobs",
+      "old_value": "1700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://openai.com/index/five-new-stargate-sites/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "crusoe-abilene-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "11600000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
+        "https://w.media/crusoe-tops-off-final-ai-data-center-in-abilene-texas/",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "crusoe-abilene-tx",
+      "field": "power_mw",
+      "old_value": "1200",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
+        "https://w.media/crusoe-tops-off-final-ai-data-center-in-abilene-texas/",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-tulsa-ok",
+      "field": "acreage",
+      "old_value": "340",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2026/04/hello-tulsa/",
+        "https://www.krmg.com/2026/03/30/company-behind-project-anthem-data-center-withdraws-phase-2-rezoning-request/",
+        "https://tulsaflyer.org/2026/04/22/news/post/meta-east-tulsa-data-center/",
+        "https://siteselection.com/project-bulletin-april-27-2026-lagrange-georgia-durham-north-carolina-tulsa-oklahoma/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://tulsaflyer.org/2026/04/22/news/post/meta-east-tulsa-data-center/",
+        "verbatim_excerpt": "“340-acre data center in east Tulsa”",
+        "scope": "Meta Tulsa site",
+        "unit": "acres",
+        "currency": null,
+        "job_category": null,
+        "as_stated": null
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-beaver-dam-wi",
+      "field": "power_mw",
+      "old_value": "220",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2025/11/hello-beaver-dam/",
+        "https://wedc.org/meta-state-and-local-officials-announce-1-billion-data-center-investment-in-beaver-dam-project/",
+        "https://dailydodge.com/meta-pledges-water-stewardship-surrounding-ai-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-lagrange-ga",
+      "field": "claimed_investment_usd",
+      "old_value": "8000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.atlantanewsfirst.com/2026/04/21/google-build-new-data-center-lagrange/",
+        "https://www.walb.com/2026/04/21/google-announces-new-data-center-lagrange/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-lagrange-ga",
+      "field": "power_mw",
+      "old_value": "400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.atlantanewsfirst.com/2026/04/21/google-build-new-data-center-lagrange/",
+        "https://www.walb.com/2026/04/21/google-announces-new-data-center-lagrange/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-lagrange-ga",
+      "field": "acreage",
+      "old_value": "420",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.atlantanewsfirst.com/2026/04/21/google-build-new-data-center-lagrange/",
+        "https://www.walb.com/2026/04/21/google-announces-new-data-center-lagrange/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-stillwater-ok",
+      "field": "acreage",
+      "old_value": "400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blog.google/inside-google/company-announcements/google-american-innovation-oklahoma/",
+        "https://www.southwestledger.news/node/21082",
+        "https://www.ocolly.com/news/stillwater/stillwater-hoa-continues-lawsuit-against-google/article_b2d8f416-869b-411e-ba97-00edbf0e5b40.html",
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-person-county-nc",
+      "field": "acreage",
+      "old_value": "1350",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://local.microsoft.com/blog/person-county-datacenter-project/",
+        "https://www.theassemblync.com/news/business/person-county-microsoft-data-center-nondisclosure-agreements/"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-canton-ms",
+      "field": "claimed_investment_usd",
+      "old_value": "21000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+        "https://governorreeves.ms.gov/?p=1600",
+        "https://www.wlox.com/2026/08/18/madison-county-amazon-spar-over-data-center-tax-values/",
+        "https://governorreeves.ms.gov/amazon-continues-mississippi-expansion-announcing-plans-to-invest-a-total-of-25-billion-across-the-magnolia-state/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-canton-ms",
+      "field": "claimed_jobs",
+      "old_value": "1700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+        "https://governorreeves.ms.gov/?p=1600",
+        "https://www.wlox.com/2026/08/18/madison-county-amazon-spar-over-data-center-tax-values/",
+        "https://governorreeves.ms.gov/amazon-continues-mississippi-expansion-announcing-plans-to-invest-a-total-of-25-billion-across-the-magnolia-state/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "oracle-dona-ana-nm",
+      "field": "claimed_investment_usd",
+      "old_value": "165000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+        "https://www.oracle.com/data-centers/",
+        "https://www.krwg.org/krwg-news/2026-09-01/nm-supreme-court-denies-request-from-project-jupiter-developers-to-lift-air-quality-permit-stay",
+        "https://www.abqjournal.com/business/new-mexico-supreme-court-lifts-stays-on-project-jupiter-dealing-setback-to-opponents/3124024",
+        "https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572",
+        "https://www.oracle.com/news/announcement/blog/oracle-advances-american-ai-innovation-in-new-mexico-2026-01-23/",
+        "https://www.prnewswire.com/news-releases/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-cleaner-water-efficient-fuel-cell-technology-302754698.html",
+        "https://www.oracle.com/news/announcement/blog/how-project-jupiters-self-supplied-power-plan-can-benefit-new-mexico-utility-customers-2026-10-22/",
+        "https://www.oracle.com/news/announcement/oracle-proposes-plan-to-offset-customers-utility-costs-2026-10-13/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "oracle-dona-ana-nm",
+      "field": "claimed_jobs",
+      "old_value": "5500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+        "https://www.oracle.com/data-centers/",
+        "https://www.krwg.org/krwg-news/2026-09-01/nm-supreme-court-denies-request-from-project-jupiter-developers-to-lift-air-quality-permit-stay",
+        "https://www.abqjournal.com/business/new-mexico-supreme-court-lifts-stays-on-project-jupiter-dealing-setback-to-opponents/3124024",
+        "https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572",
+        "https://www.oracle.com/news/announcement/blog/oracle-advances-american-ai-innovation-in-new-mexico-2026-01-23/",
+        "https://www.prnewswire.com/news-releases/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-cleaner-water-efficient-fuel-cell-technology-302754698.html",
+        "https://www.oracle.com/news/announcement/blog/how-project-jupiters-self-supplied-power-plan-can-benefit-new-mexico-utility-customers-2026-10-22/",
+        "https://www.oracle.com/news/announcement/oracle-proposes-plan-to-offset-customers-utility-costs-2026-10-13/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-eagle-mountain-ut",
+      "field": "claimed_jobs",
+      "old_value": "2100",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.utahbusiness.com/press-releases/2026/04/20/layton-construction-qts-data-centers-campus-eagle-mountain/",
+        "https://q.com/data-centers/eagle-mountain/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-york-county-sc",
+      "field": "claimed_jobs",
+      "old_value": "1100",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.postandcourier.com/york-county/news/qts-data-centers-clover-york-utilities-noise/article_b786fc3b-6416-4e0d-9414-a8f0add5facb.html",
+        "https://q.com/data-centers/york/",
+        "https://www.postandcourier.com/york-county/news/qts-data-center-york-county-community-meeting/article_fb2c12f3-d1a8-41eb-bd58-d89d8dfb92d5.html",
+        "https://governor.sc.gov/news/2023-09/qts-data-centers-establishing-first-south-carolina-operations-york-county"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "crusoe-sweetwater-tx",
+      "field": "claimed_jobs",
+      "old_value": "2040",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://ktxs.com/news/local/it-will-change-our-rural-town-tax-abatement-for-7-billion-texas-data-center-approved"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "coreweave-kenilworth-nj",
+      "field": "claimed_jobs",
+      "old_value": "143",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://re-nj.com/coreweave-begins-1-8-billion-data-center-project-in-kenilworth-landing-first-award-under-new-eda-tax-credit-program/",
+        "https://hudsonvalley.news12.com/2026/04/20/ai-data-center-under-construction-in-kenilworth-draws-mixed-reactions-from-residents/73qGMUnu1BjBupokxeSIjG",
+        "https://newjersey.news12.com/union-county-residents-protest-proposed-ai-data-center-in-kenilworth"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "coreweave-kenilworth-nj",
+      "field": "power_mw",
+      "old_value": "250",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://re-nj.com/coreweave-begins-1-8-billion-data-center-project-in-kenilworth-landing-first-award-under-new-eda-tax-credit-program/",
+        "https://hudsonvalley.news12.com/2026/04/20/ai-data-center-under-construction-in-kenilworth-draws-mixed-reactions-from-residents/73qGMUnu1BjBupokxeSIjG",
+        "https://newjersey.news12.com/union-county-residents-protest-proposed-ai-data-center-in-kenilworth"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "coreweave-lancaster-pa",
+      "field": "claimed_jobs",
+      "old_value": "775",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.coreweave.com/blog/building-pennsylvania-into-the-mid-atlantic-ai-hub"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-michigan-city-in",
+      "field": "claimed_jobs",
+      "old_value": "500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-takes-over-project-maize-data-center-campus-in-michigan-city-indiana/",
+        "https://www.wndu.com/2026/04/16/google-confirms-acquisition-michigan-city-data-center-site/",
+        "https://www.insideindianabusiness.com/articles/labor-union-calls-for-review-of-googles-michigan-city-data-center-project",
+        "https://wsbt.com/news/local/breaking-google-confirms-data-center-in-michigan-city-project-oyal-road-project-maize-underway-challenges-site-statement-michigan-city-laporte-county-indiana"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-lima-oh",
+      "field": "acreage",
+      "old_value": "170",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
+        "https://www.13abc.com/2026/03/16/google-invest-500m-into-allen-co-data-center"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-franklin-furnace-oh",
+      "field": "claimed_investment_usd",
+      "old_value": "1000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500000-sq-ft-data-center-in-scioto-county-ohio/",
+        "https://www.wsaz.com/2026/01/22/googles-request-tax-abatement-proposed-data-center-approved",
+        "https://sciotocountydailynews.com/google-speaks-out-on-scioto-county-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-milam-county-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "470000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/openai-stargates-milam-texas-freebird-data-center-to-span-548950-sq-ft-in-first-phase/",
+        "https://sbenergy.com/sb-energy-openai-stargate-data-center-texas/",
+        "https://cdn.openai.com/pdf/milam-county-data-center-community-compact.pdf",
+        "https://openai.com/index/stargate-sb-energy-partnership/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-milam-county-tx",
+      "field": "power_mw",
+      "old_value": "1200",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/openai-stargates-milam-texas-freebird-data-center-to-span-548950-sq-ft-in-first-phase/",
+        "https://sbenergy.com/sb-energy-openai-stargate-data-center-texas/",
+        "https://cdn.openai.com/pdf/milam-county-data-center-community-compact.pdf",
+        "https://openai.com/index/stargate-sb-energy-partnership/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-lebanon-in",
+      "field": "claimed_jobs",
+      "old_value": "4300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+        "https://lebanon.in.gov/2026/02/11/meta-makes-lebanon-data-center-announcement-official/",
+        "https://www.wfyi.org/news/articles/details-on-long-expected-meta-data-center-campus-unveiled",
+        "https://datacenters.atmeta.com/2026/02/hello-lebanon/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-lebanon-in",
+      "field": "power_mw",
+      "old_value": "1000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+        "https://lebanon.in.gov/2026/02/11/meta-makes-lebanon-data-center-announcement-official/",
+        "https://www.wfyi.org/news/articles/details-on-long-expected-meta-data-center-campus-unveiled",
+        "https://datacenters.atmeta.com/2026/02/hello-lebanon/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+        "verbatim_excerpt": "“designed to deliver 1GW of capacity”",
+        "scope": "Meta Lebanon site; published capacity; converted GW to MW",
+        "unit": "MW",
+        "currency": null,
+        "job_category": null,
+        "as_stated": "1GW"
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-el-paso-tx",
+      "field": "claimed_jobs",
+      "old_value": "4300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
+        "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+        "https://insideclimatenews.org/news/24092026/el-paso-electric-only-considered-gas-to-power-meta-data-center/",
+        "https://elpasomatters.org/2026/03/29/meta-data-center-el-paso-10-billion-expansion-water-gas-electricity-usage/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-el-paso-tx",
+      "field": "power_mw",
+      "old_value": "1000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
+        "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+        "https://insideclimatenews.org/news/24092026/el-paso-electric-only-considered-gas-to-power-meta-data-center/",
+        "https://elpasomatters.org/2026/03/29/meta-data-center-el-paso-10-billion-expansion-water-gas-electricity-usage/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-chesterfield-va",
+      "field": "acreage",
+      "old_value": "307",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://virginiabusiness.com/google-announces-chesterfield-data-center-as-part-of-9b-investment/",
+        "https://www.wtvr.com/news/local-news/chesterfield-county/google-data-center-open-house-july-15-2026",
+        "https://www.richmondbizsense.com/?p=178484",
+        "https://www.richmonder.org/google-announces-9-billion-investment-in-virginia-including-a-chesterfield-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "oracle-port-washington-wi",
+      "field": "claimed_jobs",
+      "old_value": "5030",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.constructiondive.com/news/openai-oracle-stargate-data-center-site-wisconsin/804031/",
+        "https://fox6now.com/news/port-washington-data-center-site-city-limit-hours-outdoor-construction-work",
+        "https://www.wuwm.com/port-washington-tid-tax-incremental-financing-districts-referendum-april-election",
+        "https://wisconsinwatch.org/2026/08/oracle-drops-lawsuit-challenging-wisconsin-data-center-credit-rules/",
+        "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "oracle-port-washington-wi",
+      "field": "power_mw",
+      "old_value": "1300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.constructiondive.com/news/openai-oracle-stargate-data-center-site-wisconsin/804031/",
+        "https://fox6now.com/news/port-washington-data-center-site-city-limit-hours-outdoor-construction-work",
+        "https://www.wuwm.com/port-washington-tid-tax-incremental-financing-districts-referendum-april-election",
+        "https://wisconsinwatch.org/2026/08/oracle-drops-lawsuit-challenging-wisconsin-data-center-credit-rules/",
+        "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-richmond-county-nc",
+      "field": "claimed_jobs",
+      "old_value": "500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/amazon-breaks-ground-on-10bn-data-center-complex-in-richmond-county-north-carolina/",
+        "https://www.wunc.org/environment/2026-09-16/richmond-county-amazon-data-center-air-pollution",
+        "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-richmond-county-nc",
+      "field": "acreage",
+      "old_value": "800",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/amazon-breaks-ground-on-10bn-data-center-complex-in-richmond-county-north-carolina/",
+        "https://www.wunc.org/environment/2026-09-16/richmond-county-amazon-data-center-air-pollution",
+        "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-caddo-parish-la",
+      "field": "claimed_jobs",
+      "old_value": "2240",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.opportunitylouisiana.gov/news/amazon-selects-louisiana-for-12-billion-data-center-campuses-in-major-u-s-expansion",
+        "https://www.shreveportbossieradvocate.com/business/staack-and-aws-to-host-first-data-center-meeting-for-caddo-parish/article_7824f681-e203-475e-ab4b-71ab2835a5ad.html",
+        "https://opportunitylouisiana.gov/news/amazon-selects-louisiana-for-12-billion-data-center-campuses-in-major-u-s-expansion",
+        "https://www.ksla.com/2026/02/24/ksla-gets-one-on-one-interview-aws-director-economic-development-massive-data-center-project-announced/",
+        "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "xai-southaven-ms",
+      "field": "claimed_investment_usd",
+      "old_value": "20000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/xai-confirms-new-data-center-in-mississippi-elon-musk-pledges-20bn-investment-in-state/",
+        "https://www.wlox.com/2026/02/18/residents-oppose-xai-southaven-turbines-permit-mdeq-hearing/",
+        "https://www.wdam.com/2026/03/11/state-approves-xais-use-gas-turbines-southaven/",
+        "https://www.wlox.com/2026/06/10/class-action-lawsuit-filed-over-xai-complaints-southaven/",
+        "https://www.actionnews5.com/2026/07/31/xai-announces-fourth-data-center-turbines-be-removed-southaven-site/",
+        "https://governorreeves.ms.gov/tech-leader-xai-investing-more-than-20-billion-in-southaven/",
+        "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/",
+        "https://www.datacenterdynamics.com/en/news/musk-confirms-fourth-spacexai-data-center-in-memphis-company-starts-removing-illegal-gas-turbines/"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-shackelford-tx",
+      "field": "power_mw",
+      "old_value": "1400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-union-city-ga",
+      "field": "claimed_investment_usd",
+      "old_value": "1800000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.ajc.com/news/business/fulton-board-approves-75m-tax-break-for-microsoft-data-center/Q3K2XGXZD5DGRJUPUB3ENQGB4A",
+        "https://azure.microsoft.com/en-us/blog/microsoft-will-establish-its-next-us-datacenter-region-in-georgia-s-fulton-and-douglas-counties/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-union-city-ga",
+      "field": "acreage",
+      "old_value": "90",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.ajc.com/news/business/fulton-board-approves-75m-tax-break-for-microsoft-data-center/Q3K2XGXZD5DGRJUPUB3ENQGB4A",
+        "https://azure.microsoft.com/en-us/blog/microsoft-will-establish-its-next-us-datacenter-region-in-georgia-s-fulton-and-douglas-counties/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-west-des-moines-ia",
+      "field": "claimed_jobs",
+      "old_value": "600",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.businessrecord.com/west-des-moines-approves-agreement-with-microsoft-for-6th-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-west-memphis-ar",
+      "field": "acreage",
+      "old_value": "1178",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-arkansas/",
+        "https://www.kait8.com/2025/10/02/google-breaks-ground-4b-data-center-west-memphis"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-little-rock-ar",
+      "field": "claimed_investment_usd",
+      "old_value": "1000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/google-behind-1bn-data-center-in-little-rock-arkansas-report/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-wilmer-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "650000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/qts-files-to-expand-upcoming-data-center-campus-in-dallas-texas/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-wilmer-tx",
+      "field": "power_mw",
+      "old_value": "75.2",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/qts-files-to-expand-upcoming-data-center-campus-in-dallas-texas/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-new-florence-mo",
+      "field": "claimed_jobs",
+      "old_value": "2200",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
+        "https://www.kbia.org/missouri-news-network/2026-06-11/montgomery-county-approves-a-tax-incentive-package-for-google-data-center"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-new-florence-mo",
+      "field": "power_mw",
+      "old_value": "1200",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
+        "https://www.kbia.org/missouri-news-network/2026-06-11/montgomery-county-approves-a-tax-incentive-package-for-google-data-center"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-new-florence-mo",
+      "field": "acreage",
+      "old_value": "934",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
+        "https://www.kbia.org/missouri-news-network/2026-06-11/montgomery-county-approves-a-tax-incentive-package-for-google-data-center"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "prologis-coweta-ga",
+      "field": "claimed_investment_usd",
+      "old_value": "17000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
+        "https://www.times-herald.com/data_center/coweta-residents-file-appeal-to-reverse-project-sail-zoning-decision/article_819c2d7f-7539-4562-84d7-19026b64a832.html",
+        "https://www.desmog.com/2025/12/15/behind-closed-doors-georgia-county-rewrote-data-center-rules/"
+      ],
+      "disposition": "verified",
+      "reason": "Parent read the AJC report through the web tool; proposed campus scope and source date are explicit.",
+      "evidence": {
+        "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
+        "verbatim_excerpt": "$17 billion data center campus",
+        "scope": "Proposed Project Sail campus in Coweta County; report dated May 22, 2025",
+        "unit": "USD",
+        "currency": "USD",
+        "checked_via": "web tool, November 28, 2026",
+        "as_of": "2025-05-22"
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "prologis-coweta-ga",
+      "field": "power_mw",
+      "old_value": "900",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
+        "https://www.times-herald.com/data_center/coweta-residents-file-appeal-to-reverse-project-sail-zoning-decision/article_819c2d7f-7539-4562-84d7-19026b64a832.html",
+        "https://www.desmog.com/2025/12/15/behind-closed-doors-georgia-county-rewrote-data-center-rules/"
+      ],
+      "disposition": "verified",
+      "reason": "Parent read the AJC report through the web tool; proposed campus scope and source date are explicit.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit.",
+      "evidence": {
+        "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
+        "verbatim_excerpt": "Project Sail is estimated to require about 900 megawatts of power",
+        "scope": "Proposed Project Sail campus in Coweta County; report dated May 22, 2025",
+        "unit": "MW",
+        "currency": null,
+        "checked_via": "web tool, November 28, 2026",
+        "as_of": "2025-05-22"
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "prologis-coweta-ga",
+      "field": "acreage",
+      "old_value": "832",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
+        "https://www.times-herald.com/data_center/coweta-residents-file-appeal-to-reverse-project-sail-zoning-decision/article_819c2d7f-7539-4562-84d7-19026b64a832.html",
+        "https://www.desmog.com/2025/12/15/behind-closed-doors-georgia-county-rewrote-data-center-rules/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-wilmington-oh",
+      "field": "acreage",
+      "old_value": "590.0",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/aws-data-center-project-tabled-in-wilmington-ohio/",
+        "https://wysu.org/ohio-news/2026-01-08/wilmington-planning-commission-tables-vote-on-4b-amazon-data-center-site-plan",
+        "https://www.whio.com/news/local/temporary-restraining-order-prevents-city-moving-forward-with-data-center-plans/VCJUTIPM7VATVFSVMBSP6DFGPQ",
+        "https://www.wyso.org/news/2026-07-24/federal-judge-wilmington-has-to-redo-key-steps-to-consider-amazon-data-center-proposal",
+        "https://www.fox19.com/2026/09/04/wilmington-residents-continue-dissent-over-data-center-ordinances-passed-by-city-council/",
+        "https://www.fox19.com/2026/09/04/tri-state-resident-sues-block-emergency-rezoning-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-saline-mi",
+      "field": "claimed_investment_usd",
+      "old_value": "16000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://openai.com/index/stargate-michigan-data-center/",
+        "https://www.wemu.org/wemu-news/2025-10-02/saline-township-approves-consent-agreement-for-rejected-data-center",
+        "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
+        "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
+        "https://www.datacenterdynamics.com/en/news/related-digital-closes-in-on-16bn-financing-for-oracle-data-center-in-michigan-report/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-saline-mi",
+      "field": "power_mw",
+      "old_value": "1400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://openai.com/index/stargate-michigan-data-center/",
+        "https://www.wemu.org/wemu-news/2025-10-02/saline-township-approves-consent-agreement-for-rejected-data-center",
+        "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
+        "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
+        "https://www.datacenterdynamics.com/en/news/related-digital-closes-in-on-16bn-financing-for-oracle-data-center-in-michigan-report/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-montgomery-al",
+      "field": "claimed_jobs",
+      "old_value": "1100",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-clay-county-mo",
+      "field": "claimed_investment_usd",
+      "old_value": "10000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.axios.com/local/kansas-city/2026/02/12/google-project-mica-data-center-northland",
+        "https://www.kctv5.com/2026/02/12/google-confirms-new-data-center-development-kansas-citys-northland",
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-clay-county-mo",
+      "field": "power_mw",
+      "old_value": "700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.axios.com/local/kansas-city/2026/02/12/google-project-mica-data-center-northland",
+        "https://www.kctv5.com/2026/02/12/google-confirms-new-data-center-development-kansas-citys-northland",
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-clay-county-mo",
+      "field": "acreage",
+      "old_value": "500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.axios.com/local/kansas-city/2026/02/12/google-project-mica-data-center-northland",
+        "https://www.kctv5.com/2026/02/12/google-confirms-new-data-center-development-kansas-citys-northland",
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-gray-county-tx",
+      "field": "power_mw",
+      "old_value": "1000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/meitner-energy-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-castroville-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "400000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/microsoft-plans-400m-data-center-in-castroville-texas/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-douglasville-ga",
+      "field": "power_mw",
+      "old_value": "216",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://azure.microsoft.com/en-us/blog/microsoft-will-establish-its-next-us-datacenter-region-in-georgia-s-fulton-and-douglas-counties/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-douglasville-ga",
+      "field": "acreage",
+      "old_value": "160",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://azure.microsoft.com/en-us/blog/microsoft-will-establish-its-next-us-datacenter-region-in-georgia-s-fulton-and-douglas-counties/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-caroline-va",
+      "field": "power_mw",
+      "old_value": "770",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/amazon-requests-permit-for-11-building-data-center-campus-in-caroline-county-virginia/",
+        "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=amazon-is-turning-spotsylvanias-sewage-water-into-a-resource"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-caroline-va",
+      "field": "acreage",
+      "old_value": "1143",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/amazon-requests-permit-for-11-building-data-center-campus-in-caroline-county-virginia/",
+        "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=amazon-is-turning-spotsylvanias-sewage-water-into-a-resource"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-port-washington-wi",
+      "field": "claimed_jobs",
+      "old_value": "5030",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
+        "https://openai.com/index/stargate-community/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "openai-port-washington-wi",
+      "field": "power_mw",
+      "old_value": "1300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
+        "https://openai.com/index/stargate-community/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-calvert-cliffs-md",
+      "field": "acreage",
+      "old_value": "2050",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://southernmarylandchronicle.com/2026/05/27/aws-calvert-technology-center-site-plan-filed/",
+        "https://wtop.com/calvert-county/2026/08/amazon-abandons-plans-for-data-center-campus-at-md-s-calvert-cliffs-nuclear-plant/",
+        "https://thebaynet.com/amazon-introduces-potential-calvert-county-data-center-emphasizes-infrastructure-workforce-and-growth/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-spacex-gpu-partnership",
+      "field": "gpu_count",
+      "old_value": "110000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-kuna-id",
+      "field": "claimed_investment_usd",
+      "old_value": "1200000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2022/02/hello-kuna/",
+        "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
+        "verbatim_excerpt": "“investment of more than $1.2 billion in Kuna”",
+        "scope": "Meta Kuna site; USD; lower bound",
+        "unit": "USD",
+        "currency": "USD",
+        "job_category": null,
+        "as_stated": "more than $1.2 billion"
+      }
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-kuna-id",
+      "field": "claimed_jobs",
+      "old_value": "1700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2022/02/hello-kuna/",
+        "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-eagle-mountain-ut",
+      "field": "claimed_jobs",
+      "old_value": "1500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/2021/07/utah-county-we-are-online/",
+        "https://www.utahbusiness.com/industry/2026/09/14/meta-boosts-eagle-mountain-investment-3-billion-utah-data-center/",
+        "https://datacenters.atmeta.com/2026/09/deepening-our-investment-in-eagle-mountain-utah/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-los-lunas-nm",
+      "field": "claimed_jobs",
+      "old_value": "1500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+        "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-lenoir-nc",
+      "field": "claimed_jobs",
+      "old_value": "400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/north-carolina/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-berkeley-county-sc",
+      "field": "claimed_investment_usd",
+      "old_value": "1300000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/berkeley-county-south-carolina/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-berkeley-county-sc",
+      "field": "claimed_jobs",
+      "old_value": "900",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/berkeley-county-south-carolina/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-berkeley-county-sc",
+      "field": "power_mw",
+      "old_value": "380",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/berkeley-county-south-carolina/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-mayes-county-ok",
+      "field": "claimed_jobs",
+      "old_value": "800",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/oklahoma/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-san-antonio-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "1500000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://local.microsoft.com/communities/americas/greater-san-antonio/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-san-antonio-tx",
+      "field": "claimed_jobs",
+      "old_value": "2892",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://local.microsoft.com/communities/americas/greater-san-antonio/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-boydton-va",
+      "field": "claimed_investment_usd",
+      "old_value": "2000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://local.microsoft.com/blog/celebrating-10-years-in-boydton/",
+        "https://local.microsoft.com/communities/americas/southern-virginia/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-boydton-va",
+      "field": "claimed_jobs",
+      "old_value": "250",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://local.microsoft.com/blog/celebrating-10-years-in-boydton/",
+        "https://local.microsoft.com/communities/americas/southern-virginia/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-ellis-county-tx",
+      "field": "acreage",
+      "old_value": "540",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://datacenters.google/locations/ellis-county-texas/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-el-mirage-az",
+      "field": "claimed_jobs",
+      "old_value": "763",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://local.microsoft.com/communities/americas/greater-phoenix/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-boling-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "1200000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/aws-files-for-12bn-data-center-campus-outside-houston-texas/",
+        "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-boling-tx",
+      "field": "claimed_jobs",
+      "old_value": "300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/aws-files-for-12bn-data-center-campus-outside-houston-texas/",
+        "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "aws-boling-tx",
+      "field": "acreage",
+      "old_value": "2700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/aws-files-for-12bn-data-center-campus-outside-houston-texas/",
+        "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-aurora-co",
+      "field": "acreage",
+      "old_value": "80",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://sentinelcolorado.com/metro/aurora-considers-targeted-regulations-for-new-data-centers-amidst-growing-concerns/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-temple-tx",
+      "field": "power_mw",
+      "old_value": "198",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://kdhnews.com/news/region/first-ai-optimized-meta-data-center-in-nation-opens-in-temple-tx/article_fd6cd4ad-d6a5-52cf-bf85-86199550c88d.html"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-temple-tx",
+      "field": "acreage",
+      "old_value": "393",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://kdhnews.com/news/region/first-ai-optimized-meta-data-center-in-nation-opens-in-temple-tx/article_fd6cd4ad-d6a5-52cf-bf85-86199550c88d.html"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "sb-energy-piketon-oh",
+      "field": "claimed_investment_usd",
+      "old_value": "67200000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
+        "https://portscampus.com/",
+        "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
+        "https://sbenergy.com/nvidia-ai-compute-ports-pike-ohio/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "sb-energy-piketon-oh",
+      "field": "claimed_jobs",
+      "old_value": "37500",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
+        "https://portscampus.com/",
+        "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
+        "https://sbenergy.com/nvidia-ai-compute-ports-pike-ohio/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "sb-energy-piketon-oh",
+      "field": "acreage",
+      "old_value": "2700",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
+        "https://portscampus.com/",
+        "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
+        "https://sbenergy.com/nvidia-ai-compute-ports-pike-ohio/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "brookfield-paducah-ky",
+      "field": "claimed_jobs",
+      "old_value": "8600",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "brookfield-paducah-ky",
+      "field": "power_mw",
+      "old_value": "1800",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "crusoe-goodnight-tx",
+      "field": "power_mw",
+      "old_value": "1000.0",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.datacenterdynamics.com/en/news/crusoe-files-for-two-more-data-centers-at-goodnight-campus-in-armstrong-county-texas/",
+        "https://theenergymag.com/news/2026-07-31/crusoe-texas-ai-data-center-goodnight",
+        "https://crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-owasso-ok",
+      "field": "claimed_investment_usd",
+      "old_value": "1000000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://ktul.com/news/local/google-confirmed-as-end-user-of-tulsa-countys-project-clydesdale-data-center-campus"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-shreveport-la",
+      "field": "claimed_jobs",
+      "old_value": "709",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+        "https://www.opportunitylouisiana.gov/news/amazon-grows-northwest-louisiana-planned-investment-to-18-billion-with-new-shreveport-campus"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-fort-stockton-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "900000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
+        "https://www.eenews.net/articles/amazon-to-run-west-texas-data-center-on-massive-gas-plant/",
+        "https://www.fortstocktonpioneer.com/node/9689"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "amazon-floydada-tx",
+      "field": "claimed_investment_usd",
+      "old_value": "900000000",
+      "old_currency": "USD",
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://usdatacenterprojects.com/texas/amazon-files-plans-for-new-data-center-buildings-in-texas-across-three-sites"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "microsoft-fayetteville-ga",
+      "field": "acreage",
+      "old_value": "615",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://news.microsoft.com/source/features/ai/from-wisconsin-to-atlanta-microsoft-connects-datacenters-to-build-its-first-ai-superfactory/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact acreage as the physical footprint of this specific site; study areas, parcels, neighboring phases, and developable land differ.",
+      "next_evidence_needed": "Exact site-specific source wording for total physical acreage, including phase boundaries."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "google-cheyenne-tembo-wy",
+      "field": "power_mw",
+      "old_value": "2700.0",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+        "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "meta-mason-county-ky",
+      "field": "claimed_jobs",
+      "old_value": "2400",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
+        "https://www.wkyt.com/2026/10/14/mason-county-approves-hyperscale-data-center-deal-with-meta/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "qts-hall-county-tx",
+      "field": "claimed_jobs",
+      "old_value": "7350",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://q.com/news/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
+        "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "xai-cochise-az",
+      "field": "power_mw",
+      "old_value": "6000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.cochise.az.gov/1014/Data-Centers",
+        "https://www.datacenterdynamics.com/en/news/spacexai-data-center-arizona-cochise-county-elon-musk/",
+        "https://www.cochise.az.gov/DocumentCenter/View/29062"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "projects",
+      "record_id": "crusoe-childress-tx",
+      "field": "power_mw",
+      "old_value": "1000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "international",
+      "record_id": "cl-microsoft-santiago",
+      "field": "claimed_investment",
+      "old_value": "3300000000",
+      "old_currency": "USD",
+      "old_as_stated": "alrededor de 3.300 millones de dólares",
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://news.microsoft.com/es-xl/microsoft-inaugura-su-primera-region-de-datacenters-en-chile-para-acelerar-la-innovacion-y-el-desarrollo-economico-local/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "international",
+      "record_id": "gr-microsoft-attica",
+      "field": "claimed_investment",
+      "old_value": "976168800",
+      "old_currency": "EUR",
+      "old_as_stated": "976.168.800 €",
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://ependyseis.mindev.gov.gr/en/stratigikes/erga/investment-in-data-centres-in-greece-2",
+        "https://www.powergame.gr/epichirisis/227578/enterprise-greece-thetiki-gnomodotisi-gia-to-ergo-tis-microsoft/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://ependyseis.mindev.gov.gr/en/stratigikes/erga/investment-in-data-centres-in-greece-2",
+        "verbatim_excerpt": "“Budget: 976.168.800 €”",
+        "scope": "Three data centers in Spata and Koropi; EUR; project complex, not single site",
+        "unit": "EUR",
+        "currency": "EUR",
+        "job_category": null,
+        "as_stated": null
+      }
+    },
+    {
+      "dataset": "international",
+      "record_id": "in-google-visakhapatnam",
+      "field": "claimed_investment",
+      "old_value": "875200000000",
+      "old_currency": "INR",
+      "old_as_stated": "Rs 87,520 crore (USD 10 billion)",
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.thenewsminute.com/amp/story/andhra-pradesh/google-to-invest-usd-15-billion-in-vizag-data-center-largest-investment-outside-us",
+        "https://www.deccanchronicle.com/southern-states/andhra-pradesh/andhra-govt-allots-480-acres-for-adani-google-ai-data-centre-in-visakhapatnam-1921542",
+        "https://www.adani.com/newsroom/media-releases/google-breaks-ground-on-india-ai-hub-launching-a-national-industrial-ecosystem",
+        "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-issues-notice-pil-challenging-google-adani-data-centre-project-cites-environmental-concerns-549989",
+        "https://www.barandbench.com/news/google-adani-data-centre-will-not-affect-environment-andhra-pradesh-government-tells-high-court",
+        "https://www.barandbench.com/news/litigation/ngt-seeks-centres-response-to-plea-against-clearance-for-google-adanis-17700-crore-vizag-data-centre"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/google-to-invest-usd-15-billion-in-vizag-data-center-largest-investment-outside-us",
+        "verbatim_excerpt": "“Rs 87,520 crore (USD 10 billion)”",
+        "scope": "Google data centre in Visakhapatnam; INR as stated; not broader India investment",
+        "unit": "INR",
+        "currency": "INR",
+        "job_category": null,
+        "as_stated": "Rs 87,520 crore"
+      }
+    },
+    {
+      "dataset": "international",
+      "record_id": "se-brookfield-strangnas",
+      "field": "claimed_investment",
+      "old_value": "95000000000",
+      "old_currency": "SEK",
+      "old_as_stated": "95 miljarder kronor",
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.svt.se/nyheter/lokalt/sormland/lokala-kraftnatet-klarar-inte-enorma-ai-satsningen-i-strangnas"
+      ],
+      "disposition": "unresolved",
+      "reason": "The claimed excerpt could not be confirmed verbatim in the cached extracted text for the cited URL; the number is therefore not accepted as source-verified.",
+      "next_evidence_needed": "Retrieve the exact cited page or a verified first-party page and confirm the exact number, site scope, and unit/category."
+    },
+    {
+      "dataset": "international",
+      "record_id": "be-google-st-ghislain",
+      "field": "claimed_investment",
+      "old_value": "5000000000.0",
+      "old_currency": "EUR",
+      "old_as_stated": "a new, two-year €5 billion investment in Belgium (2026-2027)",
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.googlecloudpresscorner.com/2025-10-07-Google-Announces-New-EUR5-Billion-AI-Infrastructure-Investment-in-Belgium-through-2027"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "international",
+      "record_id": "be-google-st-ghislain",
+      "field": "claimed_jobs",
+      "old_value": "300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "citations_unreadable",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.googlecloudpresscorner.com/2025-10-07-Google-Announces-New-EUR5-Billion-AI-Infrastructure-Investment-in-Belgium-through-2027"
+      ],
+      "disposition": "unresolved",
+      "reason": "Original worklist marks cited pages unreadable; no additional fetch budget remained. No numeric match is treated as evidence.",
+      "next_evidence_needed": "Readable exact cited page text showing this field, its site scope, and unit/category."
+    },
+    {
+      "dataset": "international",
+      "record_id": "in-reliance-vizianagaram",
+      "field": "claimed_investment",
+      "old_value": "1080000000000",
+      "old_currency": "INR",
+      "old_as_stated": "Rs 1.08 trillion",
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://indianinfrastructure.com/2026/05/21/andhra-pradesh-government-allots-800-acres-to-reliance-for-rs-1-08-trillion-ai-data-centre-in-vizianagaram/"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://indianinfrastructure.com/2026/05/21/andhra-pradesh-government-allots-800-acres-to-reliance-for-rs-1-08-trillion-ai-data-centre-in-vizianagaram/",
+        "verbatim_excerpt": "“over Rs 1.08 trillion”",
+        "scope": "Reliance AI data centre with cable landing station; combined project scope; INR; lower bound",
+        "unit": "INR",
+        "currency": "INR",
+        "job_category": null,
+        "as_stated": "over Rs 1.08 trillion"
+      }
+    },
+    {
+      "dataset": "international",
+      "record_id": "kr-kakao-ansan",
+      "field": "claimed_investment",
+      "old_value": "400000000000",
+      "old_currency": "KRW",
+      "old_as_stated": "4,000억원 (400 billion won)",
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.kakaocorp.com/page/detail/8818?lang=ENG"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact amount as investment for this specific project; regional, multi-site, planned, or partner amounts cannot be assigned to one site without explicit scope.",
+      "next_evidence_needed": "Exact source excerpt naming this project and amount, plus currency and whether the amount is planned, committed, or realized."
+    },
+    {
+      "dataset": "international",
+      "record_id": "se-google-horndal",
+      "field": "claimed_jobs",
+      "old_value": "100",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.googlecloudpresscorner.com/2026-06-02-Google-Breaks-Ground-on-Data-Center-in-Horndal,-Sweden",
+        "https://datacenters.google/locations/horndal/"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "international",
+      "record_id": "mx-cloudhq-queretaro",
+      "field": "claimed_investment",
+      "old_value": "4800000000",
+      "old_currency": "USD",
+      "old_as_stated": "4 mil 800 mdd",
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.gob.mx/presidencia/prensa/plan-mexico-avanza-se-anuncia-inversion-de-4-mil-800-mdd-de-cloudhq-para-la-construccion-de-6-centros-de-datos-en-queretaro?idiom=es"
+      ],
+      "disposition": "verified",
+      "reason": "The exact cited passage supports this field at the stated site scope.",
+      "evidence": {
+        "url": "https://www.gob.mx/presidencia/prensa/plan-mexico-avanza-se-anuncia-inversion-de-4-mil-800-mdd-de-cloudhq-para-la-construccion-de-6-centros-de-datos-en-queretaro?idiom=es",
+        "verbatim_excerpt": "“4 mil 800 mdd”",
+        "scope": "CloudHQ six data centers in Querétaro; USD",
+        "unit": "USD",
+        "currency": "USD",
+        "job_category": null,
+        "as_stated": "4 mil 800 mdd"
+      }
+    },
+    {
+      "dataset": "international",
+      "record_id": "fi-sesterce-jamsa-kaipola",
+      "field": "claimed_jobs",
+      "old_value": "2300",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.sesterce.com/newsroom/sesterce-plans-ai-campus-kaipola-jamsa-finland"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact value as one site-level jobs total with a stated category; where construction and operations appear separately, they must not be added.",
+      "next_evidence_needed": "Exact source excerpt giving the site-specific job count and whether it is construction, operational, or an explicitly labeled total."
+    },
+    {
+      "dataset": "international",
+      "record_id": "fr-sesterce-bosquel",
+      "field": "power_mw",
+      "old_value": "1000",
+      "old_currency": null,
+      "old_as_stated": null,
+      "original_signal": "number_absent_in_readable_citations",
+      "original_matching_urls": [],
+      "source_urls": [
+        "https://www.sesterce.com/newsroom/softbank-group-sesterce-1gw-ai-data-center-bosquel-france"
+      ],
+      "disposition": "unresolved",
+      "reason": "Cached citation context did not establish this exact figure as this site’s electrical/grid capacity; compute capacity, generation, MVA, or regional totals are not interchangeable.",
+      "next_evidence_needed": "Exact site-specific source wording identifying electrical/grid capacity and its unit."
+    }
+  ],
+  "disposition_counts": {
+    "unresolved": 165,
+    "verified": 13
+  }
+}

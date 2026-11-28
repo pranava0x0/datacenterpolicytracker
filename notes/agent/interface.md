@@ -1,5 +1,17 @@
 # Interface history and rules
 
+## 2026-11-28 — one top navigation with submenus
+
+Owner approved compact Community benefits totals and clearer plan names, and
+requested one top navigation with submenus. View/cohort choices live in the
+top disclosure menus, derived from SUBTAB_GROUPS; do not restore separate
+page-level navigation strips. Community plans and County/state drafts retain
+their existing routes. Primary destinations are links with aria-current;
+section choices retain their tab/panel semantics in the disclosure menus.
+Use the menu trigger before selecting a section in browser checks, previews
+and interaction-cost journeys; count that tap. Unknown figures and sources
+remain explicit; moving a count into a menu must not remove a view's top line.
+
 Moved verbatim from CLAUDE.md on 2026-11-23. Read before changing a view, navigation, typography, the Home digest, sub-tabs, accordions or modals. Newer sections supersede older ones; the current direction is in CLAUDE.md and DESIGN.md.
 
 ## Draft banner (v1.4)

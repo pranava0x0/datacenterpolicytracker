@@ -8,6 +8,7 @@ from pathlib import Path
 
 import pytest
 from playwright.sync_api import Page, expect
+from .navigation import select_section, open_section_menu
 
 # One wait budget for every selector wait. Locally a view renders in well
 # under a second; a 10-15 s wait only made a broken test cost 10-15 s each
@@ -278,8 +279,7 @@ class TestExplorerView:
         page.locator("#tab-explorer").click()
         expect(page.locator("#view-explorer")).to_be_visible()
         expect(page.locator("#view-comparison")).to_be_hidden()
-        expect(page.locator("#tab-explorer")).to_have_attribute(
-            "aria-selected", "true"
+        expect(page.locator("#tab-explorer")).to_have_attribute("aria-current", "page"
         )
 
     def test_explorer_loads_projects(self, page: Page, base_url: str):
@@ -1003,8 +1003,7 @@ class TestRatepayerView:
         page.locator("#tab-ratepayer").click()
         expect(page.locator("#view-ratepayer")).to_be_visible()
         expect(page.locator("#view-comparison")).to_be_hidden()
-        expect(page.locator("#tab-ratepayer")).to_have_attribute(
-            "aria-selected", "true"
+        expect(page.locator("#tab-ratepayer")).to_have_attribute("aria-current", "page"
         )
 
     def test_landing_band_reports_the_whole_roster(self, page: Page, base_url: str):
@@ -1337,7 +1336,7 @@ class TestPoliciesView:
         self._open(page, base_url)
         page.select_option("#policy-status-filter", "failed")
         page.check("#policy-cbf-filter")
-        page.locator("#subtab-pol-principles").click()
+        select_section(page, "#subtab-pol-principles")
         card = page.locator("#policy-principles .pb-principle").first
         key = card.get_attribute("data-principle")
         card.locator("summary").click()
@@ -1806,15 +1805,15 @@ class TestSubtabDeepLinks:
             page.locator(f"#tab-{view}").click()
             keys = page.evaluate(f"() => SUBTAB_GROUPS['{group}']")
             for key in reversed(keys):
-                page.locator(f"#subtab-{group}-{key}").click()
+                select_section(page, f"#subtab-{group}-{key}")
                 expect(page.locator(f"#subpane-{group}-{key}")).to_be_visible()
 
     def test_clicking_a_subtab_writes_the_hash(self, page: Page, base_url: str):
         page.goto(base_url + "/#tariffs")
         page.wait_for_selector("#rate-cases-list .rc-item", timeout=E2E_WAIT)
-        page.locator("#subtab-tar-tariffs").click()
+        select_section(page, "#subtab-tar-tariffs")
         assert page.evaluate("() => location.hash") == "#tariffs/tariffs"
-        page.locator("#subtab-tar-ratecases").click()
+        select_section(page, "#subtab-tar-ratecases")
         assert page.evaluate("() => location.hash") == "#tariffs"
 
     def test_rate_cases_lead_the_tariffs_tab(self, page: Page, base_url: str):
@@ -2144,7 +2143,7 @@ class TestMoratoriumCharts:
     def _open(self, page: Page, base_url: str):
         page.goto(base_url + "/")
         page.click("#tab-moratoriums")
-        page.locator("#subtab-mor-trends").click()
+        select_section(page, "#subtab-mor-trends")
         page.wait_for_selector("#moratorium-charts .mor-chart", timeout=E2E_WAIT)
 
     def test_timeline_and_bars_render(self, page: Page, base_url: str):
@@ -2310,7 +2309,7 @@ class TestPledgeLanding:
         expect(page.locator("#view-overview")).to_be_visible()
         expect(page.locator("#view-ratepayer")).to_be_hidden()
         expect(page.locator("#view-comparison")).to_be_hidden()
-        expect(page.locator("#tab-overview")).to_have_attribute("aria-selected", "true")
+        expect(page.locator("#tab-overview")).to_have_attribute("aria-current", "page")
 
     def test_tab_bar_is_reachable_without_scrolling(self, page: Page, base_url: str):
         """The whole point of moving the landing band into its own tab: the
@@ -2336,14 +2335,14 @@ class TestPledgeLanding:
         page.locator("#tab-ratepayer").click()
         expect(page.locator("#view-ratepayer")).to_be_visible()
         expect(page.locator("#view-overview")).to_be_hidden()
-        expect(page.locator("#tab-ratepayer")).to_have_attribute("aria-selected", "true")
+        expect(page.locator("#tab-ratepayer")).to_have_attribute("aria-current", "page")
 
     def test_comparison_is_still_deep_linkable(self, page: Page, base_url: str):
         """Demoting the matrix must not make it unreachable by URL."""
         page.goto(base_url + "/#comparison/commitments")
         page.wait_for_selector("#matrix-body tr", timeout=E2E_WAIT)
         expect(page.locator("#view-comparison")).to_be_visible()
-        expect(page.locator("#tab-comparison")).to_have_attribute("aria-selected", "true")
+        expect(page.locator("#tab-comparison")).to_have_attribute("aria-current", "page")
 
     def test_the_briefing_lands_above_the_fold(self, page: Page, base_url: str):
         # The owner: "less time to get to explore". Search and all five top
@@ -2804,7 +2803,7 @@ class TestSubtabs:
     ):
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
-        page.locator("#subtab-rp-sites-pre-pledge").click()
+        select_section(page, "#subtab-rp-sites-pre-pledge")
         expect(page.locator("#subpane-rp-sites-pre-pledge")).to_be_visible()
         expect(page.locator("#subpane-rp-sites-assessed")).to_be_hidden()
         # Exactly one panel visible at a time — the whole point of a tablist.
@@ -2821,7 +2820,7 @@ class TestSubtabs:
         (Assessed is the default tab), but now sits where cohorts compare."""
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
-        page.locator("#subtab-rp-sites-non-signatory").click()
+        select_section(page, "#subtab-rp-sites-non-signatory")
         cards = page.locator("#rp-non-signatory .rp-pre-card")
         assert cards.count() >= 1
         expect(cards.first).to_be_visible()
@@ -2899,7 +2898,7 @@ class TestSubtabs:
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", state="attached", timeout=E2E_WAIT)
         missing = page.evaluate(
-            """() => [...document.querySelectorAll('#view-ratepayer .subtab')]
+            """() => [...document.querySelectorAll('#nav-menu-ratepayer .subtab')]
                  .filter((b) => {
                    const pill = b.querySelector('.subtab-count');
                    return !pill || !/^\\d+$/.test(pill.textContent.trim());
@@ -2911,7 +2910,7 @@ class TestSubtabs:
     def test_arrow_keys_move_between_subtabs(self, page: Page, base_url: str):
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", state="attached", timeout=E2E_WAIT)
-        page.locator("#subtab-rp-sites-assessed").focus()
+        open_section_menu(page, "#subtab-rp-sites-assessed").focus()
         page.keyboard.press("ArrowRight")
         expect(page.locator("#subtab-rp-sites-unassessed")).to_have_attribute(
             "aria-selected", "true"
@@ -2932,7 +2931,7 @@ class TestSubtabs:
           for (const [g, keys] of Object.entries(SUBTAB_GROUPS))
             for (const k of keys)
               if (!document.getElementById(`subtab-${g}-${k}`) || !document.getElementById(`subpane-${g}-${k}`)) out.push(`${g}/${k}`);
-          const strips = document.querySelectorAll('.subtabs').length;
+          const strips = document.querySelectorAll('.nav-submenu-group').length;
           if (strips !== Object.keys(SUBTAB_GROUPS).length) out.push(`strips=${strips}`);
           return out;
         }""")
@@ -3067,6 +3066,8 @@ class TestTouchTargets:
         # getBoundingClientRect, and a view that has been un-hidden but not yet
         # laid out reports 0px for every tab. Waiting on `attached` alone made
         # the #aggregate case fail intermittently under full-suite load.
+        view_id = view_id.replace("#view-", "#nav-menu-")
+        page.locator(f'[aria-controls="{view_id[1:]}"]').click()
         page.wait_for_selector(f"{view_id} .subtab", state="visible", timeout=E2E_WAIT)
         heights = page.evaluate(
             """(sel) => Object.fromEntries(
@@ -3206,7 +3207,7 @@ class TestPledgeTargetsAndTabOrder:
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
         state = page.evaluate(
-            """() => [...document.querySelectorAll('#view-ratepayer .subtab')]
+            """() => [...document.querySelectorAll('#nav-menu-ratepayer .subtab')]
                  .map((b) => [b.id, b.getAttribute('aria-selected'), b.tabIndex])"""
         )
         assert state, "no sub-tabs found -- extractor broken"
@@ -3222,7 +3223,7 @@ class TestPledgeTargetsAndTabOrder:
         move the 0 when the reader switches cohort."""
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
-        page.locator("#subtab-rp-sites-pre-pledge").click()
+        select_section(page, "#subtab-rp-sites-pre-pledge")
         assert page.locator("#subtab-rp-sites-pre-pledge").evaluate("el => el.tabIndex") == 0
         assert page.locator("#subtab-rp-sites-assessed").evaluate("el => el.tabIndex") == -1
 
@@ -3310,7 +3311,7 @@ class TestPathwayCohort:
     ):
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
-        page.locator("#subtab-rp-sites-non-signatory").click()
+        select_section(page, "#subtab-rp-sites-non-signatory")
         expect(page.locator("#subtab-rp-sites-non-signatory")).to_have_attribute(
             "aria-selected", "true"
         )
@@ -3333,7 +3334,7 @@ class TestPathwayCohort:
         which is the behaviour _activeSubtab exists to prevent."""
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
-        page.locator("#subtab-rp-sites-pre-pledge").click()
+        select_section(page, "#subtab-rp-sites-pre-pledge")
 
         page.click("#tab-moratoriums")
         page.wait_for_timeout(300)
@@ -3476,7 +3477,7 @@ class TestMobileV5Panes:
             ctx.close()
         assert problems == []
 
-    def test_view_subtabs_fit_without_side_swipes_on_a_phone(self, browser, base_url: str):
+    def test_section_menus_fit_without_side_swipes_on_a_phone(self, browser, base_url: str):
         ctx = browser.new_context(
             viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True
         )
@@ -3485,14 +3486,13 @@ class TestMobileV5Panes:
             page.goto(base_url + "/")
             for view in page.evaluate("() => Object.keys(VIEW_SUBTAB_GROUP)"):
                 page.locator(f"#tab-{view}").click()
-                tops = page.locator(f"#view-{'explorer' if view == 'explorer' else view} .subtabs--view:visible .subtab").evaluate_all(
-                    "els => [...new Set(els.map(e => Math.round(e.getBoundingClientRect().top)))]"
-                )
-                # Policy labels and counts may wrap once without a side-swipe.
-                max_rows = 2 if view == "policies" else 1
-                assert 1 <= len(tops) <= max_rows, f"{view}: sub-tabs wrap to {len(tops)} rows"
-                strip = page.locator(f"#view-{view} .subtabs--view:visible")
-                assert strip.evaluate("e => e.scrollWidth <= e.clientWidth + 1")
+                page.locator(f"#nav-more-{view}").click()
+                menu = page.locator(f"#nav-menu-{view}")
+                expect(menu).to_be_visible()
+                assert menu.evaluate("e => e.scrollWidth <= e.clientWidth + 1")
+                bounds = menu.bounding_box()
+                assert bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= 390
+                page.keyboard.press("Escape")
         finally:
             ctx.close()
 
@@ -3505,14 +3505,14 @@ class TestSitesPaneRouting:
         page.goto(base_url + "/#explorer/contested")
         page.wait_for_selector("#contested-list .contested-card", timeout=E2E_WAIT)
         page.wait_for_function("() => window.__dcb && window.__dcb.state.map", timeout=E2E_WAIT)
-        page.locator("#subtab-sites-map").click()
+        select_section(page, "#subtab-sites-map")
         page.wait_for_function("() => state.map.getSize().x > 100", timeout=E2E_WAIT)
 
     def test_company_cta_lands_on_the_map_pane(self, page: Page, base_url: str):
         page.goto(base_url + "/#explorer/contested")
         page.wait_for_selector("#contested-list .contested-card", timeout=E2E_WAIT)
         page.locator("#tab-comparison").click()
-        page.locator("#subtab-co-commitments").click()
+        select_section(page, "#subtab-co-commitments")
         page.locator('#matrix-body tr[data-company="google"] th.col-company').click()
         page.locator("#cd-view-projects").click()
         expect(page.locator("#subpane-sites-map")).to_be_visible()
@@ -3674,9 +3674,9 @@ class TestCodexFollowUps:
         page.locator("#co-cards .co-contested").first.click()
         page.wait_for_selector("#contested-list .contested-card", timeout=E2E_WAIT)
         assert page.input_value("#c-company") != ""
-        page.locator("#subtab-sites-map").click()
+        select_section(page, "#subtab-sites-map")
         page.locator("#f-reset").click()
-        page.locator("#subtab-sites-contested").click()
+        select_section(page, "#subtab-sites-contested")
         assert page.input_value("#c-company") == ""
 
     def test_today_is_the_readers_calendar_day(self, browser, base_url: str):
@@ -3783,7 +3783,7 @@ class TestIssue72Navigation:
         page.goto(base_url + "/")
         page.wait_for_selector("#home-latest-list .feed-item", timeout=E2E_WAIT)
         page.click("#tab-policies")
-        page.click("#subtab-pol-rules")
+        select_section(page, "#subtab-pol-rules")
         page.wait_for_selector("#policies-tbody tr[role='button']:not(.is-moratorium-row)", timeout=E2E_WAIT)
         page.locator("#policies-tbody tr[role='button']:not(.is-moratorium-row)").first.click()
         expect(page.locator("#policy-modal")).to_be_visible()
@@ -4094,9 +4094,9 @@ class TestInternational:
         assert page.locator("#world-instrument-list .world-record").count() >= 1
 
     @pytest.mark.parametrize("width", [360, 375, 390])
-    def test_phone_tab_bar_stays_two_rows(self, browser, base_url: str, width: int):
-        # 2026-11-23: one navigation row on desktop; phones lay all twelve
-        # destinations out in a 4 x 3 grid so none hides behind a side-swipe.
+    def test_phone_navigation_stays_one_row(self, browser, base_url: str, width: int):
+        # 2026-11-28: one top row at every width; section choices open
+        # from its disclosure menus.
         ctx = browser.new_context(viewport={"width": width, "height": 800}, is_mobile=True, has_touch=True)
         page = ctx.new_page()
         try:
@@ -4105,7 +4105,7 @@ class TestInternational:
             rows = page.evaluate(
                 "() => new Set([...document.querySelectorAll('.primary-nav .tab:not([hidden])')].map(t => Math.round(t.getBoundingClientRect().y))).size"
             )
-            assert rows <= 3, f"{rows} primary navigation rows at {width}px"
+            assert rows == 1, f"{rows} primary navigation rows at {width}px"
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         finally:
             ctx.close()
@@ -4286,7 +4286,7 @@ class TestPr86ReviewFixes:
         page.route("**/data/companies.json*", lambda route: held.append(route))
         page.goto(base_url + "/#country/IE")
         page.wait_for_function("() => state.intl && state.pendingCountry === 'IE'")
-        page.click("#subtab-world-sites")
+        select_section(page, "#subtab-world-sites")
         assert held
         for route in held:
             route.continue_()

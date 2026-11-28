@@ -1,7 +1,54 @@
 """The primary journeys: cross-directory search, sources and shareable comparison."""
 import re
+import pytest
 
 from playwright.sync_api import expect
+from .navigation import select_section
+
+
+@pytest.mark.parametrize('width', [390, 820, 1366])
+def test_one_top_navigation_with_section_menus(page, base_url, width):
+    page.set_viewport_size({'width': width, 'height': 900})
+    page.goto(base_url)
+    expect(page.locator('.topbar nav')).to_have_count(1)
+    expect(page.locator('main .subtabs')).to_have_count(0)
+    trigger = page.locator('#nav-more-benefits')
+    trigger.click()
+    expect(page.locator('#nav-menu-benefits')).to_be_visible()
+    expect(page.locator('#subtab-ben-plans')).to_have_text('Community plans')
+    expect(page.locator('#subtab-cba-drafts')).to_have_text('County/state drafts')
+    select_section(page, '#subtab-cba-drafts')
+    expect(page.locator('#draft-plan-decision')).to_be_visible()
+    expect(page).to_have_url(re.compile('#benefits/drafts$'))
+    expect(page.locator('#nav-menu-benefits')).to_be_hidden()
+    expect(trigger).to_have_attribute('aria-expanded', 'false')
+    trigger.press('ArrowDown')
+    expect(page.locator('#nav-menu-benefits')).to_be_visible()
+    page.keyboard.press('ArrowDown')
+    expect(page.locator('#subtab-ben-plans')).to_be_focused()
+    page.keyboard.press('Escape')
+    expect(trigger).to_be_focused()
+    expect(page.locator('#nav-menu-benefits')).to_be_hidden()
+
+
+@pytest.mark.parametrize('width', [390, 1366])
+def test_benefits_reaches_first_agreement_without_stacked_navigation(page, base_url, width):
+    page.set_viewport_size({'width': width, 'height': 900})
+    page.goto(base_url + '/#benefits')
+    first = page.locator('.cba-title').first
+    expect(first).to_be_visible()
+    assert first.bounding_box()['y'] < 450
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
+
+
+def test_unverified_claim_keeps_quote_source_and_visible_limitation(page, base_url):
+    page.goto(base_url + '/#site/openai-saline-mi')
+    expect(page.locator('#project-detail')).to_be_visible()
+    page.locator('#dtab-claims').click()
+    claim = page.locator('[data-claim-id="openai-saline-mi-energy-1400mw"]')
+    expect(claim.locator('.claim-quote')).to_contain_text('1,400 megawatts')
+    expect(claim.locator('.source-review-note')).to_contain_text('not verified')
+    expect(claim.locator('.claim-source a')).to_be_visible()
 
 
 def test_search_place_and_record_back(page, base_url):
@@ -52,8 +99,8 @@ def test_phone_primary_navigation_and_updates(page, base_url):
     # The first top line is readable on the first phone screen.
     expect(page.locator('[data-line-for="pledge"]')).not_to_be_empty()
     assert page.locator('[data-line-for="pledge"]').bounding_box()['y'] < 600
-    for name in ['Overview', 'Community benefits']:
-        expect(page.get_by_role('tab', name=name, exact=True)).to_be_in_viewport()
+    for name in ['Overview', 'The Pledge']:
+        expect(page.get_by_role('link', name=name, exact=True)).to_be_in_viewport()
     # Updates has no tab (2026-11-23); Home's Latest links to it.
     page.locator('.home-all-updates').click()
     page.locator('#civic-update-kind').select_option('action')

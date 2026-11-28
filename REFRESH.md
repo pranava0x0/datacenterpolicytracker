@@ -1428,3 +1428,25 @@ A follow-up of four page fetches and zero searches found the November 27 Farcien
 Expected preview adapters to share one filename convention. The existing adapter test assumes `*.preview.js` is generated from JavaScript, while inline Plans is an HTML document. The HTML adapter is `community-benefits.html.js`, with a parity check against its source document; the portable preview embeds the same content and verifies its editable downloads.
 
 The completed source inventory also exposed country profiles all using `?` as an audit id and the dated Power Costs brief being skipped. Use each country's ISO code, match its context quotations on their own URLs, and enumerate the brief's nested citations. One additional Berkeley Lab PDF entered the fresh URL pass. A news report's publication date does not establish the underlying halt day; Farciennes keeps the report as a site citation and its halt date unknown.
+
+### 2026-11-28 — evidence follow-up and disclosure menus
+
+A nearest-text match often returned navigation chrome, while the useful
+statement sat elsewhere in the same page or in a record-owned resource.
+Read the surrounding paragraph. A resource supporting one quotation does not
+justify changing the whole record's primary citation. Correct only the owning
+field; retain before values and source URLs. Wording corrections are not first
+observations or announcements: keep original capture dates and record the check
+date separately. Plain dated limitations keep unresolved evidence visible while
+the owner chooses a structured field-provenance model.
+
+The 25,000-job Stargate passage concerns several sites and does not call them
+operational jobs. Exact words alone are insufficient if the site link or metric
+category changes their meaning. Similarly, a proposed $17B campus and an
+estimated 900 MW load are not realized spending and actual operating demand.
+
+Moving section choices into the top menus requires opening the disclosure in
+browser checks, portable-preview verification and measured reader journeys.
+Count the extra tap and narrow-screen horizontal swipes. Inline plan-picker
+links now focus and jump directly to their heading; a smooth animation was
+leaving keyboard focus behind and producing timing-dependent phantom swipes.

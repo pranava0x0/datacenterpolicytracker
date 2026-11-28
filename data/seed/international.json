@@ -423,7 +423,7 @@
     },
     {
       "code": "CA",
-      "summary": "Québec requires government authorization before projects of 5 MW or more can be connected to the grid. Hydro-Québec Distribution has applied to the Régie de l'énergie (docket R-4333-2026, listed as ongoing) for a dedicated rate for large data centres. In Alberta, the AESO's one-time interim limit of 1,200 MW for large data-centre load is fully allocated, and the province's June 2026 Data Centre Regulation directs the AESO to prioritize projects tied to dedicated new generation or storage. Google's Beauharnois project was announced in 2021, and no later status was found.",
+      "summary": "Québec requires government authorization before projects of 5 MW or more can be connected to the grid. Hydro-Québec Distribution has applied to the Régie de l'énergie (docket R-4333-2026, listed as ongoing) for a dedicated rate for large data centres. In Alberta, the AESO's one-time interim limit of 1,200 MW for large data-centre load is fully allocated, and the province's June 2026 Data Centre Regulation directs the AESO to prioritize projects tied to dedicated new generation or storage. Google's Beauharnois project was announced in 2021, and no later status was found. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "regulators": [
         {
           "name": "Régie de l'énergie du Québec",
@@ -1036,7 +1036,7 @@
     },
     {
       "code": "UY",
-      "summary": "At Parque de las Ciencias in Canelones, Uruguay’s environment ministry set a noise-reporting deadline for each new module of Google’s Los Teros data center. The ministry granted prior environmental authorization; the operator still needed a separate authorization to begin operating.",
+      "summary": "At Parque de las Ciencias in Canelones, Uruguay’s environment ministry set a noise-reporting deadline for each new module of Google’s Los Teros data center. The ministry granted prior environmental authorization; the operator still needed a separate authorization to begin operating. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "primary_languages": [
         "es"
       ],
@@ -1060,7 +1060,7 @@
     },
     {
       "code": "BR",
-      "summary": "At the Pecém industrial and port complex in Caucaia, federal prosecutors and public defenders sought formal consultation with the Anacé people before the data center starts operating. A federal judge denied interim relief in October 2026 and left the merits for a later decision.",
+      "summary": "At the Pecém industrial and port complex in Caucaia, federal prosecutors and public defenders sought formal consultation with the Anacé people before the data center starts operating. A federal judge denied interim relief in October 2026 and left the merits for a later decision. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "primary_languages": [
         "pt"
       ],
@@ -1457,7 +1457,7 @@
       "key_terms": [
         "Datakeskuksissa käytetty sähkö siirretään I-veroluokkaan 1.7.2026."
       ],
-      "summary": "The Finnish Tax Administration states that electricity used in data centres is moved to electricity tax class I on 1 July 2026. The page does not give the law number, the rates or the replacement relief scheme, so none are recorded.",
+      "summary": "The Finnish Tax Administration states that electricity used in data centres is moved to electricity tax class I on 1 July 2026. The page does not give the law number, the rates or the replacement relief scheme, so none are recorded. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/valmisteverotus/sahkovero/",
       "source_title": "Verohallinto (Finnish Tax Administration) — Sähkövero",
       "captured_at": "2026-10-19",
@@ -1587,7 +1587,7 @@
         "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión",
         "La primera obliga a las empresas que instalen centros de datos a construir sus propias subestaciones eléctricas"
       ],
-      "summary": "An executive bill sent to the Chamber of Deputies as Mensaje 181/2026, proposing a special regime for new or experimental economic activities, with data centres among the sectors named by the source. It would set a minimum of US$1,000 million in qualifying assets per project and require at least 20% to be committed within two years of joining. It is a bill, not law; later stages were not verified. On 2 September 2026 a Senate-stage report said the government accepted changes, including a requirement that companies installing data centres build their own electrical substations and a local-supplier plan; Senate passage was not confirmed.",
+      "summary": "An executive bill sent to the Chamber of Deputies as Mensaje 181/2026, proposing a special regime for new or experimental economic activities, with data centres among the sectors named by the source. It would set a minimum of US$1,000 million in qualifying assets per project and require at least 20% to be committed within two years of joining. It is a bill, not law; later stages were not verified. On 2 September 2026 a Senate-stage report said the government accepted changes, including a requirement that companies installing data centres build their own electrical substations and a local-supplier plan; Senate passage was not confirmed. Source check, November 28, 2026: a term is supported by a separate resource, rather than the primary citation. Original wording retained pending evidence review.",
       "source_url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
       "source_title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
       "captured_at": "2026-10-19",
@@ -1824,7 +1824,7 @@
       "key_terms": [
         "The Data Centre Regulation (June 2026) directs the AESO to prioritize projects tethered to dedicated new generation or storage."
       ],
-      "summary": "The Government of Alberta states that its Data Centre Regulation (June 2026) directs the Alberta Electric System Operator to prioritize projects tethered to dedicated new generation or storage. The regulation's own text and citation number were not consulted; this record rests on the government's explainer page.",
+      "summary": "The Government of Alberta states that its Data Centre Regulation (June 2026) directs the Alberta Electric System Operator to prioritize projects tethered to dedicated new generation or storage. The regulation's own text and citation number were not consulted; this record rests on the government's explainer page. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.alberta.ca/datacentres/grid",
       "source_title": "Government of Alberta — Is Alberta's grid ready?",
       "country": "CA",
@@ -1851,7 +1851,7 @@
         "set an interim limit of 1,200 megawatts",
         "now fully allocated"
       ],
-      "summary": "The Alberta Electric System Operator set a one-time interim limit of 1,200 megawatts for new large data-centre load as the first stage of Alberta's large-load connection rules. The Government of Alberta's page says the amount is now fully allocated and that companies have asked to connect roughly 19,565 MW of new load. This is the government's own messaging page; the AESO publication was not cross-checked.",
+      "summary": "The Alberta Electric System Operator set a one-time interim limit of 1,200 megawatts for new large data-centre load as the first stage of Alberta's large-load connection rules. The Government of Alberta's page says the amount is now fully allocated and that companies have asked to connect roughly 19,565 MW of new load. This is the government's own messaging page; the AESO publication was not cross-checked. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
       "source_url": "https://www.alberta.ca/datacentres/grid",
       "source_title": "Government of Alberta — Is Alberta's grid ready?",
       "country": "CA",
@@ -3134,7 +3134,7 @@
       "source_title": "Microsoft News Center Latinoamérica — Microsoft inaugura su primera Región de Datacenters en Chile",
       "captured_at": "2026-10-19",
       "source_lang": "es",
-      "notes": "Microsoft's release says its first cloud region in Chile, in the Santiago Metropolitan Region, is operational. About 3.3 billion dollars is to be invested directly in Chile, and Microsoft cites an estimated 81,041 jobs in 2025 to 2029; the jobs figure is a national estimate, not a count for this site. announced_year is the year of the opening release. Coordinates are the Santiago city centroid from es.wikipedia, approximate.",
+      "notes": "Microsoft's release says its first cloud region in Chile, in the Santiago Metropolitan Region, is operational. About 3.3 billion dollars is to be invested directly in Chile, and Microsoft cites an estimated 81,041 jobs in 2025 to 2029; the jobs figure is a national estimate, not a count for this site. announced_year is the year of the opening release. Coordinates are the Santiago city centroid from es.wikipedia, approximate. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "subdivision": "CL-RM",
       "locality": "Santiago",
       "claimed_investment": {
@@ -3483,7 +3483,7 @@
       },
       "source_url": "https://www.svt.se/nyheter/lokalt/sormland/lokala-kraftnatet-klarar-inte-enorma-ai-satsningen-i-strangnas",
       "source_title": "SVT Nyheter Sörmland — Lokala kraftnätet klarar inte enorma AI-satsningen i Strängnäs (8 Jun 2025)",
-      "notes": "SVT (8 June 2025) reports a planned investment of 95 billion kronor by Brookfield Asset Management and a 750 MW load. No 2026 zoning decision or grid agreement was found. Coordinates are the Strängnäs town centre, not the site.",
+      "notes": "SVT (8 June 2025) reports a planned investment of 95 billion kronor by Brookfield Asset Management and a 750 MW load. No 2026 zoning decision or grid agreement was found. Coordinates are the Strängnäs town centre, not the site. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "subdivision": "SE-D",
       "locality": "Strängnäs"
     },
@@ -3815,7 +3815,7 @@
       },
       "source_url": "https://www.googlecloudpresscorner.com/2025-10-07-Google-Announces-New-EUR5-Billion-AI-Infrastructure-Investment-in-Belgium-through-2027",
       "source_title": "Google Cloud Press Corner — Google Announces New €5 Billion AI Infrastructure Investment in Belgium through 2027",
-      "notes": "Google's release says the investment expands the existing St. Ghislain campus over 2026-2027 and adds 300 full-time jobs. Status is announced for the expansion; the campus itself already operates. Press totals for jobs differ and are not recorded.",
+      "notes": "Google's release says the investment expands the existing St. Ghislain campus over 2026-2027 and adds 300 full-time jobs. Status is announced for the expansion; the campus itself already operates. Press totals for jobs differ and are not recorded. Numeric source check, November 28, 2026: investment, jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "captured_at": "2026-10-19",
       "source_lang": "en"
     },
@@ -4176,7 +4176,7 @@
         "currency": "KRW",
         "as_stated": "4,000억원 (400 billion won)"
       },
-      "notes": "Kakao's 7 Sep 2020 release announces a data centre and industry-academia facility on an 18,383 square metre site in Hanyang University's Campus Innovation Park, with 2023 as the stated completion target. Secondary press reports it completed; that was not checked, so status stays announced. No site coordinates are recorded.",
+      "notes": "Kakao's 7 Sep 2020 release announces a data centre and industry-academia facility on an 18,383 square metre site in Hanyang University's Campus Innovation Park, with 2023 as the stated completion target. Secondary press reports it completed; that was not checked, so status stays announced. No site coordinates are recorded. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.kakaocorp.com/page/detail/8818?lang=ENG",
       "source_title": "Kakao newsroom — 카카오, 안산시·한양대와 손잡고 데이터센터 건립 추진 (7 Sep 2020)",
       "captured_at": "2026-10-19"
@@ -4211,7 +4211,7 @@
       "announced_date": "2026-06-02",
       "claimed_jobs": 100,
       "project_page_url": "https://datacenters.google/locations/horndal/",
-      "notes": "Google broke ground on 2 June 2026; announced_year is the groundbreaking year, not the year the land was acquired. The release says the facility is designed for off-site heat recovery; no heat off-taker is named and no delivery agreement was verified. claimed_jobs is the release's 100 direct full-time jobs. No site coordinates are recorded.",
+      "notes": "Google broke ground on 2 June 2026; announced_year is the groundbreaking year, not the year the land was acquired. The release says the facility is designed for off-site heat recovery; no heat off-taker is named and no delivery agreement was verified. claimed_jobs is the release's 100 direct full-time jobs. No site coordinates are recorded. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.googlecloudpresscorner.com/2026-06-02-Google-Breaks-Ground-on-Data-Center-in-Horndal,-Sweden",
       "source_title": "Google Cloud Press Corner — Google Breaks Ground on Data Center in Horndal, Sweden (2 Jun 2026)",
       "captured_at": "2026-10-19"
@@ -4457,7 +4457,7 @@
         "as_stated": "over €10 billion"
       },
       "claimed_jobs": 2300,
-      "notes": "Former Kaipola paper mill. Phase 1 is 200 MW, with works planned in 2026; phase 2 reaches 600 MW. More than 1 GW is a Finland-wide long-term ambition, not this parcel’s stated capacity. Approximately 2,000 construction jobs and 300 operational jobs. Investment is more than €10 billion."
+      "notes": "Former Kaipola paper mill. Phase 1 is 200 MW, with works planned in 2026; phase 2 reaches 600 MW. More than 1 GW is a Finland-wide long-term ambition, not this parcel’s stated capacity. Approximately 2,000 construction jobs and 300 operational jobs. Investment is more than €10 billion. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations."
     },
     {
       "id": "fr-sesterce-bosquel",
@@ -4472,7 +4472,7 @@
       "captured_at": "2026-11-07",
       "announced_date": "2026-06-01",
       "power_mw": 1000,
-      "notes": "A joint venture between Sesterce and SoftBank Group will develop and operate the proposed 1 GW campus. The venture plans a €10 million endowment fund jointly managed with Hauts-de-France."
+      "notes": "A joint venture between Sesterce and SoftBank Group will develop and operate the proposed 1 GW campus. The venture plans a €10 million endowment fund jointly managed with Hauts-de-France. Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations."
     },
     {
       "id": "ca-meta-sturgeon-county",
@@ -5729,7 +5729,8 @@
         "unit": "jobs",
         "kind": "operational"
       },
-      "project_id": "be-google-st-ghislain"
+      "project_id": "be-google-st-ghislain",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "be-claim-google-st-ghislain-energy",
@@ -5742,7 +5743,8 @@
       "published_at": "2025-10-08",
       "country": "BE",
       "statement_lang": "en",
-      "project_id": "be-google-st-ghislain"
+      "project_id": "be-google-st-ghislain",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "in-claim-amazon-thane-water",
@@ -5887,7 +5889,8 @@
         "value": 100,
         "unit": "jobs",
         "kind": "operational"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "se-claim-google-horndal-fund",
@@ -5904,7 +5907,8 @@
         "value": 5000000,
         "unit": "EUR",
         "kind": "community_fund"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "fi-claim-microsoft-vaasa-engagement",

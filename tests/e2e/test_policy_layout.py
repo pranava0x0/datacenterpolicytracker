@@ -4,6 +4,7 @@ from pathlib import Path
 
 import pytest
 from playwright.sync_api import Page, expect
+from .navigation import select_section, open_section_menu
 
 pytestmark = pytest.mark.e2e
 ROOT = Path(__file__).resolve().parents[2]
@@ -21,7 +22,7 @@ def test_summary_strips_stay_visible_and_headings_keep_ink(page: Page, base_url:
         count = strip.locator('.rp-stat').count()
         keys = page.evaluate('(group) => SUBTAB_GROUPS[group]', group)
         for key in keys:
-            page.click(f'#subtab-{group}-{key}')
+            select_section(page, f'#subtab-{group}-{key}')
             expect(strip).to_be_visible()
             expect(strip.locator('.rp-stat')).to_have_count(count)
             # The strip re-renders as lazy payloads land; a one-shot evaluate can
@@ -50,7 +51,7 @@ def test_framework_gaps_are_source_linked_and_latest_does_not_repeat_same_order(
     expect(page.locator('#policy-actions .pb-action')).to_have_count(5)
     expect(page.locator('.pb-action-text').filter(has_text='New York EO 62')).to_have_count(1)
     expect(page.locator('.pb-action-text').filter(has_text='Sabattus')).to_have_count(1)
-    page.click('#subtab-pol-rules')
+    select_section(page, '#subtab-pol-rules')
     expect(page.locator('#policies-tbody tr[role="button"]:not(.is-moratorium-row)')).to_have_count(4)
     # v7: the two pause records join the directory as moratorium rows.
     expect(page.locator('#policies-tbody tr.is-moratorium-row')).to_have_count(2)
@@ -85,13 +86,13 @@ def test_labeled_filters_keep_primary_controls_visible(page: Page, base_url: str
     page.select_option('#policy-scope-filter', 'state')
     assert page.locator('#policies-tbody tr[role=button]').count() > 0
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
-    assert page.locator('.tabbar').evaluate('e=>e.scrollWidth<=e.clientWidth')
+    assert page.locator('.primary-nav').evaluate('e=>e.scrollWidth<=innerWidth')
     assert page.locator('.tabbar .tab').evaluate_all('nodes=>nodes.every(n=>n.innerText.trim().length > 0)')
     # One name per tab at every width (UX audit 2026-11-09): no short variants.
     expect(page.locator('#tab-world')).to_have_text('International', use_inner_text=True)
     if width <= 640:
         # The nav grid lives on .primary-nav; .tabbar is display:contents.
-        assert page.locator('.primary-nav').evaluate('e=>getComputedStyle(e).gridTemplateColumns.split(" ").length') == 4
+        assert page.locator('.primary-nav .nav-tabs').evaluate('e=>getComputedStyle(e).flexWrap') == 'nowrap'
 
 @pytest.mark.parametrize(("file", "missing", "unaffected"), [
     ("moratoriums", "pauses", "principles"), ("policies", "rules", "pauses"),
@@ -105,10 +106,10 @@ def test_latest_keeps_available_actions_when_one_feed_fails(page: Page, base_url
     if unaffected == "pauses":
         page.click("#tab-moratoriums")
     else:
-        page.click(f"#subtab-pol-{unaffected}")
+        select_section(page, f"#subtab-pol-{unaffected}")
     expect(page.locator("#policy-pane-error")).to_be_hidden()
     page.click("#tab-policies")
-    page.click("#subtab-pol-latest")
+    select_section(page, "#subtab-pol-latest")
     expect(page.locator("#policy-retry")).to_be_visible()
     page.unroute(route)
     page.click("#policy-retry")

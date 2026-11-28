@@ -1480,13 +1480,12 @@ come first, then locations, companies and sites.
 
 ## 4. Product and UX
 
-- **Owner choices from the 2026-11-28 audit.** (A) Compact the Community
-  benefits opening statistics so the first agreement appears sooner on a phone.
-  (B) Distinguish community plans from county/state agreement drafts, or
-  consolidate them under Plans while preserving existing links. (C) Add
-  field-level source scope and date provenance in record details. A and B are
-  presentation work; C first needs an agreed data contract. Pending owner choice;
-  do not add scores or imply that a reachable source verifies every field.
+- **Field-level evidence model (2026-11-28).** Compact Community benefits
+  and clearer plan names are implemented. C remains an owner decision:
+  (1) evidence metadata beside existing fields, (2) typed figures/quoted terms,
+  or (3) shared append-only observations. See the follow-up audit for tradeoffs.
+  Plain dated review notes keep current uncertainty visible without selecting
+  the full provenance model. No scores or blanket verified badges.
 
 
 - **Querétaro evidence follow-up (2026-10-14).** The planning guide attributes
@@ -1620,16 +1619,16 @@ navigation.
 
 ## 6. Data model and schema
 
-- **Full evidence audit follow-up (2026-11-28).** All 2,112 approved URLs and
-  eight additional citations/news URLs were freshly attempted. The remaining
-  evidence work is explicit in [the audit ledger](notes/refresh/2026-11-28/README.md):
-  127 unmatched quotation checks (97 policy, 16 claim, seven international,
-  seven election); 274 script-blocked URLs; 135 quoted statements without
-  readable automated evidence; and 158 numeric fields whose number was absent
-  from the extracted citations. Numeric absence is a lead, not an error verdict.
-  Prioritize the owning legislature/docket and preserve exact scope, units,
-  currency and event-date provenance. One New Mexico PDF had host DNS failure
-  but was readable through the web tool; no HTTP 404/410 was confirmed. **high**
+- **Remaining evidence review (2026-11-28).** Follow-up covered all 127
+  readable quote misses, 135 unreadable quotations and 178 flagged numeric
+  fields. Ten quotes were corrected; three extraction issues were confirmed;
+  one field's citation was corrected. Two alternate-resource quotations need
+  field ownership under C. There remain 111 unmatched quotations, 135 without
+  readable automated text, and 165 unresolved numeric fields. Original values,
+  URLs and per-item evidence needs are retained in
+  [the follow-up ledger](notes/refresh/2026-11-28/FOLLOWUP.md). Public records
+  carry dated limitations; don't silently turn missing evidence into a grade.
+  A reachable page or a number match alone does not establish scope. **high**
 - **Direct company-summary citations (2026-11-28).** Twenty-one profiles have
   no direct citation row, although they may link to sourced claims. Establish
   which source supports each summary before treating that text as verified.

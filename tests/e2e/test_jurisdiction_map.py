@@ -3,6 +3,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 import pytest
 from playwright.sync_api import Page, expect
+from .navigation import select_section, open_section_menu
 
 pytestmark = pytest.mark.e2e
 ROOT = Path(__file__).resolve().parents[2]
@@ -14,7 +15,7 @@ def test_map_data_only_loads_on_map_tab(page: Page, base_url: str) -> None:
     page.goto(base_url + "/#moratoriums")
     expect(page.locator("#moratoriums-tbody tr").first).to_be_visible()
     assert not any("map_geography" in url or "doe_sites" in url or "jurisdiction-map.js" in url for url in requests)
-    page.click("#subtab-mor-map")
+    select_section(page, "#subtab-mor-map")
     expect(page.locator("#jurisdiction-map-svg")).to_be_visible()
     expect(page.locator("#jurisdiction-map-meta")).to_contain_text("33 DOE sites")
     expect(page.locator(".map-announcements > .map-announcement")).to_have_count(6)
@@ -32,7 +33,7 @@ def test_map_filters_and_canonical_records(page: Page, base_url: str, width: int
     expect(page.locator("#policy-detail")).to_be_visible()
     page.keyboard.press("Escape")
     page.click("#tab-moratoriums")
-    page.click("#subtab-mor-map")
+    select_section(page, "#subtab-mor-map")
     page.select_option("#jurisdiction-map-state", "SC")
     page.fill("#jurisdiction-map-q", "Savannah River")
     page.locator('[data-location-id="doe-savannah-river"]').click()
@@ -58,7 +59,7 @@ def test_original_index_file_loads_data_and_modules_offline(page: Page, election
     page.click("#tab-elections")
     expect(page.locator(".election-row")).to_have_count(election_counts["total"])
     page.click("#tab-moratoriums")
-    page.click("#subtab-mor-map")
+    select_section(page, "#subtab-mor-map")
     expect(page.locator("#jurisdiction-map-svg")).to_be_visible()
     expect(page.locator("#jurisdiction-map-meta")).to_contain_text("33 DOE sites")
     assert not errors
@@ -162,7 +163,7 @@ def test_native_preview_uses_classic_assets_when_json_and_modules_are_blocked(pa
     expect(page.locator(".election-row")).to_have_count(election_counts["total"])
     expect(page.locator("#meta")).not_to_contain_text("Couldn't load")
     page.click("#tab-moratoriums")
-    page.click("#subtab-mor-map")
+    select_section(page, "#subtab-mor-map")
     expect(page.locator("#jurisdiction-map-svg")).to_be_visible()
 
 

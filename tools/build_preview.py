@@ -124,6 +124,7 @@ def verify() -> int:
         checks["election_legal_link"] = page.locator("#md-jurisdiction").inner_text() == "Sabattus"
         page.keyboard.press("Escape")
         page.click("#tab-policies")
+        page.locator("#nav-more-policies").click()
         page.locator("#subtab-pol-principles").click()
         page.locator("#policy-principles summary").first.click()
         checks["policy_topics"] = page.locator("#policy-principles summary").count() == 9
@@ -139,9 +140,11 @@ def verify() -> int:
         page.locator('[data-guide-target="drafts"]').click()
         page.wait_for_selector("#draft-plan-decision", timeout=8000)
         checks["draft_clauses"] = page.locator("#draft-plan-content .guide-clause").count()
+        page.locator("#nav-more-benefits").click()
         page.locator("#subtab-cba-evidence").click()
         page.wait_for_selector("#impact-evidence-rule", timeout=8000)
         checks["evidence_checks"] = page.locator("#subpane-cba-evidence .guide-clause").count()
+        page.locator("#nav-more-benefits").click()
         page.locator("#subtab-ben-plans").click()
         page.wait_for_selector("#ben-plans .bp-picker", timeout=8000)
         checks["community_plans"] = page.locator("#ben-plans article").count()

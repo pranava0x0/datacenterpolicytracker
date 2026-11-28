@@ -737,6 +737,10 @@ class Claim(_StrictBase):
         min_length=1,
         description="Verbatim quote from the company. NOT a paraphrase.",
     )
+    review_note: Optional[str] = Field(
+        default=None,
+        description="Dated source-review limitation. Does not change stance, delivery or pledge assessments.",
+    )
     source_url: HttpUrl
     source_title: str = Field(min_length=1)
     captured_at: Date = Field(

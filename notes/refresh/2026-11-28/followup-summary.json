@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-28",
+  "quote_checks_reviewed": 262,
+  "readable_original_misses": 127,
+  "unreadable_original_quotes": 135,
+  "quote_corrections": 10,
+  "citation_field_corrections": 1,
+  "confirmed_extraction_differences": 3,
+  "alternate_source_field_cases": 2,
+  "quotes_unresolved": 111,
+  "quotes_unreadable": 135,
+  "numeric_fields_reviewed": 178,
+  "numeric_supported": 13,
+  "numeric_unresolved": 165,
+  "numeric_value_replacements": 0,
+  "source_notes_on_quote_records": 110,
+  "source_notes_on_numeric_records": 107,
+  "tests": {
+    "unit_passed": 606,
+    "full_browser_cases": 469,
+    "full_run_passed_before_anchor_fix": 468,
+    "focused_navigation_and_plans_passed": 29,
+    "final_interaction_budget_checks_passed": 4
+  },
+  "idempotent_generated_files": 40,
+  "viewports": [
+    [
+      390,
+      844
+    ],
+    [
+      1366,
+      900
+    ]
+  ],
+  "first_agreement_y_before_after": {
+    "mobile": [
+      694,
+      398
+    ],
+    "desktop": [
+      443,
+      358
+    ]
+  },
+  "interaction_totals_before_after": {
+    "mobile": [
+      99,
+      116
+    ],
+    "tablet": [
+      72,
+      83
+    ],
+    "desktop": [
+      74,
+      79
+    ]
+  },
+  "curated_judgments_changed": false,
+  "structured_C_model_selected": false
+}

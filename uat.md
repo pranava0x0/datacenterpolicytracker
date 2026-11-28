@@ -606,3 +606,24 @@ layout-sensitive swipes keep one unit of headroom.
 ### 2026-11-28 — accuracy and preview fixes
 
 All 462 browser tests passed, including the three device interaction-budget runs. Refreshed `uat/interaction_costs.json` from those runs. The default reader-task interaction counts are unchanged; no budget was raised. Added direct browser checks for federal/virtual place destinations and for Community benefits → Plans → editable text download in portable, raw-file and native previews. At 390×844 and 1366×900, current moratorium extensions and Minneapolis's ended state render without page overflow. Broader Community benefits density/navigation changes remain choices for the owner.
+
+### 2026-11-28 — approved compact benefits and top submenus
+
+The owner approved A/B and requested one top navigation with submenus. View
+and cohort strips now live in the top disclosures; Community plans and
+County/state drafts have distinct labels and retain their URLs. The first
+agreement moved from y=694 to y=398 on a 390px phone, and y=443 to y=358 on desktop. The top row scrolls on narrower screens rather than growing
+into several rows. This shows three Home top lines on the first phone screen.
+
+Counted default interactions changed mobile 99→116, tablet 72→83, desktop
+74→79. The trade is explicit: section selection adds a disclosure tap, and
+destinations later in the single row need horizontal swipes on narrow screens.
+County/state drafts fell 3→1 and 5→3 on mobile; agreement terms fell 3→1.
+The signed-agreement journey now uses Home's direct link rather than detouring
+through Policy. Budgets were lowered where paths shortened and raised to the
+measured cost where the requested menu/row structure adds steps. No menu tap
+or horizontal swipe is omitted from the accounting.
+
+The inline community-plan picker now focuses and jumps directly to its heading.
+The rural-plan path fell 6→5 on mobile; smooth-scroll timing no longer adds
+phantom swipes. All four final budget checks passed.

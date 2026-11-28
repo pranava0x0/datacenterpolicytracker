@@ -47,7 +47,7 @@ def test_home_card_numbers_match_their_tab(page: Page, base_url: str):
             """(num) => {
                 const v = document.querySelector('.view:not([hidden])');
                 if (!v) return false;
-                const lead = [...v.querySelectorAll('.rp-stat-value, .subtab-count, .hero-dek, .acc-count, .election-totals strong')]
+                const lead = [...v.querySelectorAll('.rp-stat-value, .subtab-count, .hero-dek, .hero-status, .acc-count, .election-totals strong')]
                   .map(e => e.textContent).join(' | ');
                 return new RegExp('(^|[^\\\\d,])' + num.replace(/,/g, ',?') + '([^\\\\d,]|$)').test(lead);
             }""",

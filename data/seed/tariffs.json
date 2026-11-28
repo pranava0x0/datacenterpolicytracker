@@ -427,7 +427,7 @@
       "customers": [
         "Google"
       ],
-      "summary": "Optional tariff letting large industrial customers access new clean-energy resources by paying a premium; Google's 15-year service agreement would recover the cost of an enhanced-geothermal resource powering its data centers.",
+      "summary": "Optional tariff letting large industrial customers access new clean-energy resources by paying a premium; Google's 15-year service agreement would recover the cost of an enhanced-geothermal resource powering its data centers. Source check, November 28, 2026: 7 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "parameters": {
         "min_demand_threshold": {
           "status": "included",
@@ -490,7 +490,7 @@
       "status_detail": "Approved. The PUCN's document portal (puc-onbase.nv.gov, the post-October-2023 docket system) lists for Docket 24-06014: STIPULATION filed 4/28/2025, DRAFT ORDER 5/7/2025, ORDER 5/14/2025, then compliance filings through 6/30/2025 and nothing since. The order itself (fetched from the portal 2026-09-22) states that the Commission, at its general session of May 13, 2025, 'accepts the Stipulation and grants the Application as modified by the Stipulation'; the stipulation was signed April 28, 2025 by Sierra Pacific Power, the Commission's Regulatory Operations Staff, the Attorney General's Bureau of Consumer Protection and counsel for Callisto Enterprises. Earlier passes that reported an 'April 29, 2026 open meeting' approval (from an AI news aggregator) had the year wrong; the two prior reversions to 'proposed' were correct to insist on a primary document. A second, separate Google ESA (Docket 26-06023, filed June 26, 2026) is tracked as nv-pucn-google-esa-2026.",
       "regulator": "Public Utilities Commission of Nevada (PUCN)",
       "docket_number": "24-06014",
-      "summary": "A bespoke energy-supply agreement between Sierra Pacific Power (NV Energy) and Callisto Enterprises LLC — identified in the Commission's own order as Google — filed June 10, 2024 and approved by the PUCN by order adopted at its May 13, 2025 general session (entered in the docket May 14, 2025), accepting an April 28, 2025 stipulation among the joint applicants, Regulatory Operations Staff and the Bureau of Consumer Protection that resolved all issues in the docket. Exit terms tie the termination payment to the price difference between the procured resource and NV Energy's most recent approved renewable facilities (per the DOE/Berkeley Lab brief). A second, separate Google ESA (Docket 26-06023) was filed June 26, 2026.",
+      "summary": "A bespoke energy-supply agreement between Sierra Pacific Power (NV Energy) and Callisto Enterprises LLC — identified in the Commission's own order as Google — filed June 10, 2024 and approved by the PUCN by order adopted at its May 13, 2025 general session (entered in the docket May 14, 2025), accepting an April 28, 2025 stipulation among the joint applicants, Regulatory Operations Staff and the Bureau of Consumer Protection that resolved all issues in the docket. Exit terms tie the termination payment to the price difference between the procured resource and NV Energy's most recent approved renewable facilities (per the DOE/Berkeley Lab brief). A second, separate Google ESA (Docket 26-06023) was filed June 26, 2026. Source check, November 28, 2026: 4 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "parameters": {
         "customer_resource_procurement": {
           "status": "included",
@@ -1395,7 +1395,7 @@
       "docket_number": "M-2025-3054271",
       "decision_date": "2026-05-13",
       "min_load_mw": 50,
-      "summary": "First-of-its-kind statewide model tariff framework giving Pennsylvania's electric distribution companies consistent guidance for serving large loads — customers above 50 MW individually or 100 MW in aggregate — with cost-causation, financial-assurance, and interconnection-study standards to protect existing ratepayers from stranded costs.",
+      "summary": "First-of-its-kind statewide model tariff framework giving Pennsylvania's electric distribution companies consistent guidance for serving large loads — customers above 50 MW individually or 100 MW in aggregate — with cost-causation, financial-assurance, and interconnection-study standards to protect existing ratepayers from stranded costs. Source check, November 28, 2026: 18 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "parameters": {
         "min_demand_threshold": {
           "status": "included",

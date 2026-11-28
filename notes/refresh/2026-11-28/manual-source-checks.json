@@ -14,6 +14,12 @@
       "automated_result": "Both direct fetches returned 403.",
       "manual_result": "Both full reports were read through the web tool and support the publication-dated prose in the Farciennes site record; the underlying halt day remains unknown.",
       "conclusion": "Manually corroborated content; automated results remain blocked."
+    },
+    {
+      "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
+      "automated_result": "The initial extracted text did not support the candidate excerpt.",
+      "manual_result": "Web tool full article read: May 22, 2025 report; Project Sail proposed campus $17 billion, estimated 900 MW.",
+      "conclusion": "Supports both historical proposed investment and estimated campus power, not realized spending or actual operating demand."
     }
   ]
 }

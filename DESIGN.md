@@ -35,6 +35,15 @@ Exact quotations, visible sources, explicit unknowns, curator-owned judgments,
 consistent terminology, accessibility and stable links remain mandatory.
 Quotes remain marked up as quotes; typography alone is not their attribution.
 
+**2026-11-28 — top navigation with section menus.** One top navigation surface,
+with disclosure submenus replacing page-level tab strips. The primary links
+stay in one row, scroll horizontally on narrow screens, and keep their full
+names. Submenus support keyboard selection, Escape and outside-click dismissal.
+Community benefits distinguishes Community plans from County/state drafts;
+existing URLs remain valid. Its opening keeps the totals in a compact ledger
+so agreements appear within the first phone screen. Record metadata follows
+the title.
+
 
 > The visual language and the editorial rules that the dashboard's
 > credibility rests on. Touch this before changing how claims, projects,

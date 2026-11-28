@@ -5,7 +5,7 @@
       "id": "meta-energy-renewable-match",
       "company_slug": "meta",
       "theme": "energy",
-      "statement": "Continue to match 100% of our electricity use with renewable energy.",
+      "statement": "Continue to match 100% of our annual electricity use with clean and renewable energy to support our operations.",
       "source_url": "https://sustainability.atmeta.com/",
       "source_title": "Meta Sustainability — Renewable energy",
       "captured_at": "2026-05-14"
@@ -24,7 +24,8 @@
         "source_url": "https://datacenters.atmeta.com/2026/04/restoring-water-in-our-data-center-communities/",
         "source_title": "Meta Data Centers — Restoring Water in Our Data Center Communities (Apr 2026)",
         "assessed_at": "2026-05-17"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review."
     },
     {
       "id": "meta-community-action-grants",
@@ -138,7 +139,7 @@
       "id": "openai-stargate-jobs",
       "company_slug": "openai",
       "theme": "jobs",
-      "statement": "This project will not only support the re-industrialization of the United States but also provide a strategic capability to protect the national security of America and its allies. It will create hundreds of thousands of American jobs.",
+      "statement": "This infrastructure will secure American leadership in AI, create hundreds of thousands of American jobs, and generate massive economic benefit for the entire world.",
       "source_url": "https://openai.com/index/announcing-the-stargate-project/",
       "source_title": "OpenAI — Announcing the Stargate Project (Jan 2025)",
       "captured_at": "2026-05-14"
@@ -159,13 +160,14 @@
       "statement": "Colossus is the largest AI supercomputer in the world. The xAI team brought it online in just 122 days from the time the first rack was installed.",
       "source_url": "https://x.ai/colossus",
       "source_title": "xAI — Colossus",
-      "captured_at": "2026-05-14"
+      "captured_at": "2026-05-14",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "oracle-stargate-participation",
       "company_slug": "oracle",
       "theme": "infrastructure",
-      "statement": "Oracle is one of the initial equity funders and key technology partners of The Stargate Project, alongside SoftBank, OpenAI, and MGX.",
+      "statement": "The initial equity funders in Stargate are SoftBank, OpenAI, Oracle, and MGX.",
       "source_url": "https://openai.com/index/announcing-the-stargate-project/",
       "source_title": "OpenAI — Announcing the Stargate Project (Jan 2025)",
       "captured_at": "2026-05-14"
@@ -826,7 +828,8 @@
       "source_url": "https://utahnewsdispatch.com/2026/05/04/box-elder-commissioners-approve-data-center/",
       "source_title": "Box Elder commissioners approve data center — Utah News Dispatch",
       "captured_at": "2026-05-14",
-      "project_id": "wonder-valley-box-elder-ut"
+      "project_id": "wonder-valley-box-elder-ut",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "wonder-valley-box-elder-ut-infrastructure-natural-gas",
@@ -1119,7 +1122,8 @@
       "source_url": "https://corridorbusiness.com/qts-data-center-project-will-put-cedar-rapids-on-cutting-edge-leaders-say-after-site-tour/",
       "source_title": "QTS data center project will put Cedar Rapids on 'cutting edge' (Tag Greason, Co-CEO) — Corridor Business",
       "captured_at": "2026-10-19",
-      "project_id": "qts-cedar-rapids-ia"
+      "project_id": "qts-cedar-rapids-ia",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "qts-infrastructure-fund-100pct-energy",
@@ -1178,7 +1182,8 @@
       "source_url": "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage",
       "source_title": "First Data Center Project Gains Permitting Council's FAST-41 Coverage (Ryan Hunter, QTS COO)",
       "captured_at": "2026-11-07",
-      "project_id": "qts-richmond-va"
+      "project_id": "qts-richmond-va",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-van-buren-mi-energy-impact-fund",
@@ -1223,7 +1228,8 @@
         "value": 1700000000.0,
         "unit": "usd",
         "kind": "ratepayer_benefit"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "microsoft-cheyenne-wy-tax-base",
@@ -1284,22 +1290,18 @@
       "id": "openai-lordstown-oh-stargate-jobs",
       "company_slug": "openai",
       "theme": "jobs",
-      "statement": "These sites are expected to create more than 25,000 onsite jobs and tens of thousands of additional jobs across the U.S.",
+      "statement": "Together, these sites are expected to create over 25,000 onsite jobs, and tens of thousands of additional jobs across the U.S.",
       "source_url": "https://openai.com/index/five-new-stargate-sites/",
-      "source_title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI data center sites",
+      "source_title": "OpenAI — five-site Stargate jobs estimate across the announced sites",
       "captured_at": "2026-05-14",
-      "project_id": "openai-lordstown-oh",
-      "metric": {
-        "value": 25000.0,
-        "unit": "jobs",
-        "kind": "operational"
-      }
+      "project_id": null,
+      "metric": null
     },
     {
       "id": "openai-lordstown-oh-altman-quote",
       "company_slug": "openai",
       "theme": "infrastructure",
-      "statement": "AI can only fulfill its promise if we build the compute to power it. We're already making historic progress through Stargate.",
+      "statement": "AI can only fulfill its promise if we build the compute to power it. That compute is the key to ensuring everyone can benefit from AI and to unlocking future breakthroughs. We're already making historic progress toward that goal through Stargate and moving quickly not just to meet its initial commitment, but to lay the foundation for what comes next.",
       "source_url": "https://openai.com/index/five-new-stargate-sites/",
       "source_title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI data center sites",
       "captured_at": "2026-05-14",
@@ -1330,7 +1332,8 @@
         "value": 5300000.0,
         "unit": "usd",
         "kind": "community_investment"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review."
     },
     {
       "id": "meta-prineville-or-energy-pacificorp-mw",
@@ -1551,7 +1554,8 @@
         "value": 1920.0,
         "unit": "mwh",
         "kind": "ppa_capacity"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "aws-cumberland-pa-jobs-shapiro",
@@ -2002,7 +2006,8 @@
       "source_url": "https://www.axios.com/2026/03/11/openai-building-trades-union-data-centers",
       "source_title": "Axios — Chris Lehane (OpenAI Chief Global Affairs) on NABTU workforce partnership ($1.5M / 5-yr commitment, Mar 11, 2026)",
       "captured_at": "2026-05-15",
-      "published_at": "2026-03-11"
+      "published_at": "2026-03-11",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "xai-engagement-fabric-mayo",
@@ -2221,7 +2226,8 @@
         "value": 450.0,
         "unit": "permanent_jobs",
         "kind": "onsite"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "xai-memphis-water-recommit-2026",
@@ -2314,7 +2320,8 @@
       "source_title": "Real Estate NJ — Michael Intrator on Kenilworth groundbreaking",
       "captured_at": "2026-05-16",
       "published_at": "2025-11-25",
-      "project_id": "coreweave-kenilworth-nj"
+      "project_id": "coreweave-kenilworth-nj",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "coreweave-kenilworth-tax-venturo-2025",
@@ -2330,7 +2337,8 @@
         "value": 250000000.0,
         "unit": "usd",
         "kind": "tax_credit_received"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "oracle-community-grants-skills-charities-2026",
@@ -2394,7 +2402,8 @@
         "source_url": "https://www.jtirregulars.com/2026/05/microsofts-mount-pleasant-data-center.html",
         "source_title": "JT Irregulars — Bowen Wallace on Mount Pleasant 375 FTEs and Fairwater operational status (May 7 2026)",
         "assessed_at": "2026-05-17"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-linn-county-community-grants-2026",
@@ -2410,7 +2419,8 @@
         "value": 1000000.0,
         "unit": "usd_per_building_per_year",
         "kind": "community_betterment"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-lima-infrastructure-2026",
@@ -2426,7 +2436,8 @@
         "value": 63600000.0,
         "unit": "usd",
         "kind": "infrastructure_total"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-lima-education-2026",
@@ -2442,7 +2453,8 @@
         "value": 250000.0,
         "unit": "usd_per_year",
         "kind": "school_funding"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "anthropic-colossus-1-infrastructure-2026",
@@ -2458,7 +2470,8 @@
         "value": 300.0,
         "unit": "MW",
         "kind": "compute_capacity_rented"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "oracle-saline-twp-jobs-related-2026",
@@ -2474,7 +2487,8 @@
         "value": 2500.0,
         "unit": "construction_jobs",
         "kind": "union"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "meta-levelup-education-cbre-2026",
@@ -2484,13 +2498,14 @@
       "source_url": "https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
       "source_title": "Data Center Dynamics — Meta and CBRE LevelUp Fiber Technician Pathway",
       "captured_at": "2026-05-16",
-      "published_at": "2026-04-20"
+      "published_at": "2026-04-20",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "openai-water-stargate-community-2026",
       "company_slug": "openai",
       "theme": "water",
-      "statement": "minimize water use by prioritizing closed-loop or low-water cooling systems",
+      "statement": "Minimizing water use and protecting local ecosystems by prioritizing closed-loop or low-water cooling systems.",
       "source_url": "https://openai.com/index/stargate-community/",
       "source_title": "OpenAI — Stargate Community (water-cooling commitment, verified verbatim via The Register Jan 21 2026 citation)",
       "captured_at": "2026-05-16",
@@ -2528,9 +2543,9 @@
       "id": "openai-abilene-academy-education-2026",
       "company_slug": "openai",
       "theme": "education",
-      "statement": "OpenAI will launch its first Stargate community OpenAI Academy in Abilene, Texas this spring.",
+      "statement": "We will launch our first Stargate community OpenAI Academy in Abilene, Texas this spring.",
       "source_url": "https://openai.com/index/stargate-community/",
-      "source_title": "OpenAI — Stargate Community (Abilene Academy commitment, verified via syndicated coverage)",
+      "source_title": "OpenAI — Stargate Community: Abilene Academy commitment",
       "captured_at": "2026-05-16",
       "published_at": "2026-01-21",
       "project_id": "openai-abilene-tx"
@@ -2578,7 +2593,8 @@
         "value": 1.2,
         "unit": "GW",
         "kind": "load_equivalent"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "qts-manassas-community-grants-murray-2024",
@@ -2747,7 +2763,7 @@
       "id": "openai-milam-county-energy-brockman-2026",
       "company_slug": "openai",
       "theme": "energy",
-      "statement": "Partnering with SB Energy brings together their strength in data center infrastructure and energy development, and OpenAI's deep domain expertise in data center engineering. The result is a fast, reliable way to scale compute through large, highly optimized AI data centers.",
+      "statement": "Partnering with SB Energy brings together their strength in data center infrastructure and energy development and OpenAI's deep domain expertise in data center engineering. The result is a fast, reliable way to scale compute through large, highly optimized AI data centers.",
       "source_url": "https://openai.com/index/stargate-sb-energy-partnership/",
       "source_title": "OpenAI — Greg Brockman (President) on SB Energy / Milam County 1.2 GW site",
       "captured_at": "2026-05-16",
@@ -2788,7 +2804,8 @@
       "source_title": "City of Lebanon — Rachel Peterson (Meta VP Data Centers) on Lebanon IN announcement",
       "captured_at": "2026-05-16",
       "published_at": "2026-02-11",
-      "project_id": "meta-lebanon-in"
+      "project_id": "meta-lebanon-in",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "meta-lebanon-engagement-peterson-tenet-2026",
@@ -2848,7 +2865,8 @@
       "source_title": "Virginia Business — Ruth Porat (Alphabet/Google President & CIO) on Chesterfield announcement",
       "captured_at": "2026-05-16",
       "published_at": "2025-08-27",
-      "project_id": "google-chesterfield-va"
+      "project_id": "google-chesterfield-va",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-chesterfield-infrastructure-porat-2025",
@@ -3022,7 +3040,8 @@
       "source_title": "Mississippi Today — Brent Mayo (xAI VP Operations) at MS Environmental Quality Permit Board hearing",
       "captured_at": "2026-05-16",
       "published_at": "2026-03-10",
-      "project_id": "xai-southaven-ms"
+      "project_id": "xai-southaven-ms",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "xai-southaven-engagement-mayo-2026",
@@ -3033,7 +3052,8 @@
       "source_title": "Mississippi Today — Brent Mayo (xAI VP Operations) at Southaven permit hearing",
       "captured_at": "2026-05-16",
       "published_at": "2026-03-10",
-      "project_id": "xai-southaven-ms"
+      "project_id": "xai-southaven-ms",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-new-florence-jobs-porat-2026",
@@ -3143,7 +3163,8 @@
       "source_title": "AJC — JC Witt (Prologis SVP Data Center Investments) on Coweta County's data-center code work",
       "captured_at": "2026-05-17",
       "published_at": "2025-05-27",
-      "project_id": "prologis-coweta-ga"
+      "project_id": "prologis-coweta-ga",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "prologis-coweta-engagement-witt-execute-2025",
@@ -3154,7 +3175,8 @@
       "source_title": "AJC — JC Witt (Prologis SVP Data Center Investments) on Project Sail",
       "captured_at": "2026-05-17",
       "published_at": "2025-05-27",
-      "project_id": "prologis-coweta-ga"
+      "project_id": "prologis-coweta-ga",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "prologis-coweta-infrastructure-mason-lines-2025",
@@ -3172,7 +3194,8 @@
         "source_url": "https://www.ajc.com/business/2026/05/the-data-center-boom-is-transforming-georgia-some-residents-could-lose-their-land/",
         "source_title": "AJC — Georgia Power's data center build-out raises fears of eminent domain (May 2026)",
         "assessed_at": "2026-05-17"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-van-buren-mi-energy-pay-costs-2026",
@@ -3183,7 +3206,8 @@
       "source_title": "Michigan Advance — Google and DTE: Van Buren Township data center agreement and contested case hearing",
       "captured_at": "2026-06-01",
       "published_at": "2026-03-17",
-      "project_id": "google-van-buren-mi"
+      "project_id": "google-van-buren-mi",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "meta-lebanon-energy-pay-full-costs-2026",
@@ -3270,13 +3294,14 @@
       "source_url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
       "source_title": "Data Center Dynamics — Google confirms 403-acre Hermantown, Minnesota campus",
       "captured_at": "2026-06-01",
-      "project_id": "google-hermantown-mn"
+      "project_id": "google-hermantown-mn",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "openai-saline-mi-jobs-2500",
       "company_slug": "openai",
       "theme": "jobs",
-      "statement": "The Stargate Michigan data center will create more than 2,500 union construction jobs and 450 permanent on-site jobs, with an additional 1,500 jobs expected across Washtenaw County.",
+      "statement": "The Barn is expected to create more than 2,500 union construction jobs in addition to 450 permanent onsite jobs, 1,500 county-wide jobs and an additional 1,000 indirect jobs.",
       "source_url": "https://openai.com/index/stargate-michigan-data-center/",
       "source_title": "OpenAI — Stargate Michigan groundbreaking",
       "captured_at": "2026-06-04",
@@ -3292,7 +3317,7 @@
       "id": "openai-saline-mi-community-grant-10m",
       "company_slug": "openai",
       "theme": "community_grants",
-      "statement": "The Stargate Michigan project includes a $10 million investment in the Saline Recreation Center, a community benefit commitment made by all consortium partners at the June 2026 groundbreaking.",
+      "statement": "That is why OpenAI is teaming up with Related Digital, Oracle, Walbridge, and Blackstone to contribute $10 million dollars toward improvements to the Saline Recreation Center, alongside contributions from Oracle and Related.",
       "source_url": "https://openai.com/index/stargate-michigan-data-center/",
       "source_title": "OpenAI — Stargate Michigan groundbreaking",
       "captured_at": "2026-06-04",
@@ -3318,7 +3343,8 @@
         "value": 1400,
         "unit": "mw",
         "kind": "capacity"
-      }
+      },
+      "review_note": "Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review."
     },
     {
       "id": "microsoft-water-intensity-40pct-2026",
@@ -3379,7 +3405,8 @@
       "source_url": "https://web.archive.org/web/20260630010702/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Meta_s-Huntsville-Data-Center.pdf",
       "source_title": "Meta's Huntsville Data Center — Info Sheet (Feb 2025 info sheet, archived copy)",
       "captured_at": "2026-10-19",
-      "published_at": "2025-02-01"
+      "published_at": "2025-02-01",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review."
     },
     {
       "id": "meta-huntsville-al-energy-tva",
@@ -3813,7 +3840,8 @@
       "source_title": "DataCenterDynamics — Google gets greenlight for Sand Springs (Project Spring) data center, Oklahoma",
       "captured_at": "2026-07-13",
       "project_id": "google-sand-springs-ok",
-      "published_at": "2026-02-05"
+      "published_at": "2026-02-05",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "microsoft-pecos-tx-ratepayer-pledge",
@@ -3916,7 +3944,8 @@
       "statement": "The next generation of AI infrastructure demands power that is reliable, abundant, clean, and at scale, and Aalo's nuclear reactors are built to meet that need. One of Crusoe's core values is to 'bend the arc of energy toward sustainability,' and within that value we embrace the principle of using Crusoe's market position to support and accelerate energy innovation.",
       "source_url": "https://www.datacenterdynamics.com/en/news/crusoe-partners-with-aalo-on-nuclear-powered-ai-data-center-deployment-at-idaho-national-lab/",
       "source_title": "DCD — Cully Cavness (Crusoe co-founder, president & CSO) on the Aalo SMR partnership",
-      "captured_at": "2026-08-03"
+      "captured_at": "2026-08-03",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "xai-southaven-engagement-turbine-removal",
@@ -3926,7 +3955,8 @@
       "statement": "[SpaceXAI has] entered into an agreed order with the Mississippi Department of Environmental Quality establishing a fixed removal timeline for all 69 of the temporary, mobile turbines. … We care deeply about being good neighbors and we regularly reconfigure power operations to reduce noise from the facility and minimize our impact on the local community.",
       "source_url": "https://www.datacenterdynamics.com/en/news/musk-confirms-fourth-spacexai-data-center-in-memphis-company-starts-removing-illegal-gas-turbines/",
       "source_title": "DCD — SpaceXAI statement on the MDEQ agreed order and turbine removal",
-      "captured_at": "2026-08-03"
+      "captured_at": "2026-08-03",
+      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review."
     },
     {
       "id": "google-clay-county-capacity-commitment-2026",
