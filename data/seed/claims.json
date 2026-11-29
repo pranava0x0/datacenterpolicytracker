@@ -6834,6 +6834,74 @@
       }
     },
     {
+      "id": "coreweave-energy-grid-upgrades-ratepayers",
+      "company_slug": "coreweave",
+      "theme": "energy",
+      "statement": "Our commitment is that we pay for the grid connection and infrastructure upgrades each project requires, so those costs are not passed on to ratepayers.",
+      "source_url": "https://www.coreweave.com/ai-data-center-development",
+      "source_title": "CoreWeave — AI data center development (commitments page)",
+      "captured_at": "2026-11-29",
+      "published_at": null,
+      "field_evidence": {
+        "statement": {
+          "value": "Our commitment is that we pay for the grid connection and infrastructure upgrades each project requires, so those costs are not passed on to ratepayers.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.coreweave.com/ai-data-center-development",
+              "title": "CoreWeave — AI data center development (commitments page)",
+              "quote": "Our commitment is that we pay for the grid connection and infrastructure upgrades each project requires, so those costs are not passed on to ratepayers.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "coreweave-water-closed-loop-standard",
+      "company_slug": "coreweave",
+      "theme": "water",
+      "statement": "Closed-loop cooling is our standard design for new builds wherever technically feasible.",
+      "source_url": "https://www.coreweave.com/ai-data-center-development",
+      "source_title": "CoreWeave — AI data center development (commitments page)",
+      "captured_at": "2026-11-29",
+      "published_at": null,
+      "field_evidence": {
+        "statement": {
+          "value": "Closed-loop cooling is our standard design for new builds wherever technically feasible.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.coreweave.com/ai-data-center-development",
+              "title": "CoreWeave — AI data center development (commitments page)",
+              "quote": "Closed-loop cooling is our standard design for new builds wherever technically feasible.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "oracle-community-grants-skills-charities-2026",
       "company_slug": "oracle",
       "theme": "community_grants",

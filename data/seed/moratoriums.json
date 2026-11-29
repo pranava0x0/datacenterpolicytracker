@@ -1231,18 +1231,18 @@
       "status": "enacted",
       "enacted_date": "2026-09-08",
       "effective_date": null,
-      "duration_months": 3,
-      "duration_description": "90 days (pause on accepting applications, adopted Sept. 8, 2026; replaced the one-year moratorium proposed in June)",
+      "duration_months": 9,
+      "duration_description": "90-day pause on accepting applications adopted Sept. 8, 2026 (replacing the one-year moratorium proposed in June); on Tuesday, Oct. 27, 2026 commissioners approved a six-month extension, keeping the pause in place through June 2027 (no day stated).",
       "power_threshold_mw": null,
       "key_reasons": [
         "energy",
         "water",
         "transparency"
       ],
-      "summary": "After directing staff in June 2026, at Commissioner Anthony Sabatini's urging, to draft a one-year moratorium, the Lake County Commission on Tuesday, September 8, 2026 voted unanimously to approve a 90-day pause on accepting any applications for large-scale data centers in unincorporated Lake County, to give the county time to write zoning and development regulations — including a possible conditional-use-permit requirement so that companies have no by-right entitlement to build such facilities. The pause cites Florida SB484 (signed May 7, 2026), which limits counties to time-limited pauses rather than permanent bans. Reported by Central Florida Public Media on September 9, 2026; the county's agenda portal had not posted the ordinance at capture (2026-09-22).",
+      "summary": "After directing staff in June 2026, at Commissioner Anthony Sabatini's urging, to draft a one-year moratorium, the Lake County Commission on Tuesday, September 8, 2026 voted unanimously to approve a 90-day pause on accepting any applications for large-scale data centers in unincorporated Lake County, to give the county time to write zoning and development regulations — including a possible conditional-use-permit requirement so that companies have no by-right entitlement to build such facilities. The pause cites Florida SB484 (signed May 7, 2026), which limits counties to time-limited pauses rather than permanent bans. Reported by Central Florida Public Media on September 9, 2026; the county's agenda portal had not posted the ordinance at capture (2026-09-22). On Tuesday, October 27, 2026, according to WFTV (October 28), Lake County commissioners approved a six-month extension of the moratorium, which would keep the pause in place through June 2027; no vote tally was reported.",
       "source_url": "https://www.cfpublic.org/politics/2026-09-09/lake-county-presses-pause-on-accepting-data-center-applications",
       "source_title": "Central Florida Public Media — Lake County presses pause on accepting data center applications",
-      "captured_at": "2026-09-22",
+      "captured_at": "2026-11-29",
       "sponsors": [
         "Commissioner Anthony Sabatini"
       ],
@@ -1262,6 +1262,10 @@
         {
           "url": "https://www.growthspotter.com/2026/07/14/lake-county-minneola-advance-policies-for-moratorium-on-new-data-centers/",
           "title": "GrowthSpotter — Lake County / Minneola advance data center moratorium policies (July 14, 2026)"
+        },
+        {
+          "url": "https://www.wftv.com/news/local/lake-county/lake-county-extends-data-center-moratorium-through-june-2027/KG6FG44XKNHHRHXSF2RVVKY3LY/",
+          "title": "WFTV — Lake County extends data center moratorium through June 2027 (Oct. 28, 2026)"
         }
       ],
       "state_code": "FL",

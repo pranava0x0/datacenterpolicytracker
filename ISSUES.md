@@ -114,7 +114,7 @@ Projects with important gaps:
 - **coreweave-hammond-in** (announced): claimed_investment_usd, claimed_jobs
 - **crusoe-childress-tx** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
 - **crusoe-inl-id** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
-- **crusoe-springfield-oh** (announced): claimed_investment_usd, capacity
+- **crusoe-springfield-oh** (announced): capacity
 - **crusoe-warrenton-mo** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **google-barber-county-ks** (announced): claimed_investment_usd, capacity, at_a_glance
 - **google-cedar-rapids-ia** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
