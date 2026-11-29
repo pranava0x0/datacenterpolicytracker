@@ -1820,8 +1820,25 @@ Optional value-bound evidence beside existing fields: statuses `supported` / `un
 - Obtain the original Synapse Mississippi study and underlying public utility
   agreement before making any site-specific cost-allocation finding. Do not
   reinstate Clinton/Ridgeland failure assessments from regional reporting.
-- Separate typed electrical demand, IT capacity and generation; preserve
-  phase/cohort boundaries and ranges before using those figures in totals.
-- Consider one canonical statement linked to multiple explicit site IDs to
-  avoid duplicate regional quotations. Keep existing IDs and URLs stable;
-  never infer a site relationship from proximity or a utility territory.
+- Implemented 2026-11-29: separate electrical, IT and generation capacity,
+  with phase/stage/qualifier metadata. Legacy capacities stay unclassified;
+  mixed capacity totals were replaced with counts of electrical disclosures.
+- Implemented 2026-11-29: four duplicate groups consolidated into canonical
+  statements with five stable aliases. Source and linkage reviews are separate;
+  Mississippi and Cheyenne site applicability remain explicit gaps.
+
+
+## 2026-11-29 — next primary-source checks
+
+- Obtain the original Tembo/Jupiter Star site filing before assigning Google's
+  702 MW Wyoming fuel-cell development to that campus. The primary Google
+  announcement does not name Tembo or Switchgrass; the generation field is null.
+- Follow the Project Eco (San Diego County, 500 MW proposal) and Nexus Hubbard
+  filing leads in `notes/refresh/2026-11-29/site-news-review.json`. No primary
+  planning record was obtained; neither is recorded as a committed project.
+- Drax's additional 500 MW is an ambition under a strategic partnership, subject
+  to consents and commercial decisions. Review the planning application and
+  tenant/FID announcements before changing its stage or treating it as contracted
+  campus capacity. The source's >£20B includes chips; it is not campus capex.
+- Continue the large legacy/unclassified values in the capacity review ledger;
+  unreadable, regional and unspecified-capacity sources remain unverified.

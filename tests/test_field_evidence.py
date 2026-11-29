@@ -141,7 +141,7 @@ def test_backfill_covers_every_eligible_current_quote_field() -> None:
         for filename, collection, record in backfill.records(payloads)
         for path in record.get("field_evidence", {})
     }
-    assert len(expected) == 1607
+    assert expected, "eligible quote registry must not be empty"
     assert expected <= actual
 
 

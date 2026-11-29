@@ -1,0 +1,34 @@
+{
+  "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/": {
+    "status": 200,
+    "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/",
+    "accessed_at": "2026-11-29",
+    "text_sha256": "63f55a1f4fa1335def33f983a72bde9688ba10591b5425e56c770e3cd530c07e",
+    "text_length": 8385,
+    "readable": true
+  },
+  "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/": {
+    "status": 200,
+    "final_url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+    "accessed_at": "2026-11-29",
+    "text_sha256": "c67f48f74419984f0d1baca151e305314c7595ae9224a6674521303b99e08d80",
+    "text_length": 11342,
+    "readable": true
+  },
+  "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers": {
+    "status": 200,
+    "final_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+    "accessed_at": "2026-11-29",
+    "text_sha256": "a86c2330fc149a108387cb7674a3981c1bdac454c9ebde6e0a83fe5a140ab91f",
+    "text_length": 12051,
+    "readable": true
+  },
+  "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs": {
+    "status": 200,
+    "final_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+    "accessed_at": "2026-11-29",
+    "text_sha256": "ebe6b9001acc2f6ace446b89d46040b1be911462e075f7db0425ab7b847a4824",
+    "text_length": 16000,
+    "readable": true
+  }
+}

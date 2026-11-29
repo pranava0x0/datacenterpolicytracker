@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+    "status": 200,
+    "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+    "text_sha256": "1e05ae65442f579c1bc9171487d7a2abfc9cf0648a2603f582ce970beaeb34ed",
+    "checked_at": "2026-11-29"
+  },
+  {
+    "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+    "status": 200,
+    "final_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+    "text_sha256": "9209cc040a4ecacae3cce986af9f5a3d70dc925e8b17d7f1e3e27641eff97eeb",
+    "checked_at": "2026-11-29"
+  },
+  {
+    "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+    "status": 200,
+    "final_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+    "text_sha256": "be703bb78225da4bb533424e5ab3c37d1acfb72a352eab3c218fe8dd4464b67c",
+    "checked_at": "2026-11-29"
+  }
+]

@@ -764,8 +764,8 @@ class TestProjectPhysicalMetrics:
 
     def test_power_renders_as_gw_at_1000_plus(self, page: Page, base_url: str):
         self._open(page, base_url, "brookfield-paducah-ky")
-        text = page.locator("#d-power").text_content() or ""
-        assert "up to 1.8 gigawatts (GW)" in text
+        text = page.locator("#d-electrical-capacity").text_content() or ""
+        assert "up to 1.8 GW" in text
         assert page.evaluate("formatPower(1500)") == "1.5 GW"
 
     def test_gpu_count_renders_for_disclosed_sites(self, page: Page, base_url: str):
@@ -3936,13 +3936,18 @@ class TestIssues78And79:
         # Totals: a withdrawn site's MW / jobs / investment are not counted.
         # (Sonnet review of #82: the capex-only check passed without the fix,
         # because both withdrawn sites have no investment figure.)
-        for field, key in [("power_mw", "power_mw"), ("claimed_jobs", "jobs"), ("claimed_investment_usd", "capex")]:
+        for field, key in [("claimed_jobs", "jobs"), ("claimed_investment_usd", "capex")]:
             live = page.evaluate(f"() => state.projects.filter(isLiveProject).reduce((a, p) => a + (p.{field} || 0), 0)")
             every = page.evaluate(f"() => state.projects.reduce((a, p) => a + (p.{field} || 0), 0)")
             rollup = page.evaluate(f"() => buildCompanyRollups().reduce((a, r) => a + r.{key}, 0)")
             assert rollup == live, field
-        assert page.evaluate("() => state.projects.some(p => !isLiveProject(p) && (p.power_mw || p.claimed_jobs))"), \
-            "fixture lost its withdrawn site with figures; this test would prove nothing"
+        # Capacity rollups now count electrical disclosures, never mixed MW.
+        # Give a withdrawn fixture a typed capacity so counting it would fail.
+        page.evaluate("() => { state.projects.find(p => !isLiveProject(p)).electrical_capacity_mw = 9999; }")
+        assert page.evaluate("() => buildCompanyRollups().reduce((a, r) => a + r.electrical_capacity_sites, 0)") == \
+            page.evaluate("() => state.projects.filter(isLiveProject).filter(p => p.electrical_capacity_mw != null).length")
+        assert page.evaluate("() => state.projects.filter(p => p.electrical_capacity_mw != null).length") > \
+            page.evaluate("() => state.projects.filter(isLiveProject).filter(p => p.electrical_capacity_mw != null).length")
         # A withdrawn site is history, not a contested one.
         assert not page.evaluate("() => state.projects.filter(p => !isLiveProject(p)).some(isContestedSite)")
 

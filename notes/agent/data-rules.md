@@ -724,3 +724,23 @@ clear it with the rest of the evidence if the bound value changes. Generation
 and IT capacity do not verify `power_mw` electricity-demand figures. Removing
 an unsupported figure leaves null, not zero; archive the original in the
 curation ledger. Do not rerun the historical backfill after later curation.
+
+
+### Capacity types and canonical statements — 2026-11-29
+
+`electrical_capacity_mw`, `it_capacity_mw` and `generation_capacity_mw` are
+independent source quantities, never three interchangeable names for MW.
+Legacy `power_mw` now means unclassified reported capacity, superseding its
+former electrical description. Do not bulk relabel it. Keep source qualifiers
+and phases in field evidence and in `value_as_stated`. Battery storage power is
+not pure generation: Paducah's 4.6 GW resource total contains 2 GW gas and
+2.6 GW storage; the generation field holds only the gas upper bound.
+
+One canonical `Claim` can carry `project_ids` and retired `aliases`. Existing
+single `project_id` input remains supported; mixed legacy/multi-site input
+must agree. Aliases cannot collide with another statement. Store site-list
+review as value-bound `field_evidence.project_ids`; a verified quotation does
+not verify its applicability at every site. Preserve originals, source dates
+and conflicting metadata in the dated migration ledger. A formal-agreement
+metadata conflict is null, not a new curated grade, and must survive compact
+JSON. Migration-only duplicate removal is not a removed statement/news event.

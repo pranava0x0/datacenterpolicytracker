@@ -1,0 +1,445 @@
+[
+  {
+    "record_id": "meta-richland-la",
+    "field": "it_capacity_mw",
+    "before": null,
+    "after": 5000,
+    "prior_evidence": null,
+    "source_url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history"
+  },
+  {
+    "record_id": "sb-energy-piketon-oh",
+    "field": "generation_capacity_mw",
+    "before": null,
+    "after": 10000,
+    "prior_evidence": null,
+    "source_url": "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai"
+  },
+  {
+    "record_id": "oracle-dona-ana-nm",
+    "field": "generation_capacity_mw",
+    "before": null,
+    "after": 2450,
+    "prior_evidence": null,
+    "source_url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/"
+  },
+  {
+    "record_id": "brookfield-paducah-ky",
+    "field": "electrical_capacity_mw",
+    "before": null,
+    "after": 1800,
+    "prior_evidence": null,
+    "source_url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs"
+  },
+  {
+    "record_id": "brookfield-paducah-ky",
+    "field": "it_capacity_mw",
+    "before": null,
+    "after": 1200,
+    "prior_evidence": null,
+    "source_url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs"
+  },
+  {
+    "record_id": "brookfield-paducah-ky",
+    "field": "generation_capacity_mw",
+    "before": null,
+    "after": 2000,
+    "prior_evidence": null,
+    "source_url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs"
+  },
+  {
+    "record_id": "brookfield-paducah-ky",
+    "field": "power_mw",
+    "before": 1800,
+    "after": null,
+    "prior_evidence": {
+      "value": 1800,
+      "status": "supported",
+      "basis": "source_review",
+      "scope": "Paducah campus at full construction in 2032; utility capacity distinguished from compute capacity and generation",
+      "unit": "MW",
+      "source_unit": "GW",
+      "currency": null,
+      "job_category": null,
+      "as_of": "2026-07-29",
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "1,800MW is the converted upper bound for campus utility capacity; do not substitute 1.2GW compute or 4.6GW generation.",
+      "sources": [
+        {
+          "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+          "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
+          "quote": "Once fully constructed in 2032, the campus will support up to 1.8 gigawatts (GW) of utility capacity and over 1.2 GW of compute capacity — backed by up to 4.6 GW of dedicated generation resources",
+          "published_at": null
+        }
+      ],
+      "value_as_stated": "up to 1.8 gigawatts (GW)"
+    },
+    "reason": "Reclassified into explicit capacity type; not counted twice."
+  },
+  {
+    "record_id": "openai-effingham-county-ga",
+    "field": "electrical_capacity_mw",
+    "before": null,
+    "after": 3200,
+    "prior_evidence": null,
+    "source_url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/"
+  },
+  {
+    "record_id": "openai-effingham-county-ga",
+    "field": "power_mw",
+    "before": 3200,
+    "after": null,
+    "prior_evidence": {
+      "value": 3200,
+      "status": "supported",
+      "basis": "source_review",
+      "scope": "Project Camellia, Effingham County; contracted utility power, phased 2028–2032",
+      "unit": "MW",
+      "source_unit": "GW",
+      "currency": null,
+      "job_category": null,
+      "as_of": "2026-07-22",
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "3.2GW converts to 3,200MW; source explicitly identifies contracted project power and delivery phasing.",
+      "sources": [
+        {
+          "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+          "title": "OpenAI -- Building AI infrastructure with the Effingham County community",
+          "quote": "we are contracting with Georgia Power Company for 3.2 gigawatts of power which will be delivered in phases between 2028 and 2032.",
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Reclassified into explicit capacity type; not counted twice."
+  },
+  {
+    "record_id": "xai-cochise-az",
+    "field": "electrical_capacity_mw",
+    "before": null,
+    "after": 6000,
+    "prior_evidence": null,
+    "source_url": "https://www.cochise.az.gov/1014/Data-Centers"
+  },
+  {
+    "record_id": "xai-cochise-az",
+    "field": "power_mw",
+    "before": 6000,
+    "after": null,
+    "prior_evidence": {
+      "value": 6000,
+      "status": "supported",
+      "basis": "source_review",
+      "scope": "Proposed SU26-22 campus; applicant estimate at full build-out; pending review",
+      "unit": "MW",
+      "source_unit": "GW",
+      "currency": null,
+      "job_category": null,
+      "as_of": "2026-11-12",
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "6GW equals 6,000MW; county explicitly labels it estimated electrical demand and applicant-provided, not independently verified or approved.",
+      "sources": [
+        {
+          "url": "https://www.cochise.az.gov/1014/Data-Centers",
+          "title": "Cochise County — SU26-22 application status, November 6, 2026",
+          "quote": "with an estimated electrical demand of 6 gigawatts at full build-out",
+          "published_at": null
+        }
+      ],
+      "value_as_stated": "estimated electrical demand of 6 gigawatts at full build-out"
+    },
+    "reason": "Reclassified into explicit capacity type; not counted twice."
+  },
+  {
+    "record_id": "openai-saline-mi",
+    "field": "power_mw",
+    "before": 1400,
+    "after": 1000,
+    "prior_evidence": {
+      "value": 1400,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://openai.com/index/stargate-michigan-data-center/",
+          "title": "OpenAI — Stargate Michigan",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "source_url": "https://openai.com/index/stargate-michigan-data-center/"
+  },
+  {
+    "record_id": "aws-new-carlisle-in",
+    "field": "power_mw",
+    "before": 2200,
+    "after": 2200,
+    "prior_evidence": {
+      "value": 2200,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://www.insideindianabusiness.com/articles/amazon-web-services-plans-11b-data-center-campus-near-south-bend",
+          "title": "Inside INdiana Business — Amazon Web Services plans $11B data center campus near South Bend (Apr 2024)",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "google-gray-county-tx",
+    "field": "power_mw",
+    "before": 1000,
+    "after": 1000,
+    "prior_evidence": {
+      "value": 1000,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/meitner-energy-center/",
+          "title": "Google Blog — Meitner Energy Center (June 4, 2026)",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "openai-port-washington-wi",
+    "field": "power_mw",
+    "before": 1300,
+    "after": 1300,
+    "prior_evidence": {
+      "value": 1300,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
+          "title": "Vantage Data Centers — joint Port Washington site announcement with Oracle and OpenAI (October 22, 2025)",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "aws-cumberland-pa",
+    "field": "power_mw",
+    "before": 1920,
+    "after": 1920,
+    "prior_evidence": {
+      "value": 1920,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
+          "title": "Amazon — statewide Pennsylvania data center investment (June 9, 2025)",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "google-new-florence-mo",
+    "field": "power_mw",
+    "before": 1200,
+    "after": 1200,
+    "prior_evidence": {
+      "value": 1200,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
+          "title": "Google Deepens Missouri Roots with New Data Center, Energy, and Community Investments (PR Newswire)",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "meta-lebanon-in",
+    "field": "power_mw",
+    "before": 1000,
+    "after": 1000,
+    "prior_evidence": {
+      "value": 1000,
+      "status": "supported",
+      "basis": "source_review",
+      "scope": "Meta Lebanon site; published capacity; converted GW to MW",
+      "unit": "MW",
+      "source_unit": "GW",
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The exact cited passage supports this field at the stated site scope.",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+          "title": "Meta — Lebanon Indiana data center marks milestone AI investment (Feb 11 2026)",
+          "quote": "“designed to deliver 1GW of capacity”",
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "meta-el-paso-tx",
+    "field": "power_mw",
+    "before": 1000,
+    "after": 1000,
+    "prior_evidence": {
+      "value": 1000,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
+          "title": "Meta Newsroom — Meta Announces New Venture With BlackRock To Develop Data Center in El Paso (Jul 28 2026)",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "google-van-buren-mi",
+    "field": "power_mw",
+    "before": 1000,
+    "after": 1000,
+    "prior_evidence": {
+      "value": 1000,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-reliability-michigan/",
+          "title": "Scaling clean energy and reliability in Michigan",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  },
+  {
+    "record_id": "crusoe-childress-tx",
+    "field": "power_mw",
+    "before": 1000,
+    "after": 1000,
+    "prior_evidence": {
+      "value": 1000,
+      "status": "unverified",
+      "basis": "unmatched",
+      "scope": null,
+      "unit": "MW",
+      "source_unit": null,
+      "currency": null,
+      "job_category": null,
+      "as_of": null,
+      "event_date": null,
+      "checked_at": "2026-11-28",
+      "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+      "sources": [
+        {
+          "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+          "title": "Crusoe — Crusoe and Lancium Announce 1.0 Gigawatt AI Data Center Campus in Childress, Texas",
+          "quote": null,
+          "published_at": null
+        }
+      ]
+    },
+    "reason": "Unresolved source scope/type, no numeric promotion."
+  }
+]

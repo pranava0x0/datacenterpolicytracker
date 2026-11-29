@@ -1,0 +1,373 @@
+{
+  "audit_date": "2026-11-29",
+  "scope": "Recent site news, prioritizing 2026-11-08 through 2026-11-29 and material recent 500MW+ commitments; existing site inventory checked before treating a report as new.",
+  "limits": {
+    "search_queries_max": 8,
+    "search_queries_used": 8,
+    "page_fetches_max": 18,
+    "page_fetches_used": 16
+  },
+  "checked_urls": [
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/?page=1&save-markdown=true",
+      "final_url": "https://www.datacenterdynamics.com/en/news/?page=1&save-markdown=true",
+      "status": "fetched_listing",
+      "capture_date": "2026-11-29",
+      "publication_date": null,
+      "excerpt": "27 Nov 2026 — Nexus DC files to build two data center buildings at site in Hubbard, Texas; 26 Nov 2026 — 500MW data center project planned outside San Diego, California; Spanish renewable firm Ignis behind project.",
+      "use": "Discovery only; article details and primary corroboration not yet fetched.",
+      "event_date": null,
+      "exact_source_excerpt": "27 Nov 2026 — Nexus DC files to build two data center buildings at site in Hubbard, Texas; 26 Nov 2026 — 500MW data center project planned outside San Diego, California; Spanish renewable firm Ignis behind project.",
+      "primary_corroboration": null,
+      "capacity": null,
+      "source_described_stage": null,
+      "linked_existing_site_ids": [],
+      "duplicate_status": null,
+      "unresolved": []
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "status": "fetched_primary",
+      "capture_date": "2026-11-29",
+      "publication_date": "2026-11-05",
+      "excerpt": "Today, we are announcing our first data center in the state of Wyoming, in partnership with Tallgrass Energy, Black Hills Energy, American Electric Power (AEP), and Related Digital. Google is making a long-term, $17 billion investment in the Cowboy State, designed to deliver lasting benefits for Laramie County families and businesses. ... The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS).",
+      "primary_corroboration": "Google company newsroom; same page.",
+      "capacity": {
+        "value": 702,
+        "unit": "MW",
+        "type": "fuel-cell generation, not site electrical demand",
+        "stage": "contracted component within existing Project Tembo record"
+      },
+      "linked_existing_site_ids": [
+        "google-cheyenne-tembo-wy"
+      ],
+      "duplicate_status": "Existing record source: Google-cheyenne-tembo-wy",
+      "unresolved": [
+        "Release does not name Tembo but exactly matches its project_page_url."
+      ],
+      "event_date": "2026-11-05",
+      "exact_source_excerpt": "Today, we are announcing our first data center in the state of Wyoming, in partnership with Tallgrass Energy, Black Hills Energy, American Electric Power (AEP), and Related Digital. Google is making a long-term, $17 billion investment in the Cowboy State, designed to deliver lasting benefits for Laramie County families and businesses. ... The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS).",
+      "source_described_stage": "First Wyoming data center announced; 702MW AEP-contracted fuel-cell generation component described."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/tag/amazon-data-centers",
+      "final_url": "https://www.aboutamazon.com/news/tag/amazon-data-centers",
+      "status": "fetched_listing",
+      "capture_date": "2026-11-29",
+      "publication_date": null,
+      "excerpt": "Nov. 25, 2026: Amazon data centers: How much water do they really use?; Nov. 18, 2026: Amazon data center communities: Here’s what’s happening near data centers across the US in 2026; Nov. 11, 2026: AWS to launch first cloud infrastructure region in Chile, investing more than $4 billion.",
+      "use": "Discovery only; exact articles not yet fetched.",
+      "event_date": null,
+      "exact_source_excerpt": "Nov. 25, 2026: Amazon data centers: How much water do they really use?; Nov. 18, 2026: Amazon data center communities: Here’s what’s happening near data centers across the US in 2026; Nov. 11, 2026: AWS to launch first cloud infrastructure region in Chile, investing more than $4 billion.",
+      "primary_corroboration": null,
+      "capacity": null,
+      "source_described_stage": null,
+      "linked_existing_site_ids": [],
+      "duplicate_status": null,
+      "unresolved": []
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/?google_preview=neftshcwnbayl-xzjaywl4gplaaiaycagkcfyrgnvqe&iu=21796610478&term=construction-site-selection",
+      "final_url": "https://www.datacenterdynamics.com/en/news/?google_preview=neftshcwnbayl-xzjaywl4gplaaiaycagkcfyrgnvqe&iu=21796610478&term=construction-site-selection",
+      "status": "fetched_listing",
+      "capture_date": "2026-11-29",
+      "publication_date": null,
+      "excerpt": "Listing content is stale (16 July 2026 articles), so not useful for the current date window.",
+      "use": "Checked as a construction/site-selection index; no current-window result extractable from this page.",
+      "event_date": null,
+      "exact_source_excerpt": "Listing content is stale (16 July 2026 articles), so not useful for the current date window.",
+      "primary_corroboration": null,
+      "capacity": null,
+      "source_described_stage": null,
+      "linked_existing_site_ids": [],
+      "duplicate_status": null,
+      "unresolved": []
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/nexus-dc-files-to-build-two-data-center-buildings-at-site-in-hubbard-texas/",
+      "final_url": "https://www.datacenterdynamics.com/en/news/nexus-dc-files-to-build-two-data-center-buildings-at-site-in-hubbard-texas/",
+      "status": "fetched_secondary_discovery",
+      "capture_date": "2026-11-29",
+      "publication_date": "2026-11-27",
+      "excerpt": "The two new buildings are expected to each span 491,378 sq ft (45,650 sqm), and both are slated for completion in January 2028. The estimated cost of the buildings is $400 million. ... While not confirmed, news surfaced last December that the company was targeting a 600MW gas-powered data center in Hubbard.",
+      "primary_corroboration": null,
+      "use": "No 600MW claim accepted; both the capacity report and developer/customer attribution remain unconfirmed in this article.",
+      "event_date": null,
+      "exact_source_excerpt": "The two new buildings are expected to each span 491,378 sq ft (45,650 sqm), and both are slated for completion in January 2028. The estimated cost of the buildings is $400 million. ... While not confirmed, news surfaced last December that the company was targeting a 600MW gas-powered data center in Hubbard.",
+      "capacity": null,
+      "source_described_stage": null,
+      "linked_existing_site_ids": [],
+      "duplicate_status": null,
+      "unresolved": [],
+      "source_excerpts": [
+        "The two new buildings are expected to each span 491,378 sq ft (45,650 sqm), and both are slated for completion in January 2028. The estimated cost of the buildings is $400 million. DCD has reached out to determine whether the $400 million accounts for each data center building or the entire site.",
+        "While not confirmed, news surfaced last December that the company was targeting a 600MW gas-powered data center in Hubbard."
+      ]
+    },
+    {
+      "url": "https://www.datacenterdynamics.com/en/news/500mw-data-center-project-planned-outside-san-diego-california/",
+      "final_url": "https://www.datacenterdynamics.com/en/news/500mw-data-center-project-planned-outside-san-diego-california/",
+      "status": "fetched_secondary_discovery",
+      "capture_date": "2026-11-29",
+      "publication_date": "2026-11-26",
+      "excerpt": "Set on 177 acres, the project could total 500MW at full build-out. Spanish renewable energy firm Ignis is reportedly the company behind the development. ... An Ignis spokesperson told local press the project is still in the planning stage. ‘We have not done an application, so this project right now is nothing more than a consultation to the county to assess what the permitting path will be…’ Tahir Fazal said.",
+      "primary_corroboration": "San Diego County public-records request portal for request 26-6765 was fetched but contained no readable content: https://pra.sandiegocounty.gov/requests/26-6765",
+      "use": "Unresolved lead only; not a confirmed 500MW commitment or filed project.",
+      "event_date": null,
+      "exact_source_excerpt": "Set on 177 acres, the project could total 500MW at full build-out. Spanish renewable energy firm Ignis is reportedly the company behind the development. ... An Ignis spokesperson told local press the project is still in the planning stage. ‘We have not done an application, so this project right now is nothing more than a consultation to the county to assess what the permitting path will be…’ Tahir Fazal said.",
+      "capacity": null,
+      "source_described_stage": null,
+      "linked_existing_site_ids": [],
+      "duplicate_status": null,
+      "unresolved": [],
+      "source_excerpts": [
+        "Set on 177 acres, the project could total 500MW at full build-out.",
+        "An Ignis spokesperson told local press the project is still in the planning stage.",
+        "“We have not done an application, so this project right now is nothing more than a consultation to the county to assess what the permitting path will be, to assess whether there are any limitations that are in place for this project,” Tahir Fazal said."
+      ]
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
+      "final_url": "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
+      "status": "fetched_primary",
+      "capture_date": "2026-11-29",
+      "publication_date": "2026-11-11",
+      "excerpt": "The new South America (Chile) Region will mean those organizations can now run workloads and store content locally, with lower latency for end users across the entire Southern Cone and neighboring markets.",
+      "primary_corroboration": "Amazon/AWS official newsroom, same page.",
+      "use": "Regional cloud launch, not a named physical campus or published MW figure; excluded from site findings.",
+      "event_date": null,
+      "exact_source_excerpt": "The new South America (Chile) Region will mean those organizations can now run workloads and store content locally, with lower latency for end users across the entire Southern Cone and neighboring markets.",
+      "capacity": null,
+      "source_described_stage": null,
+      "linked_existing_site_ids": [],
+      "duplicate_status": null,
+      "unresolved": []
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "final_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "status": "fetched_primary",
+      "capture_date": "2026-11-29",
+      "publication_date": "2026-11-23",
+      "excerpt": "November 18, 2026 9:38 AM — Amazon opens first outdoor Think Big Space in Warren County. Earlier this month, Amazon and the Vicksburg Warren School District opened a new Amazon Think Big Space at Warren Central Intermediate School in Vicksburg, Mississippi. ... In November 2025, Amazon announced plans to invest at least $3 billion in Warren County to build a state-of-the-art data center, creating at least 200 new jobs on campus and supporting hundreds more across the community.",
+      "primary_corroboration": "Amazon official live blog, same page.",
+      "use": "New community/workforce update tied to tracked Amazon Warren County site; site announcement itself is already in inventory.",
+      "event_date": null,
+      "exact_source_excerpt": "November 18, 2026 9:38 AM — Amazon opens first outdoor Think Big Space in Warren County. Earlier this month, Amazon and the Vicksburg Warren School District opened a new Amazon Think Big Space at Warren Central Intermediate School in Vicksburg, Mississippi. ... In November 2025, Amazon announced plans to invest at least $3 billion in Warren County to build a state-of-the-art data center, creating at least 200 new jobs on campus and supporting hundreds more across the community.",
+      "capacity": null,
+      "source_described_stage": "Amazon reports a Warren County school/community opening; data-center campus is an existing announced site.",
+      "linked_existing_site_ids": [
+        "amazon-vicksburg-ms"
+      ],
+      "duplicate_status": "Existing campus; this community update is new to its inventory timeline.",
+      "unresolved": [
+        "Opening day is not stated; source says earlier in November."
+      ],
+      "source_excerpts": [
+        "Earlier this month, Amazon and the Vicksburg Warren School District opened a new Amazon Think Big Space at Warren Central Intermediate School in Vicksburg, Mississippi. It is the first Think Big Space in Warren County and Amazon’s first outdoor Think Big Space.",
+        "In November 2025, Amazon announced plans to invest at least $3 billion in Warren County to build a state-of-the-art data center, creating at least 200 new jobs on campus and supporting hundreds more across the community."
+      ]
+    },
+    {
+      "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+      "final_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+      "status": "fetched_primary",
+      "capture_date": "2026-11-29",
+      "publication_date": "2026-11-03",
+      "excerpt": "Drax confirms that it has signed an agreement to develop a strategic partnership with Brookfield and Radiant ... to jointly develop, deliver and operate an AI data centre on the Drax Power Station estate. ... Strategic partnership targeting development of >1GW data centre ... Phase 1: targeting up to 100MW ... Phase 2: ambition to ramp up to an additional 500MW of capacity between 2028 and 2031.",
+      "primary_corroboration": "Drax company announcement / RNS, same page.",
+      "use": "Material recent company-announced partnership; not described as a committed or approved 1GW project.",
+      "event_date": null,
+      "exact_source_excerpt": "Drax confirms that it has signed an agreement to develop a strategic partnership with Brookfield and Radiant ... to jointly develop, deliver and operate an AI data centre on the Drax Power Station estate. ... Strategic partnership targeting development of >1GW data centre ... Phase 1: targeting up to 100MW ... Phase 2: ambition to ramp up to an additional 500MW of capacity between 2028 and 2031.",
+      "capacity": {
+        "value": ">1,000",
+        "unit": "MW",
+        "type": "data-center capacity, basis unspecified",
+        "stage": "strategic partnership target, not approval or construction"
+      },
+      "source_described_stage": "Signed strategic-partnership agreement; overall >1GW target, phase1 up to100MW subject to approvals/FID/tenant, phase2 500MW an ambition.",
+      "linked_existing_site_ids": [],
+      "duplicate_status": "No matching Drax site in inventory",
+      "unresolved": [
+        "The release distinguishes existing site grid/generation resources from proposed data-center capacity.",
+        "Exact signing date unstated."
+      ],
+      "source_excerpts": [
+        "Drax confirms that it has signed an agreement to develop a strategic partnership with Brookfield and Radiant, Brookfield’s UK-headquartered AI infrastructure platform, to jointly develop, deliver and operate an AI data centre on the Drax Power Station estate in the north of England.",
+        "Strategic partnership targeting development of >1GW data centre at Drax Power Station",
+        "Phase 1: targeting up to 100MW, operational from Q1 2028",
+        "Phase 2: ambition to ramp up to an additional 500MW of capacity between 2028 and 2031."
+      ]
+    },
+    {
+      "url": "https://pra.sandiegocounty.gov/requests/26-6765",
+      "final_url": "https://pra.sandiegocounty.gov/requests/26-6765",
+      "status": "fetched_empty",
+      "capture_date": "2026-11-29",
+      "publication_date": null,
+      "excerpt": null,
+      "use": "County request landing page returned zero readable lines; no corroborating application or capacity record found here.",
+      "event_date": null,
+      "exact_source_excerpt": null,
+      "primary_corroboration": null,
+      "capacity": null,
+      "source_described_stage": null,
+      "linked_existing_site_ids": [],
+      "duplicate_status": null,
+      "unresolved": []
+    }
+  ],
+  "findings": [
+    {
+      "name": "Google Wyoming data center (Laramie County)",
+      "linked_existing_site_ids": [
+        "google-cheyenne-tembo-wy"
+      ],
+      "event_date": "2026-11-05",
+      "publication_date": "2026-11-05",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "source_excerpt": "Today, we are announcing our first data center in the state of Wyoming, in partnership with Tallgrass Energy, Black Hills Energy, American Electric Power (AEP), and Related Digital. Google is making a long-term, $17 billion investment in the Cowboy State, designed to deliver lasting benefits for Laramie County families and businesses. The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS).",
+      "primary_corroboration": [
+        {
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+          "excerpt": "Google company announcement and project description."
+        }
+      ],
+      "capacity": {
+        "value": 702,
+        "unit": "MW",
+        "type": "planned fuel-cell generation capacity; not data-center electrical demand",
+        "stage": "generation component contracted with AEP; data-center site announced"
+      },
+      "source_described_stage": "Google announces its first Wyoming data center and states the project is contracted with AEP for a planned fuel-cell development.",
+      "duplicate_status": "Not a new physical site: the same Google URL is already the Project Tembo record’s project_page_url; the announcement is best treated as a 702MW generation-component update. It does not replace the existing 2,700MW campus-capacity figure.",
+      "unresolved": [
+        "Google’s release does not name Project Tembo or Switchgrass, but its URL is already attached to that tracked record and the Laramie County/Google context aligns.",
+        "No site electrical demand or IT capacity stated.",
+        "$17B is described as a Cowboy State investment, not explicitly as site-only."
+      ]
+    },
+    {
+      "name": "AI data centre at Drax Power Station, North Yorkshire, England",
+      "linked_existing_site_ids": [],
+      "event_date": null,
+      "publication_date": "2026-11-03",
+      "source_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+      "source_excerpt": "Drax confirms that it has signed an agreement to develop a strategic partnership with Brookfield and Radiant ... to jointly develop, deliver and operate an AI data centre on the Drax Power Station estate in the north of England. ... Strategic partnership targeting development of >1GW data centre at Drax Power Station; Phase 1: targeting up to 100MW, operational from Q1 2028; Phase 2: ambition to ramp up to an additional 500MW of capacity between 2028 and 2031.",
+      "primary_corroboration": [
+        {
+          "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+          "excerpt": "Drax RNS/company announcement; signed strategic-partnership agreement with Brookfield and Radiant."
+        }
+      ],
+      "capacity": {
+        "value": ">1,000",
+        "unit": "MW",
+        "type": "data-centre capacity (basis not specified)",
+        "stage": "target under signed strategic partnership, not approved/under construction"
+      },
+      "source_described_stage": "Phase 1 is a target for up to 100MW of compute capacity with commercial operations targeted from early 2028, subject to planning, regulatory/network approvals, a tenant, commercial agreements and final investment decision. Phase 2 is an ambition for options to develop an additional 500MW during 2028–2031, subject to consents. Phase 3 is additional post-2031 ambition.",
+      "duplicate_status": "Drax Power Station campus absent from current site inventory; announcement is Nov 3, outside the preferred Nov 8–29 window but qualifies as a material recent partnership.",
+      "unresolved": [
+        "Do not interpret 4GW grid access or 2.6GW existing dispatchable generation as campus demand; those are station resources.",
+        "Phase 2 is described as ambition/options, not a signed capacity contract; no tenant/final investment decision stated.",
+        "Potential investment >£20B includes semiconductor chips and is not a site-only data-center construction cost.",
+        "Exact date the partnership agreement was signed is not stated; Nov 3 is publication/announcement date only."
+      ],
+      "source_excerpts": [
+        "Drax confirms that it has signed an agreement to develop a strategic partnership with Brookfield and Radiant, Brookfield’s UK-headquartered AI infrastructure platform, to jointly develop, deliver and operate an AI data centre on the Drax Power Station estate in the north of England.",
+        "Strategic partnership targeting development of >1GW data centre at Drax Power Station",
+        "Phase 1: targeting up to 100MW, operational from Q1 2028",
+        "Phase 2: ambition to ramp up to an additional 500MW of capacity between 2028 and 2031."
+      ]
+    },
+    {
+      "name": "Amazon Warren County campus community/workforce update (Vicksburg, Mississippi)",
+      "linked_existing_site_ids": [
+        "amazon-vicksburg-ms"
+      ],
+      "event_date": null,
+      "publication_date": "2026-11-18",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "source_excerpt": "Earlier this month, Amazon and the Vicksburg Warren School District opened a new Amazon Think Big Space at Warren Central Intermediate School in Vicksburg, Mississippi. It is the first Think Big Space in Warren County and Amazon’s first outdoor Think Big Space. ... In November 2025, Amazon announced plans to invest at least $3 billion in Warren County to build a state-of-the-art data center, creating at least 200 new jobs on campus and supporting hundreds more across the community.",
+      "primary_corroboration": [
+        {
+          "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+          "excerpt": "Amazon’s Nov. 18 live-blog entry describes the school opening; the exact event day is not stated."
+        }
+      ],
+      "capacity": null,
+      "source_described_stage": "Community education space opened earlier in November; the linked data-center campus was announced in 2025 and this update does not report a capacity or development-stage change.",
+      "duplicate_status": "The Warren County campus is already in inventory; this Nov. 18 school opening/community update was not present in its timeline.",
+      "unresolved": [
+        "Event day for the opening is not specified; do not infer it from publication date.",
+        "This is not a newly announced data-center capacity commitment or formal community-benefit agreement."
+      ],
+      "source_excerpts": [
+        "Earlier this month, Amazon and the Vicksburg Warren School District opened a new Amazon Think Big Space at Warren Central Intermediate School in Vicksburg, Mississippi. It is the first Think Big Space in Warren County and Amazon’s first outdoor Think Big Space.",
+        "In November 2025, Amazon announced plans to invest at least $3 billion in Warren County to build a state-of-the-art data center, creating at least 200 new jobs on campus and supporting hundreds more across the community."
+      ]
+    }
+  ],
+  "searches_without_hits": [],
+  "exhausted_leads": [
+    {
+      "lead": "Amazon Somervell County, Texas",
+      "status": "inventory_duplicate",
+      "reason": "Inventory already contains the Nov 5 official live-blog announcement. It describes at least 550 full-time jobs plus thousands of construction jobs, but no 500MW+ capacity; not repeated as a new site."
+    },
+    {
+      "lead": "OpenAI/SB Energy Milam County compact",
+      "status": "inventory_duplicate",
+      "reason": "Inventory already contains the Nov 9 compact update/source. No new site announcement."
+    },
+    {
+      "lead": "Project Eco, Jacumba Hot Springs / San Diego County, California",
+      "status": "unresolved_secondary_lead",
+      "publication_date": "2026-11-26",
+      "url": "https://www.datacenterdynamics.com/en/news/500mw-data-center-project-planned-outside-san-diego-california/",
+      "excerpt": "The project could total 500MW at full build-out. ... An Ignis spokesperson told local press the project is still in the planning stage. ‘We have not done an application, so this project right now is nothing more than a consultation to the county…’ Tahir Fazal said.",
+      "capacity_type": "Reported data-center capacity, electrical-vs-IT basis not specified; 500MW is a possible full-build figure, not a committed capacity.",
+      "reason": "No application filed per named spokesperson quote; DCD source is discovery reporting, and the county records request page was empty. Do not treat as a confirmed project or 500MW commitment."
+    },
+    {
+      "lead": "Nexus DC Hubbard, Texas",
+      "status": "unresolved_secondary_lead",
+      "publication_date": "2026-11-27",
+      "url": "https://www.datacenterdynamics.com/en/news/nexus-dc-files-to-build-two-data-center-buildings-at-site-in-hubbard-texas/",
+      "excerpt": "While not confirmed, news surfaced last December that the company was targeting a 600MW gas-powered data center in Hubbard.",
+      "capacity_type": "Unconfirmed reported capacity; type not established.",
+      "reason": "DCD reports two new building filings but does not publish their capacity; 600MW is expressly unconfirmed and attributed to an older report. No linked primary filing URL fetched."
+    },
+    {
+      "lead": "AWS Chile South America Region",
+      "status": "excluded_regional_not_site",
+      "publication_date": "2026-11-11",
+      "url": "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
+      "excerpt": "The new South America (Chile) Region will mean those organizations can now run workloads and store content locally...",
+      "reason": "Regional cloud launch with no named physical site or capacity figure; inventory includes existing Chile projects and this cannot be attached to any one campus."
+    },
+    {
+      "lead": "Amazon Warren County, Mississippi campus",
+      "status": "existing_site_update_not_new_project",
+      "publication_date": "2026-11-18",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "excerpt": "In November 2025, Amazon announced plans to invest at least $3 billion in Warren County to build a state-of-the-art data center, creating at least 200 new jobs on campus...",
+      "linked_existing_site_ids": [
+        "amazon-vicksburg-ms"
+      ],
+      "reason": "Already tracked; only the school opening is a new community/workforce update, captured above."
+    }
+  ],
+  "searches": [
+    "data center campus 1 GW November 2026 announced site company November 2026",
+    "site:datacenterdynamics.com/en/news November 2026 data center GW campus",
+    "site:aboutamazon.com/news/aws November 2026 data center campus investment jobs",
+    "site:blog.google/innovation-and-ai/infrastructure-and-cloud November 2026 data center campus",
+    "site:openai.com/index/ November 2026 data center campus site",
+    "site:aboutamazon.com/news/aws/amazon-data-centers-locations-news November 2026 data center community project",
+    "site:datacenterdynamics.com/en/news/ Nov 2026 data center campus gigawatt November 2026",
+    "data center company newsroom announced November 2026 campus 500MW 1GW site capacity official"
+  ]
+}

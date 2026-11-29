@@ -1,0 +1,52 @@
+{
+  "audit_date": "2026-11-29",
+  "scope": "Primary identity check only: whether primary records explicitly connect Project Tembo / Switchgrass / Jupiter Star Holdings / Laramie County with Google’s Nov. 5 Wyoming project or its 702 MW fuel-cell development.",
+  "method": "Two targeted searches; four exact URL fetch attempts (within cap). The Google announcement had already been fetched in the broader audit, and was rechecked here. No geography-only inference.",
+  "finding": "UNVERIFIED — no qualifying primary source found in this bounded check that explicitly bridges the named Project Tembo/Switchgrass/Jupiter Star identity to Google’s Nov. 5 announcement or its 702 MW development. The Google page calls the initiative Google’s first Wyoming data center, names Laramie County and Cheyenne, and describes a 702 MW fuel-cell development contracted with AEP; it does not say Tembo, Switchgrass, or Jupiter Star. A Laramie County project page surfaced on OpenWyoming names Project Tembo/Jupiter Star and calls it Google’s data-center project, but OpenWyoming is a third-party republication/summary service, not the county’s primary filing. It is not sufficient to establish the bridge under the tracker’s primary-source rule. Do not attribute the 702 MW generation to google-cheyenne-tembo-wy on this evidence alone.",
+  "target_record": {
+    "id": "google-cheyenne-tembo-wy",
+    "current_power_mw": 2700,
+    "current_source_url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+    "project_page_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+    "proposed": "No identity/electrical-capacity update from this check; preserve the existing unverified 2,700 MW review status. The Google Nov. 5 702 MW figure is generation and is not established for this specific campus."
+  },
+  "searches": [
+    "site:laramiecountywy.gov \"Jupiter Star Holdings\" \"Google\" OR \"Tembo\"",
+    "Google Project Tembo Switchgrass Industrial Park primary source Jupiter Star Holdings official"
+  ],
+  "sources": [
+    {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "status": "200; extracted",
+      "source_date": "2026-11-05",
+      "checked_at": "2026-11-29",
+      "exact_excerpt": "Today, we are announcing our first data center in the state of Wyoming, in partnership with Tallgrass Energy, Black Hills Energy, American Electric Power (AEP), and Related Digital. Google is making a long-term, $17 billion investment in the Cowboy State, designed to deliver lasting benefits for Laramie County families and businesses. The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS) — the largest planned development of its kind to date.",
+      "text_hash_sha256_excerpt": "c6da1847b56abebda84fbb63987390e86646bc654015345c62dd60aae75bb43a",
+      "hash_scope": "SHA-256 of exact excerpt UTF-8, not full-page text",
+      "observed": "Identifies Google first Wyoming data center, Laramie County, Cheyenne, and 702 MW fuel-cell development; no Tembo/Switchgrass/Jupiter Star name."
+    },
+    {
+      "url": "https://laramiecounty.myopenwyoming.org/development/project-tembo-hub-1-office-support-facility",
+      "final_url": "https://laramiecounty.myopenwyoming.org/development/project-tembo-hub-1-office-support-facility",
+      "status": "200; extracted, third-party secondary wrapper",
+      "checked_at": "2026-11-29",
+      "exact_excerpt": "Google's data center project got a Class B conditional use permit to build an employee office, dining, and parking facility on 32.83 acres not covered by its original PUD zoning. Applicant: Project Tembo (Jupiter Star Holdings LLC; agent HDR Engineering Inc.). Address: Tracts 1 & 2, Cold Creek Buffalo Company Subdivision, Laramie County, WY.",
+      "text_hash_sha256_excerpt": "03885cd8f70e580a28e45e68c5407ccd27e3f6afbebb9a677e92009c0fbb828f",
+      "hash_scope": "SHA-256 of exact excerpt UTF-8, not full-page text",
+      "observed": "Names project/applicant and calls it Google’s data center project, but page is OpenWyoming, not raw county record."
+    },
+    {
+      "url": "https://laramiecountywy.gov/",
+      "final_url": "https://laramiecountywy.gov/",
+      "status": "inaccessible via fetch tool",
+      "checked_at": "2026-11-29"
+    },
+    {
+      "url": "https://wyomingbusiness.org/2026/11/05/google-announces-17-billion-wyoming-investment/",
+      "final_url": "https://wyomingbusiness.org/2026/11/05/google-announces-17-billion-wyoming-investment/",
+      "status": "inaccessible via fetch tool",
+      "checked_at": "2026-11-29"
+    }
+  ]
+}

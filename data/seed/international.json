@@ -9404,6 +9404,69 @@
           "source_title": "Ministerio de Ambiente — Resolución Ministerial 644/2024, condition 1(d), folio 774"
         }
       ]
+    },
+    {
+      "id": "gb-brookfield-drax-north-yorkshire",
+      "company_slug": "brookfield",
+      "name": "Drax Power Station AI data centre partnership",
+      "city": "Drax, North Yorkshire",
+      "country": "GB",
+      "subdivision": "GB-ENG",
+      "locality": "North Yorkshire",
+      "status": "announced",
+      "announced_year": 2026,
+      "announced_date": "2026-11-03",
+      "captured_at": "2026-11-29",
+      "source_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+      "source_title": "Drax — Strategic partnership for GW-scale data centre (RNS 5051B)",
+      "project_page_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+      "power_mw": 1000,
+      "it_capacity_mw": 100,
+      "notes": "Drax says it signed a strategic-partnership agreement with Brookfield and Radiant, targeting more than 1 GW of data-centre capacity on the power-station estate. Phase 1 targets up to 100 MW of compute capacity from early 2028, subject to planning and regulatory approvals, a tenant, commercial agreements and a final investment decision. An additional 500 MW in 2028–2031 is an ambition to develop options, not a committed capacity contract. The station’s 4 GW of grid access and 2.6 GW of existing generation are not recorded as data-centre demand or dedicated new generation; potential investment over £20 billion includes chips and is not treated as campus construction cost.",
+      "field_evidence": {
+        "power_mw": {
+          "value": 1000,
+          "value_as_stated": "more than 1 GW target (type not stated)",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Drax Power Station estate; overall data-centre partnership target, not an approved or operating campus",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-11-03",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "The source does not specify electrical versus IT basis for the overall >1 GW target. Signed partnership does not establish a tenant capacity contract or final investment decision.",
+          "sources": [
+            {
+              "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+              "title": "Drax — Strategic partnership for GW-scale data centre (RNS 5051B)",
+              "quote": "Strategic partnership targeting development of >1GW data centre at Drax Power Station",
+              "published_at": "2026-11-03"
+            }
+          ]
+        },
+        "it_capacity_mw": {
+          "value": 100,
+          "value_as_stated": "up to 100 MW (Phase 1 target)",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Drax estate Phase 1 only; target for commercial operations from early 2028",
+          "unit": "MW",
+          "source_unit": "MW",
+          "as_of": "2026-11-03",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Conditional target, subject to consents, tenant, commercial agreements and final investment decision. This is not the whole-campus >1 GW figure.",
+          "sources": [
+            {
+              "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+              "title": "Drax — Strategic partnership for GW-scale data centre (RNS 5051B)",
+              "quote": "Phase 1 targets a data centre with up to 100MW of compute capacity",
+              "published_at": "2026-11-03"
+            }
+          ]
+        }
+      }
     }
   ],
   "responses": [

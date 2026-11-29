@@ -705,3 +705,19 @@ count, not the removed assessment sentence.
 
 Source serialization also preserves audited nulls and treats null/absence as equivalent in history comparison. Repeat refresh/preview generation is byte-identical across 85 tracked data/adapter files. All 627 unit tests passed.
 The final full browser suite passed all 480 cases, including the tightened device budgets.
+
+
+## 2026-11-29 — capacity types and canonical source statements
+
+636 unit and 486 browser tests passed; the evidence gate found all 18 applied
+quotations (zero missing, blocked or skipped). Six widths, 375–1920 px,
+passed 78 layout checks with no document overflow or page errors. Capacity
+qualifiers, shared-site links, alias exports, stale site-list reviews and
+conditional Drax targets have browser regression coverage. The portable
+preview verifier and field-source CSV/PDF checks passed.
+
+Interaction costs are unchanged across 33 default journeys: mobile 102→102,
+tablet 72→72 and desktop 72→72. No default/expanded path errors and no budget
+increases. Home first-screen coverage remains 3/5 mobile and 5/5 tablet/desktop.
+The direct tool report is saved in `uat/interaction_costs.json`; the dated
+comparison is in `notes/refresh/2026-11-29/interaction-review.json`.

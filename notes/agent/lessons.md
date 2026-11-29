@@ -378,3 +378,14 @@ Change-history comparison must normalize null and omitted optional values
 before comparing snapshots; otherwise every refresh adds an empty “changed”
 row. A number cleared to null is a real correction once; null-to-absence is
 not a subsequent update. The repeat-build check caught this interaction.
+
+
+## Capacity migrations must update audits and null serialization (2026-11-29)
+
+A presence audit keyed only to legacy `power_mw` reports false gaps after a
+correct capacity migration. Derive the typed field set from `Project.model_fields`
+and check capacity presence separately from source support. A compact serializer
+that drops null also turns an explicit metadata conflict into the old False
+default; Claim preserves null agreement status even with `exclude_none=True`.
+Quote linkage lists need their own bound evidence so a cached site-list change
+cannot inherit a quotation's supported status.

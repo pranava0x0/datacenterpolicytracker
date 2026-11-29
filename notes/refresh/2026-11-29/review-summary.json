@@ -1,0 +1,86 @@
+{
+  "audit_date": "2026-11-29",
+  "scope": "Priority source review, not a full new site-news crawl",
+  "audited_fields": 1993,
+  "source_supported_fields": 69,
+  "unverified_fields": 1924,
+  "priority_capacity_records_reviewed": 16,
+  "original_quote_records_reviewed": 10,
+  "canonical_groups": 4,
+  "retained_aliases": 5,
+  "source_gate": {
+    "hit": 18,
+    "miss": 0,
+    "blocked": 0,
+    "skipped": 0
+  },
+  "checks": {
+    "unit_passed": 636,
+    "browser_passed": 486,
+    "responsive_checks": 78,
+    "responsive_widths": [
+      375,
+      390,
+      820,
+      1024,
+      1366,
+      1920
+    ],
+    "responsive_overflow": 0,
+    "page_errors": 0,
+    "preview_verified": true
+  },
+  "interactions": {
+    "date": "2026-11-29",
+    "totals_before_after": {
+      "mobile": [
+        102,
+        102
+      ],
+      "tablet": [
+        72,
+        72
+      ],
+      "desktop": [
+        72,
+        72
+      ]
+    },
+    "changes": [],
+    "lowered_budgets": [],
+    "errors": [],
+    "first_screen": {
+      "mobile": {
+        "visible": [
+          "pledge",
+          "moratoriums",
+          "agreements"
+        ],
+        "count": 3,
+        "of": 5
+      },
+      "tablet": {
+        "visible": [
+          "pledge",
+          "moratoriums",
+          "agreements",
+          "policies",
+          "tariffs"
+        ],
+        "count": 5,
+        "of": 5
+      },
+      "desktop": {
+        "visible": [
+          "pledge",
+          "moratoriums",
+          "agreements",
+          "policies",
+          "tariffs"
+        ],
+        "count": 5,
+        "of": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+    "status": 200,
+    "final_url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+    "checked_at": "2026-11-29",
+    "text_sha256": "1ac2c0905fb83d60d9947909e58f1a8b40c183308c42ee9107da97136b2dfaba",
+    "text_length": 12790
+  },
+  {
+    "url": "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
+    "status": 200,
+    "final_url": "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
+    "checked_at": "2026-11-29",
+    "text_sha256": "8c3397b94ff2e9f558b1916510098ae7b23524c3ce09b38fbe33e77cfea18da8",
+    "text_length": 10605
+  },
+  {
+    "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+    "status": 200,
+    "final_url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+    "checked_at": "2026-11-29",
+    "text_sha256": "07704cb7112111075894b42a1d29e393b965bc84e41a0bc0a6f6c04fa6d8e3bb",
+    "text_length": 8019
+  },
+  {
+    "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+    "status": 200,
+    "final_url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+    "checked_at": "2026-11-29",
+    "text_sha256": "c70c08dc9aa246b090004f908ff177e98cae6205fef85b457aff3e4565b2b0de",
+    "text_length": 20736
+  },
+  {
+    "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+    "status": 200,
+    "final_url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+    "checked_at": "2026-11-29",
+    "text_sha256": "1aba64f9143efeeefcb043f678c2daefcee32d0344ea46f635d30285fad5843b",
+    "text_length": 7845
+  },
+  {
+    "url": "https://openai.com/index/stargate-michigan-data-center/",
+    "status": 200,
+    "final_url": "https://openai.com/index/stargate-michigan-data-center/",
+    "checked_at": "2026-11-29",
+    "text_sha256": "7fe9221fa62c53f55dba89f8b286aaab42ee8f50e7d701a44f4f9e8fa82b255c",
+    "text_length": 8349
+  },
+  {
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+    "status": 200,
+    "final_url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+    "checked_at": "2026-11-29",
+    "text_sha256": "409dedeab3cc1e6240bd88443d2c414f5ca7abeb30812df6834f68b138d0a8ea",
+    "text_length": 16875
+  },
+  {
+    "url": "https://www.cochise.az.gov/1014/Data-Centers",
+    "status": 200,
+    "final_url": "https://www.cochise.az.gov/1014/Data-Centers",
+    "checked_at": "2026-11-29",
+    "text_sha256": "33e0821079ca7f9aa7114c2454989748f540963d673750452122b2af36e9dd59",
+    "text_length": 16877
+  }
+]

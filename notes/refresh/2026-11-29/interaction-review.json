@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-29",
+  "totals_before_after": {
+    "mobile": [
+      102,
+      102
+    ],
+    "tablet": [
+      72,
+      72
+    ],
+    "desktop": [
+      72,
+      72
+    ]
+  },
+  "changes": [],
+  "lowered_budgets": [],
+  "errors": [],
+  "first_screen": {
+    "mobile": {
+      "visible": [
+        "pledge",
+        "moratoriums",
+        "agreements"
+      ],
+      "count": 3,
+      "of": 5
+    },
+    "tablet": {
+      "visible": [
+        "pledge",
+        "moratoriums",
+        "agreements",
+        "policies",
+        "tariffs"
+      ],
+      "count": 5,
+      "of": 5
+    },
+    "desktop": {
+      "visible": [
+        "pledge",
+        "moratoriums",
+        "agreements",
+        "policies",
+        "tariffs"
+      ],
+      "count": 5,
+      "of": 5
+    }
+  }
+}

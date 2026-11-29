@@ -13,7 +13,7 @@ export const FIELD_EVIDENCE_BASIS_LABELS = Object.freeze({
 
 export const FIELD_EVIDENCE_EXPORT_HEADERS = Object.freeze([
   "dataset", "collection",
-  "record_id", "record_name", "company_slug", "field_path", "value", "value_as_stated",
+  "record_id", "record_name", "company_slug", "statement_aliases", "related_site_ids", "field_path", "value", "value_as_stated",
   "status", "basis", "scope", "unit", "source_unit", "currency",
   "job_category", "as_of", "event_date", "checked_at", "limitation",
   "source_url", "source_title", "source_quote", "source_published_at",
@@ -27,6 +27,7 @@ const EVIDENCE_LABELS = Object.freeze([
 ]);
 
 function humanizePath(path, record = {}) {
+  if (path === "power_mw") return "Capacity (type unverified)";
   const term = /^key_terms\[(\d+)\]$/.exec(path);
   if (term) return `Key term ${Number(term[1]) + 1}`;
   const candidate = /^candidates\[(\d+)\]\.statements\[(\d+)\]\.statement$/.exec(path);
@@ -140,6 +141,10 @@ export function renderFieldEvidence(record, { title = "Field sources" } = {}) {
     } else appendText(section, "p", "field-evidence-empty", "Sources: Not stated");
     list.append(section);
   }
+  if (record.statement) {
+    appendText(details, "p", "field-evidence-identity", "Statement ID: " + record.id);
+    if (record.aliases?.length) appendText(details, "p", "field-evidence-identity", "Earlier IDs: " + record.aliases.join(", "));
+  }
   details.append(list);
 
   const button = document.createElement("button");
@@ -168,6 +173,8 @@ function identityFor(record, supplied = {}) {
     record_id: supplied.record_id ?? embedded.record_id ?? record?.id ?? record?.slug ?? record?.code ?? "",
     record_name: supplied.record_name ?? embedded.record_name ?? record?.name ?? titleFallback,
     company_slug: supplied.company_slug ?? embedded.company_slug ?? record?.company_slug ?? "",
+    statement_aliases: record?.aliases?.length ? JSON.stringify(record.aliases) : "",
+    related_site_ids: JSON.stringify(record?.project_ids || (record?.project_id ? [record.project_id] : [])),
   };
 }
 
@@ -245,7 +252,9 @@ export function fieldEvidenceHTML(records) {
         "<h4>Sources</h4>" + (sources ? "<ul>" + sources + "</ul>" : "<p>Not stated</p>") + "</section>";
     }).join("");
     chunks.push("<article><h2>" + escapeHTML(identity.record_name || identity.record_id || "Record") + "</h2><p>" +
-      escapeHTML(identity.record_id) + "</p>" + sections + "</article>");
+      escapeHTML(identity.record_id) + "</p>" +
+      (identity.statement_aliases ? "<p>Earlier IDs: " + escapeHTML(identity.statement_aliases) + "</p>" : "") +
+      (identity.related_site_ids !== "[]" ? "<p>Related site IDs: " + escapeHTML(identity.related_site_ids) + "</p>" : "") + sections + "</article>");
   }
   return '<section class="field-evidence-appendix"><h1>Field sources</h1>' + chunks.join("") + "</section>";
 }
