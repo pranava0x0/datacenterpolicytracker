@@ -5620,12 +5620,12 @@
       "lon": -83.8088,
       "status": "announced",
       "announced_year": 2025,
-      "claimed_investment_usd": null,
+      "claimed_investment_usd": 444500000,
       "claimed_jobs": 20,
-      "notes": "Smaller-scale Crusoe deployment, 20 permanent jobs at $1.5M annual payroll per state announcement. Crusoe declined comment to local outlets at time of state disclosure.",
+      "notes": "Smaller-scale Crusoe deployment, 20 permanent jobs at $1.5M annual payroll per state announcement. The state's scope-of-work exhibit states a $444.5M fixed asset investment by 12/31/2028 and requires operations at the location for at least thirteen years. Crusoe did not return the Springfield News-Sun's request for comment before publication.",
       "source_url": "https://www.springfieldnewssun.com/news/crusoe-data-center-to-come-to-springfield-expected-to-create-20-jobs/ZAS2OKPL6BABJN65B4R2V46IDA/",
       "source_title": "Springfield News-Sun — Crusoe Springfield data center, 20 jobs",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-11-29",
       "offtaker": "Crusoe",
       "at_a_glance": {
         "tax_revenue": "50%, 10-year Data Center Sales Tax Exemption (Ohio Tax Credit Authority)"
@@ -5654,23 +5654,53 @@
       "field_evidence": {
         "claimed_jobs": {
           "value": 20,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "value_as_stated": "20 full-time equivalent employees",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Crusoe Springfield project location; expected new jobs",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "full-time equivalent employees",
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "permanent (full-time equivalent)",
+          "as_of": "2025-12-15",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-11-29",
+          "limitation": "An expected figure stated in the state's tax-exemption scope of work.",
           "sources": [
+            {
+              "url": "https://www.gongwer-oh.com/public/Crusoe_Energy_Systems_LLC_Scope.pdf",
+              "title": "Ohio Development Dept. — Exhibit I scope of work, Crusoe Springfield (via Gongwer)",
+              "published_at": null,
+              "quote": "Crusoe Energy expects to create 20 full-time equivalent employees"
+            },
             {
               "url": "https://www.springfieldnewssun.com/news/crusoe-data-center-to-come-to-springfield-expected-to-create-20-jobs/ZAS2OKPL6BABJN65B4R2V46IDA/",
               "title": "Springfield News-Sun — Crusoe Springfield data center, 20 jobs",
-              "quote": null,
+              "quote": "will create 20 full-time jobs and generate $1.5 million in annual payroll",
               "published_at": null
+            }
+          ]
+        },
+        "claimed_investment_usd": {
+          "value": 444500000,
+          "value_as_stated": "$444,500,000 fixed asset investment by 12/31/2028",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Crusoe Springfield project location; planned fixed asset investment by 12/31/2028",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": "2025-12-15",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "A planned investment stated in the state's tax-exemption scope of work, not completed spending.",
+          "sources": [
+            {
+              "url": "https://www.gongwer-oh.com/public/Crusoe_Energy_Systems_LLC_Scope.pdf",
+              "title": "Ohio Development Dept. — Exhibit I scope of work, Crusoe Springfield (via Gongwer)",
+              "published_at": null,
+              "quote": "making a $444,500,000 fixed asset investment by 12/31/2028 at the project location"
             }
           ]
         }
@@ -9829,15 +9859,40 @@
       "notes": "Infrastructure partnership: Anthropic committed to pay xAI $1.25 billion per month (through May 2029) for compute capacity — access to 300 MW / 220,000+ Nvidia GPUs at xAI's Colossus 1 data center near Memphis, TN. Terms were disclosed via SpaceX's S-1 filing (SpaceX being closely tied to/an investor in xAI), not an Anthropic IPO filing as earlier recorded here — Anthropic itself separately submitted a confidential draft S-1 on June 1, 2026, an unrelated event. claimed_investment_usd left null: no single total-commitment figure is confirmed (the monthly rate through a multi-year term implies a large range depending on renewal/termination, and no company has stated one lump figure). Anthropic operates no data centers of its own; this partnership is a key component of its AI infrastructure strategy.",
       "source_url": "https://techcrunch.com/2026/05/20/anthropic-will-pay-xai-1-25-billion-per-month-for-compute/",
       "source_title": "TechCrunch — Anthropic will pay xAI $1.25 billion per month for compute",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-11-29",
       "project_page_url": null,
       "acreage": null,
       "power_mw": null,
-      "gpu_count": null,
+      "gpu_count": 220000,
       "offtaker": "Anthropic",
       "at_a_glance": {
         "energy": "$1.25B/month for compute at xAI's Colossus 1 (Memphis) — 300 MW / 220K+ GPUs",
         "engagement": "Not a traditional data center — Anthropic infrastructure lease model"
+      },
+      "field_evidence": {
+        "gpu_count": {
+          "value": 220000,
+          "value_as_stated": "over 220,000",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Colossus 1, the facility Anthropic gains access to under the agreement",
+          "unit": "GPUs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": "2026-05-06",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "The stated figure is a floor (\"over 220,000\").",
+          "sources": [
+            {
+              "url": "https://x.ai/news/anthropic-compute-partnership",
+              "title": "SpaceXSI — New Compute Partnership with Anthropic",
+              "quote": "Colossus 1 features over 220,000 NVIDIA GPUs",
+              "published_at": "2026-05-06"
+            }
+          ]
+        }
       }
     },
     {
