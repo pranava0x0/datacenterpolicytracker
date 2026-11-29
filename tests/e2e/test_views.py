@@ -763,13 +763,10 @@ class TestProjectPhysicalMetrics:
         assert "MW" in text, f"Expected MW unit in {text!r}"
 
     def test_power_renders_as_gw_at_1000_plus(self, page: Page, base_url: str):
-        # wonder-valley-box-elder-ut has power_mw=3000 → "3.0 GW"
-        # (Phase 1 capacity per Box Elder Co commission May 4 2026 approval;
-        # full buildout targets 7.5-9 GW.)
-        self._open(page, base_url, "wonder-valley-box-elder-ut")
+        self._open(page, base_url, "brookfield-paducah-ky")
         text = page.locator("#d-power").text_content() or ""
-        assert "GW" in text, f"Expected GW unit at >=1000 MW: {text!r}"
-        assert "3.0" in text, f"Expected 3.0 GW Phase 1: {text!r}"
+        assert "up to 1.8 gigawatts (GW)" in text
+        assert page.evaluate("formatPower(1500)") == "1.5 GW"
 
     def test_gpu_count_renders_for_disclosed_sites(self, page: Page, base_url: str):
         # openai-abilene-tx has gpu_count=450000 → "450K"
@@ -910,7 +907,8 @@ class TestNewV14Sites:
         expect(page.locator("#project-detail")).to_be_visible()
         inv = page.locator("#d-investment").text_content() or ""
         # $91.5B → "$91.5B" via formatUsd
-        assert "91.5B" in inv or "91,500" in inv, f"Loudoun investment not refreshed: {inv!r}"
+        assert inv == "Not verified", "Regional spending must not appear as Loudoun-only investment"
+        expect(page.locator("#d-jobs")).to_have_text("Not verified")
 
 
 class TestSourceAttribution:
@@ -1546,7 +1544,7 @@ class TestTariffsView:
         page.wait_for_selector("#tariffs-tbody tr", timeout=E2E_WAIT)
 
     def _open_rate_cases(self, page: Page, base_url: str) -> None:
-        page.goto(base_url + "/#tariffs")
+        page.goto(base_url + "/#tariffs/ratecases")
         page.wait_for_selector("#rate-cases-list .rc-item", timeout=E2E_WAIT)
 
     def test_tab_renders_directory_and_coverage(self, page: Page, base_url: str):
@@ -1721,7 +1719,7 @@ class TestContestedSites:
     def test_lists_every_contested_site(self, page: Page, base_url: str):
         page.goto(base_url + "/#explorer/contested")
         page.wait_for_selector("#contested-list .contested-card", timeout=E2E_WAIT)
-        n = page.evaluate("() => state.projects.filter(isContestedSite).length")
+        n = page.evaluate("() => state.projects.length")
         page_size = page.evaluate("() => CONTESTED_PAGE_SIZE")
         assert n > page_size, "fixture: enough contested sites to exercise paging"
         expect(page.locator("#sites-contested-count")).to_have_text(str(n))
@@ -1736,16 +1734,18 @@ class TestContestedSites:
         page.goto(base_url + "/#explorer/contested")
         page.wait_for_selector("#contested-list .contested-card", timeout=E2E_WAIT)
         page.locator("#contested-list .contested-more button").click()
-        page.select_option("#c-sort", "critical")
+        page.select_option("#c-sort", "upcoming")
         size = page.evaluate("() => CONTESTED_PAGE_SIZE")
         expect(page.locator("#contested-list .contested-card")).to_have_count(size)
 
-    def test_every_card_says_why(self, page: Page, base_url: str):
+    def test_directory_filters_by_record_type_without_a_site_grade(self, page: Page, base_url: str):
         page.goto(base_url + "/#explorer/contested")
         page.wait_for_selector("#contested-list .contested-card", timeout=E2E_WAIT)
-        no_reason = page.evaluate("""() => [...document.querySelectorAll('#contested-list .contested-card')]
-            .filter(c => !c.querySelector('.reason-chip')).length""")
-        assert no_reason == 0
+        page.select_option("#c-records", "responses")
+        ids=page.locator("#contested-list .contested-card").evaluate_all("els => els.map(e=>e.dataset.projectId)")
+        assert ids
+        assert page.evaluate("ids => ids.every(id => (state.responsesByProject.get(id)||[]).length > 0)",ids)
+        assert not page.locator("#contested-list").get_by_text("Contested",exact=True).count()
 
     def test_timeline_merges_updates_and_responses(self, page: Page, base_url: str):
         page.goto(base_url + "/#explorer/contested")
@@ -1822,27 +1822,21 @@ class TestSubtabDeepLinks:
 
     def test_clicking_a_subtab_writes_the_hash(self, page: Page, base_url: str):
         page.goto(base_url + "/#tariffs")
-        page.wait_for_selector("#rate-cases-list .rc-item", timeout=E2E_WAIT)
-        select_section(page, "#subtab-tar-tariffs")
-        assert page.evaluate("() => location.hash") == "#tariffs/tariffs"
+        page.wait_for_selector("#tariffs-tbody tr[role=button]", timeout=E2E_WAIT)
         select_section(page, "#subtab-tar-ratecases")
+        assert page.evaluate("() => location.hash") == "#tariffs/ratecases"
+        select_section(page, "#subtab-tar-tariffs")
         assert page.evaluate("() => location.hash") == "#tariffs"
 
-    def test_rate_cases_lead_the_tariffs_tab(self, page: Page, base_url: str):
-        # The owner: "too long to get to the meat". Rate cases are the
-        # default pane. v7 (owner): a "what to watch" brief now leads the
-        # tab, so the brief starts above the fold and the first proceeding
-        # sits within one more screen, not three.
+    def test_tariffs_and_key_terms_lead_the_tariffs_tab(self, page: Page, base_url: str):
         page.set_viewport_size({"width": 1366, "height": 900})
         page.goto(base_url + "/#tariffs")
-        page.wait_for_selector("#rate-cases-list .rc-item", timeout=E2E_WAIT)
-        expect(page.locator("#power-brief")).to_be_visible()
-        assert page.locator("#power-brief").bounding_box()["y"] < 450
-        top = page.locator("#rate-cases-list .rc-item").first.bounding_box()["y"]
-        assert top < 1350, f"first rate case starts at y={top}"
+        page.wait_for_selector("#tariffs-tbody tr[role=button]", timeout=E2E_WAIT)
+        expect(page.locator("#subpane-tar-tariffs")).to_be_visible()
+        expect(page.locator("#subpane-tar-ratecases")).to_be_hidden()
+        expect(page.locator(".tariff-row-term q").first).to_be_visible()
+        assert page.locator("#tariffs-tbody tr").first.bounding_box()["y"] < 900
 
-
-class TestUrlState:
     def test_filters_serialize_to_url(self, page: Page, base_url: str):
         page.goto(base_url + "/")
         page.locator("#tab-explorer").click()
@@ -2362,7 +2356,7 @@ class TestPledgeLanding:
         # desktop fold (2026-11-23 ledger).
         page.goto(base_url + "/")
         page.wait_for_selector('[data-latest-for="policies"] .ledger-ref', timeout=E2E_WAIT)
-        sels = ["#civic-search"] + [f'[data-line-for="{t}"]' for t in ("pledge", "moratoriums", "policies", "agreements", "tariffs")]
+        sels = ["#civic-search", '[data-count-for="pledge"]'] + [f'[data-line-for="{t}"]' for t in ("moratoriums", "policies", "agreements", "tariffs")]
         for sel in sels:
             box = page.locator(sel).bounding_box()
             assert box is not None, f"{sel} did not render"
@@ -2572,7 +2566,7 @@ class TestScorecardFilterBar:
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
         total = page.locator("#rp-scorecard .rp-card").count()
-        page.locator('.rp-filter-chip[data-status="contested"]').click()
+        page.locator('.rp-filter-chip[data-status="affirmed"]').click()
         page.wait_for_timeout(300)
         narrowed = page.locator("#rp-scorecard .rp-card").count()
         assert 0 < narrowed < total
@@ -2910,7 +2904,7 @@ class TestSubtabs:
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", state="attached", timeout=E2E_WAIT)
         missing = page.evaluate(
-            """() => [...document.querySelectorAll('#nav-menu-ratepayer .subtab')]
+            """() => [...document.querySelectorAll('#sections-ratepayer .subtab')]
                  .filter((b) => {
                    const pill = b.querySelector('.subtab-count');
                    return !pill || !/^\\d+$/.test(pill.textContent.trim());
@@ -2943,7 +2937,7 @@ class TestSubtabs:
           for (const [g, keys] of Object.entries(SUBTAB_GROUPS))
             for (const k of keys)
               if (!document.getElementById(`subtab-${g}-${k}`) || !document.getElementById(`subpane-${g}-${k}`)) out.push(`${g}/${k}`);
-          const strips = document.querySelectorAll('.nav-submenu-group').length;
+          const strips = document.querySelectorAll('.section-navigation-group').length;
           if (strips !== Object.keys(SUBTAB_GROUPS).length) out.push(`strips=${strips}`);
           return out;
         }""")
@@ -3078,8 +3072,7 @@ class TestTouchTargets:
         # getBoundingClientRect, and a view that has been un-hidden but not yet
         # laid out reports 0px for every tab. Waiting on `attached` alone made
         # the #aggregate case fail intermittently under full-suite load.
-        view_id = view_id.replace("#view-", "#nav-menu-")
-        page.locator(f'[aria-controls="{view_id[1:]}"]').click()
+        view_id = view_id.replace("#view-", "#sections-")
         page.wait_for_selector(f"{view_id} .subtab", state="visible", timeout=E2E_WAIT)
         heights = page.evaluate(
             """(sel) => Object.fromEntries(
@@ -3219,7 +3212,7 @@ class TestPledgeTargetsAndTabOrder:
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
         state = page.evaluate(
-            """() => [...document.querySelectorAll('#nav-menu-ratepayer .subtab')]
+            """() => [...document.querySelectorAll('#sections-ratepayer .subtab')]
                  .map((b) => [b.id, b.getAttribute('aria-selected'), b.tabIndex])"""
         )
         assert state, "no sub-tabs found -- extractor broken"
@@ -3498,10 +3491,10 @@ class TestMobileV5Panes:
             page.goto(base_url + "/")
             for view in page.evaluate("() => Object.keys(VIEW_SUBTAB_GROUP)"):
                 page.locator(f"#tab-{view}").click()
-                page.locator(f"#nav-more-{view}").click()
-                menu = page.locator(f"#nav-menu-{view}")
+                menu = page.locator(f"#sections-{view}")
                 expect(menu).to_be_visible()
-                assert menu.evaluate("e => e.scrollWidth <= e.clientWidth + 1")
+                # Section choices scroll within the row, never the document.
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 bounds = menu.bounding_box()
                 assert bounds["x"] >= 0 and bounds["x"] + bounds["width"] <= 390
                 page.keyboard.press("Escape")

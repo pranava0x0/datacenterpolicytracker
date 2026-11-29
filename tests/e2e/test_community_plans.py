@@ -16,7 +16,7 @@ def test_plans_and_evidence(page, base_url, width, tmp_path):
     page.goto(base_url)
     expect(page.locator('#home-latest-list .feed-item').first).to_be_visible()
     assert not any('community-plans.js' in url for url in requests)
-    page.get_by_role('button', name='County and state drafts', exact=True).click()
+    page.get_by_role('button', name='Agreement templates', exact=True).click()
     expect(page.locator('#draft-plan-decision')).to_be_visible()
     assert page.url.endswith('#benefits/drafts')
     expect(page.locator('#cba-stats')).to_be_visible()
@@ -73,9 +73,9 @@ def test_guide_deep_link_and_keyboard(page, base_url):
 
 
 def test_guide_import_failure_can_retry(page, base_url):
-    page.route('**/community-plans.js', lambda route: route.abort(), times=1)
+    page.route('**/community-plans.js*', lambda route: route.abort(), times=1)
     page.goto(base_url)
-    page.get_by_role('button', name='County and state drafts', exact=True).click()
+    page.get_by_role('button', name='Agreement templates', exact=True).click()
     expect(page.locator('#subpane-cba-drafts')).to_contain_text("Couldn't load")
     select_section(page, '#subtab-cba-features')
     select_section(page, '#subtab-cba-drafts')
@@ -181,7 +181,7 @@ def test_state_packet_return_link_preserves_the_editable_plan(page, base_url):
 
 
 def test_updated_records_link_to_the_schedule_and_host_site(page, base_url):
-    page.goto(base_url + "/#tariffs")
+    page.goto(base_url + "/#tariffs/ratecases")
     rc = page.locator("#rc-fl-psc-tampa-electric-large-load-tariff-2026")
     rc.get_by_role("button", name="Read more").click()
     expect(rc.get_by_role("link", name="PSC-2026-0399", exact=False)).to_be_visible()

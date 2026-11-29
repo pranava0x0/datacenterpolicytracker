@@ -1118,7 +1118,7 @@ VIEW_GUIDE = {
     "ratepayer": ("The Pledge", "The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard."),
     "policies": ("Policy", "Laws, bills, executive orders, regulations and local rules, by topic."),
     "moratoriums": ("Moratoriums", "Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends."),
-    "tariffs": ("Power Costs", "Large-load electricity tariffs scored against the DOE/LBL design elements, and the docketed rate cases behind them."),
+    "tariffs": ("Utility tariffs & rate cases", "Large-load electricity tariff terms, source documents and related rate cases."),
     "comparison": ("Companies", "What each operator has published about jobs, tax, energy, water, grants, infrastructure, education and engagement, with quotes."),
     "explorer": ("Sites", "Individual data-center sites on a map, with status, claims, community responses and a dated timeline."),
     "world": ("International", "Policies, pauses, sites and company statements outside the US, with original-language quotes and labelled translations."),
@@ -1138,7 +1138,7 @@ def _write_agent_files(payloads, *, today: date) -> None:
         "and what operators have promised host communities — in the US and selected countries. "
         "Every record links to its primary source and carries a capture date; company statements are quoted verbatim.",
         "",
-        f"Last refreshed {today.isoformat()}. Record counts: {home['sites']} sites ({home['contested_sites']} contested), "
+        f"Last refreshed {today.isoformat()}. Record counts: {home['sites']} sites, "
         f"{home['companies']} companies, {home['moratoriums']} moratoriums ({home['moratoriums_enacted']} enacted), "
         f"{home['policies']} policies, {home['agreements']} benefit agreements, {home['tariffs']} tariffs, "
         f"{home['rate_cases']} rate cases, {home['pledge_organizations']} pledge signatories, "
@@ -1216,7 +1216,7 @@ def _strip_v6_defaults(name: str, data: dict) -> dict:
 
 
 FIELD_EVIDENCE_EXPORT_HEADERS = (
-    "dataset", "collection", "record_id", "record_name", "company_slug", "field_path", "value",
+    "dataset", "collection", "record_id", "record_name", "company_slug", "field_path", "value", "value_as_stated",
     "status", "basis", "scope", "unit", "source_unit", "currency", "job_category", "as_of",
     "event_date", "checked_at", "limitation", "source_url", "source_title", "source_quote", "source_published_at",
 )
@@ -1281,6 +1281,11 @@ def _write_payload(name: str, model_obj, *, pretty: bool) -> int:
     for collection, record in _evidence_records(data):
         evidence.append({"collection": collection, "record_id": _evidence_identity(record, collection),
                          "field_evidence": full_evidence[(collection, _evidence_identity(record, collection))]})
+        # Audited nulls must survive in the base payload so the companion joins
+        # them as explicit unknowns rather than treating them as deleted fields.
+        for path, item in full_evidence[(collection, _evidence_identity(record, collection))].items():
+            if item.get("value") is None and "." not in path and "[" not in path:
+                record[path] = None
         record.pop("field_evidence")
     companion = {"generated_at": data["generated_at"], "records": evidence}
     (OUT_DIR / f"{name}.evidence.json").write_text(
@@ -1309,7 +1314,7 @@ def _material_record(record: dict) -> dict:
         [_material_record(item) if isinstance(item, dict) else item for item in value]
         if isinstance(value, list) else value
         for key, value in record.items()
-        if key not in {"captured_at", "generated_at", "last_reviewed", "reviewed_at", "field_evidence"}
+        if value is not None and key not in {"captured_at", "generated_at", "last_reviewed", "reviewed_at", "field_evidence"}
     }
 
 
@@ -1321,6 +1326,10 @@ def _write_changes(payloads: dict, *, today: date) -> None:
     """
     path = OUT_DIR / "changes.json"
     history = json.loads(path.read_text()) if path.exists() else {"since": today.isoformat(), "changes": []}
+    # Explicit unknowns and omitted optional values are equivalent. Older
+    # builds could emit empty change rows when those representations differed.
+    history["changes"] = [item for item in history["changes"]
+                          if not (item.get("action") == "changed" and not item.get("fields"))]
     if path.exists():
         groups = [(name, name, prefix) for name, prefix in {
             "projects": "site", "policies": "policy", "moratoriums": "moratorium",

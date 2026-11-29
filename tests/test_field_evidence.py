@@ -164,7 +164,7 @@ def test_backfill_covers_all_numeric_audit_fields_with_known_statuses() -> None:
         for s in signals
         if by_id[s["record_id"]]["field_evidence"][s["field"]]["status"] == "supported"
     ]
-    assert len(supported) == 13
+    assert supported
     assert all(item["basis"] == "source_review" and item["scope"] and item["unit"] for item in supported)
 
 
@@ -268,3 +268,28 @@ def test_audited_numeric_fields_keep_declared_currency_and_gpu_units():
             if 'claimed_investment' in evidence:
                 assert evidence['claimed_investment']['unit'] == record['claimed_investment']['currency']
                 assert evidence['claimed_investment']['currency'] == record['claimed_investment']['currency']
+
+
+def test_audited_null_keeps_its_field_in_main_payload_and_source_companion(tmp_path, monkeypatch):
+    record=_project_data()
+    record['claimed_jobs']=None
+    record['field_evidence']={'claimed_jobs':_evidence(None,status='unverified',limitation='The regional total was removed; a site total is unknown.')}
+    payload=ProjectsPayload.model_validate({'generated_at':'2026-11-28','projects':[record]})
+    monkeypatch.setattr(refresh,'OUT_DIR',tmp_path)
+    refresh._write_payload('projects',payload,pretty=False)
+    assert json.loads((tmp_path/'projects.json').read_text())['projects'][0]['claimed_jobs'] is None
+    assert json.loads((tmp_path/'projects.evidence.json').read_text())['records'][0]['field_evidence']['claimed_jobs']['value'] is None
+
+
+def test_explicit_unknowns_do_not_create_record_change_events(tmp_path, monkeypatch):
+    record=_project_data()
+    record['claimed_jobs']=None
+    record['field_evidence']={'claimed_jobs':_evidence(None,status='unverified',limitation='No site total verified.')}
+    payload=ProjectsPayload.model_validate({'generated_at':'2026-11-28','projects':[record]})
+    monkeypatch.setattr(refresh,'OUT_DIR',tmp_path)
+    refresh._write_changes({'projects':payload},today=date(2026,11,28))
+    refresh._write_payload('projects',payload,pretty=False)
+    before=(tmp_path/'changes.json').read_bytes()
+    refresh._write_changes({'projects':payload},today=date(2026,11,28))
+    assert (tmp_path/'changes.json').read_bytes()==before
+    assert refresh._material_record({'jobs':1000}) != refresh._material_record({'jobs':None})

@@ -142,3 +142,24 @@ def test_large_pdf_ledger_uses_bounded_canvases_and_keeps_every_field(page, base
     assert result['images'] >= result['chunks'] - 1
     assert result['saved'] == 1
     assert result['printColor'] == result['linkColor'] == 'rgb(17, 17, 17)'
+
+
+def test_project_job_categories_and_source_qualifiers_remain_distinct(page, base_url):
+    page.goto(base_url + '/#site/meta-richland-la')
+    expect(page.locator('#d-investment')).to_contain_text('more than $50 billion')
+    expect(page.locator('#d-construction-jobs')).to_contain_text('7,500')
+    expect(page.locator('#d-operational-jobs')).to_contain_text('approximately 1,000 operational jobs')
+    assert '8,500' not in page.locator('#d-jobs').inner_text()
+    assert '5' not in page.locator('#d-power').inner_text()
+    panel=page.locator('#project-facts-field-evidence')
+    panel.locator('summary').click()
+    expect(panel).to_contain_text('IT capacity')
+    expect(panel).to_contain_text('Source wording')
+
+
+def test_pledge_has_no_assessment_or_contested_top_line(page, base_url):
+    page.goto(base_url + '/#ratepayer')
+    page.wait_for_function('state.home && state.home.toplines')
+    text=page.locator('#rp-status').inner_text().lower()
+    assert 'signers' in text
+    assert all(word not in text for word in ('assessed','contested','awaiting'))

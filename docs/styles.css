@@ -7276,23 +7276,18 @@ details[open] > .pb-topic-toggle::before { transform: rotate(90deg); }
 .ledger-ref:hover .ledger-label, .ledger-ref:hover .ledger-ref-date { text-decoration: none; }
 .subtabs--inner { margin-top: 4px; }
 
-/* One top navigation surface; section choices open in its disclosure menus. */
+/* Primary destinations and a persistent subnav for the current section. */
 .primary-nav { display: block; padding-inline: 16px; }
 .primary-nav .nav-tabs { display: flex; flex-wrap: nowrap; gap: 0 14px; overflow-x: auto; scrollbar-width: thin; }
 .primary-nav .tab { flex: 0 0 auto; order: 0; font-size: var(--fs-sm); white-space: nowrap; }
 .primary-nav .nav-tabs::-webkit-scrollbar { display: block; height: 4px; }
 .primary-nav .nav-tabs::-webkit-scrollbar-thumb { background: var(--border); }
 .primary-nav .tab[aria-current="page"] { color: var(--text); font-weight: 600; border-bottom-color: var(--accent); }
-.nav-item { display: flex; align-items: stretch; flex: 0 0 auto; }
-.nav-menu-toggle { width: 30px; min-height: 44px; border: 0; padding: 0; color: var(--text-muted); background: none; cursor: pointer; }
-.nav-menu-toggle::after { content: "⌄"; font-size: var(--fs-lg); }
-.nav-menu-toggle[aria-expanded="true"] { color: var(--accent); }
-.nav-menu-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-.nav-submenu { position: fixed; z-index: 1100; width: min(340px, calc(100vw - 16px)); max-height: 65dvh; overflow-y: auto; padding: 6px 12px; border: 2px solid var(--text); background: var(--bg); }
-.nav-submenu-group { display: flex; flex-direction: column; align-items: stretch; }
-.nav-submenu-group + .nav-submenu-group { border-top: 1px solid var(--border); margin-top: 4px; padding-top: 4px; }
-.nav-submenu .subtab { min-height: 44px; padding: 10px 4px; border: 0; text-align: left; white-space: normal; font-size: var(--fs-base); }
-.nav-submenu .subtab[aria-selected="true"] { color: var(--accent); background: none; text-decoration: underline; text-underline-offset: 4px; }
+.section-navigation { display: flex; overflow-x: auto; gap: 16px; border-top: 1px solid var(--border); scrollbar-width: thin; }
+.section-navigation-group { display: flex; flex: 0 0 auto; gap: 12px; align-items: stretch; }
+.section-navigation-group + .section-navigation-group { border-left: 1px solid var(--border); padding-left: 16px; }
+.section-navigation .subtab { min-height: 44px; padding: 8px 0; border: 0; border-bottom: 2px solid transparent; text-align: left; white-space: nowrap; font-size: var(--fs-sm); }
+.section-navigation .subtab[aria-selected="true"] { color: var(--text); font-weight: 600; background: none; border-bottom-color: var(--accent); }
 #cba-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px 16px; padding: 0 0 16px; margin: 0 0 16px; border-bottom: 2px solid var(--text); }
 #cba-stats .rp-stat { display: flex; align-items: baseline; gap: 6px; grid-column: span 2; padding: 0; border: 0; background: none; }
 #cba-stats .rp-stat-value { font-size: var(--fs-lg); }
@@ -7303,7 +7298,6 @@ details[open] > .pb-topic-toggle::before { transform: rotate(90deg); }
 #cba-stats .rp-stat:first-child .rp-stat-value, #cba-stats .rp-stat:last-child .rp-stat-value { font-size: var(--fs-2xl); }
 #cba-stats .rp-stat:first-child .rp-stat-label, #cba-stats .rp-stat:last-child .rp-stat-label { display: block; }
 .cba-head .cba-title { grid-column: 1 / -1; order: -1; }
-@media (pointer: coarse) { .nav-menu-toggle { width: 44px; } }
 .source-review-note { display: block; color: var(--text-muted); font-size: var(--fs-sm); margin-block: 8px; }
 .ben-plans h2, .ben-plans h3 { scroll-margin-top: 16px; }
 
@@ -7321,3 +7315,5 @@ details[open] > .pb-topic-toggle::before { transform: rotate(90deg); }
 .field-evidence-limitation, .field-evidence-empty, .field-evidence-published { font-size: var(--fs-sm); color: var(--text-muted); }
 .field-evidence-export { margin-top: 12px; padding: 8px 10px; border: 1px solid var(--border-strong); color: var(--text); background: var(--bg); cursor: pointer; font: inherit; }
 @media (pointer: coarse) { .field-evidence > summary, .field-evidence-export { min-height: 44px; } }
+
+.tariff-row-term { margin: 6px 0; font-size: var(--fs-sm); white-space: normal; overflow-wrap: anywhere; }

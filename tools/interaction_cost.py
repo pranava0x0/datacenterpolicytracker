@@ -119,8 +119,8 @@ JOURNEYS: dict[str, str] = {
 
 TASKS: list[Task] = [
     # Home's top lines: each should be readable without leaving Home.
-    Task("topline_pledge", "Where does the pledge stand at assessed sites?",
-         [("see", '[data-line-for="pledge"]')], "pledge"),
+    Task("topline_pledge", "How many organizations signed the pledge?",
+         [("see", '[data-count-for="pledge"]')], "pledge"),
     Task("topline_moratoriums", "How many moratoriums are in force, and which is newest?",
          [("see", '[data-latest-for="moratoriums"] .ledger-ref')], "moratoriums"),
     Task("topline_benefits", "What is the newest signed benefit agreement?",
@@ -352,9 +352,9 @@ def _settle(page) -> None:
 def _reveal(page, sel: str, cost: Cost, expanded: bool) -> None:
     """Bring `sel` into view the way a reader would, counting the effort."""
     for _ in range(6):  # nested accordions: at most a few levels
-        menu = page.locator(sel).first.evaluate("node => node.closest('.nav-submenu')?.id")
-        if menu and not page.locator(f"#{menu}").is_visible():
-            trigger = f'[aria-controls="{menu}"]'
+        owner = page.locator(sel).first.evaluate("node => node.closest('.section-navigation')?.dataset.view")
+        if owner and not page.locator(f"#sections-{owner}").is_visible():
+            trigger = f"#tab-{owner}"
             _reveal(page, trigger, cost, expanded)
             page.locator(trigger).click()
             cost.taps += 1
@@ -447,7 +447,7 @@ def serve_docs() -> tuple[socketserver.TCPServer, str]:
 _FIRST_SCREEN_JS = """() => {
   const vh = window.innerHeight;
   return [...document.querySelectorAll('.ledger-row[data-topic]')].map(row => {
-    const line = row.querySelector('.ledger-line') || row;
+    const line = row.querySelector('.ledger-line:not([hidden])') || row.querySelector('.ledger-head') || row;
     const r = line.getBoundingClientRect();
     return {topic: row.dataset.topic, visible: r.height > 0 && r.top >= 0 && r.bottom <= vh};
   });
@@ -457,7 +457,7 @@ _FIRST_SCREEN_JS = """() => {
 def first_screen(page, base: str) -> dict[str, Any]:
     """Which Home top lines are readable before the first scroll."""
     page.goto(base + "/", wait_until="load")
-    page.wait_for_selector('[data-line-for="pledge"]:not(:empty)', state="attached", timeout=10000)
+    page.wait_for_function('state.home && state.home.toplines', timeout=10000)
     _settle(page)
     rows = page.evaluate(_FIRST_SCREEN_JS)
     seen = [r["topic"] for r in rows if r["visible"]]

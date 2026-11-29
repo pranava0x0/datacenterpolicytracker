@@ -1,0 +1,244 @@
+{
+  "date": "2026-11-28",
+  "changes": [
+    {
+      "record_id": "meta-richland-la",
+      "field": "claimed_jobs",
+      "old": 8500,
+      "new": null,
+      "reason": "8,500 adds construction and operational values without a source-stated combined total; additional indirect figure is separate and region-scoped."
+    },
+    {
+      "record_id": "meta-richland-la",
+      "field": "construction_jobs",
+      "old": null,
+      "new": 7500,
+      "reason": "8,500 adds construction and operational values without a source-stated combined total; additional indirect figure is separate and region-scoped."
+    },
+    {
+      "record_id": "meta-richland-la",
+      "field": "operational_jobs",
+      "old": null,
+      "new": 1000,
+      "reason": "8,500 adds construction and operational values without a source-stated combined total; additional indirect figure is separate and region-scoped."
+    },
+    {
+      "record_id": "meta-richland-la",
+      "field": "power_mw",
+      "old": 5000,
+      "new": null,
+      "reason": "5GW is explicitly IT capacity and cannot verify site electric power_mw."
+    },
+    {
+      "record_id": "aws-loudoun-va",
+      "field": "claimed_investment_usd",
+      "old": 91500000000,
+      "new": null,
+      "reason": "The source is statewide/regional, spans three counties and a past period; it does not support assigning $91.5B to Loudoun alone."
+    },
+    {
+      "record_id": "aws-loudoun-va",
+      "field": "claimed_jobs",
+      "old": 20700,
+      "new": null,
+      "reason": "Source’s job counts are Commonwealth-wide and differ by category; no Loudoun-only 20,700 total."
+    },
+    {
+      "record_id": "sb-energy-piketon-oh",
+      "field": "claimed_jobs",
+      "old": 37500,
+      "new": null,
+      "reason": "37,500 is not stated in this primary page; do not combine categories or infer a total."
+    },
+    {
+      "record_id": "sb-energy-piketon-oh",
+      "field": "construction_jobs",
+      "old": null,
+      "new": 10000,
+      "reason": "37,500 is not stated in this primary page; do not combine categories or infer a total."
+    },
+    {
+      "record_id": "sb-energy-piketon-oh",
+      "field": "power_mw",
+      "old": 10000,
+      "new": null,
+      "reason": "Current 10,000MW numerically converts from source but describes generation, not data-center demand; DOE caption calls the data center 10GW but narrative gives no electrical load figure."
+    },
+    {
+      "record_id": "brookfield-paducah-ky",
+      "field": "claimed_jobs",
+      "old": 8600,
+      "new": null,
+      "reason": "8,600 is their sum, not a source-stated undifferentiated job total."
+    },
+    {
+      "record_id": "brookfield-paducah-ky",
+      "field": "construction_jobs",
+      "old": null,
+      "new": 8000,
+      "reason": "8,600 is their sum, not a source-stated undifferentiated job total."
+    },
+    {
+      "record_id": "brookfield-paducah-ky",
+      "field": "operational_jobs",
+      "old": null,
+      "new": 600,
+      "reason": "8,600 is their sum, not a source-stated undifferentiated job total."
+    },
+    {
+      "record_id": "qts-hall-county-tx",
+      "field": "claimed_jobs",
+      "old": 7350,
+      "new": null,
+      "reason": "7,350 sums two separate estimates; source does not state a combined total."
+    },
+    {
+      "record_id": "qts-hall-county-tx",
+      "field": "construction_jobs",
+      "old": null,
+      "new": 7000,
+      "reason": "7,350 sums two separate estimates; source does not state a combined total."
+    },
+    {
+      "record_id": "qts-hall-county-tx",
+      "field": "operational_jobs",
+      "old": null,
+      "new": 350,
+      "reason": "7,350 sums two separate estimates; source does not state a combined total."
+    },
+    {
+      "record_id": "amazon-clinton-ms",
+      "field": "ratepayer",
+      "old": {
+        "status": "contested",
+        "summary": "Amazon affirms it pays 100% of energy infrastructure costs for the Clinton campus under its Entergy Mississippi agreement, but a May 2026 Synapse Energy Economics report (commissioned by Earthjustice and Environmental Advocates Mississippi) estimates Entergy Mississippi residential customers have already paid roughly $38M (about $10.60/month) toward investments serving Amazon's Mississippi data centers; Entergy and Amazon dispute the finding and project customer bills roughly 16% lower by 2030.",
+        "evidence_claim_id": "amazon-clinton-ms-energy-pay-100pct-2026",
+        "assessed_at": "2026-06-11",
+        "principles": {
+          "new_generation": {
+            "status": "met",
+            "note": "Amazon and Entergy Mississippi confirmed Amazon pays 100% of all new energy infrastructure costs for the Clinton campus."
+          },
+          "delivery_infra": {
+            "status": "not_met",
+            "note": "Synapse Energy Economics (May 2026) estimates ~$38M in data-center-related infrastructure costs already charged to Entergy Mississippi residential customers across Amazon's Mississippi campuses including this site; Amazon maintains it pays the full cost of the power and infrastructure it uses."
+          },
+          "separate_rate": {
+            "status": "partial",
+            "note": "Covered by Amazon's national pledge; no separate rate filing or utility agreement captured for this site."
+          },
+          "local_jobs": {
+            "status": "partial",
+            "note": "Covered by Amazon's national pledge; no site-specific local hiring or workforce commitment captured."
+          },
+          "grid_resilience": {
+            "status": "partial",
+            "note": "Covered by Amazon's national pledge; no site-specific grid coordination or backup commitment captured."
+          }
+        }
+      },
+      "new": null,
+      "reason": "The cited estimate is regional and its original study is unavailable; no verified site-specific cost-shifting evidence supports a failure assessment."
+    },
+    {
+      "record_id": "aws-ridgeland-ms",
+      "field": "ratepayer",
+      "old": {
+        "status": "contested",
+        "summary": "Amazon affirms it pays 100% of grid infrastructure costs for the Ridgeland/Madison County expansion under its Entergy Mississippi agreement, but a May 2026 Synapse Energy Economics report (commissioned by Earthjustice and Environmental Advocates Mississippi) estimates Entergy Mississippi residential customers have already paid roughly $38M (about $10.60/month) toward investments serving Amazon's Mississippi data centers; Entergy and Amazon dispute the finding and project customer bills roughly 16% lower by 2030.",
+        "evidence_claim_id": "amazon-ridgeland-energy-pay-100pct-2026",
+        "assessed_at": "2026-06-11",
+        "principles": {
+          "new_generation": {
+            "status": "met",
+            "note": "Amazon's April 2026 Mississippi announcement covers all Ridgeland/Madison campuses; Amazon pays 100% of energy infrastructure costs."
+          },
+          "delivery_infra": {
+            "status": "not_met",
+            "note": "Synapse Energy Economics (May 2026) estimates ~$38M in data-center-related infrastructure costs already charged to Entergy Mississippi residential customers across Amazon's Mississippi campuses including this site; Amazon maintains it pays the full cost of the power and infrastructure it uses."
+          },
+          "separate_rate": {
+            "status": "partial",
+            "note": "Covered by Amazon's national pledge; no separate rate filing or utility agreement captured for this site."
+          },
+          "local_jobs": {
+            "status": "partial",
+            "note": "Covered by Amazon's national pledge; no site-specific local hiring or workforce commitment captured."
+          },
+          "grid_resilience": {
+            "status": "partial",
+            "note": "Covered by Amazon's national pledge; no site-specific grid coordination or backup commitment captured."
+          }
+        }
+      },
+      "new": null,
+      "reason": "The cited estimate is regional and its original study is unavailable; no verified site-specific cost-shifting evidence supports a failure assessment."
+    },
+    {
+      "record_id": "oracle-dona-ana-nm",
+      "field": "claimed_jobs",
+      "old": 5500,
+      "new": null,
+      "reason": "5,500 is the arithmetic sum, not a source-stated total; preserve categories separately."
+    },
+    {
+      "record_id": "oracle-dona-ana-nm",
+      "field": "power_mw",
+      "old": 2400,
+      "new": null,
+      "reason": "2,400MW does not match the newer source figure (up to 2.45GW); moreover source describes installed fuel-cell capacity, not data-center electrical demand."
+    },
+    {
+      "record_id": "wonder-valley-box-elder-ut",
+      "field": "power_mw",
+      "old": 3000,
+      "new": null,
+      "reason": "Current 3,000MW is not supported by this company-issued release; 7.5GW is generation capacity and applies to the planned campus."
+    },
+    {
+      "record_id": "wonder-valley-box-elder-ut",
+      "field": "acreage",
+      "old": 40000,
+      "new": null,
+      "reason": "Current 40,000 acres conflicts with company release’s 26,000 acres spanning two jurisdictions; this release does not provide the Box Elder parcel acreage alone."
+    },
+    {
+      "record_id": "openai-shackelford-tx",
+      "field": "power_mw",
+      "old": 1400,
+      "new": null,
+      "reason": "1.4GW is a project/campus scale or GPU compute capacity in the release, not stated electrical demand; cannot verify power_mw."
+    },
+    {
+      "record_id": "amazon-canton-ms",
+      "field": "claimed_investment_usd",
+      "old": 21000000000,
+      "new": null,
+      "reason": "Current $21B is not stated for Canton; fetched primary source reports statewide $25B and identifies other county amounts."
+    },
+    {
+      "record_id": "amazon-canton-ms",
+      "field": "claimed_jobs",
+      "old": 1700,
+      "new": null,
+      "reason": "Current 1,700 is not stated for Canton; source provides only a statewide total."
+    },
+    {
+      "record_id": "sb-energy-piketon-oh",
+      "field": "acreage",
+      "old": 2700,
+      "new": null,
+      "reason": "The primary page states 189 acres for initial phase, not the current 2,700-acre project footprint; full campus acreage is unstated."
+    },
+    {
+      "record_id": "oracle-dona-ana-nm",
+      "field": "construction_jobs",
+      "old": null,
+      "new": 4000,
+      "reason": "Oracle separately states construction positions; ongoing positions include community roles."
+    }
+  ],
+  "quote_fields_reviewed": 15,
+  "numeric_fields_reviewed": 39,
+  "remaining_limitations": "Unverified estimates retain explicit scope/source limits. Removing unsupported numeric values does not establish that the underlying quantity is zero."
+}

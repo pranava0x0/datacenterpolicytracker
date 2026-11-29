@@ -15,14 +15,14 @@ const FIELD_EVIDENCE_BASIS_LABELS = Object.freeze({
 
 const FIELD_EVIDENCE_EXPORT_HEADERS = Object.freeze([
   "dataset", "collection",
-  "record_id", "record_name", "company_slug", "field_path", "value",
+  "record_id", "record_name", "company_slug", "field_path", "value", "value_as_stated",
   "status", "basis", "scope", "unit", "source_unit", "currency",
   "job_category", "as_of", "event_date", "checked_at", "limitation",
   "source_url", "source_title", "source_quote", "source_published_at",
 ]);
 
 const EVIDENCE_LABELS = Object.freeze([
-  ["value", "Recorded value"], ["status", "Review status"], ["basis", "How checked"],
+  ["value", "Recorded value"], ["value_as_stated", "Source wording"], ["status", "Review status"], ["basis", "How checked"],
   ["scope", "Scope"], ["unit", "Recorded unit"], ["source_unit", "Source unit"],
   ["currency", "Currency"], ["job_category", "Job category"], ["as_of", "As of"],
   ["event_date", "Event date"], ["checked_at", "Checked on"],
@@ -182,6 +182,7 @@ function fieldEvidenceRows(record, identity = {}) {
       ...who,
       field_path: path,
       value: stableValue(evidence?.value),
+      value_as_stated: stableValue(evidence?.value_as_stated),
       status: FIELD_EVIDENCE_STATUS_LABELS[evidence?.status] || stableValue(evidence?.status),
       basis: FIELD_EVIDENCE_BASIS_LABELS[evidence?.basis] || stableValue(evidence?.basis),
       scope: stableValue(evidence?.scope),

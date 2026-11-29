@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-28",
+  "primary_quote_fields_reviewed": 15,
+  "fresh_quote_source_pages": 11,
+  "numeric_fields_reviewed": 39,
+  "numeric_project_records": 12,
+  "numeric_source_page_attempts": 14,
+  "unsupported_numeric_values_removed": 16,
+  "separate_job_category_fields_added": 8,
+  "unsupported_site_ratepayer_assessments_removed": 2,
+  "current_field_evidence": {
+    "unverified": 1922,
+    "supported": 59
+  },
+  "current_field_total": 1981,
+  "note": "Supported means support for the recorded statement or estimate at its stated scope, not delivery or independent validation of an applicant estimate. Unverified nulls preserve removed figures in the change ledger; they are not zeros."
+}

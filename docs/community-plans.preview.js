@@ -70,7 +70,7 @@ function markdown(plan) {
   return `# ${plan.title}\n\n${NOTICE}\n\n${plan.scenario}\n\n${plan.decision}\n\n${sections}\n\n## Before signing\n\n${SIGNING}\n\n## Sources\n\n${SOURCE_NOTE}\n\n${plan.sources.map(k => `- [${SOURCES[k].title}](${SOURCES[k].url})`).join("\n")}\n`;
 }
 function renderPlans(root, initialKind = "county", onKindChange = () => {}) {
-  root.innerHTML = `<p><a href="community-benefits.html">Plans for rural counties, towns, urban neighborhoods and multi-campus corridors</a></p>
+  root.innerHTML = `<h3>Agreement templates</h3><p>Sample terms for county and state agreements.</p><p><a href="community-benefits.html">Plans for rural counties, towns, urban neighborhoods and multi-campus corridors</a></p>
     <div class="guide-controls"><label for="draft-plan-kind">Choose a draft</label>
     <select id="draft-plan-kind"><option value="county">County: 100 MW campus</option><option value="state">State: incentives and large loads</option></select>
     <button type="button" id="draft-plan-download">Download draft (.md)</button>
@@ -107,8 +107,8 @@ function renderPlans(root, initialKind = "county", onKindChange = () => {}) {
   show();
 }
 function renderEvidence(root) {
-  root.innerHTML = `<h3>Check impact claims before choosing agreement terms</h3>
-    <p id="impact-evidence-rule" class="guide-decision">Keep permissions, estimates, observations and measured use separate. Match each claim to its site, date, method and source before using it in a hearing or agreement.</p>
+  root.innerHTML = `<h3>Impact case study: Querétaro</h3>
+    <p id="impact-evidence-rule" class="guide-decision">Querétaro: water permits, electricity supply and generator records.</p>
     <p>Rooted Futures Lab develops public-interest technology with communities. Its Data Center Impact Dashboard maps environmental and community impacts. The Querétaro story offers questions to investigate; it is not an independent measurement of every facility's impact. Reviewed October 14, 2026.</p>
     <p>${links(["rooted", "dashboard"])}</p>
     <p>CONAGUA's official table lists negative average annual groundwater availability in Valle de San Juan del Río (aquifer 2203), the aquifer named in the linked concession image. That supports concern about basin supply; it does not identify a data center's share of the deficit. ${links(["conagua"])}</p>

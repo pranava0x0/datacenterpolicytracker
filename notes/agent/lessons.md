@@ -370,3 +370,11 @@ That bubbled to the navigation's outside-click handler and closed a menu the
 reader had just opened. Set the initial active state and render the selected
 reason directly; reserve dispatched clicks for actual interactions. A delayed
 payload regression keeps the section menu open through the data load.
+
+## 2026-11-28 — explicit unknowns are not new events
+
+Audited nulls must remain in the main JSON so source companions join them.
+Change-history comparison must normalize null and omitted optional values
+before comparing snapshots; otherwise every refresh adds an empty “changed”
+row. A number cleared to null is a real correction once; null-to-absence is
+not a subsequent update. The repeat-build check caught this interaction.

@@ -225,7 +225,7 @@ RatepayerStatus = Literal["affirmed", "pledge_only", "contested"]
 RATEPAYER_LABELS: dict[str, str] = {
     "affirmed": "Site-specific commitment",
     "pledge_only": "National pledge only",
-    "contested": "Contested",
+    "contested": "Cost estimate disputed",
 }
 
 # The five commitments listed verbatim in the White House Ratepayer Protection
@@ -333,6 +333,7 @@ class FieldSource(_StrictBase):
 
 class FieldEvidence(_StrictBase):
     value: JsonValue
+    value_as_stated: Optional[str] = None
     status: Literal["supported", "unverified"]
     basis: Literal["source_review", "text_match", "number_match", "unreadable", "unmatched"]
     scope: Optional[str] = None
@@ -997,6 +998,8 @@ class Project(_EvidenceRecord):
         ge=0,
         description="Combined construction + operational jobs as announced.",
     )
+    construction_jobs: Optional[int] = Field(default=None, ge=0, description="Projected construction jobs, kept separate from operating jobs.")
+    operational_jobs: Optional[int] = Field(default=None, ge=0, description="Projected operating jobs, kept separate from construction jobs.")
     notes: Optional[str] = None
     source_url: HttpUrl
     source_title: str = Field(min_length=1)

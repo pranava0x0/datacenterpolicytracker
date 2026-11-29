@@ -39,24 +39,26 @@ Those files were moved out of CLAUDE.md and AGENTS.md verbatim on
   when it changes what the reader understands (a promise vs an obligation,
   adoption vs effectiveness, a cohort boundary). "Conference postponed."
   "Source." "No date announced."
-- One navigation row: Overview, The Pledge, Moratoriums, Community
-  benefits, Policy, Power Costs, Elections, Companies, Sites, International.
-  Community benefits holds Agreements, Community plans (the plans page,
-  inline), County/state drafts and Compare in its top submenu. Page-level
-  navigation strips are replaced by those submenus; Updates has no tab (`#updates`, linked from Home's
-  Latest). Labels are identical everywhere a tab is named.
+- One primary navigation row, with a persistent horizontal subnav for the
+  current section. No caret dropdowns or hover menus. Overview, The Pledge,
+  Moratoriums, Community benefits, Policy, Utility tariffs & rate cases,
+  Elections, Companies, Sites, International. Hide other sections' subnavs.
+  Tariffs opens first; Sites' Directory includes all sites. Keep legacy URLs.
+  Community benefits distinguishes Agreement templates from Impact case study.
+  Updates has no tab (`#updates`, linked from Home's Latest).
 - No stacked sub-lines. A heading gets no subtitle unless it carries a fact;
   a figure's unit sits beside it ("350 signers"), not on a line of its own;
   stat tiles are number + label, without a breakdown line.
 - Home is a ledger: search, then five top lines (The Pledge, Moratoriums,
-  Community benefits, Policy, Power Costs), each a large tabular figure, one
-  status sentence and the newest or next dated item; then Latest / Coming up.
+  Community benefits, Policy, Utility tariffs & rate cases), each a large tabular figure and
+  the newest or next dated item; add a status sentence where sourced. The
+  Pledge reports the roster without an assessment queue or failure counts; then Latest / Coming up.
   The figures come from `toplines` in `data/home.json` (built by
   `refresh.py::_build_toplines`) under the same rule the tab uses, and
   `test_home_card_numbers_match_their_tab` checks that.
 - Character comes from the ink rules (3px page rule, 2px above a ledger),
-  large tabular figures and two data marks (assessed pledge sites by status;
-  moratoriums enacted per month). Add a mark only when it carries a number
+  large tabular figures and the moratoriums-enacted-per-month mark. Add a
+  mark only when it carries a number
   the reader needs.
 - Every tab opens on its own top line (a stat row or a status sentence)
   before any control.

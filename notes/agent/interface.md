@@ -1,3 +1,21 @@
+# Current navigation refinement — owner, 2026-11-28
+
+Use one primary navigation row and a persistent horizontal subnav for the
+current section. No caret buttons, hover menus or popovers. Hide other
+sections' subnavs; selection never appears on an unrelated page. Derive
+subnav groups and their order from SUBTAB_GROUPS. Section rows may scroll
+within their container on narrow screens. Existing deep links stay valid.
+
+“Utility tariffs & rate cases” opens on tariffs, with quoted key terms.
+Sites' Directory includes every site; filter by community responses, legal
+proceedings or dated events. Do not grade a site as “contested.”
+“Agreement templates” are authored examples; “Impact case study” checks
+published environmental claims. Neither is a signed agreement. Keep source
+qualifiers and unverified figures explicit; avoid assessment queues or
+judgment counts on the Pledge top line.
+
+This supersedes the disclosure-menu instructions below.
+
 # Interface history and rules
 
 ## 2026-11-28 — one top navigation with submenus
