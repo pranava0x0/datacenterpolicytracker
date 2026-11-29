@@ -68,7 +68,7 @@ function markdown(plan) {
   return `# ${plan.title}\n\n${NOTICE}\n\n${plan.scenario}\n\n${plan.decision}\n\n${sections}\n\n## Before signing\n\n${SIGNING}\n\n## Sources\n\n${SOURCE_NOTE}\n\n${plan.sources.map(k => `- [${SOURCES[k].title}](${SOURCES[k].url})`).join("\n")}\n`;
 }
 export function renderPlans(root, initialKind = "county", onKindChange = () => {}) {
-  root.innerHTML = `<h3>Agreement templates</h3><p>Illustrative county and state terms for adaptation; no government has adopted these templates.</p><p><a href="community-benefits.html">Plans for rural counties, towns, urban neighborhoods and multi-campus corridors</a></p>
+  root.innerHTML = `<h3>Agreement templates</h3><p>Sample terms for county and state agreements.</p><p><a href="community-benefits.html">Plans for rural counties, towns, urban neighborhoods and multi-campus corridors</a></p>
     <div class="guide-controls"><label for="draft-plan-kind">Choose a draft</label>
     <select id="draft-plan-kind"><option value="county">County: 100 MW campus</option><option value="state">State: incentives and large loads</option></select>
     <button type="button" id="draft-plan-download">Download draft (.md)</button>

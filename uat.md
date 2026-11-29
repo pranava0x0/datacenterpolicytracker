@@ -704,3 +704,4 @@ screen and all five on tablet/desktop. The Pledge task now reads the roster
 count, not the removed assessment sentence.
 
 Source serialization also preserves audited nulls and treats null/absence as equivalent in history comparison. Repeat refresh/preview generation is byte-identical across 85 tracked data/adapter files. All 627 unit tests passed.
+The final full browser suite passed all 480 cases, including the tightened device budgets.
