@@ -54,6 +54,21 @@ def test_alias_cannot_collide_with_another_canonical_id_or_alias():
         ClaimsPayload(generated_at='2026-11-29', claims=[first, other])
 
 
+def test_legacy_normalization_precedes_site_list_evidence_validation():
+    data = claim(project_id='one').model_dump(mode='json', exclude_none=True)
+    data.pop('project_ids')  # Legacy input does not have the new list field.
+    data['field_evidence'] = {'project_ids': {
+        'value': [], 'status': 'unverified', 'basis': 'unmatched',
+        'checked_at': '2026-11-29', 'limitation': 'Site linkage not checked.',
+        'sources': [{'url': 'https://example.com/statement'}],
+    }}
+    with pytest.raises(ValidationError, match='stale evidence'):
+        Claim.model_validate(data)
+    data['field_evidence']['project_ids']['value'] = ['one']
+    validated = Claim.model_validate(data)
+    assert validated.project_ids == validated.field_evidence['project_ids'].value == ['one']
+
+
 def test_null_agreement_conflict_survives_compact_payload():
     record = claim(formal_agreement=None)
     compact = record.model_dump(mode='json', exclude_none=True)

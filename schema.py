@@ -892,12 +892,20 @@ class Claim(_EvidenceRecord):
             data["formal_agreement"] = None
         return data
 
+    @model_validator(mode="before")
+    @classmethod
+    def _legacy_site_membership(cls, data):
+        if isinstance(data, dict) and data.get("project_id"):
+            data = dict(data)
+            sites = [data["project_id"]]
+            if data.get("project_ids") and data["project_ids"] != sites:
+                raise ValueError("project_id conflicts with project_ids; omit the legacy field for a multi-site statement")
+            # Normalize before _EvidenceRecord checks bound field values.
+            data["project_ids"] = sites
+        return data
+
     @model_validator(mode="after")
     def _language(self) -> "Claim":
-        if self.project_id:
-            if self.project_ids and self.project_ids != [self.project_id]:
-                raise ValueError("project_id conflicts with project_ids; omit the legacy field for a multi-site statement")
-            self.project_ids = [self.project_id]
         if any(not value for value in self.project_ids + self.aliases):
             raise ValueError("site references and aliases must be nonempty")
         if len(self.project_ids) != len(set(self.project_ids)) or len(self.aliases) != len(set(self.aliases)):

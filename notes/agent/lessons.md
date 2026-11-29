@@ -389,3 +389,9 @@ that drops null also turns an explicit metadata conflict into the old False
 default; Claim preserves null agreement status even with `exclude_none=True`.
 Quote linkage lists need their own bound evidence so a cached site-list change
 cannot inherit a quotation's supported status.
+
+
+Normalize legacy references before evidence validation. An after-validator
+that expands `project_id` into `project_ids` can change the bound value after
+its source snapshot was checked. Claim now normalizes before the shared
+evidence guard; an empty-site snapshot cannot certify a legacy one-site record.
