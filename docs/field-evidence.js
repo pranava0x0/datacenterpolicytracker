@@ -5,8 +5,8 @@ export const FIELD_EVIDENCE_STATUS_LABELS = Object.freeze({
 
 export const FIELD_EVIDENCE_BASIS_LABELS = Object.freeze({
   source_review: "Source reviewed",
-  text_match: "Text match",
-  number_match: "Number match",
+  text_match: "Automatic text match",
+  number_match: "Automatic number match",
   unreadable: "Source unreadable",
   unmatched: "No match found",
 });
@@ -20,14 +20,28 @@ export const FIELD_EVIDENCE_EXPORT_HEADERS = Object.freeze([
 ]);
 
 const EVIDENCE_LABELS = Object.freeze([
-  ["value", "Recorded value"], ["status", "Review status"], ["basis", "Review basis"],
-  ["scope", "Scope"], ["unit", "Unit"], ["source_unit", "Source unit"],
+  ["value", "Recorded value"], ["status", "Review status"], ["basis", "How checked"],
+  ["scope", "Scope"], ["unit", "Recorded unit"], ["source_unit", "Source unit"],
   ["currency", "Currency"], ["job_category", "Job category"], ["as_of", "As of"],
   ["event_date", "Event date"], ["checked_at", "Checked on"],
 ]);
 
-function humanizePath(path) {
-  return String(path).replaceAll("_", " ").replaceAll(".", " · ");
+function humanizePath(path, record = {}) {
+  const term = /^key_terms\[(\d+)\]$/.exec(path);
+  if (term) return `Key term ${Number(term[1]) + 1}`;
+  const candidate = /^candidates\[(\d+)\]\.statements\[(\d+)\]\.statement$/.exec(path);
+  if (candidate) return `${record.candidates?.[Number(candidate[1])]?.name || `Candidate ${Number(candidate[1]) + 1}`} · statement ${Number(candidate[2]) + 1}`;
+  const prior = /^outgoing\.statements\[(\d+)\]\.statement$/.exec(path);
+  if (prior) return `${record.outgoing?.name || "Outgoing officeholder"} · prior statement ${Number(prior[1]) + 1}`;
+  if (path === "outgoing.evidence.statement") return `${record.outgoing?.name || "Outgoing officeholder"} · officeholder source`;
+  if (path === "result.evidence.statement") return "Result source";
+  if (path === "ballot_evidence.statement") return "Ballot wording";
+  const context = /^context\[(\d+)\]\.verbatim$/.exec(path);
+  if (context) return `Background quotation ${Number(context[1]) + 1}`;
+  const label = String(path).replace(/^parameters\./, "").replace(/\.verbatim$/, "")
+    .replaceAll("_", " ").replaceAll(".", " · ")
+    .replace(/\b(usd|mw|mva|gpu|gpus)\b/gi, (unit) => unit.toUpperCase());
+  return label.charAt(0).toUpperCase() + label.slice(1);
 }
 
 function sortObject(value) {
@@ -82,7 +96,7 @@ export function renderFieldEvidence(record, { title = "Field sources" } = {}) {
   details.append(summary);
   const entries = fieldEntries(record);
   const unverified = entries.filter(([, item]) => item.status === "unverified").length;
-  if (unverified) summary.textContent += ` · ${unverified} unverified`;
+  if (unverified) summary.textContent += ` · ${unverified} unverified ${unverified === 1 ? "field" : "fields"}`;
   if (!entries.length) {
     appendText(details, "p", "field-evidence-empty", "No field-level source review is recorded.");
     return details;
@@ -94,7 +108,7 @@ export function renderFieldEvidence(record, { title = "Field sources" } = {}) {
   for (const [path, evidence] of entries) {
     const section = document.createElement("section");
     section.className = "field-evidence-item";
-    appendText(section, "h3", "", humanizePath(path));
+    appendText(section, "h3", "", humanizePath(path, record));
     const facts = document.createElement("dl");
     facts.className = "field-evidence-facts";
     for (const [key, label] of EVIDENCE_LABELS) {
@@ -226,7 +240,7 @@ export function fieldEvidenceHTML(records) {
         const quote = "<blockquote>" + escapeHTML(source?.quote || "Quote: Not stated") + "</blockquote>";
         return "<li>" + link + rawUrl + date + quote + "</li>";
       }).join("");
-      return "<section><h3>" + escapeHTML(humanizePath(path)) + "</h3><dl>" + facts + "</dl>" + limitation +
+      return "<section><h3>" + escapeHTML(humanizePath(path, record)) + "</h3><dl>" + facts + "</dl>" + limitation +
         "<h4>Sources</h4>" + (sources ? "<ul>" + sources + "</ul>" : "<p>Not stated</p>") + "</section>";
     }).join("");
     chunks.push("<article><h2>" + escapeHTML(identity.record_name || identity.record_id || "Record") + "</h2><p>" +
@@ -249,8 +263,9 @@ export function buildPDFChunks(title, bodyHTML, records, width = 1040) {
   document.body.append(host);
   const blocks = [];
   const body = document.createElement("div");
-  body.innerHTML = `<h1>${escapeHTML(title)}</h1><p>Exported: ${escapeHTML(new Date().toLocaleDateString())} · datacenterbenefits.org</p>${bodyHTML}`;
-  blocks.push(body);
+  const site = document.querySelector('link[rel="canonical"]')?.href || location.href.split("#")[0];
+  body.innerHTML = `<h1>${escapeHTML(title)}</h1><p>Exported: ${escapeHTML(new Date().toLocaleDateString())} · ${escapeHTML(site)}</p>${bodyHTML}`;
+  blocks.push(...body.children);
   const appendix = document.createElement("div");
   appendix.innerHTML = fieldEvidenceHTML(records);
   for (const article of appendix.querySelectorAll("article")) {
@@ -266,8 +281,9 @@ export function buildPDFChunks(title, bodyHTML, records, width = 1040) {
   const chunks = [];
   const createChunk = () => {
     const chunk = document.createElement("div");
-    chunk.style.cssText = "font:12px Arial,sans-serif;line-height:1.35;overflow-wrap:anywhere;";
-    chunk.innerHTML = '<style>.pdf-source-scope dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:2px 10px;margin:6px 0}.pdf-source-scope dd{margin:0}.pdf-source-scope h2{font-size:14px;margin:8px 0}.pdf-source-scope h3,.pdf-source-scope h4{font-size:12px;margin:6px 0}.pdf-source-scope blockquote{margin:6px 0}</style>';
+    // PDF reading copies use a fixed light palette, regardless of the site theme.
+    chunk.style.cssText = "font:12px Arial,sans-serif;line-height:1.35;overflow-wrap:anywhere;color:#111;background:#fff;";
+    chunk.innerHTML = '<style>.pdf-source-scope dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:2px 10px;margin:6px 0}.pdf-source-scope dd{margin:0}.pdf-source-scope a{color:inherit}.pdf-source-scope h2{font-size:14px;margin:8px 0}.pdf-source-scope h3,.pdf-source-scope h4{font-size:12px;margin:6px 0}.pdf-source-scope blockquote{margin:6px 0}</style>';
     host.append(chunk);
     chunks.push(chunk);
     return chunk;
@@ -275,6 +291,28 @@ export function buildPDFChunks(title, bodyHTML, records, width = 1040) {
   let chunk = createChunk();
   try {
     for (const block of blocks) {
+      if (block.tagName === "TABLE") {
+        const startTable = () => {
+          const table = block.cloneNode(false);
+          if (block.tHead) table.append(block.tHead.cloneNode(true));
+          const rows = table.createTBody();
+          chunk.append(table);
+          return {table, rows};
+        };
+        let current = startTable();
+        for (const row of [...block.tBodies].flatMap((body) => [...body.rows])) {
+          current.rows.append(row);
+          if (chunk.scrollHeight > 6000 && (current.rows.rows.length > 1 || chunk.children.length > 2)) {
+            row.remove();
+            if (!current.rows.rows.length) current.table.remove();
+            chunk = createChunk();
+            current = startTable();
+            current.rows.append(row);
+          }
+          if (chunk.scrollHeight > 12000) throw new Error("An export row is too long for PDF. Use the field sources CSV for this record.");
+        }
+        continue;
+      }
       chunk.append(block);
       if (chunk.scrollHeight > 6000 && chunk.children.length > 2) {
         block.remove();

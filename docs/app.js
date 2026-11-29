@@ -2515,10 +2515,11 @@ function renderReasonBreakdown(moratoriums) {
   popoutContainer.id = "theme-popout-container";
   container.appendChild(popoutContainer);
 
-  // Auto-click first theme
+  // Set the default without dispatching a click into document-level controls.
   const firstCard = grid.querySelector(".reason-card");
   if (firstCard) {
-    firstCard.click();
+    firstCard.classList.add("active");
+    renderThemePopout(firstCard.dataset.theme);
   }
 }
 

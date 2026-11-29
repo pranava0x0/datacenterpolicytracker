@@ -34,7 +34,7 @@ window.html2pdf = function () {
   let filename = "export.pdf";
   const api = {
     set(opt) { if (opt && opt.filename) filename = opt.filename; return api; },
-    from() { return api; },
+    from(element) { (window.__pdfExportChunks ||= []).push(element); return api; },
     toPdf() { return api; },
     toCanvas() { return api; },
     get(key) {
@@ -1390,6 +1390,7 @@ class TestPoliciesView:
             with page.expect_download() as pdf:
                 page.locator("#policies-pdf-btn").click()
             assert pdf.value.suggested_filename == "policies-and-agreements-2026-09-22.pdf"
+            assert page.evaluate("window.__pdfExportChunks.reduce((n, chunk) => n + chunk.querySelectorAll('tbody tr').length, 0)") == page.evaluate("filteredPolicies().length")
         finally:
             context.close()
 

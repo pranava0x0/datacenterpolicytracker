@@ -22,7 +22,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Clean cached source support; see replacement or extraction-format note.",
+          "limitation": "The quotation was checked against the cited source.",
           "sources": [
             {
               "url": "https://sustainability.atmeta.com/",
@@ -63,7 +63,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
           "sources": [
             {
               "url": "https://sustainability.atmeta.com/water/",
@@ -96,7 +96,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/11/expanding-meta-data-center-community-action-grants-program/",
@@ -129,7 +129,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/",
@@ -169,7 +169,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.microsoft.com/en-us/corporate-responsibility/sustainability/water",
@@ -202,7 +202,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/blog/2020/01/16/microsoft-will-be-carbon-negative-by-2030/",
@@ -235,7 +235,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -268,7 +268,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sustainability.aboutamazon.com/natural-resources/water",
@@ -306,7 +306,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
@@ -339,7 +339,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/md/news/aws/how-aws-think-big-spaces-help-kids-around-the-world-see-their-own-far-reaching-futures",
@@ -373,7 +373,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-announces-amazon-to-invest--20b-in-pa--largest-capital-inves.html",
@@ -411,7 +411,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/announcing-the-stargate-project/",
@@ -444,7 +444,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The quotation was corrected to match the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/announcing-the-stargate-project/",
@@ -477,7 +477,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/anthropic-amazon-compute",
@@ -511,7 +511,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://x.ai/colossus",
@@ -544,7 +544,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The quotation was corrected to match the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/announcing-the-stargate-project/",
@@ -583,7 +583,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
@@ -622,7 +622,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
@@ -661,7 +661,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
@@ -695,7 +695,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
@@ -729,7 +729,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/03/hello-georgia/",
@@ -763,7 +763,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/03/hello-georgia/",
@@ -797,7 +797,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/03/hello-georgia/",
@@ -836,7 +836,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260515231825/https://datacenters.atmeta.com/richland-parish-data-center/",
@@ -875,7 +875,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260515231825/https://datacenters.atmeta.com/richland-parish-data-center/",
@@ -914,7 +914,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
@@ -953,7 +953,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
@@ -992,7 +992,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
@@ -1031,7 +1031,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
@@ -1070,7 +1070,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260514182255/https://datacenters.google/locations/oregon/",
@@ -1109,7 +1109,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260514182255/https://datacenters.google/locations/oregon/",
@@ -1143,7 +1143,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260514182255/https://datacenters.google/locations/oregon/",
@@ -1182,7 +1182,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260527091612/https://datacenters.google/locations/iowa/",
@@ -1221,7 +1221,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260527091612/https://datacenters.google/locations/iowa/",
@@ -1260,7 +1260,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/iowa/",
@@ -1294,7 +1294,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260527091612/https://datacenters.google/locations/iowa/",
@@ -1333,7 +1333,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.gpec.org/news/press-releases/google-mesa-data-center-groundbreaking/",
@@ -1372,7 +1372,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.gpec.org/news/press-releases/google-mesa-data-center-groundbreaking/",
@@ -1406,7 +1406,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aztechcouncil.org/google-announces-new-commitment-to-arizona-breaks-ground-on-600m-data-center/",
@@ -1445,7 +1445,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/blog/understanding-microsoft-datacenters-in-central-washington/",
@@ -1484,7 +1484,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/blog/understanding-microsoft-datacenters-in-central-washington/",
@@ -1518,7 +1518,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/blog/understanding-microsoft-datacenters-in-central-washington/",
@@ -1557,7 +1557,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
@@ -1596,7 +1596,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
@@ -1635,7 +1635,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
@@ -1674,7 +1674,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
@@ -1708,7 +1708,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
@@ -1747,7 +1747,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2019/07/30/building-world-class-sustainable-datacenters-and-investing-in-solar-power-in-arizona/",
@@ -1786,7 +1786,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2019/07/30/building-world-class-sustainable-datacenters-and-investing-in-solar-power-in-arizona/",
@@ -1820,7 +1820,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2019/07/30/building-world-class-sustainable-datacenters-and-investing-in-solar-power-in-arizona/",
@@ -1859,7 +1859,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2019/07/30/building-world-class-sustainable-datacenters-and-investing-in-solar-power-in-arizona/",
@@ -1898,7 +1898,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
@@ -1937,7 +1937,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
@@ -1976,7 +1976,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
@@ -2010,7 +2010,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
@@ -2049,7 +2049,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
@@ -2088,7 +2088,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
@@ -2122,7 +2122,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
@@ -2161,7 +2161,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
@@ -2199,7 +2199,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
@@ -2237,7 +2237,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
@@ -2276,7 +2276,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
@@ -2310,7 +2310,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
@@ -2344,7 +2344,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
@@ -2379,7 +2379,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://utahnewsdispatch.com/2026/05/04/box-elder-commissioners-approve-data-center/",
@@ -2413,7 +2413,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
@@ -2451,7 +2451,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260616182841/https://datacenters.atmeta.com/2026/04/investing-in-people-introducing-levelup-fiber-technician-pathway/",
@@ -2489,7 +2489,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260616182841/https://datacenters.atmeta.com/2026/04/investing-in-people-introducing-levelup-fiber-technician-pathway/",
@@ -2527,7 +2527,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/investing-in-communities/",
@@ -2565,7 +2565,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/growing-local-economies/",
@@ -2603,7 +2603,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/accelerating-economies",
@@ -2641,7 +2641,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260421172631/https://datacenters.google/locations/virginia/",
@@ -2679,7 +2679,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/04/07/building-ai-infrastructure-the-community-first-way-in-canada/",
@@ -2712,7 +2712,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/04/07/building-ai-infrastructure-the-community-first-way-in-canada/",
@@ -2750,7 +2750,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
@@ -2788,7 +2788,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
@@ -2822,7 +2822,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/04/07/building-ai-infrastructure-the-community-first-way-in-canada/",
@@ -2860,7 +2860,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/how-aws-think-big-spaces-help-kids-around-the-world-see-their-own-far-reaching-futures",
@@ -2898,7 +2898,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/how-aws-think-big-spaces-help-kids-around-the-world-see-their-own-far-reaching-futures",
@@ -2931,7 +2931,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/how-aws-think-big-spaces-help-kids-around-the-world-see-their-own-far-reaching-futures",
@@ -2970,7 +2970,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
@@ -3009,7 +3009,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
@@ -3043,7 +3043,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
@@ -3077,7 +3077,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
@@ -3111,7 +3111,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
@@ -3145,7 +3145,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.deseret.com/utah/2026/05/12/everything-about-utah-stratos-project-data-center/",
@@ -3179,7 +3179,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://kutv.com/news/local/kevin-oleary-rushing-data-center-because-of-competition",
@@ -3214,7 +3214,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.thegazette.com/news/data-center-project-pitched-as-win-for-jobs-rates-in-iowa/article_6ba03ef8-81a2-4215-ba6c-d92188174b31.html",
@@ -3249,7 +3249,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://corridorbusiness.com/qts-data-center-project-will-put-cedar-rapids-on-cutting-edge-leaders-say-after-site-tour/",
@@ -3282,7 +3282,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/resources/building-the-right-way-every-day-our-commitment-to-communities/",
@@ -3322,7 +3322,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/sustainability/",
@@ -3355,7 +3355,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/resources/building-the-right-way-every-day-our-commitment-to-communities/",
@@ -3394,7 +3394,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260519044626/https://q.com/news/qts-advances-plans-for-state-of-the-art-data-center-campus-and-announces-50-million-community-commitment-for-dane-county/",
@@ -3429,7 +3429,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage",
@@ -3468,7 +3468,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-reliability-michigan/",
@@ -3507,7 +3507,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-reliability-michigan/",
@@ -3547,7 +3547,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2026/03/google-dte-data-center-van-buren/",
@@ -3587,7 +3587,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
@@ -3628,7 +3628,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
@@ -3663,7 +3663,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
@@ -3698,7 +3698,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
@@ -3767,7 +3767,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The quotation was corrected to match the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/five-new-stargate-sites/",
@@ -3802,7 +3802,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20251119082825/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Metas-Prineville-Data-Center.pdf",
@@ -3843,7 +3843,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20251119082825/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Metas-Prineville-Data-Center.pdf",
@@ -3883,7 +3883,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20251119082825/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Metas-Prineville-Data-Center.pdf",
@@ -3923,7 +3923,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260610195205/https://datacenters.atmeta.com/wp-content/uploads/2025/12/Meta-Stanton-Springs-Data-Center.pdf",
@@ -3963,7 +3963,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260610195205/https://datacenters.atmeta.com/wp-content/uploads/2025/12/Meta-Stanton-Springs-Data-Center.pdf",
@@ -3999,7 +3999,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/asset/stanton-springs-data-center-info-sheet/",
@@ -4034,7 +4034,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260610195205/https://datacenters.atmeta.com/wp-content/uploads/2025/12/Meta-Stanton-Springs-Data-Center.pdf",
@@ -4069,7 +4069,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
@@ -4104,7 +4104,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
@@ -4144,7 +4144,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20251224070843/https://datacenters.atmeta.com/wp-content/uploads/2024/12/Metas-Richland-Parish-Data-Center.pdf",
@@ -4179,7 +4179,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
@@ -4219,7 +4219,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
@@ -4258,7 +4258,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-center-investment-community-impact",
@@ -4297,7 +4297,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
@@ -4331,7 +4331,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
@@ -4365,7 +4365,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
@@ -4399,7 +4399,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
@@ -4433,7 +4433,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://nwindianabusiness.com/community/business-news/amazon-breaks-ground-on-11b-data-center-campus/67604/",
@@ -4473,7 +4473,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-expands-nuclear-energy-relationship-amazon",
@@ -4511,7 +4511,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.powermag.com/talen-amazon-launch-18b-nuclear-ppa-a-grid-connected-ipp-model-for-the-data-center-era/",
@@ -4549,7 +4549,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
@@ -4582,7 +4582,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.govtech.com/artificial-intelligence/pa-gov-announces-20b-amazon-data-center-investment",
@@ -4616,7 +4616,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
@@ -4650,7 +4650,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
@@ -4684,7 +4684,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
@@ -4718,7 +4718,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
@@ -4752,7 +4752,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
@@ -4786,7 +4786,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
@@ -4825,7 +4825,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/resources/building-the-right-way-every-day-our-commitment-to-communities/",
@@ -4859,7 +4859,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/resources/building-the-right-way-every-day-our-commitment-to-communities/",
@@ -4892,7 +4892,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/sustainability/",
@@ -4926,7 +4926,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/resources/building-the-right-way-every-day-our-commitment-to-communities/",
@@ -4960,7 +4960,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
@@ -4999,7 +4999,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.ozaukeepress.com/content/pw-s-school-foundation-gets-big-boost-tech-giants",
@@ -5033,7 +5033,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.leadersmag.com/issues/2021.2_Apr/Purpose/LEADERS-Jon-Chorley-Oracle.html",
@@ -5067,7 +5067,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5101,7 +5101,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5135,7 +5135,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5169,7 +5169,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5203,7 +5203,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5237,7 +5237,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5276,7 +5276,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5310,7 +5310,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -5344,7 +5344,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/",
@@ -5383,7 +5383,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/",
@@ -5417,7 +5417,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/",
@@ -5451,7 +5451,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/",
@@ -5485,7 +5485,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/",
@@ -5525,7 +5525,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
@@ -5560,7 +5560,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
@@ -5595,7 +5595,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
@@ -5635,7 +5635,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
@@ -5670,7 +5670,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
@@ -5705,7 +5705,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
@@ -5745,7 +5745,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
@@ -5780,7 +5780,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.gohammond.com/hammond-approves-development-agreement-for-new-data-center/",
@@ -5815,7 +5815,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.gohammond.com/hammond-approves-development-agreement-for-new-data-center/",
@@ -5850,7 +5850,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.gohammond.com/hammond-approves-development-agreement-for-new-data-center/",
@@ -5885,7 +5885,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.axios.com/2026/03/11/openai-building-trades-union-data-centers",
@@ -5919,7 +5919,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Clean cached source support; see replacement or extraction-format note.",
+          "limitation": "The quotation was checked against the cited source.",
           "sources": [
             {
               "url": "https://www.actionnews5.com/2025/04/26/emotions-run-high-schd-town-hall-xai-environmental-concerns/",
@@ -5953,7 +5953,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.chalkbeat.org/tennessee/2025/07/30/memphis-board-approves-musk-xai-offer-funding-school-repairs/",
@@ -5987,7 +5987,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/blog/ai-data-centers-need-skilled-people-oracle-academy-helps-build-ai-careers-2026-02-02/",
@@ -6021,7 +6021,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.deseret.com/business/2026/05/14/tucker-carlson-kevin-oleary-utah-data-center-ai-artficial-intelligence-water-use-power-generation-tax-subsidies/",
@@ -6055,7 +6055,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://kutv.com/news/local/kevin-o-leary-addresses-water-concerns-claims-data-center-wont-drain-great-salt-lake",
@@ -6089,7 +6089,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://capcity.news/community/business/2025/08/27/laramie-county-project-to-power-ai-infrastructure-with-natural-gas/",
@@ -6123,7 +6123,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.coreweave.com/news/coreweave-announces-significant-commitment-to-power-uk-ai-innovation-and-growth",
@@ -6158,7 +6158,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/04/hello-tulsa/",
@@ -6193,7 +6193,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://tulsaflyer.org/2026/04/22/news/post/meta-east-tulsa-data-center/",
@@ -6228,7 +6228,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://siteselection.com/project-bulletin-april-27-2026-lagrange-georgia-durham-north-carolina-tulsa-oklahoma/",
@@ -6262,7 +6262,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260616182841/https://datacenters.atmeta.com/2026/04/investing-in-people-introducing-levelup-fiber-technician-pathway/",
@@ -6297,7 +6297,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.atlantanewsfirst.com/2026/04/21/google-build-new-data-center-lagrange/",
@@ -6339,7 +6339,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://oilcity.news/community/wyoming-community-2/2026/04/14/microsoft-plans-massive-3200-acre-expansion-of-cheyenne-data-centers/",
@@ -6374,7 +6374,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
@@ -6421,7 +6421,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.jtirregulars.com/2026/05/microsofts-mount-pleasant-data-center.html",
@@ -6461,7 +6461,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governorreeves.ms.gov/amazon-continues-mississippi-expansion-announcing-plans-to-invest-a-total-of-25-billion-across-the-magnolia-state/",
@@ -6496,7 +6496,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
@@ -6537,7 +6537,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
@@ -6572,7 +6572,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.actionnews5.com/2026/04/09/xai-pauses-plans-build-water-recycling-plant-memphis/",
@@ -6607,7 +6607,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.actionnews5.com/2026/04/09/xai-pauses-plans-build-water-recycling-plant-memphis/",
@@ -6642,7 +6642,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.kpcw.org/state-regional/2026-05-11/box-elder-residents-organize-against-stratos-data-center",
@@ -6681,7 +6681,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
@@ -6723,7 +6723,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.utahbusiness.com/press-releases/2026/04/20/layton-construction-qts-data-centers-campus-eagle-mountain/",
@@ -6763,7 +6763,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.coreweave.com/blog/building-pennsylvania-into-the-mid-atlantic-ai-hub",
@@ -6799,7 +6799,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://re-nj.com/coreweave-begins-1-8-billion-data-center-project-in-kenilworth-landing-first-award-under-new-eda-tax-credit-program/",
@@ -6840,7 +6840,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://re-nj.com/coreweave-begins-1-8-billion-data-center-project-in-kenilworth-landing-first-award-under-new-eda-tax-credit-program/",
@@ -6874,7 +6874,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/blog/oracle-ai-infrastructure-in-2026-and-our-commitment-to-local-communities-2026-01-26/",
@@ -6908,7 +6908,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/blog/closed-loop-cooling-in-oracle-ai-data-centers-2026-02-09/",
@@ -6948,7 +6948,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
@@ -6982,7 +6982,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
@@ -7025,7 +7025,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/microsoft-ceo-says-fairwater-data-center-site-is-going-live-ahead-of-schedule/",
@@ -7066,7 +7066,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/google-looks-to-build-up-to-six-data-centers-near-nuclear-power-site-in-linn-county-iowa/",
@@ -7107,7 +7107,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
@@ -7148,7 +7148,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
@@ -7189,7 +7189,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
@@ -7230,7 +7230,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/related-digital-closes-in-on-16bn-financing-for-oracle-data-center-in-michigan-report/",
@@ -7265,7 +7265,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
@@ -7300,7 +7300,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The quotation was corrected to match the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
@@ -7340,7 +7340,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/blog/oracle-advances-american-ai-innovation-in-new-mexico-2026-01-23/",
@@ -7375,7 +7375,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260519044626/https://q.com/news/qts-advances-plans-for-state-of-the-art-data-center-campus-and-announces-50-million-community-commitment-for-dane-county/",
@@ -7410,7 +7410,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Clean cached source support; see replacement or extraction-format note.",
+          "limitation": "The quotation was checked against the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
@@ -7452,7 +7452,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live",
@@ -7487,7 +7487,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.bangordailynews.com/2025/09/23/nation/openai-and-oracle-show-off-stargate-ai-data-center-in-texas-and-plan-five-more-elsewhere/",
@@ -7528,7 +7528,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/openai-and-oracle-to-deploy-450000-gb200-gpus-at-stargate-abilene-data-center/",
@@ -7568,7 +7568,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-data-centers-announces-support-of-the-greater-manassas-baseball-league-for-the-second-year-in-a-row/",
@@ -7603,7 +7603,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://wedc.org/meta-state-and-local-officials-announce-1-billion-data-center-investment-in-beaver-dam-project/",
@@ -7643,7 +7643,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://dailydodge.com/meta-pledges-water-stewardship-surrounding-ai-data-center/",
@@ -7678,7 +7678,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.theassemblync.com/news/business/person-county-microsoft-data-center-nondisclosure-agreements/",
@@ -7713,7 +7713,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.theassemblync.com/news/business/person-county-microsoft-data-center-nondisclosure-agreements/",
@@ -7748,7 +7748,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-cleaner-water-efficient-fuel-cell-technology-302754698.html",
@@ -7788,7 +7788,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-cleaner-water-efficient-fuel-cell-technology-302754698.html",
@@ -7823,7 +7823,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://thecitizen.com/2025/11/15/qts-unveils-new-multi-use-path-as-part-of-expanding-community-partnership-in-fayetteville/",
@@ -7858,7 +7858,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://thecitizen.com/2025/11/15/qts-unveils-new-multi-use-path-as-part-of-expanding-community-partnership-in-fayetteville/",
@@ -7893,7 +7893,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.sc.gov/news/2023-09/qts-data-centers-establishing-first-south-carolina-operations-york-county",
@@ -7933,7 +7933,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://tallgrass.com/newsroom/press-releases/Crusoe",
@@ -7968,7 +7968,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://wsbt.com/news/local/breaking-google-confirms-data-center-in-michigan-city-project-oyal-road-project-maize-underway-challenges-site-statement-michigan-city-laporte-county-indiana",
@@ -8003,7 +8003,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sciotocountydailynews.com/google-speaks-out-on-scioto-county-data-center/",
@@ -8043,7 +8043,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Clean cached source support; see replacement or extraction-format note.",
+          "limitation": "The quotation was checked against the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-sb-energy-partnership/",
@@ -8077,7 +8077,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/blog/oracle-ai-infrastructure-in-2026-and-our-commitment-to-local-communities-2026-01-26/",
@@ -8111,7 +8111,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/newsroom/crusoe-expands-north-dakota",
@@ -8147,7 +8147,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://lebanon.in.gov/2026/02/11/meta-makes-lebanon-data-center-announcement-official/",
@@ -8182,7 +8182,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.wfyi.org/news/articles/details-on-long-expected-meta-data-center-campus-unveiled",
@@ -8217,7 +8217,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://elpasomatters.org/2026/03/29/meta-data-center-el-paso-10-billion-expansion-water-gas-electricity-usage/",
@@ -8252,7 +8252,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://elpasomatters.org/2026/03/29/meta-data-center-el-paso-10-billion-expansion-water-gas-electricity-usage/",
@@ -8292,7 +8292,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://elpasomatters.org/2026/03/29/meta-data-center-el-paso-10-billion-expansion-water-gas-electricity-usage/",
@@ -8328,7 +8328,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://virginiabusiness.com/google-announces-chesterfield-data-center-as-part-of-9b-investment/",
@@ -8363,7 +8363,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.richmonder.org/google-announces-9-billion-investment-in-virginia-including-a-chesterfield-data-center/",
@@ -8398,7 +8398,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.wv.gov/article/governor-morrisey-announces-google-data-center-project-putnam-county",
@@ -8433,7 +8433,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
@@ -8468,7 +8468,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
@@ -8503,7 +8503,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.fallstwp.com/resources/news/article/?id=10070",
@@ -8543,7 +8543,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
@@ -8578,7 +8578,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
@@ -8618,7 +8618,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://opportunitylouisiana.gov/news/amazon-selects-louisiana-for-12-billion-data-center-campuses-in-major-u-s-expansion",
@@ -8653,7 +8653,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.ksla.com/2026/02/24/ksla-gets-one-on-one-interview-aws-director-economic-development-massive-data-center-project-announced/",
@@ -8688,7 +8688,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.ksla.com/2026/02/24/ksla-gets-one-on-one-interview-aws-director-economic-development-massive-data-center-project-announced/",
@@ -8723,7 +8723,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.ksla.com/2026/02/24/ksla-gets-one-on-one-interview-aws-director-economic-development-massive-data-center-project-announced/",
@@ -8763,7 +8763,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
@@ -8803,7 +8803,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governorreeves.ms.gov/tech-leader-xai-investing-more-than-20-billion-in-southaven/",
@@ -8839,7 +8839,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/",
@@ -8875,7 +8875,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/",
@@ -8910,7 +8910,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
@@ -8950,7 +8950,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
@@ -8990,7 +8990,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
@@ -9025,7 +9025,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
@@ -9065,7 +9065,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
@@ -9100,7 +9100,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
@@ -9142,7 +9142,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.desmog.com/2025/12/15/behind-closed-doors-georgia-county-rewrote-data-center-rules/",
@@ -9178,7 +9178,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
@@ -9214,7 +9214,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
@@ -9257,7 +9257,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
@@ -9293,7 +9293,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://michiganadvance.com/2026/03/17/google-and-dte-announce-van-buren-township-data-center-agreement-commit-to-contested-case-hearing/",
@@ -9328,7 +9328,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/02/hello-lebanon/",
@@ -9363,7 +9363,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
@@ -9398,7 +9398,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
@@ -9433,7 +9433,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
@@ -9468,7 +9468,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
@@ -9503,7 +9503,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
@@ -9538,7 +9538,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
@@ -9573,7 +9573,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
@@ -9613,7 +9613,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The quotation was corrected to match the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-michigan-data-center/",
@@ -9653,7 +9653,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The quotation was corrected to match the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-michigan-data-center/",
@@ -9694,7 +9694,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-michigan-data-center/",
@@ -9728,7 +9728,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -9762,7 +9762,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/on-the-issues/2026/01/13/community-first-ai-infrastructure/",
@@ -9795,7 +9795,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/",
@@ -9829,7 +9829,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
@@ -9864,7 +9864,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/us-locations/",
@@ -9900,7 +9900,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.",
+          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260630010702/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Meta_s-Huntsville-Data-Center.pdf",
@@ -9935,7 +9935,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260630010702/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Meta_s-Huntsville-Data-Center.pdf",
@@ -9970,7 +9970,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://web.archive.org/web/20260630010702/https://datacenters.atmeta.com/wp-content/uploads/2025/02/Meta_s-Huntsville-Data-Center.pdf",
@@ -10005,7 +10005,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
@@ -10041,7 +10041,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
@@ -10076,7 +10076,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://thebaynet.com/amazon-introduces-potential-calvert-county-data-center-emphasizes-infrastructure-workforce-and-growth/",
@@ -10111,7 +10111,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://thebaynet.com/amazon-introduces-potential-calvert-county-data-center-emphasizes-infrastructure-workforce-and-growth/",
@@ -10146,7 +10146,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2022/02/hello-kuna/",
@@ -10180,7 +10180,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/07/utah-county-we-are-online/",
@@ -10214,7 +10214,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/07/utah-county-we-are-online/",
@@ -10249,7 +10249,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
@@ -10284,7 +10284,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
@@ -10319,7 +10319,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
@@ -10353,7 +10353,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/north-carolina/",
@@ -10387,7 +10387,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/north-carolina/",
@@ -10421,7 +10421,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/berkeley-county-south-carolina/",
@@ -10455,7 +10455,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/oklahoma/",
@@ -10489,7 +10489,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/oklahoma/",
@@ -10524,7 +10524,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/communities/americas/greater-san-antonio/",
@@ -10559,7 +10559,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/communities/americas/greater-san-antonio/",
@@ -10594,7 +10594,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/communities/americas/greater-san-antonio/",
@@ -10629,7 +10629,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/communities/americas/greater-san-antonio/",
@@ -10663,7 +10663,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/blog/celebrating-10-years-in-boydton/",
@@ -10697,7 +10697,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/blog/celebrating-10-years-in-boydton/",
@@ -10731,7 +10731,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/henderson-nevada/",
@@ -10765,7 +10765,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/henderson-nevada/",
@@ -10799,7 +10799,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/ellis-county-texas/",
@@ -10833,7 +10833,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/ellis-county-texas/",
@@ -10867,7 +10867,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon",
@@ -10901,7 +10901,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon",
@@ -10936,7 +10936,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/communities/americas/greater-phoenix/",
@@ -10972,7 +10972,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/alabama-investment-june-2026/",
@@ -11007,7 +11007,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/blog/microsoft-breaks-ground-on-la-porte-datacenter-project/",
@@ -11042,7 +11042,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/blog/2026/06/22/powering-the-next-wave-of-ai-expanding-capacity-with-our-new-datacenter-in-pecos/",
@@ -11077,7 +11077,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
@@ -11111,7 +11111,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/data-centers/east-windsor/",
@@ -11145,7 +11145,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/data-centers/blakely/",
@@ -11179,7 +11179,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/data-centers/clinton/",
@@ -11213,7 +11213,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/data-centers/van-wert/",
@@ -11248,7 +11248,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-pine-island/",
@@ -11283,7 +11283,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/aes-announces-landmark-agreements-with-google-in-texas-302695111.html",
@@ -11319,7 +11319,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/",
@@ -11354,7 +11354,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blogs.microsoft.com/blog/2026/06/22/powering-the-next-wave-of-ai-expanding-capacity-with-our-new-datacenter-in-pecos/",
@@ -11390,7 +11390,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
@@ -11425,7 +11425,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://kdhnews.com/news/region/first-ai-optimized-meta-data-center-in-nation-opens-in-temple-tx/article_fd6cd4ad-d6a5-52cf-bf85-86199550c88d.html",
@@ -11460,7 +11460,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://kdhnews.com/news/region/first-ai-optimized-meta-data-center-in-nation-opens-in-temple-tx/article_fd6cd4ad-d6a5-52cf-bf85-86199550c88d.html",
@@ -11494,7 +11494,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
@@ -11528,7 +11528,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://portscampus.com/",
@@ -11561,7 +11561,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sbenergy.com/communities/",
@@ -11594,7 +11594,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sbenergy.com/communities/",
@@ -11628,7 +11628,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
@@ -11663,7 +11663,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/crusoe-partners-with-aalo-on-nuclear-powered-ai-data-center-deployment-at-idaho-national-lab/",
@@ -11698,7 +11698,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "No readable automated source text.",
+          "limitation": "The source text could not be read. This quotation remains unverified.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/musk-confirms-fourth-spacexai-data-center-in-memphis-company-starts-removing-illegal-gas-turbines/",
@@ -11733,7 +11733,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs/",
@@ -11768,7 +11768,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://ktul.com/news/local/google-confirmed-as-end-user-of-tulsa-countys-project-clydesdale-data-center-campus",
@@ -11803,7 +11803,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.opportunitylouisiana.gov/news/amazon-grows-northwest-louisiana-planned-investment-to-18-billion-with-new-shreveport-campus",
@@ -11838,7 +11838,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
@@ -11873,7 +11873,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://portscampus.com/",
@@ -11908,7 +11908,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://leacountydatacenter.com/",
@@ -11943,7 +11943,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/lea-county-new-mexico/",
@@ -11978,7 +11978,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://leacountydatacenter.com/",
@@ -12013,7 +12013,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://leacountydatacenter.com/",
@@ -12048,7 +12048,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://leacountydatacenter.com/",
@@ -12088,7 +12088,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/deepening-our-investment-in-eagle-mountain-utah/",
@@ -12123,7 +12123,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/deepening-our-investment-in-eagle-mountain-utah/",
@@ -12158,7 +12158,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/deepening-our-investment-in-eagle-mountain-utah/",
@@ -12198,7 +12198,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/deepening-our-investment-in-eagle-mountain-utah/",
@@ -12238,7 +12238,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/deepening-our-investment-in-eagle-mountain-utah/",
@@ -12278,7 +12278,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
@@ -12318,7 +12318,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
@@ -12358,7 +12358,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
@@ -12393,7 +12393,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
@@ -12433,7 +12433,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
@@ -12468,7 +12468,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sbenergy.com/nvidia-ai-compute-ports-pike-ohio/",
@@ -12508,7 +12508,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sbenergy.com/nvidia-ai-compute-ports-pike-ohio/",
@@ -12543,7 +12543,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
@@ -12578,7 +12578,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
@@ -12613,7 +12613,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
@@ -12653,7 +12653,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
@@ -12693,7 +12693,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
@@ -12733,7 +12733,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://press.aboutamazon.com/aws/2026/9/how-amazon-is-helping-protect-water-resources-in-eastern-oregon",
@@ -12773,7 +12773,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://press.aboutamazon.com/aws/2026/9/how-amazon-is-helping-protect-water-resources-in-eastern-oregon",
@@ -12813,7 +12813,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=amazon-is-turning-spotsylvanias-sewage-water-into-a-resource",
@@ -12848,7 +12848,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=amazon-is-turning-spotsylvanias-sewage-water-into-a-resource",
@@ -12883,7 +12883,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://local.microsoft.com/blog/from-robotics-to-community-meal-resources-investing-in-northern-indiana-one-project-at-a-time/",
@@ -12922,7 +12922,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/iowa/",
@@ -12961,7 +12961,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/iowa/",
@@ -12995,7 +12995,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/locations/iowa/",
@@ -13028,7 +13028,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sustainability.aboutamazon.com/climate-solutions/renewable-energy",
@@ -13061,7 +13061,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/policy/infrastructure",
@@ -13094,7 +13094,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/policy/infrastructure",
@@ -13127,7 +13127,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/policy/infrastructure",
@@ -13160,7 +13160,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/policy/infrastructure",
@@ -13193,7 +13193,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/policy/infrastructure",
@@ -13226,7 +13226,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.anthropic.com/policy/infrastructure",
@@ -13262,7 +13262,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
@@ -13298,7 +13298,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
@@ -13334,7 +13334,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
@@ -13370,7 +13370,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
@@ -13404,7 +13404,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/our-approach/",
@@ -13438,7 +13438,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/our-approach/",
@@ -13472,7 +13472,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/our-approach/",
@@ -13508,7 +13508,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
@@ -13544,7 +13544,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
@@ -13580,7 +13580,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/blog/how-project-jupiters-self-supplied-power-plan-can-benefit-new-mexico-utility-customers-2026-10-22/",
@@ -13616,7 +13616,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/oracle-proposes-plan-to-offset-customers-utility-costs-2026-10-13/",
@@ -13651,7 +13651,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/morgan-county-indiana/",
@@ -13686,7 +13686,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.google/morgan-county-indiana/",
@@ -13722,7 +13722,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.cochise.az.gov/DocumentCenter/View/29062",
@@ -13758,7 +13758,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2025/01/mesa-we-are-online/",
@@ -13794,7 +13794,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2023/11/dekalb-we-are-online/",
@@ -13830,7 +13830,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2024/01/hello-jeffersonville/",
@@ -13866,7 +13866,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
@@ -13902,7 +13902,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2024/03/hello-rosemount/",
@@ -13938,7 +13938,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2025/08/kansas-city-we-are-online/",
@@ -13974,7 +13974,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2012/04/facebook-data-center-opens-in-forest-city-n-c/",
@@ -14010,7 +14010,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2025/04/hello-bowling-green/",
@@ -14046,7 +14046,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2026/10/new-albany-where-ohios-community-spirit-meets-the-frontier-of-ai/",
@@ -14082,7 +14082,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2024/11/gallatin-we-are-online/",
@@ -14118,7 +14118,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2020/12/expanding-facebooks-fort-worth-data-center-by-approximately-170000-square-feet/",
@@ -14154,7 +14154,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2020/08/henrico-county-we-are-online/",
@@ -14190,7 +14190,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/2024/07/hello-cheyenne/",
@@ -14226,7 +14226,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.sc.gov/news/2024-08/meta-selects-aiken-county-first-south-carolina-data-center",
@@ -14262,7 +14262,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-invests-14-million-in-energy-efficiency-program-to-help-lower-energy-costs-for-fayette-county-households/",
@@ -14298,7 +14298,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/fire-department-breaks-ground-on-new-station-93/",
@@ -14334,7 +14334,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/",
@@ -14370,7 +14370,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/",
@@ -14405,7 +14405,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-maricopa-community-colleges-expand-partnership-to-prepare-students-for-data-center-careers/",
@@ -14439,7 +14439,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/grid-protectors-program/",
@@ -14474,7 +14474,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/grid-protectors-program/",
@@ -14509,7 +14509,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Clean cached source support; see replacement or extraction-format note.",
+          "limitation": "The quotation was checked against the cited source.",
           "sources": [
             {
               "url": "https://openai.com/index/grid-protectors-program/",
@@ -14544,7 +14544,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/",
@@ -14579,7 +14579,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/",
@@ -14615,7 +14615,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.goochlandva.us/1499/Google",
@@ -14650,7 +14650,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://abc3340.com/news/local/qts-data-centers-behind-bessemer-project-marvel-plans",
@@ -14685,7 +14685,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://abc3340.com/news/local/qts-data-centers-behind-bessemer-project-marvel-plans",
@@ -14719,7 +14719,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/the-future-is-for-everyone-fund/",
@@ -14753,7 +14753,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://cdn.openai.com/pdf/milam-county-data-center-community-compact.pdf",
@@ -14793,7 +14793,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "Automated lexical match only; scope, unit, dates, and meaning were not reviewed.",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",

@@ -180,3 +180,20 @@ def test_map_touch_controls_are_at_least_44_pixels(browser, base_url: str) -> No
         assert all(width >= 43.9 and height >= 43.9 for width, height in boxes)
     finally:
         context.close()
+
+
+def test_loading_moratoriums_does_not_close_an_open_section_menu(page, base_url):
+    pending = []
+    page.route("**/data/moratoriums.json", lambda route: pending.append(route))
+    page.goto(base_url + "/#elections")
+    page.locator(".election-row").first.wait_for()
+    page.click("#tab-moratoriums")
+    page.click("#nav-more-moratoriums")
+    expect(page.locator("#nav-menu-moratoriums")).to_be_visible()
+    assert len(pending) == 1
+    pending[0].fulfill(path=str(ROOT / "docs/data/moratoriums.json"))
+    page.wait_for_function("state.moratoriumsLoaded")
+    expect(page.locator(".reason-card.active")).to_have_count(1)
+    expect(page.locator("#nav-menu-moratoriums")).to_be_visible()
+    page.click("#subtab-mor-map")
+    expect(page.locator("#jurisdiction-map-svg")).to_be_visible()

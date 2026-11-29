@@ -112,6 +112,7 @@ def test_large_pdf_ledger_uses_bounded_canvases_and_keeps_every_field(page, base
     page.goto(base_url + '/#comparison')
     page.wait_for_function('state.claims.length > 0')
     result = page.evaluate('''async () => {
+      document.documentElement.setAttribute('data-theme', 'dark');
       const evidence = _fieldEvidenceModule;
       const chunks = evidence.buildPDFChunks('Test export', '<p>Base table</p>', state.claims);
       const host = document.createElement('div'); host.style.width='1040px'; document.body.append(host);
@@ -120,6 +121,8 @@ def test_large_pdf_ledger_uses_bounded_canvases_and_keeps_every_field(page, base
         host.append(chunk); maxHeight=Math.max(maxHeight, chunk.scrollHeight);
         fields += chunk.querySelectorAll('.pdf-source-scope').length;
       }
+      const printColor=getComputedStyle(host.querySelector(".pdf-source-scope")).color;
+      const linkColor=getComputedStyle(host.querySelector(".pdf-source-scope a")).color;
       const text=host.textContent;
       const missing=state.claims.filter(c => !text.includes(c.statement)).map(c=>c.id);
       host.remove();
@@ -128,7 +131,7 @@ def test_large_pdf_ledger_uses_bounded_canvases_and_keeps_every_field(page, base
       const lib=()=>({set(){return this},from(){return this},toPdf(){initial++;return this},toCanvas(){return this},
         get(key){if(key==='pdf')return Promise.resolve(pdf);const c=document.createElement('canvas');c.width=800;c.height=1000;return Promise.resolve(c)}});
       await evidence.savePDFChunks(lib,{margin:10,filename:'test.pdf'},chunks);
-      return {chunks:chunks.length,maxHeight,fields,missing,initial,images,saved,
+      return {chunks:chunks.length,maxHeight,fields,missing,initial,images,saved,printColor,linkColor,
         expected:state.claims.reduce((n,c)=>n+Object.keys(c.field_evidence||{}).length,0)};
     }''')
     assert result['chunks'] > 1
@@ -138,3 +141,4 @@ def test_large_pdf_ledger_uses_bounded_canvases_and_keeps_every_field(page, base
     assert result['initial'] == 1
     assert result['images'] >= result['chunks'] - 1
     assert result['saved'] == 1
+    assert result['printColor'] == result['linkColor'] == 'rgb(17, 17, 17)'

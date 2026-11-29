@@ -29,8 +29,22 @@ AUDIT = ROOT / "notes" / "refresh" / "2026-11-28"
 CHECKED_AT = "2026-11-28"
 log = logging.getLogger(__name__)
 AUTOMATED_LIMITATION = (
-    "Automated lexical match only; scope, unit, dates, and meaning were not reviewed."
+    "The words match the source text. Scope and meaning have not been checked."
 )
+PUBLIC_LIMITATIONS = {
+    "No readable automated source text.":
+        "The source text could not be read. This quotation remains unverified.",
+    "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.":
+        "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+}
+REVIEWED_NOTES = {
+    "Clean cached source support; see replacement or extraction-format note.":
+        "The quotation was checked against the cited source.",
+    "No complete verbatim support found in cached primary; nearest excerpt is a lead, not proof.":
+        "The quotation was corrected to match the cited source.",
+    "Parent read the AJC report through the web tool; proposed campus scope and source date are explicit.":
+        "The cited report describes a proposed campus.",
+}
 
 # These are the only reviewed quote fields eligible for ``supported``.  The
 # scope language comes from the corrected field and its review context rather
@@ -250,6 +264,11 @@ def main() -> None:
     for _, _, record in records(payloads):
         record.pop("field_evidence", None)
 
+    # The manual ledger contains only misses and unreadable quotations.
+    # Its complement is the baseline audit's automatic matches, not new checks.
+    with (AUDIT / "citations.csv").open(encoding="utf-8") as source:
+        baseline_matches = sum(int(row.get("quotes_matched") or 0) for row in csv.DictReader(source))
+    automatic_matches = 0
     counts: Counter[str] = Counter()
     for _, collection, record in records(payloads):
         # Election statements are found by recursively walking the record.
@@ -258,6 +277,7 @@ def main() -> None:
             field_evidence = record.setdefault("field_evidence", {})
             item = reviewed_quotes.get((collection, record_key(record), path))
             if item is None:
+                automatic_matches += 1
                 field_evidence[path] = evidence(
                     quote, status="unverified", basis="text_match",
                     sources=[source_for(record, url, quote)], limitation=AUTOMATED_LIMITATION,
@@ -278,7 +298,7 @@ def main() -> None:
                     quote, status="supported", basis="source_review",
                     scope=reviewed_scope,
                     unit="text", sources=[source_for(record, supporting_url, excerpt)],
-                    limitation=item.get("scope_correction") or item.get("reason"),
+                    limitation=item.get("scope_correction") or REVIEWED_NOTES.get(item.get("reason"), item.get("reason")),
                 )
                 counts["quote_supported"] += 1
             else:
@@ -289,11 +309,14 @@ def main() -> None:
                     quote, status="unverified", basis="unreadable" if unreadable else "text_match" if alternate_without_scope else "unmatched",
                     sources=[source_for(record, evidence_url, quote if alternate_without_scope else item.get("nearest_cached_excerpt") or None)],
                     limitation=(
-                        "Secondary resource may paraphrase the legal term; exact legal meaning and scope were not independently confirmed."
-                        if alternate_without_scope else item.get("reason") or "Exact source support was not established."
+                        "This quotation is from a news report. The law’s wording and scope remain unverified."
+                        if alternate_without_scope else PUBLIC_LIMITATIONS.get(item.get("reason"), item.get("reason")) or "The quotation has not been verified against its source."
                     ),
                 )
                 counts["quote_unreadable" if unreadable else "quote_text_match_unverified" if alternate_without_scope else "quote_unmatched"] += 1
+
+    if automatic_matches != baseline_matches:
+        raise ValueError("Quotation coverage differs from the original audit; review the changed fields.")
 
     numeric_review_by_key = {(x["dataset"], x["record_id"], x["field"]): x for x in numeric_review["dispositions"]}
     for signal in numeric_signals:
@@ -314,7 +337,7 @@ def main() -> None:
                 scope=detail["scope"], unit=canonical,
                 source_unit=source_unit_from_as_stated(detail.get("as_stated"), canonical),
                 currency=detail.get("currency"), job_category=detail.get("job_category"),
-                as_of=detail.get("as_of"), limitation=reviewed["reason"],
+                as_of=detail.get("as_of"), limitation=REVIEWED_NOTES.get(reviewed["reason"], reviewed["reason"]),
                 sources=[source_for(record, detail["url"], detail["verbatim_excerpt"])],
             )
             counts["numeric_supported"] += 1
@@ -328,7 +351,11 @@ def main() -> None:
                 value, status="unverified", basis=basis,
                 unit=unit, currency=currency,
                 sources=[source_for(record, source_url) for source_url in source_urls],
-                limitation=signal["limitation"],
+                limitation={
+                    "number_match": "The number appears in the source text. Its scope, units, job category and date have not been checked." if "jobs" in field else "The number appears in the source text. Its scope, units and date have not been checked.",
+                    "unmatched": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+                    "unreadable": "The source text could not be read. This figure remains unverified.",
+                }[basis],
             )
             counts[f"numeric_{basis}_unverified"] += 1
         record.setdefault("field_evidence", {})[field] = field_evidence

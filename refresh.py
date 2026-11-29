@@ -1260,7 +1260,7 @@ def _write_field_sources(payloads: dict) -> int:
                     row.update(source_url=source["url"], source_title=source.get("title"),
                                source_quote=source.get("quote"), source_published_at=source.get("published_at"))
                     row["status"] = {"supported": "Supported by cited source", "unverified": "Unverified"}[evidence["status"]]
-                    row["basis"] = {"source_review": "Source reviewed", "text_match": "Text match", "number_match": "Number match", "unreadable": "Source unreadable", "unmatched": "No match found"}[evidence["basis"]]
+                    row["basis"] = {"source_review": "Source reviewed", "text_match": "Automatic text match", "number_match": "Automatic number match", "unreadable": "Source unreadable", "unmatched": "No match found"}[evidence["basis"]]
                     writer.writerow({key: cell(row.get(key)) for key in FIELD_EVIDENCE_EXPORT_HEADERS})
     text = output.getvalue()
     OUT_DIR.mkdir(parents=True, exist_ok=True)

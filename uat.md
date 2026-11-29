@@ -644,3 +644,31 @@ path received a successful focused retry after a transient map-load timeout.
 The committed results combine that retry with the complete device runs.
 Home's first screen still shows three of five top lines on mobile and all
 five on tablet/desktop. Source metadata and its module remain lazy.
+
+## 2026-11-28 — release copy and device check
+
+Reviewed all eleven views at 375×812, 390×844, 820×1180, 1024×768,
+1366×900 and 1920×1080. All 78 view, menu and expanded-source checks passed
+without document overflow or page errors; screenshots were visually reviewed.
+One top navigation row and its contained section menus remain in place.
+
+Public source notes now use plain wording, identify automatic matches, and
+state whether an unverified count refers to one field or several fields.
+Field headings use readable terms, candidate names and capitalized units;
+exact source quotations and existing record facts were preserved.
+
+The policy PDF date test found an oversized main table. PDF chunking now
+splits table rows with repeated headers as well as the source appendix; the
+regression asserts that every policy/moratorium row reaches the export.
+The export footer uses the site's canonical URL.
+
+PDFs keep a readable light palette when exported from dark mode. Loading
+moratoriums no longer dispatches a synthetic click that closes an open
+section menu. A delayed-response regression and twelve repeated native
+preview attempts verified that the menu stays open until the reader selects
+an item or dismisses it.
+
+Release validation passed 625 unit tests and the complete 477-case browser
+suite, including all device journey budgets. After the last source-note copy
+changes, all 625 unit tests and seven source/export browser checks passed
+again; record facts and quotations remained identical.
