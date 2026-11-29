@@ -85,7 +85,7 @@ def test_preview_module_adapters_include_current_module_source() -> None:
     assert adapters
     for adapter in adapters:
         source = adapter.with_name(adapter.name.replace(".preview.js", ".js")).read_text()
-        assert "\n" + source.replace("export function ", "function ") + "\n" in adapter.read_text(), adapter.name
+        assert "\n" + source.replace("export function ", "function ").replace("export async function ", "async function ").replace("export const ", "const ") + "\n" in adapter.read_text(), adapter.name
 
 
 def test_preview_plans_adapter_contains_current_document() -> None:

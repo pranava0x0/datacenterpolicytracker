@@ -413,3 +413,18 @@ def test_save_cache_merges_with_a_concurrent_run(tmp_path) -> None:
     # A newer check on disk is not overwritten by an older one held in memory.
     rv.save_cache(tmp_path, {"https://a.example/": {"checked": "2026-10-01", "class": "dead"}})
     assert _json.loads((tmp_path / "pages.json").read_text())["https://a.example/"]["class"] == "live"
+
+
+def test_field_owned_term_sources_do_not_reassign_other_terms(tmp_path):
+    primary = 'https://example.org/order'
+    alternate = 'https://example.org/fund'
+    (tmp_path / 'policies.json').write_text(json.dumps({'policies': [{
+        'id': 'test', 'source_url': primary, 'key_terms': ['Primary provision.', 'Funding provision.'],
+        'field_evidence': {'key_terms[1]': {'value': 'Funding provision.', 'sources': [
+            {'url': alternate, 'quote': 'Funding provision.'}]}}
+    }]}))
+    rows = rv.enumerate_sources(seed_dir=tmp_path, payload_names=['policies'])
+    by_url = {row['url']: row for row in rows}
+    assert by_url[primary]['quotes'] == ['Primary provision.']
+    assert by_url[alternate]['quotes'] == ['Funding provision.']
+    assert by_url[alternate]['role'] == 'source'

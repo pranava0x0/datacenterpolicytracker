@@ -1806,3 +1806,7 @@ the city FAQ prints 26-0-12, while the older moratorium uses 26-O-12.
   an explicit placeholder; the absence is not a finding of no concerns.
   Curate only reasons supported by each record's source. Unnumbered local
   actions and proposals without enactment dates are not automatically gaps.
+
+### C1 field evidence (approved and implemented, 2026-11-28)
+
+Optional value-bound evidence beside existing fields: statuses `supported` / `unverified`; bases `source_review`, `text_match`, `number_match`, `unreadable`, `unmatched`. Only source review can support a field. Automatic matches retain an explicit limitation. Per-dataset evidence companions keep payloads lazy; UI panels, CSV companions and PDF appendices expose scope, units and separate dates. C2/C3 remain options for a later migration.

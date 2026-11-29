@@ -18,7 +18,9 @@ def evidence(statement: str, speaker: str = "") -> dict:
 
 
 @pytest.fixture
-def election_data() -> dict:
+def election_data(page: Page) -> dict:
+    # Synthetic records have no production audit evidence.
+    page.route("**/data/elections.evidence.json", lambda route: route.fulfill(json={"records": []}))
     race = {"id": "tx-governor-2026", "state_code": "TX", "jurisdiction": "Texas", "office": "Governor",
             "level": "governor", "election_date": "2026-11-03", "captured_at": "2026-11-04",
             "outgoing": {"name": "Alex", "party": "Republican", "evidence": evidence("Alex is the governor."),

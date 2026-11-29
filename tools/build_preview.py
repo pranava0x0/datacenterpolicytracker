@@ -58,6 +58,12 @@ def build() -> Path:
     if "import(modulePath)" not in appjs:
         raise SystemExit("Election import changed — update build_preview.py.")
     appjs = appjs.replace("import(modulePath)", "Promise.resolve(window.__ELECTION_VIEW__)")
+    evidence = (DOCS / "field-evidence.js").read_text().replace("export function ", "function ").replace("export async function ", "async function ").replace("export const ", "const ")
+    evidence_exports = re.findall(r"export (?:async )?(?:function|const) (\w+)", (DOCS / "field-evidence.js").read_text())
+    evidence_js = "window.__FIELD_EVIDENCE__ = (() => {\n" + evidence + "\nreturn {" + ", ".join(evidence_exports) + "};\n})();"
+    if "import(evidenceModulePath)" not in appjs:
+        raise SystemExit("Field evidence import changed — update build_preview.py.")
+    appjs = appjs.replace("import(evidenceModulePath)", "Promise.resolve(window.__FIELD_EVIDENCE__)")
     geography = (DOCS / "jurisdiction-map.js").read_text().replace("export function ", "function ")
     geography_js = "window.__JURISDICTION_MAP__ = (() => {\n" + geography + "\nreturn {mount};\n})();"
     plans_js = "window.__DCB_PLANS_HTML__ = " + json.dumps((DOCS / "community-benefits.html").read_text()) + ";"
@@ -67,7 +73,7 @@ def build() -> Path:
     if "import(mapModulePath)" not in appjs:
         raise SystemExit("Jurisdiction map import changed — update build_preview.py.")
     appjs = appjs.replace("import(mapModulePath)", "Promise.resolve(window.__JURISDICTION_MAP__)")
-    for name, code in [("community-plans", guide_js), ("elections", election_js), ("jurisdiction-map", geography_js)]:
+    for name, code in [("community-plans", guide_js), ("elections", election_js), ("jurisdiction-map", geography_js), ("field-evidence", evidence_js)]:
         (DOCS / f"{name}.preview.js").write_text(f"// Generated from {name}.js by tools/build_preview.py.\n" + code + "\n")
     if re.search(r"\bimport\s*\(", appjs):
         raise SystemExit("Unbundled dynamic import — update build_preview.py.")
@@ -80,6 +86,8 @@ def build() -> Path:
         + esc((DOCS / "data" / f"{f}.json").read_text().strip()) + "</script>"
         for f in DATA_FILES
     )
+    data += ('\n<script type="application/json" id="preview-field-sources">'
+             + esc(json.dumps((DOCS / "data/field_sources.csv").read_text(), ensure_ascii=False)) + "</script>")
     html, styles = re.subn(r'<link\b[^>]*rel="stylesheet"[^>]*href="styles\.css[^"\n]*"[^>]*>',
                           lambda _: f"<style>\n{css}\n</style>", html)
     html, scripts = re.subn(r'<script\b[^>]*src="app\.js[^"\n]*"[^>]*></script>', "", html)
@@ -88,6 +96,7 @@ def build() -> Path:
         raise SystemExit("Stylesheet/app script markup changed — update build_preview.py.")
     inline = (
         data + "\n"
+        f"<script>\n{esc(evidence_js)}\n</script>\n"
         f"<script>\n{esc(guide_js)}\n</script>\n"
         f"<script>\n{esc(election_js)}\n</script>\n"
         f"<script>\n{esc(geography_js)}\n</script>\n"

@@ -35,10 +35,10 @@
       }
     </script>
     <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261128-submenus" />
+    <link rel="stylesheet" href="styles.css?v=20261128-field-evidence" />
     <!-- html2pdf is lazy-loaded on demand by the moratorium PDF export (see
          loadHtml2Pdf in app.js) so it doesn't block first paint or tests. -->
-    <script defer src="app.js?v=20261128-submenus"></script>
+    <script defer src="app.js?v=20261128-field-evidence"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -530,6 +530,7 @@
               <dt>Notes</dt>
               <dd id="d-notes">—</dd>
             </dl>
+              <div id="project-facts"></div>
 
             <section
               id="d-at-a-glance"
@@ -1712,6 +1713,7 @@
       <p>
         <a href="https://github.com/pranava0x0/datacenterpolicytracker">Code on GitHub</a>.
       </p>
-    </footer>
+    <p><a id="all-field-sources" href="data/field_sources.csv" download>All field sources (CSV)</a></p>
+</footer>
   </body>
 </html>

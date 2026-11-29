@@ -122,7 +122,7 @@ def test_pause_example_retries_and_restores_focus_after_repeated_activation(page
     page.route(route, lambda req: req.abort())
     page.goto(base_url + "/#policies")
     card = page.locator('[data-principle="incentive_terms"]')
-    card.locator("summary").click()
+    card.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
     trigger = card.get_by_role("button", name="HB4084", exact=True)
     trigger.click()
     expect(card).to_contain_text("Could not load record")

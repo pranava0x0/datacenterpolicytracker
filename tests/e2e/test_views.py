@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[2]
 # Stubs window.html2pdf before app.js loads, so loadHtml2Pdf()'s
 # `if (window.html2pdf) return Promise.resolve(...)` short-circuits and the
 # cdnjs <script> tag is never injected. Exercises the same builder chain
-# (.set().from().save()) the real library exposes, including a real browser
+# and PDF/canvas getters the real library exposes, including a real browser
 # download so page.expect_download() still has something to catch. See
 # CLAUDE.md's note on why html2pdf is lazy-loaded and kept off the e2e
 # suite's network dependencies.
@@ -35,6 +35,17 @@ window.html2pdf = function () {
   const api = {
     set(opt) { if (opt && opt.filename) filename = opt.filename; return api; },
     from() { return api; },
+    toPdf() { return api; },
+    toCanvas() { return api; },
+    get(key) {
+      if (key === "pdf") return Promise.resolve({
+        internal: {pageSize: {getWidth: () => 297, getHeight: () => 210}},
+        addPage() {}, addImage() {}, save: () => api.save(),
+      });
+      const canvas = document.createElement("canvas");
+      canvas.width = 8; canvas.height = 10;
+      return Promise.resolve(canvas);
+    },
     save() {
       const blob = new Blob(["stub"], { type: "application/pdf" });
       const url = URL.createObjectURL(blob);
@@ -1060,7 +1071,7 @@ class TestRatepayerView:
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
         # Expand first affirmed card to inspect principles.
         affirmed = page.locator("#rp-scorecard .rp-card[data-status='affirmed']").first
-        affirmed.locator("summary").click()
+        affirmed.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         page.wait_for_selector(
             "#rp-scorecard .rp-card[data-status='affirmed'] .pp-row--met",
             state="attached",
@@ -1120,7 +1131,7 @@ class TestRatepayerView:
         # The summary says how much is inside without being opened.
         expect(page.locator("#rp-commitments-count")).to_have_text("5 commitments")
 
-        band.locator("summary").click()
+        band.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         assert band.evaluate("el => el.open") is True
         expect(page.locator("#rp-commitments .rp-commit").first).to_be_visible()
         assert page.locator("#rp-commitments .rp-commit").count() == 5
@@ -1306,7 +1317,7 @@ class TestPoliciesView:
         assert all(box["bottom"] <= height and box["left"] >= 0 and box["right"] <= width
                    for box in cards.evaluate_all("els => els.map(e => e.getBoundingClientRect().toJSON())"))
         tax = page.locator('[data-principle="incentive_terms"]')
-        tax.locator("summary").press("Enter")
+        tax.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").press("Enter")
         expect(tax.locator(".pb-source").first).to_be_visible()
         pause = tax.get_by_role("button", name="HB4084", exact=True)
         expect(pause).to_be_visible()
@@ -1323,7 +1334,7 @@ class TestPoliciesView:
         page.wait_for_selector("#policy-principles summary", timeout=E2E_WAIT)
         card = page.locator("#policy-principles .pb-principle").nth(1)
         key = card.get_attribute("data-principle")
-        card.locator("summary").click()
+        card.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         card.locator(".pb-see-all").click()
         expect(page.locator("#subpane-pol-rules")).to_be_visible()
         assert page.input_value("#policy-principle-filter") == key
@@ -1339,7 +1350,7 @@ class TestPoliciesView:
         select_section(page, "#subtab-pol-principles")
         card = page.locator("#policy-principles .pb-principle").first
         key = card.get_attribute("data-principle")
-        card.locator("summary").click()
+        card.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         card.locator(".pb-see-all").click()
         assert page.input_value("#policy-status-filter") == ""
         assert not page.locator("#policy-cbf-filter").is_checked()
@@ -2966,7 +2977,7 @@ class TestAccordionTraps:
         expect(page.locator("#rp-commitments")).to_be_hidden()
         # The collapsed bar itself must still be visible -- hiding the whole
         # section rather than just its body would be the opposite bug.
-        expect(band.locator("summary")).to_be_visible()
+        expect(band.locator(":scope > summary, :scope > details:not(.field-evidence) > summary")).to_be_visible()
 
     def test_every_accordion_header_is_a_real_heading(
         self, page: Page, base_url: str
@@ -3546,7 +3557,7 @@ class TestHomeV6:
         expect(card).to_be_visible()
         expect(card).to_contain_text("Proposed")
         expect(card).to_contain_text("El Paso Electric")
-        card.locator("summary").click()
+        card.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         expect(card.locator(".cba-more")).to_have_attribute("open", "")
         expect(card).to_contain_text("$55 million")
         expect(card.locator(".cba-src a")).to_have_attribute(
@@ -4053,7 +4064,7 @@ class TestInternational:
         page.goto(base_url + "/#world/instruments")
         card = page.locator(f'#world-instrument-list [data-id="{pol["id"]}"]')
         expect(card).to_be_visible()
-        card.locator("summary").click()
+        card.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         bq = card.locator(f'blockquote[lang="{pol["source_lang"]}"]').first
         expect(bq).to_have_text(pol["key_terms"][0])
         expect(card.locator(".world-translation-label").first).to_contain_text("Machine translation")
@@ -4175,7 +4186,7 @@ class TestInternational:
         card = page.locator(f'#world-country-body [data-id="{rc["id"]}"]')
         expect(card).to_be_visible()
         expect(card).to_contain_text(rc["docket_number"])
-        card.locator("summary").click()
+        card.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         expect(card.locator(".rc-next")).to_contain_text("Next:")
 
     def test_company_card_counts_sites_abroad(self, page: Page, base_url: str):
@@ -4273,7 +4284,7 @@ class TestPr86ReviewFixes:
         page.keyboard.press("Enter")
         record = page.locator("#world-country-body .world-record").first
         expect(record.locator(".cba-summary")).to_be_hidden()
-        record.locator("summary").click()
+        record.locator(":scope > summary, :scope > details:not(.field-evidence) > summary").click()
         expect(record.locator(".cba-summary")).to_be_visible()
         expect(record.locator("a[href^='https:']").first).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

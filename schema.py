@@ -14,8 +14,9 @@ from __future__ import annotations
 
 from datetime import date as Date
 from typing import Literal, Optional
+import re
 
-from pydantic import BaseModel, ConfigDict, Field, HttpUrl, field_validator, model_validator
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl, JsonValue, field_validator, model_validator
 
 
 # ---------------------------------------------------------------------------
@@ -314,6 +315,78 @@ PledgePrincipleStatus = Literal["met", "partial", "not_met", "unknown"]
 
 class _StrictBase(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+
+# C1: evidence describes the exact stored field, never an automatic grade.
+FIELD_EVIDENCE_STATUSES: tuple[str, ...] = ("supported", "unverified")
+FIELD_EVIDENCE_BASES: tuple[str, ...] = (
+    "source_review", "text_match", "number_match", "unreadable", "unmatched",
+)
+
+
+class FieldSource(_StrictBase):
+    url: HttpUrl
+    title: Optional[str] = None
+    quote: Optional[str] = None
+    published_at: Optional[Date] = None
+
+
+class FieldEvidence(_StrictBase):
+    value: JsonValue
+    status: Literal["supported", "unverified"]
+    basis: Literal["source_review", "text_match", "number_match", "unreadable", "unmatched"]
+    scope: Optional[str] = None
+    unit: Optional[str] = None
+    source_unit: Optional[str] = None
+    currency: Optional[str] = None
+    job_category: Optional[str] = None
+    as_of: Optional[str] = None
+    event_date: Optional[Date] = None
+    checked_at: Date
+    limitation: Optional[str] = None
+    sources: list[FieldSource] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _support_requires_review(self) -> "FieldEvidence":
+        if self.status == "supported":
+            if self.basis != "source_review" or not self.scope or not self.unit:
+                raise ValueError("supported fields require source review, scope and unit")
+            if not any(source.quote for source in self.sources):
+                raise ValueError("supported fields require a source excerpt")
+        elif not self.limitation:
+            raise ValueError("unverified fields require an explicit limitation")
+        return self
+
+
+def field_path_value(record: dict, path: str) -> JsonValue:
+    """Resolve a field path strictly; index-bound quotes fail if reordered."""
+    if not re.fullmatch(r"[A-Za-z_]\w*(?:(?:\.[A-Za-z_]\w*)|(?:\[\d+\]))*", path):
+        raise ValueError(f"invalid evidence field path: {path}")
+    parts = re.findall(r"[A-Za-z_]\w*|\d+", path)
+    if "field_evidence" in parts:
+        raise ValueError("evidence cannot describe itself")
+    node = record
+    try:
+        for part in parts:
+            node = node[int(part)] if isinstance(node, list) else node[part]
+    except (KeyError, IndexError, TypeError, ValueError) as exc:
+        raise ValueError(f"evidence field does not exist: {path}") from exc
+    return node
+
+
+class _EvidenceRecord(_StrictBase):
+    field_evidence: Optional[dict[str, FieldEvidence]] = None
+
+    @model_validator(mode="after")
+    def _evidence_matches_value(self) -> "_EvidenceRecord":
+        if self.field_evidence:
+            record = self.model_dump(mode="json", exclude={"field_evidence"}, exclude_unset=True)
+            for path, evidence in self.field_evidence.items():
+                actual = field_path_value(record, path)
+                # JSON round trip also guards bool/number type confusion.
+                if actual != evidence.value or (isinstance(actual, bool) != isinstance(evidence.value, bool)):
+                    raise ValueError(f"stale evidence for {path}: recorded value changed")
+        return self
 
 
 # v7 (2026-11-16): one typed cross-reference shape for every record that links
@@ -727,7 +800,7 @@ class Ratepayer(_StrictBase):
         return v
 
 
-class Claim(_StrictBase):
+class Claim(_EvidenceRecord):
     """A specific benefit claim made by a company. Quote verbatim — don't paraphrase."""
 
     id: str = Field(min_length=1)
@@ -857,7 +930,7 @@ class SiteUpdate(_StrictBase):
     source_title: str = Field(min_length=1)
 
 
-class Project(_StrictBase):
+class Project(_EvidenceRecord):
     """An individual data center project."""
 
     @field_validator("at_a_glance", check_fields=False)
@@ -1724,7 +1797,7 @@ class SourceResource(_StrictBase):
     title: str = Field(min_length=1)
 
 
-class Tariff(_StrictBase):
+class Tariff(_EvidenceRecord):
     """A state-regulated large-load / data-center electricity tariff or rate design."""
 
     id: str = Field(min_length=1)
@@ -2170,7 +2243,7 @@ PolicyScope = Literal[
 ]
 
 
-class Policy(_StrictBase):
+class Policy(_EvidenceRecord):
     """A policy, agreement or plan that sets terms for data-center development.
 
     Sourcing rules match RateCase: `source_url` must be live and must actually
@@ -2664,7 +2737,7 @@ class ContextFact(_StrictBase):
         return self
 
 
-class Country(_StrictBase):
+class Country(_EvidenceRecord):
     code: str
     summary: str = Field(
         min_length=1,
@@ -2741,7 +2814,7 @@ ELECTION_STATE_CODES = frozenset(
 )
 
 
-class ElectionEvidence(_StrictBase):
+class ElectionEvidence(_EvidenceRecord):
     """The exact passage supporting one election fact or candidate statement."""
 
     statement: str = Field(min_length=1)
@@ -2810,7 +2883,7 @@ class ElectionResult(_StrictBase):
         return self
 
 
-class _ElectionContest(_StrictBase):
+class _ElectionContest(_EvidenceRecord):
     id: str = Field(min_length=1, pattern=r"^[a-z0-9-]+$")
     state_code: str
     jurisdiction: str = Field(min_length=1)

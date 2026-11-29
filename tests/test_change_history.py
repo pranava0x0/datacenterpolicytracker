@@ -67,3 +67,9 @@ def test_published_actions_are_complete_and_observations_are_distinct() -> None:
     assert observations and all(item['date_kind'] == 'observed' for item in observations)
     assert any(item.get('href', '').startswith('#country/') for item in actions)
     assert any(item.get('href', '').startswith('#elections/') for item in actions)
+
+
+def test_field_review_metadata_is_not_an_event() -> None:
+    record = {"id": "example", "power_mw": 900, "field_evidence": {
+        "power_mw": {"checked_at": "2026-11-28", "status": "unverified"}}}
+    assert refresh._material_record(record) == {"id": "example", "power_mw": 900}

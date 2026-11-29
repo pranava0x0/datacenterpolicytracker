@@ -135,7 +135,7 @@ def test_international_news_source_is_visible_on_site_and_updates(page, base_url
     filing = 'https://www.rtbf.be/article/farciennes-google-depose-la-demande-de-permis-pour-la-construction-de-son-futur-site-11224063'
     page.goto(base_url + '/#world/sites')
     site = page.locator('#world-site-list [data-id="be-google-farciennes"]')
-    site.locator('summary').click()
+    site.locator(':scope > summary, :scope > details:not(.field-evidence) > summary').click()
     expect(site.locator(f'a[href="{source}"]')).to_be_visible()
     expect(site.locator(f'.world-site-updates a[href="{filing}"]')).to_be_visible()
     expect(site).to_contain_text('reported on November 27, 2026')

@@ -1467,13 +1467,122 @@ function ensureCompanyData() {
   return _companyDataPromise;
 }
 
+let _fieldEvidencePromise = null;
+let _fieldEvidenceModule = null;
+const _fieldEvidenceRecords = new Map();
+function loadFieldEvidenceModule() {
+  if (!_fieldEvidencePromise) {
+    const evidenceModulePath = "./field-evidence.js?v=20261128a";
+    _fieldEvidencePromise = loadViewModule(() => import(evidenceModulePath), evidenceModulePath, "__FIELD_EVIDENCE__")
+      .then((module) => { _fieldEvidenceModule = module; return module; })
+      .catch((error) => { _fieldEvidencePromise = null; throw error; });
+  }
+  return _fieldEvidencePromise;
+}
+
+async function fetchRecordPayload(dataset) {
+  const [payload, evidence] = await Promise.all([
+    fetchJson(`data/${dataset}.json`), fetchJson(`data/${dataset}.evidence.json`), loadFieldEvidenceModule(),
+  ]);
+  for (const item of evidence.records) {
+    const collection = payload[item.collection];
+    const records = Array.isArray(collection) ? collection : [collection];
+    const record = records.find((r) => r && String(r.id || r.slug || r.code || r.name || item.collection) === item.record_id);
+    // A subset or newer record payload may arrive before its companion.
+    if (!record) continue;
+    record.field_evidence = {};
+    for (const [path, evidence] of Object.entries(item.field_evidence)) {
+      let value = record;
+      for (const part of path.match(/[A-Za-z_]\w*|\d+/g) || []) value = value?.[part];
+      if (value === undefined) continue;
+      const stable = (v) => v && typeof v === "object"
+        ? Array.isArray(v) ? v.map(stable) : Object.fromEntries(Object.keys(v).sort().map((k) => [k, stable(v[k])])) : v;
+      record.field_evidence[path] = JSON.stringify(stable(value)) === JSON.stringify(stable(evidence.value)) ? evidence : {
+        ...evidence, value, status: "unverified", basis: "unmatched", scope: null,
+        source_unit: null, as_of: null, event_date: null, checked_at: null,
+        limitation: "Previous evidence describes a different stored value. This field has not been verified against the current value.",
+      };
+    }
+    const identity = {dataset, collection: item.collection, record_id: item.record_id};
+    Object.defineProperty(record, "_fieldEvidenceIdentity", {value: identity});
+    _fieldEvidenceRecords.set(`${dataset}/${item.collection}/${item.record_id}`, record);
+  }
+  wireFieldSourceExports();
+  return payload;
+}
+
+function fieldEvidenceMarkup(record) {
+  if (!_fieldEvidenceModule || !record?.field_evidence) return "";
+  const panel = _fieldEvidenceModule.renderFieldEvidence(record);
+  const identity = record._fieldEvidenceIdentity;
+  if (identity) panel.dataset.fieldRecord = `${identity.dataset}/${identity.collection}/${identity.record_id}`;
+  return panel.outerHTML;
+}
+
+function mountFieldEvidence(anchorId, record) {
+  const anchor = document.getElementById(anchorId);
+  if (!anchor) return;
+  const slotId = `${anchorId}-field-evidence`;
+  document.getElementById(slotId)?.remove();
+  const slot = document.createElement("div");
+  slot.id = slotId;
+  slot.innerHTML = fieldEvidenceMarkup(record);
+  anchor.after(slot);
+}
+
+function evidenceJSON(record) { return _fieldEvidenceModule?.fieldEvidenceJSON(record) || ""; }
+function projectEvidenceRecords(projects) {
+  const ids = new Set(projects.map((p) => p.id));
+  return [...projects, ...state.claims.filter((c) => ids.has(c.project_id))];
+}
+function sourceExportRecords(id) {
+  if (id === "explorer-csv-btn") return projectEvidenceRecords(_filteredProjects());
+  if (id === "policies-csv-btn") return filteredPolicies();
+  if (id === "tariffs-csv-btn") return filteredTariffs();
+  if (id === "rp-export-csv") return projectEvidenceRecords([
+    ...ratepayerAssessedProjects(), ...ratepayerUnassessedProjects(), ...ratepayerPrePledgeProjects(),
+  ]);
+  if (id === "matrix-csv") return state.claims;
+  if (id === "agg-csv-btn") return projectEvidenceRecords(state.projects);
+  return [];
+}
+function wireFieldSourceExports() {
+  for (const id of ["explorer-csv-btn", "policies-csv-btn", "tariffs-csv-btn", "rp-export-csv", "matrix-csv", "agg-csv-btn"]) {
+    const button = document.getElementById(id);
+    if (!button || document.getElementById(`${id}-sources`)) continue;
+    const sources = document.createElement("button");
+    sources.type = "button";
+    sources.id = `${id}-sources`;
+    sources.className = button.className;
+    sources.textContent = "Field sources CSV";
+    sources.addEventListener("click", () => _triggerDownload(
+      _fieldEvidenceModule.buildFieldEvidenceCSV(sourceExportRecords(id)), "field-sources-TODAY.csv"));
+    button.after(sources);
+  }
+}
+document.addEventListener("click", (event) => {
+  const allSources = event.target.closest("#all-field-sources");
+  const embedded = allSources && document.getElementById("preview-field-sources");
+  if (embedded) {
+    event.preventDefault();
+    _triggerDownload(JSON.parse(embedded.textContent), "all-field-sources.csv");
+    return;
+  }
+  const button = event.target.closest(".field-evidence-export");
+  const key = button?.closest("[data-field-record]")?.dataset.fieldRecord;
+  if (!key) return;
+  event.preventDefault();
+  const record = _fieldEvidenceRecords.get(key);
+  if (record) _triggerDownload(_fieldEvidenceModule.buildFieldEvidenceCSV([record]), `${record.id || record.code}-field-sources.csv`);
+});
+
 let _claimsDataPromise = null;
 function ensureClaimsData() {
   if (!_claimsDataPromise) {
     _claimsDataPromise = (async () => {
       const [, claims] = await Promise.all([
         ensureCompanyData(),
-        fetchJson("data/claims.json"),
+        fetchRecordPayload("claims"),
       ]);
       state.claims = claims.claims;
       indexClaimsByProject();
@@ -1534,7 +1643,7 @@ function loadProjectData() {
       // payload arrives second builds the index.
       const [, projects] = await Promise.all([
         ensureCompanyData(),
-        fetchJson("data/projects.json"),
+        fetchRecordPayload("projects"),
       ]);
       state.projects = projects.projects;
       state.projectsById = new Map(state.projects.map((p) => [p.id, p]));
@@ -1847,11 +1956,12 @@ let _pendingElectionId = null;
 function loadElectionsData() {
   if (!_electionsPromise) {
     const root = document.getElementById("elections-content");
-    const modulePath = `./elections.js?v=20261107a${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
-    _electionsPromise = Promise.all([fetchJson("data/elections.json"), loadViewModule(() => import(modulePath), modulePath, "__ELECTION_VIEW__")])
+    const modulePath = `./elections.js?v=20261128c1${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
+    _electionsPromise = Promise.all([fetchRecordPayload("elections"), loadViewModule(() => import(modulePath), modulePath, "__ELECTION_VIEW__")])
       .then(([payload, view]) => {
         _electionsView = view.mount(root, payload, {
           stateNames: STATE_NAMES,
+          renderFieldEvidence: (record, options) => _fieldEvidenceModule.renderFieldEvidence(record, options),
           openMoratorium(id) {
             activateView("moratoriums");
             setActiveSubtab("mor", "directory");
@@ -2612,7 +2722,7 @@ async function loadTariffsData() {
   // here rather than left to reject the whole Promise.all and blank the
   // tariff directory along with them.
   const [payload] = await Promise.all([
-    fetchJson("data/tariffs.json"),
+    fetchRecordPayload("tariffs"),
     loadRateCasesData().catch((err) =>
       console.error("Failed to load rate cases:", err)
     ),
@@ -3101,6 +3211,7 @@ function showTariffDetail(t) {
   setText("td-minload", t.min_load_mw != null ? `${t.min_load_mw.toLocaleString()} MW` : "Not specified");
   setText("td-customers", t.customers && t.customers.length ? t.customers.join(", ") : "Not disclosed");
 
+  mountFieldEvidence("td-summary", t);
   document.getElementById("td-summary").innerHTML = `<p>${escapeHtml(t.summary)}</p>`;
 
   // Surface the coverage tally in the params heading ("9 of 17 addressed").
@@ -3324,6 +3435,7 @@ function buildTariffCSV() {
     "Source URL",
     "Legislation",
     ...TARIFF_PARAMETERS.map((k) => TARIFF_PARAMETER_LABELS[k]),
+    "Field evidence (JSON)",
   ];
   const lines = [headers.map(escapeCSV).join(",")];
   for (const t of filteredTariffs()) {
@@ -3352,6 +3464,7 @@ function buildTariffCSV() {
       String(t.source_url),
       legis,
       ...elemFlags,
+      evidenceJSON(t),
     ];
     lines.push(row.map(escapeCSV).join(","));
   }
@@ -3386,7 +3499,7 @@ let _policySnapshotYear = null;
 function loadPoliciesData() {
   if (!_policyDataPromise) {
     _policyDataPromise = (async () => {
-      const payload = await fetchJson("data/policies.json");
+      const payload = await fetchRecordPayload("policies");
       state.policies = payload.policies || [];
       state.policyPauseExamples = payload.pause_examples || [];
       _policySnapshotYear = /^\d{4}-\d{2}-\d{2}$/.test(payload.generated_at || "")
@@ -3827,6 +3940,7 @@ function renderAgreementCard(p, { compact = false } = {}) {
         ? `${featLine}<details class="cba-more"><summary>Terms and source</summary><p class="cba-summary">${escapeHtml(p.summary)}</p>${terms}${src}</details>`
         : `${terms}<p class="cba-summary">${escapeHtml(p.summary)}</p>${src}<details class="cba-more"><summary>Terms checklist</summary>${featLine}</details>`
     }`;
+  li.insertAdjacentHTML("beforeend", fieldEvidenceMarkup(p));
   if (p.delivered) {
     const d = renderDeliveredPanel(p.delivered);
     const target = compact ? li.querySelector(".cba-more") : li;
@@ -4262,6 +4376,7 @@ function showPolicyDetail(p) {
       (p.community_benefits_framework ? " · community-benefits framework" : "")
   );
   setText("pd-summary", p.summary);
+  mountFieldEvidence("pd-terms", p);
   // Delivered-vs-promised: same panel as the Claims tab. Absent means not
   // yet assessed, so the slot stays hidden rather than showing a placeholder.
   const deliv = document.getElementById("pd-delivered");
@@ -4330,13 +4445,14 @@ function _policyExportRows(list) {
     String(p.source_url),
     p.delivered ? DELIVERED_LABELS[p.delivered.status] || p.delivered.status : "",
     p.captured_at,
+    evidenceJSON(p),
   ]);
 }
 
 const POLICY_EXPORT_HEADERS = [
   "Title", "Type", "Level", "Where", "State", "Status", "Date", "Identifier",
   "Parties", "Principles", "Themes", "Community benefits framework", "Stated value (USD)",
-  "Key terms", "Summary", "Source", "Delivery assessment", "Captured",
+  "Key terms", "Summary", "Source", "Delivery assessment", "Captured", "Field evidence (JSON)",
 ];
 
 function downloadPoliciesCSV() {
@@ -4355,7 +4471,7 @@ async function exportPoliciesToPDF() {
   const headers = keep.map((i) => POLICY_EXPORT_HEADERS[i]);
   const rows = _policyExportRows(list).map((r) => keep.map((i) => r[i]));
   const today = localToday();
-  await _exportToPDF("Data Center Policies & Community Benefit Agreements", _pdfTable(headers, rows), `policies-and-agreements-${today}.pdf`);
+  await _exportToPDF("Data Center Policies & Community Benefit Agreements", _pdfTable(headers, rows), `policies-and-agreements-${today}.pdf`, list);
 }
 
 const _previewScripts = new Map();
@@ -4375,7 +4491,7 @@ function loadPreviewScript(src) {
   return _previewScripts.get(src);
 }
 async function previewData(url) {
-  if (!/^data\/[a-z_]+\.json$/.test(url)) throw new Error("Invalid local data path");
+  if (!/^data\/[a-z_]+(?:\.evidence)?\.json$/.test(url)) throw new Error("Invalid local data path");
   await loadPreviewScript(url.replace(/\.json$/, ".preview.js"));
   const text = window.__DCB_PREVIEW_DATA__?.[url];
   if (typeof text !== "string") throw new Error(`Missing preview data: ${url}`);
@@ -5538,12 +5654,12 @@ function downloadMatrixCsv() {
     counts.set(key, (counts.get(key) || 0) + 1);
   }
   const rows = [
-    ["company_slug", "company_name", "theme", "theme_label", "claim_count"],
+    ["company_slug", "company_name", "theme", "theme_label", "claim_count", "Field evidence (JSON)"],
   ];
   for (const co of state.companies) {
     for (const t of THEMES) {
       const n = counts.get(`${co.slug}|${t}`) || 0;
-      rows.push([co.slug, co.name, t, THEME_LABELS[t] || t, String(n)]);
+      rows.push([co.slug, co.name, t, THEME_LABELS[t] || t, String(n), JSON.stringify(state.claims.filter((c) => c.company_slug === co.slug && c.theme === t).map((c) => ({id: c.id, field_evidence: c.field_evidence || null})))]);
     }
   }
   const csv = rows.map((r) => r.map(csvCell).join(",")).join("\r\n");
@@ -5570,29 +5686,21 @@ function csvCell(v) {
 // Shared PDF export helper — builds a styled HTML document and saves via
 // html2pdf (same lazy-loader used by moratoriums).
 // --------------------------------------------------------------------------
-async function _exportToPDF(title, bodyHtml, filename) {
-  const element = document.createElement("div");
-  element.style.cssText = "font-family: Arial, sans-serif; font-size: 12px; color: #111;";
-  element.innerHTML = `
-    <h1 style="font-size:18px; margin-bottom:4px;">${escapeHtml(title)}</h1>
-    <p style="color:#666; font-size:11px; margin-bottom:16px;">Exported: ${new Date().toLocaleDateString()} · datacenterbenefits.org</p>
-    ${bodyHtml}
-  `;
+async function _exportToPDF(title, bodyHtml, filename, evidenceRecords = []) {
+  const evidence = await loadFieldEvidenceModule();
   const opt = {
-    margin: 10,
-    filename,
-    image: { type: "jpeg", quality: 0.98 },
+    margin: 10, filename, image: { type: "jpeg", quality: 0.98 },
     html2canvas: { scale: 2 },
     jsPDF: { orientation: "landscape", unit: "mm", format: "a4" },
   };
-  let lib;
-  try { lib = await loadHtml2Pdf(); }
-  catch (err) {
-    console.error(err);
-    alert("Could not load the PDF library. Check your connection and try again.");
-    return;
+  try {
+    const chunks = evidence.buildPDFChunks(title, bodyHtml, evidenceRecords);
+    const lib = await loadHtml2Pdf();
+    await evidence.savePDFChunks(lib, opt, chunks);
+  } catch (error) {
+    console.error(error);
+    alert("Could not create the PDF. Try again or export the field sources CSV.");
   }
-  lib().set(opt).from(element).save();
 }
 
 function _pdfTable(headers, rows) {
@@ -5639,7 +5747,7 @@ async function exportComparisonToPDF() {
   await _exportToPDF(
     "Company × Theme Commitment Matrix",
     _pdfTable(headers, rows),
-    `dcb-matrix-${today}.pdf`
+    `dcb-matrix-${today}.pdf`, state.claims
   );
 }
 
@@ -5668,7 +5776,7 @@ function downloadExplorerCSV() {
   if (!projects.length) { alert("No projects match the current filters."); return; }
   const headers = ["company", "project_name", "city", "state", "status", "announced_year",
     "investment_usd", "power_mw", "jobs", "acreage", "claims_count",
-    "positive_responses", "mixed_responses", "negative_responses", "source_url"];
+    "positive_responses", "mixed_responses", "negative_responses", "source_url", "Field evidence (JSON)"];
   const rows = [headers.map(csvCell).join(",")];
   for (const p of projects) {
     const co = state.companiesBySlug.get(p.company_slug);
@@ -5683,7 +5791,7 @@ function downloadExplorerCSV() {
       resp.filter((r) => r.stance === "positive").length,
       resp.filter((r) => r.stance === "mixed").length,
       resp.filter((r) => r.stance === "negative").length,
-      String(p.source_url),
+      String(p.source_url), evidenceJSON(p),
     ].map(csvCell).join(","));
   }
   _triggerDownload(rows.join("\r\n"), "dcb-projects-TODAY.csv");
@@ -5705,7 +5813,7 @@ async function exportExplorerToPDF() {
     ];
   });
   const today = new Date().toISOString().slice(0, 10);
-  await _exportToPDF("Project Explorer", _pdfTable(headers, rows), `dcb-projects-${today}.pdf`);
+  await _exportToPDF("Project Explorer", _pdfTable(headers, rows), `dcb-projects-${today}.pdf`, projectEvidenceRecords(projects));
 }
 
 // --------------------------------------------------------------------------
@@ -5726,7 +5834,7 @@ async function exportRatepayerToPDF() {
     ];
   });
   const today = new Date().toISOString().slice(0, 10);
-  await _exportToPDF("Ratepayer Protection Pledge Scorecard", _pdfTable(headers, rows), `ratepayer-pledge-${today}.pdf`);
+  await _exportToPDF("Ratepayer Protection Pledge Scorecard", _pdfTable(headers, rows), `ratepayer-pledge-${today}.pdf`, projectEvidenceRecords(assessed));
 }
 
 // --------------------------------------------------------------------------
@@ -5773,7 +5881,7 @@ async function exportTariffsToPDF() {
     (t.summary || "").substring(0, 150),
   ]);
   const today = new Date().toISOString().slice(0, 10);
-  await _exportToPDF("State Utility Tariff Designs for Large Loads", _pdfTable(headers, rows), `utility-tariffs-${today}.pdf`);
+  await _exportToPDF("State Utility Tariff Designs for Large Loads", _pdfTable(headers, rows), `utility-tariffs-${today}.pdf`, list);
 }
 
 // --------------------------------------------------------------------------
@@ -5855,7 +5963,7 @@ async function exportAggregateToPDF() {
       `<h2 style="font-size:14px;margin-top:16px;">By Signatory Category</h2>${sigHtml}` +
       `<h2 style="font-size:14px;margin-top:16px;">By State</h2>${stHtml}` +
       `<h2 style="font-size:14px;margin-top:16px;">By Utility</h2>${utHtml}`,
-    `dcb-aggregate-${today}.pdf`
+    `dcb-aggregate-${today}.pdf`, projectEvidenceRecords(state.projects)
   );
 }
 
@@ -6111,7 +6219,7 @@ function showThemeQuotes(theme, focusSlug, opts = {}) {
           <blockquote class="claim-quote">${escapeHtml(c.statement)}</blockquote>
           ${c.review_note ? `<p class="source-review-note">${escapeHtml(c.review_note)}</p>` : ""}
           <p class="tq-meta">${fig}<span>${escapeHtml(where)}</span> · <span>${escapeHtml(formatAsOf(when))}</span> ·
-            <a href="${escapeAttr(c.source_url)}" target="_blank" rel="noopener">${escapeHtml(c.source_title || "Source")} ↗</a></p>
+            <a href="${escapeAttr(c.source_url)}" target="_blank" rel="noopener">${escapeHtml(c.source_title || "Source")} ↗</a></p>${fieldEvidenceMarkup(c)}
         </li>`;
       })
       .join("");
@@ -6562,6 +6670,7 @@ function renderClaimCard(c) {
   li.appendChild(quote);
   if (c.review_note) li.appendChild(el("p", "source-review-note", c.review_note));
   li.appendChild(source);
+  li.insertAdjacentHTML("beforeend", fieldEvidenceMarkup(c));
   if (c.delivered) li.appendChild(renderDeliveredPanel(c.delivered));
   return li;
 }
@@ -8941,6 +9050,7 @@ function buildRatepayerCSV() {
     "Paying whether they use the power or not",
     "Investing in local job creation and workforce development",
     "Contributing to electric and community resilience",
+    "Field evidence (JSON)",
   ];
 
   const rows = [headers.map(escapeCSV).join(",")];
@@ -9000,6 +9110,7 @@ function buildRatepayerCSV() {
       evidenceUrl,
       rp.assessed_at,
       ...principleVals,
+      JSON.stringify(projectEvidenceRecords([p]).map((r) => ({id:r.id,field_evidence:r.field_evidence || null}))),
     ];
     rows.push(row.map(escapeCSV).join(","));
   }
@@ -9044,6 +9155,7 @@ function buildRatepayerCSV() {
         projectPledgeDate(p) ? summary : "Signing date unpublished; pledge timing is not established.",
         "", "", "", // Evidence Title, URL, Assessment Date
         ...PRINCIPLE_KEYS.map(() => "N/A"),
+        JSON.stringify(projectEvidenceRecords([p]).map((r) => ({id:r.id,field_evidence:r.field_evidence || null}))),
       ];
       rows.push(row.map(escapeCSV).join(","));
     }
@@ -9323,7 +9435,7 @@ function rpCardSourcesHtml(p) {
     .join('<span class="rp-src-sep"> · </span>');
   const claim = rp?.evidence_claim_id ? state.claims.find(c => c.id === rp.evidence_claim_id) : null;
   const note = claim?.review_note ? `<p class="source-review-note">${escapeHtml(claim.review_note)}</p>` : "";
-  return `<div class="rp-card-sources"><span class="rp-sources-label">Sources:</span> ${anchors}${note}</div>`;
+  return `<div class="rp-card-sources"><span class="rp-sources-label">Sources:</span> ${anchors}${note}${fieldEvidenceMarkup(p)}${claim ? fieldEvidenceMarkup(claim) : ""}</div>`;
 }
 
 // Per-claim audit trail: every claim tied to this site, each linked to its own
@@ -9363,7 +9475,7 @@ function rpCardClaimsHtml(p) {
         <span class="rp-claim-theme" style="--theme-color: var(--theme-${escapeAttr(c.theme)});">${escapeHtml(label)}</span>
         <a href="${escapeAttr(String(c.source_url))}" target="_blank" rel="noopener noreferrer" class="rp-claim-link">${escapeHtml(c.source_title || "Source")} ↗</a>
         ${date ? `<span class="rp-claim-date">${escapeHtml(date)}</span>` : ""}
-        ${flag}
+        ${flag}${fieldEvidenceMarkup(c)}
       </li>`;
     })
     .join("");
@@ -10135,6 +10247,7 @@ function selectProject(id) {
   );
   setKvLink("d-source", p.source_url, p.source_title);
   setKv("d-notes", p.notes || null);
+  mountFieldEvidence("project-facts", p);
 
   const claimsCount = renderProjectClaims(p);
   const responsesCount = renderProjectResponses(p);
@@ -10560,13 +10673,16 @@ function sourceLine(r) {
   if (r.source_lang && r.source_lang !== "en") {
     p.append(el("span", "muted", ` · in ${LANGUAGE_NAMES[r.source_lang] || r.source_lang}`));
   }
-  return p;
+  const wrap = el("div");
+  wrap.append(p);
+  if (r.field_evidence) wrap.insertAdjacentHTML("beforeend", fieldEvidenceMarkup(r));
+  return wrap;
 }
 
 let _intlPromise = null;
 function loadInternationalData() {
   if (!_intlPromise) {
-    _intlPromise = fetchJson("data/international.json")
+    _intlPromise = fetchRecordPayload("international")
       .then((d) => {
         state.intl = d;
         return d;
@@ -10955,6 +11071,7 @@ function openCountry(code, { push = false } = {}) {
     });
     parts.push(p);
   }
+  if (c.field_evidence) { const sources = el("div"); sources.innerHTML = fieldEvidenceMarkup(c); parts.push(sources); }
   body.replaceChildren(...parts);
   document.getElementById("world-country").hidden = false;
   document.getElementById("world-panes").hidden = true;

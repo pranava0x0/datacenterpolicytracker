@@ -692,3 +692,18 @@ A rolling signatory can have no published signing date. Once the roster loads,
 only before roster loading. Unassessed sites with unknown timing remain visible
 with that qualification, including CSV exports. A new company membership flag
 requires checking every date/eligibility consumer, not just roster parity.
+
+### Field evidence (C1, 2026-11-28)
+
+Eligible records can carry `field_evidence` keyed by a dot/bracket field path.
+The entry's `value` must equal that exact current field; quote reordering or
+value edits require an evidence review. `supported` requires source review,
+a quoted excerpt, scope and a canonical unit. Machine text/number matches
+remain `unverified` with a limitation. Source units, job categories, currency,
+as-of/event dates, source publication and check dates are distinct; unknowns
+stay null. Review only the listed field, never imply a record-wide grade.
+
+Refresh emits these entries into lazy `<dataset>.evidence.json` companions and
+a normalized `field_sources.csv`; do not hand-edit either. The November 28
+backfill is a historical migration with input/metadata fingerprints and must
+not overwrite later curation. Review metadata is not a news event.

@@ -627,3 +627,20 @@ or horizontal swipe is omitted from the accounting.
 The inline community-plan picker now focuses and jumps directly to its heading.
 The rural-plan path fell 6→5 on mobile; smooth-scroll timing no longer adds
 phantom swipes. All four final budget checks passed.
+
+## 2026-11-28 — C1 field evidence
+
+C1 backfills 1,973 fields across 1,024 records. The complete 625-unit and
+473-browser runs passed; subsequent focused checks cover the final phone
+overflow fix and complete CSV export from the portable offline preview.
+Screenshots at 390×844 and 1366×900 show readable source panels without
+document overflow. Record detail tabs scroll within their own row when
+needed. The global navigation remains a single row with section submenus.
+
+Fresh interaction measurements after the final layout change remain
+**mobile 116→116, tablet 83→83, desktop 79→79**. No budgets were raised or
+lowered. All default and expanded paths complete; the mobile DOE-announcement
+path received a successful focused retry after a transient map-load timeout.
+The committed results combine that retry with the complete device runs.
+Home's first screen still shows three of five top lines on mobile and all
+five on tablet/desktop. Source metadata and its module remain lazy.

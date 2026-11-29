@@ -148,14 +148,19 @@ def enumerate_sources(seed_dir: Optional[Path] = None,
                                  "url": url, "role": "source", "quotes": statements})
                 continue
             quotes_by_url: dict[str, list] = {}
+            def field_urls(path: str, fallback: str) -> list[str]:
+                sources = (rec.get("field_evidence") or {}).get(path, {}).get("sources") or []
+                return list(dict.fromkeys(source["url"] for source in sources)) or [fallback]
             if list_key == "claims" and rec.get("statement"):
-                quotes_by_url[rec["source_url"]] = [rec["statement"]]
+                for url in field_urls("statement", rec["source_url"]):
+                    quotes_by_url.setdefault(url, []).append(rec["statement"])
             elif list_key == "policies":
-                quotes_by_url[rec["source_url"]] = [
-                    t for t in rec.get("key_terms") or [] if isinstance(t, str)
-                ]
+                for index, term in enumerate(rec.get("key_terms") or []):
+                    if isinstance(term, str):
+                        for url in field_urls(f"key_terms[{index}]", rec["source_url"]):
+                            quotes_by_url.setdefault(url, []).append(term)
             primary = rec.get("source_url") or rec.get("dedicated_page_url")
-            evidence_urls = {primary} if primary else set()
+            evidence_urls = set(quotes_by_url) | ({primary} if primary else set())
             if list_key == "countries":
                 for context in rec.get("context") or []:
                     if context.get("source_url") and context.get("verbatim"):
