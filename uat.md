@@ -602,3 +602,73 @@ Follow-up: Community benefits became a tab with Agreements, Plans and Compare.
 A new `plans_rural` task covers the inline plans. Budgets were re-measured.
 Only regressions and drops of more than one were written, so the
 layout-sensitive swipes keep one unit of headroom.
+
+### 2026-11-28 — accuracy and preview fixes
+
+All 462 browser tests passed, including the three device interaction-budget runs. Refreshed `uat/interaction_costs.json` from those runs. The default reader-task interaction counts are unchanged; no budget was raised. Added direct browser checks for federal/virtual place destinations and for Community benefits → Plans → editable text download in portable, raw-file and native previews. At 390×844 and 1366×900, current moratorium extensions and Minneapolis's ended state render without page overflow. Broader Community benefits density/navigation changes remain choices for the owner.
+
+### 2026-11-28 — approved compact benefits and top submenus
+
+The owner approved A/B and requested one top navigation with submenus. View
+and cohort strips now live in the top disclosures; Community plans and
+County/state drafts have distinct labels and retain their URLs. The first
+agreement moved from y=694 to y=398 on a 390px phone, and y=443 to y=358 on desktop. The top row scrolls on narrower screens rather than growing
+into several rows. This shows three Home top lines on the first phone screen.
+
+Counted default interactions changed mobile 99→116, tablet 72→83, desktop
+74→79. The trade is explicit: section selection adds a disclosure tap, and
+destinations later in the single row need horizontal swipes on narrow screens.
+County/state drafts fell 3→1 and 5→3 on mobile; agreement terms fell 3→1.
+The signed-agreement journey now uses Home's direct link rather than detouring
+through Policy. Budgets were lowered where paths shortened and raised to the
+measured cost where the requested menu/row structure adds steps. No menu tap
+or horizontal swipe is omitted from the accounting.
+
+The inline community-plan picker now focuses and jumps directly to its heading.
+The rural-plan path fell 6→5 on mobile; smooth-scroll timing no longer adds
+phantom swipes. All four final budget checks passed.
+
+## 2026-11-28 — C1 field evidence
+
+C1 backfills 1,973 fields across 1,024 records. The complete 625-unit and
+473-browser runs passed; subsequent focused checks cover the final phone
+overflow fix and complete CSV export from the portable offline preview.
+Screenshots at 390×844 and 1366×900 show readable source panels without
+document overflow. Record detail tabs scroll within their own row when
+needed. The global navigation remains a single row with section submenus.
+
+Fresh interaction measurements after the final layout change remain
+**mobile 116→116, tablet 83→83, desktop 79→79**. No budgets were raised or
+lowered. All default and expanded paths complete; the mobile DOE-announcement
+path received a successful focused retry after a transient map-load timeout.
+The committed results combine that retry with the complete device runs.
+Home's first screen still shows three of five top lines on mobile and all
+five on tablet/desktop. Source metadata and its module remain lazy.
+
+## 2026-11-28 — release copy and device check
+
+Reviewed all eleven views at 375×812, 390×844, 820×1180, 1024×768,
+1366×900 and 1920×1080. All 78 view, menu and expanded-source checks passed
+without document overflow or page errors; screenshots were visually reviewed.
+One top navigation row and its contained section menus remain in place.
+
+Public source notes now use plain wording, identify automatic matches, and
+state whether an unverified count refers to one field or several fields.
+Field headings use readable terms, candidate names and capitalized units;
+exact source quotations and existing record facts were preserved.
+
+The policy PDF date test found an oversized main table. PDF chunking now
+splits table rows with repeated headers as well as the source appendix; the
+regression asserts that every policy/moratorium row reaches the export.
+The export footer uses the site's canonical URL.
+
+PDFs keep a readable light palette when exported from dark mode. Loading
+moratoriums no longer dispatches a synthetic click that closes an open
+section menu. A delayed-response regression and twelve repeated native
+preview attempts verified that the menu stays open until the reader selects
+an item or dismisses it.
+
+Release validation passed 625 unit tests and the complete 477-case browser
+suite, including all device journey budgets. After the last source-note copy
+changes, all 625 unit tests and seven source/export browser checks passed
+again; record facts and quotations remained identical.

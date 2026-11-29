@@ -104,7 +104,7 @@ def _records(payload: dict) -> Iterator["tuple[str, dict]"]:
         if isinstance(val, list) and val and all(isinstance(x, dict) for x in val):
             for rec in val:
                 yield key, rec
-        elif isinstance(val, dict) and val.get("source_url"):
+        elif isinstance(val, dict) and (val.get("source_url") or key == "brief"):
             yield key, val
 
 
@@ -124,9 +124,11 @@ def enumerate_sources(seed_dir: Optional[Path] = None,
                       payload_names: Optional[list] = None) -> list:
     """One row per (record, url): kind, list, id, url, role, quotes.
 
-    `quotes` is what must appear on the *record's own* source_url page: a
-    claim's statement, a policy's key_terms. Resource / sub-record URLs carry
-    no quotes. Derived from refresh.PAYLOAD_FILES, never a hand list."""
+    `quotes` is what must appear on the URL which owns it: a claim's
+    statement, policy key terms, or a tariff element's verbatim provision.
+    Project-update URLs are evidence sources in their own right, rather than
+    undifferentiated resources. Derived from refresh.PAYLOAD_FILES, never a
+    hand list."""
     seed_dir = seed_dir or refresh.SEED_DIR
     names = payload_names if payload_names is not None else list(refresh.PAYLOAD_FILES)
     rows = []
@@ -136,7 +138,7 @@ def enumerate_sources(seed_dir: Optional[Path] = None,
             continue
         payload = json.loads(path.read_text(encoding="utf-8"))
         for list_key, rec in _records(payload):
-            rid = rec.get("id") or rec.get("slug") or rec.get("name") or "?"
+            rid = rec.get("id") or rec.get("slug") or rec.get("code") or rec.get("name") or list_key
             if name == "elections":
                 by_url: dict = {}
                 for evidence in _election_quotes(rec):
@@ -145,12 +147,40 @@ def enumerate_sources(seed_dir: Optional[Path] = None,
                     rows.append({"kind": name, "list": list_key, "id": rid,
                                  "url": url, "role": "source", "quotes": statements})
                 continue
-            quotes: list = []
+            quotes_by_url: dict[str, list] = {}
+            def field_urls(path: str, fallback: str) -> list[str]:
+                sources = (rec.get("field_evidence") or {}).get(path, {}).get("sources") or []
+                return list(dict.fromkeys(source["url"] for source in sources)) or [fallback]
             if list_key == "claims" and rec.get("statement"):
-                quotes = [rec["statement"]]
+                for url in field_urls("statement", rec["source_url"]):
+                    quotes_by_url.setdefault(url, []).append(rec["statement"])
             elif list_key == "policies":
-                quotes = [t for t in rec.get("key_terms") or [] if isinstance(t, str)]
+                for index, term in enumerate(rec.get("key_terms") or []):
+                    if isinstance(term, str):
+                        for url in field_urls(f"key_terms[{index}]", rec["source_url"]):
+                            quotes_by_url.setdefault(url, []).append(term)
             primary = rec.get("source_url") or rec.get("dedicated_page_url")
+            evidence_urls = set(quotes_by_url) | ({primary} if primary else set())
+            if list_key == "countries":
+                for context in rec.get("context") or []:
+                    if context.get("source_url") and context.get("verbatim"):
+                        url = context["source_url"]
+                        evidence_urls.add(url)
+                        quotes_by_url.setdefault(url, []).append(context["verbatim"])
+            if list_key == "projects":
+                evidence_urls.update(
+                    update["source_url"] for update in rec.get("updates") or []
+                    if isinstance(update, dict) and isinstance(update.get("source_url"), str)
+                )
+            elif list_key == "tariffs":
+                for parameter in (rec.get("parameters") or {}).values():
+                    if not isinstance(parameter, dict):
+                        continue
+                    url = parameter.get("source_url") or primary
+                    if isinstance(url, str):
+                        evidence_urls.add(url)
+                        if isinstance(parameter.get("verbatim"), str):
+                            quotes_by_url.setdefault(url, []).append(parameter["verbatim"])
             seen = set()
             for url in _iter_urls(rec):
                 if url in seen:
@@ -158,8 +188,8 @@ def enumerate_sources(seed_dir: Optional[Path] = None,
                 seen.add(url)
                 rows.append({
                     "kind": name, "list": list_key, "id": rid, "url": url,
-                    "role": "source" if url == primary else "resource",
-                    "quotes": quotes if url == primary else [],
+                    "role": "source" if url in evidence_urls else "resource",
+                    "quotes": quotes_by_url.get(url, []),
                 })
     return rows
 
@@ -501,9 +531,10 @@ def build_report(rows: list, pages: dict, cache_dir: Path, stale: list,
     dead, quote_misses, changed, unchecked = [], [], [], []
     for r in rows:
         pg = pages.get(r["url"])
-        if not pg:
-            continue
         ref = {k: r[k] for k in ("kind", "list", "id", "url", "role")}
+        if not pg:
+            unchecked.append({**ref, "error": "no cached check"})
+            continue
         if pg["class"] in (DEAD, REDIRECTED):
             dead.append({**ref, "class": pg["class"], "status": pg["status"],
                          "final_url": pg.get("final_url")})

@@ -43,8 +43,18 @@ function mount(root, data, hooks) {
   if (!Array.isArray(data.races) || !Array.isArray(data.measures) || !data.calendar) {
     throw new Error("Election payload is incomplete");
   }
-  const records = [...data.races.filter((record) => winner(record)).map((record) => ({ ...record, kind: "race" })),
-    ...data.measures.map((record) => ({ ...record, kind: "measure" }))];
+  function withKind(record, kind) {
+    const copy = { ...record, kind };
+    if (record._fieldEvidenceIdentity) {
+      Object.defineProperty(copy, "_fieldEvidenceIdentity", {
+        value: record._fieldEvidenceIdentity,
+        enumerable: false,
+      });
+    }
+    return copy;
+  }
+  const records = [...data.races.filter((record) => winner(record)).map((record) => withKind(record, "race")),
+    ...data.measures.map((record) => withKind(record, "measure"))];
   const priority = ["TX", "OH", "GA", "IA", "PA", "WI", "OR", "AZ", "NM", "MI"];
   const rank = (record) => {
     const index = priority.indexOf(record.state_code);
@@ -203,6 +213,10 @@ function mount(root, data, hooks) {
     } else {
       card.append(evidenceBlock(record.ballot_evidence, "Ballot text"));
     }
+    if (typeof hooks.renderFieldEvidence === "function") {
+      const fieldEvidence = hooks.renderFieldEvidence(record);
+      if (fieldEvidence?.nodeType) card.append(fieldEvidence);
+    }
     return card;
   }
 
@@ -358,6 +372,9 @@ function mount(root, data, hooks) {
   search.addEventListener("input", render);
   for (const select of [state, kind, status]) select.addEventListener("change", render);
   root.replaceChildren(hero, overview, filters, count, list);
+  if (data.calendar.field_evidence && typeof hooks.renderFieldEvidence === "function") {
+    root.append(hooks.renderFieldEvidence(data.calendar, {title: "Election calendar source"}));
+  }
   render();
   return {
     openRecord(id) {

@@ -1,0 +1,17 @@
+{
+  "id": "meta-los-lunas-nm",
+  "archived_at": "2026-11-28",
+  "prior_observation": {
+    "claimed_investment_usd": 2500000000,
+    "claimed_jobs": 1500,
+    "notes": "Broke ground 2016; multiple expansions. Oct 2021 expansion brought total to ~$2B with 400+ operational jobs and 1,100 peak construction workers; cumulative investment now ~$2.5B+. 200% water restoration pledge into NM watersheds; two new solar projects (190MW Valencia County, 50MW Sandoval County). Since 2019, 210+ grants/sponsorships and $4.9M+ direct funding to Valencia County schools and nonprofits.",
+    "source_url": "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
+    "at_a_glance": {
+      "jobs": "400+ ops / 1,100 peak construction",
+      "energy": "190MW + 50MW new NM solar; 100% renewable",
+      "water": "200% water restoration into NM watersheds",
+      "community_grants": "250+ local grants/sponsorships since 2019; $6.2M+ to Valencia County-area schools/nonprofits"
+    }
+  },
+  "reason": "New fact sheet supplies current local grant figures and explicitly labels investment as New Mexico-wide; original 2021 observations retained in dated notes. Prior $4.9M/210+ figures lack a captured supporting source."
+}

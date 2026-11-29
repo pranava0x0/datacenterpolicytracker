@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/firs/SB0235.PDF",
+      "automated_result": "DNS resolution failed from this host on initial and repeated attempts; no HTTP 404/410 response",
+      "manual_result": "The official six-page fiscal impact report was readable through the web tool. Its header names CS/Senate Bill 235/SCONCS, Microgrid Oversight Act, updated February 12, 2026.",
+      "conclusion": "Host-specific access failure; do not treat as a confirmed dead document."
+    },
+    {
+      "urls": [
+        "https://www.datacenterdynamics.com/en/news/construction-paused-at-google-data-center-in-farciennes-belgium/",
+        "https://www.techzine.eu/news/infrastructure/146102/regional-authority-halts-belgian-google-data-center-construction/"
+      ],
+      "automated_result": "Both direct fetches returned 403.",
+      "manual_result": "Both full reports were read through the web tool and support the publication-dated prose in the Farciennes site record; the underlying halt day remains unknown.",
+      "conclusion": "Manually corroborated content; automated results remain blocked."
+    },
+    {
+      "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
+      "automated_result": "The initial extracted text did not support the candidate excerpt.",
+      "manual_result": "Web tool full article read: May 22, 2025 report; Project Sail proposed campus $17 billion, estimated 900 MW.",
+      "conclusion": "Supports both historical proposed investment and estimated campus power, not realized spending or actual operating demand."
+    }
+  ]
+}

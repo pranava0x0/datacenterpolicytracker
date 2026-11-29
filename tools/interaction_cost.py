@@ -195,10 +195,8 @@ TASKS: list[Task] = [
           ("tap", '.pledge-state-cell[data-state-code="VA"]'),
           ("see", "#sd-body > *")], "place"),
     Task("policy_cba", "Find a signed community benefits agreement.",
-         [("tap", '#tab-policies'),
-          ("tap", "#subtab-pol-rules"),
-          ("tap", "#policy-cbf-filter"),
-          ("see", "#policies-tbody tr")], "benefits"),
+         [("tap", '[data-guide-target="strongest"]'),
+          ("see", "#cba-strongest .cba-card .cba-src")], "benefits"),
     Task("agreement_terms", "What did the most complete signed agreement commit to?",
          [("tap", '[data-guide-target="strongest"]'),
           ("see", "#cba-strongest .cba-card .cba-terms")], "benefits"),
@@ -354,6 +352,14 @@ def _settle(page) -> None:
 def _reveal(page, sel: str, cost: Cost, expanded: bool) -> None:
     """Bring `sel` into view the way a reader would, counting the effort."""
     for _ in range(6):  # nested accordions: at most a few levels
+        menu = page.locator(sel).first.evaluate("node => node.closest('.nav-submenu')?.id")
+        if menu and not page.locator(f"#{menu}").is_visible():
+            trigger = f'[aria-controls="{menu}"]'
+            _reveal(page, trigger, cost, expanded)
+            page.locator(trigger).click()
+            cost.taps += 1
+            cost.path.append(f"tap: {trigger}")
+            _settle(page)
         if expanded:
             page.evaluate(_FORCE_OPEN_JS)
         m = page.evaluate(_MEASURE_JS, sel)

@@ -18,7 +18,9 @@ def evidence(statement: str, speaker: str = "") -> dict:
 
 
 @pytest.fixture
-def election_data() -> dict:
+def election_data(page: Page) -> dict:
+    # Synthetic records have no production audit evidence.
+    page.route("**/data/elections.evidence.json", lambda route: route.fulfill(json={"records": []}))
     race = {"id": "tx-governor-2026", "state_code": "TX", "jurisdiction": "Texas", "office": "Governor",
             "level": "governor", "election_date": "2026-11-03", "captured_at": "2026-11-04",
             "outgoing": {"name": "Alex", "party": "Republican", "evidence": evidence("Alex is the governor."),
@@ -204,10 +206,10 @@ def test_missing_positions_and_sourced_positions_without_topics(page: Page, base
     expect(summary.locator("a")).to_have_attribute("href", "https://example.org/source")
 
 
-def test_live_summary_keeps_all_records_and_texas_topics(page: Page, base_url: str) -> None:
+def test_live_summary_keeps_all_records_and_texas_topics(page: Page, base_url: str, election_counts) -> None:
     page.goto(base_url + "/#elections")
-    expect(page.locator(".election-row[data-kind='race']")).to_have_count(37)
-    expect(page.locator(".election-row[data-kind='measure']")).to_have_count(17)
+    expect(page.locator(".election-row[data-kind='race']")).to_have_count(election_counts["races"])
+    expect(page.locator(".election-row[data-kind='measure']")).to_have_count(election_counts["measures"])
     expect(page.locator(".election-card")).to_have_count(0)
     row = page.locator(".election-row").first
     expect(row).to_have_attribute("id", "election-tx-governor-2026")
@@ -232,7 +234,7 @@ def test_live_legal_record_opens_from_summary(page: Page, base_url: str) -> None
     expect(page.locator(".election-card")).to_have_count(0)
 
 
-def test_summary_counts_filter_documented_positions_and_reset(page: Page, base_url: str) -> None:
+def test_summary_counts_filter_documented_positions_and_reset(page: Page, base_url: str, election_counts) -> None:
     page.goto(base_url + "/#elections")
     pause = page.locator('[data-summary-filter="pauses"]')
     expect(pause).to_have_text("9Winners proposing pauses")
@@ -254,7 +256,7 @@ def test_summary_counts_filter_documented_positions_and_reset(page: Page, base_u
     expect(page.locator("#elections-directory")).to_contain_text("Advisory question")
     expect(page.locator("#elections-directory")).not_to_contain_text("Failed")
     page.locator("#elections-reset").click()
-    expect(page.locator(".election-row")).to_have_count(54)
+    expect(page.locator(".election-row")).to_have_count(election_counts["total"])
     expect(pause).to_have_attribute("aria-pressed", "false")
 
 

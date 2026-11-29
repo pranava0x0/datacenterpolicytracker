@@ -41,8 +41,9 @@ Those files were moved out of CLAUDE.md and AGENTS.md verbatim on
   "Source." "No date announced."
 - One navigation row: Overview, The Pledge, Moratoriums, Community
   benefits, Policy, Power Costs, Elections, Companies, Sites, International.
-  Community benefits holds Agreements, Plans (the plans page, inline) and
-  Compare as sub-tabs; Updates has no tab (`#updates`, linked from Home's
+  Community benefits holds Agreements, Community plans (the plans page,
+  inline), County/state drafts and Compare in its top submenu. Page-level
+  navigation strips are replaced by those submenus; Updates has no tab (`#updates`, linked from Home's
   Latest). Labels are identical everywhere a tab is named.
 - No stacked sub-lines. A heading gets no subtitle unless it carries a fact;
   a figure's unit sits beside it ("350 signers"), not on a line of its own;

@@ -354,3 +354,19 @@ new sub-tab strips switched panes by URL and ignored clicks
 **A test that pins a specific record to a capped list** (Frederick County
 in the 12-item "Latest actions") goes stale on the next data refresh;
 assert the rule, not the record.
+
+## 2026-11-28 — bound the main PDF table too
+
+Expected a chunked source appendix to keep PDF exports within canvas limits.
+The all-policy export still failed because its main table was one oversized
+block. Split tables at row boundaries, repeat headers, and check exported row
+counts against the filtered dataset. Test export flows whose names do not
+contain “pdf,” including the local-date regression.
+
+## 2026-11-28 — default selection is not a user click
+
+An asynchronous moratorium render selected its default reason with `.click()`.
+That bubbled to the navigation's outside-click handler and closed a menu the
+reader had just opened. Set the initial active state and render the selected
+reason directly; reserve dispatched clicks for actual interactions. A delayed
+payload regression keeps the section menu open through the data load.

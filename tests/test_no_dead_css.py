@@ -213,6 +213,7 @@ def _applied_classes(html: str, js: str) -> tuple[set[str], set[str]]:
     # L.DomUtil.create(tag, "classes"), which builds the map legend. Missing
     # the latter reported the perfectly live .map-legend as dead.
     for pattern in (
+        r"""\bappendText\(\s*\w+\s*,\s*["'][\w-]+["']\s*,\s*["'`]([^"'`]*)["'`]""",
         r"""\bel\(\s*["'][\w-]+["']\s*,\s*["'`]([^"'`]*)["'`]""",
         r"""DomUtil\.create\(\s*["'][\w-]+["']\s*,\s*["'`]([^"'`]*)["'`]""",
     ):
@@ -325,3 +326,8 @@ def test_commented_out_markup_is_not_a_live_class() -> None:
     exact, _ = _applied_classes(html, js)
     assert "zz-retired-html" not in exact
     assert "zz-retired-js" not in exact
+
+
+def test_append_text_helper_class_argument_is_detected() -> None:
+    exact, _ = _applied_classes("", 'appendText(section, "p", "field-source", value);')
+    assert "field-source" in exact

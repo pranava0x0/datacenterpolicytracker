@@ -5,6 +5,7 @@ import io
 
 import pytest
 from playwright.sync_api import Page, expect
+from .navigation import select_section, open_section_menu
 
 pytestmark = pytest.mark.e2e
 
@@ -18,7 +19,7 @@ def test_unknown_signing_date_stays_explicit_in_card_and_csv(page: Page, base_ur
         unassessed: ratepayerUnassessedProjects().some(x => x.id === p.id)};
     }""")
     assert timing == {"date": None, "pre": False, "unassessed": True}
-    page.locator("#subtab-rp-sites-unassessed").click()
+    select_section(page, "#subtab-rp-sites-unassessed")
     card = page.locator("#rp-unassessed .rp-pre-card").filter(has_text="PORTS")
     expect(card).to_have_count(1)
     expect(card).to_contain_text("Signing date unpublished")

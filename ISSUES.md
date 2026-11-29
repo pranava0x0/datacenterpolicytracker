@@ -30,7 +30,7 @@ Projects missing required fields based on status:
 - **google-lenoir-nc** (operational): power_mw
 - **google-lincoln-ne** (operational): claimed_investment_usd, power_mw
 - **google-loudoun-county-va** (operational): claimed_investment_usd, power_mw
-- **google-mayes-county-ok** (operational): power_mw
+- **google-mayes-county-ok** (operational): claimed_investment_usd, power_mw
 - **google-montgomery-county-tn** (operational): claimed_investment_usd, power_mw
 - **google-morgan-county-in** (construction): claimed_investment_usd
 - **google-muskogee-county-ok** (construction): claimed_investment_usd
@@ -52,7 +52,7 @@ Projects missing required fields based on status:
 - **meta-huntsville-al** (operational): power_mw
 - **meta-kansas-city-mo** (operational): power_mw
 - **meta-kuna-id** (operational): power_mw
-- **meta-los-lunas-nm** (operational): power_mw
+- **meta-los-lunas-nm** (operational): claimed_investment_usd, power_mw
 - **meta-mesa-az** (operational): power_mw
 - **meta-new-albany-oh** (operational): power_mw
 - **meta-prineville-or** (operational): power_mw

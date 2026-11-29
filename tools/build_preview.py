@@ -16,6 +16,7 @@ Run this on every new commit / PR (see CLAUDE.md → "Launch / preview ritual").
 """
 from __future__ import annotations
 import logging
+import json
 import re
 import sys
 from pathlib import Path
@@ -57,12 +58,22 @@ def build() -> Path:
     if "import(modulePath)" not in appjs:
         raise SystemExit("Election import changed — update build_preview.py.")
     appjs = appjs.replace("import(modulePath)", "Promise.resolve(window.__ELECTION_VIEW__)")
+    evidence = (DOCS / "field-evidence.js").read_text().replace("export function ", "function ").replace("export async function ", "async function ").replace("export const ", "const ")
+    evidence_exports = re.findall(r"export (?:async )?(?:function|const) (\w+)", (DOCS / "field-evidence.js").read_text())
+    evidence_js = "window.__FIELD_EVIDENCE__ = (() => {\n" + evidence + "\nreturn {" + ", ".join(evidence_exports) + "};\n})();"
+    if "import(evidenceModulePath)" not in appjs:
+        raise SystemExit("Field evidence import changed — update build_preview.py.")
+    appjs = appjs.replace("import(evidenceModulePath)", "Promise.resolve(window.__FIELD_EVIDENCE__)")
     geography = (DOCS / "jurisdiction-map.js").read_text().replace("export function ", "function ")
     geography_js = "window.__JURISDICTION_MAP__ = (() => {\n" + geography + "\nreturn {mount};\n})();"
+    plans_js = "window.__DCB_PLANS_HTML__ = " + json.dumps((DOCS / "community-benefits.html").read_text()) + ";"
+    (DOCS / "community-benefits.html.js").write_text(
+        "// Generated from community-benefits.html by tools/build_preview.py.\n" + plans_js + "\n"
+    )
     if "import(mapModulePath)" not in appjs:
         raise SystemExit("Jurisdiction map import changed — update build_preview.py.")
     appjs = appjs.replace("import(mapModulePath)", "Promise.resolve(window.__JURISDICTION_MAP__)")
-    for name, code in [("community-plans", guide_js), ("elections", election_js), ("jurisdiction-map", geography_js)]:
+    for name, code in [("community-plans", guide_js), ("elections", election_js), ("jurisdiction-map", geography_js), ("field-evidence", evidence_js)]:
         (DOCS / f"{name}.preview.js").write_text(f"// Generated from {name}.js by tools/build_preview.py.\n" + code + "\n")
     if re.search(r"\bimport\s*\(", appjs):
         raise SystemExit("Unbundled dynamic import — update build_preview.py.")
@@ -75,6 +86,8 @@ def build() -> Path:
         + esc((DOCS / "data" / f"{f}.json").read_text().strip()) + "</script>"
         for f in DATA_FILES
     )
+    data += ('\n<script type="application/json" id="preview-field-sources">'
+             + esc(json.dumps((DOCS / "data/field_sources.csv").read_text(), ensure_ascii=False)) + "</script>")
     html, styles = re.subn(r'<link\b[^>]*rel="stylesheet"[^>]*href="styles\.css[^"\n]*"[^>]*>',
                           lambda _: f"<style>\n{css}\n</style>", html)
     html, scripts = re.subn(r'<script\b[^>]*src="app\.js[^"\n]*"[^>]*></script>', "", html)
@@ -83,9 +96,11 @@ def build() -> Path:
         raise SystemExit("Stylesheet/app script markup changed — update build_preview.py.")
     inline = (
         data + "\n"
+        f"<script>\n{esc(evidence_js)}\n</script>\n"
         f"<script>\n{esc(guide_js)}\n</script>\n"
         f"<script>\n{esc(election_js)}\n</script>\n"
         f"<script>\n{esc(geography_js)}\n</script>\n"
+        f"<script>\n{esc(plans_js)}\n</script>\n"
         f"<script>\n{esc(appjs)}\n</script>\n"
     )
     out = html.replace("</body>", inline + "</body>")
@@ -118,6 +133,7 @@ def verify() -> int:
         checks["election_legal_link"] = page.locator("#md-jurisdiction").inner_text() == "Sabattus"
         page.keyboard.press("Escape")
         page.click("#tab-policies")
+        page.locator("#nav-more-policies").click()
         page.locator("#subtab-pol-principles").click()
         page.locator("#policy-principles summary").first.click()
         checks["policy_topics"] = page.locator("#policy-principles summary").count() == 9
@@ -133,9 +149,15 @@ def verify() -> int:
         page.locator('[data-guide-target="drafts"]').click()
         page.wait_for_selector("#draft-plan-decision", timeout=8000)
         checks["draft_clauses"] = page.locator("#draft-plan-content .guide-clause").count()
+        page.locator("#nav-more-benefits").click()
         page.locator("#subtab-cba-evidence").click()
         page.wait_for_selector("#impact-evidence-rule", timeout=8000)
         checks["evidence_checks"] = page.locator("#subpane-cba-evidence .guide-clause").count()
+        page.locator("#nav-more-benefits").click()
+        page.locator("#subtab-ben-plans").click()
+        page.wait_for_selector("#ben-plans .bp-picker", timeout=8000)
+        checks["community_plans"] = page.locator("#ben-plans article").count()
+        checks["editable_plan_downloads"] = page.get_by_role("button", name="draft (.txt)", exact=False).count()
         b.close()
     fatal = [e for e in errors if not any(k in e for k in
              ("leaflet", "html2pdf", "cdnjs", "unpkg", "Failed to load resource"))]

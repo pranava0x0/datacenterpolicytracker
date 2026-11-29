@@ -3,6 +3,7 @@ from pathlib import Path
 
 import pytest
 from playwright.sync_api import expect
+from .navigation import select_section, open_section_menu
 
 
 @pytest.mark.parametrize('width', [375, 390, 1366])
@@ -43,7 +44,7 @@ def test_plans_and_evidence(page, base_url, width, tmp_path):
         assert page.locator(f'#draft-plan-content details a[href*="{case_link}"]').count() == 1
         assert '## Before signing' in text and '## Sources' in text
         assert 'regs.maryland.gov' in text and 'nj.gov' in text
-    page.get_by_role('tab', name='Evidence', exact=True).click()
+    select_section(page, '#subtab-cba-evidence')
     expect(page.locator('#impact-evidence-rule')).to_be_visible()
     assert page.url.endswith('#benefits/evidence')
     page.get_by_text('Water permission and water use', exact=True).click()
@@ -53,8 +54,8 @@ def test_plans_and_evidence(page, base_url, width, tmp_path):
     expect(page.locator('#subpane-cba-evidence')).to_contain_text('were not authenticated')
     expect(page.locator('#subpane-cba-evidence')).to_contain_text('does not show actual withdrawal')
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
-    assert page.locator('#subpane-ben-agreements > .subtabs').evaluate('(e) => e.scrollWidth <= e.clientWidth + 1')
-    page.get_by_role('tab', name='Terms', exact=False).click()
+    assert page.locator('#subpane-ben-agreements > .subtabs').count() == 0
+    select_section(page, '#subtab-cba-features')
     expect(page.locator('#cba-stats')).to_be_visible()
     assert not errors
 
@@ -62,7 +63,7 @@ def test_plans_and_evidence(page, base_url, width, tmp_path):
 def test_guide_deep_link_and_keyboard(page, base_url):
     page.goto(base_url + '/#agreements/drafts')
     expect(page.locator('#draft-plan-decision')).to_be_visible()
-    page.locator('#subtab-cba-drafts').focus()
+    open_section_menu(page, '#subtab-cba-drafts').focus()
     page.keyboard.press('ArrowRight')
     expect(page.locator('#subtab-cba-evidence')).to_be_focused()
     expect(page.locator('#impact-evidence-rule')).to_be_visible()
@@ -76,8 +77,8 @@ def test_guide_import_failure_can_retry(page, base_url):
     page.goto(base_url)
     page.get_by_role('button', name='County and state drafts', exact=True).click()
     expect(page.locator('#subpane-cba-drafts')).to_contain_text("Couldn't load")
-    page.get_by_role('tab', name='Terms', exact=False).click()
-    page.get_by_role('tab', name='Draft plans', exact=True).click()
+    select_section(page, '#subtab-cba-features')
+    select_section(page, '#subtab-cba-drafts')
     expect(page.locator('#draft-plan-decision')).to_be_visible()
 
 
@@ -86,8 +87,8 @@ def test_blueprint_share_links_and_complete_downloads(page, base_url, width, tmp
     page.set_viewport_size({"width": width, "height": 812})
     page.goto(base_url)
     # Plans live under Community benefits; the standalone page opens from there.
-    page.get_by_role("tab", name="Community benefits", exact=True).click()
-    page.locator("#subtab-ben-plans").click()
+    page.get_by_role("link", name="Community benefits", exact=True).click()
+    select_section(page, "#subtab-ben-plans")
     expect(page.locator("#ben-plans .bp-picker")).to_be_visible()
     entry = page.get_by_role("link", name="Open as a page", exact=True)
     expect(entry).to_be_in_viewport(ratio=1)
@@ -136,12 +137,12 @@ def test_blueprint_back_restores_tracker_route(page, base_url, file_preview):
     back = page.get_by_role("link", name="← Back to Community benefits", exact=True)
     expect(back).to_have_attribute("href", origin)
     back.click()
-    expect(page.get_by_role("tab", name="Community benefits", exact=True)).to_have_attribute("aria-selected", "true")
+    expect(page.get_by_role("link", name="Community benefits", exact=True)).to_have_attribute("aria-current", "page")
     expect(page.locator("#subpane-ben-plans")).to_be_visible()
     # An independently opened shared link must not borrow an old return route.
     page.goto(base_url + "/community-benefits.html#corridor")
     page.get_by_role("link", name="← Back to Overview", exact=True).click()
-    expect(page.get_by_role("tab", name="Overview", exact=True)).to_have_attribute("aria-selected", "true")
+    expect(page.get_by_role("link", name="Overview", exact=True)).to_have_attribute("aria-current", "page")
 
 
 @pytest.mark.parametrize("width", [375, 1366])
@@ -159,7 +160,7 @@ def test_blueprint_main_navigation_from_shared_draft(page, base_url, width):
     expect(heading).to_be_in_viewport(ratio=1)
     assert heading.bounding_box()["y"] >= nav.bounding_box()["y"] + nav.bounding_box()["height"] - 1
     nav.get_by_role("link", name="Community benefits", exact=True).click()
-    expect(page.get_by_role("tab", name="Community benefits", exact=True)).to_have_attribute("aria-selected", "true")
+    expect(page.get_by_role("link", name="Community benefits", exact=True)).to_have_attribute("aria-current", "page")
 
 
 def test_published_plan_pdfs_match_current_drafts():

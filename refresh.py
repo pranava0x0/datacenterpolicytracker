@@ -22,6 +22,8 @@ Per CLAUDE.md:
 from __future__ import annotations
 
 import argparse
+import csv
+import io
 import json
 import logging
 import re
@@ -1082,6 +1084,12 @@ def _write_home(payloads, *, pretty: bool) -> int:
                 source = getattr(update, "source_url", None) or source
             action["source_url"] = str(source)
     international = payloads["international"]
+    for project in international.projects:
+        for update in project.updates or []:
+            if not update.upcoming and update.date <= today:
+                actions.append({"date": update.date.isoformat(), "type": "Site", "subtype": update.kind,
+                                "title": update.title, "place": project.country,
+                                "href": f"#country/{project.country}", "source_url": str(update.source_url)})
     for bucket, label, date_fields in [("policies", "Policy", ("date",)), ("moratoriums", "Moratorium", ("enacted_date",)), ("rate_cases", "Rate case", ("decided_date", "filed_date"))]:
         for record in getattr(international, bucket):
             event_date = next((getattr(record, field, None) for field in date_fields if getattr(record, field, None)), None)
@@ -1122,7 +1130,7 @@ def _write_agent_files(payloads, *, today: date) -> None:
     and dates can't go stale (the "hand-written list rots" rule)."""
     home = _build_home(payloads, today)["totals"]
     docs = OUT_DIR.parent
-    data_files = sorted(f.name for f in OUT_DIR.glob("*.json"))
+    data_files = sorted(f.name for pattern in ("*.json", "*.csv") for f in OUT_DIR.glob(pattern))
     lines = [
         "# Data Center Policy Tracker",
         "",
@@ -1141,7 +1149,7 @@ def _write_agent_files(payloads, *, today: date) -> None:
     ]
     for key, (title, desc) in VIEW_GUIDE.items():
         lines.append(f"- [{title}]({SITE_URL}#{key}): {desc}")
-    lines += ["", "## Data (JSON, one file per record type)", ""]
+    lines += ["", "## Data (JSON records, evidence companions and source CSV)", ""]
     for name in data_files:
         lines.append(f"- [{name}]({SITE_URL}data/{name})")
     lines += [
@@ -1207,11 +1215,76 @@ def _strip_v6_defaults(name: str, data: dict) -> dict:
     return data
 
 
+FIELD_EVIDENCE_EXPORT_HEADERS = (
+    "dataset", "collection", "record_id", "record_name", "company_slug", "field_path", "value",
+    "status", "basis", "scope", "unit", "source_unit", "currency", "job_category", "as_of",
+    "event_date", "checked_at", "limitation", "source_url", "source_title", "source_quote", "source_published_at",
+)
+
+
+def _evidence_records(data: dict):
+    """Walk record collections from the payload, including singleton records."""
+    for collection, value in data.items():
+        if isinstance(value, list):
+            for record in value:
+                if isinstance(record, dict) and record.get("field_evidence"):
+                    yield collection, record
+        elif isinstance(value, dict) and value.get("field_evidence"):
+            yield collection, value
+
+
+def _evidence_identity(record: dict, fallback: str = "") -> str:
+    return str(record.get("id") or record.get("slug") or record.get("code") or record.get("name") or fallback)
+
+
+def _write_field_sources(payloads: dict) -> int:
+    """Readable, lossless one-field/source-per-row export from the same models."""
+    output = io.StringIO(newline="")
+    writer = csv.DictWriter(output, fieldnames=FIELD_EVIDENCE_EXPORT_HEADERS, lineterminator="\n")
+    writer.writeheader()
+    def cell(value):
+        if value is None or value == "":
+            return "Not stated"
+        if isinstance(value, (list, dict)):
+            value = json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+        value = str(value)
+        return "'" + value if re.match(r"^[\x00-\x20]*[=+@-]", value) else value
+    for name, payload in payloads.items():
+        for collection, record in _evidence_records(payload.model_dump(mode="json", exclude_none=True)):
+            for path, evidence in sorted(record["field_evidence"].items()):
+                for source in evidence["sources"]:
+                    row = dict(dataset=name, collection=collection, record_id=_evidence_identity(record, collection),
+                               record_name=record.get("name") or record.get("title") or record.get("jurisdiction") or record.get("tariff_name") or record.get("code"),
+                               company_slug=record.get("company_slug"), field_path=path)
+                    row.update({k: evidence.get(k) for k in FIELD_EVIDENCE_EXPORT_HEADERS if k in evidence and k != "sources"})
+                    row.update(source_url=source["url"], source_title=source.get("title"),
+                               source_quote=source.get("quote"), source_published_at=source.get("published_at"))
+                    row["status"] = {"supported": "Supported by cited source", "unverified": "Unverified"}[evidence["status"]]
+                    row["basis"] = {"source_review": "Source reviewed", "text_match": "Automatic text match", "number_match": "Automatic number match", "unreadable": "Source unreadable", "unmatched": "No match found"}[evidence["basis"]]
+                    writer.writerow({key: cell(row.get(key)) for key in FIELD_EVIDENCE_EXPORT_HEADERS})
+    text = output.getvalue()
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    with (OUT_DIR / "field_sources.csv").open("w", encoding="utf-8", newline="") as handle:
+        handle.write(text)
+    return len(text.encode("utf-8"))
+
+
 def _write_payload(name: str, model_obj, *, pretty: bool) -> int:
     """Emit one payload to docs/data/<name>.json. Returns bytes written."""
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     out = OUT_DIR / f"{name}.json"
     data = _strip_v6_defaults(name, model_obj.model_dump(mode="json", exclude_none=True))
+    # Keep record reads light; evidence is joined only by views that use it.
+    evidence = []
+    full_evidence = {(collection, _evidence_identity(record, collection)): record["field_evidence"]
+                     for collection, record in _evidence_records(model_obj.model_dump(mode="json"))}
+    for collection, record in _evidence_records(data):
+        evidence.append({"collection": collection, "record_id": _evidence_identity(record, collection),
+                         "field_evidence": full_evidence[(collection, _evidence_identity(record, collection))]})
+        record.pop("field_evidence")
+    companion = {"generated_at": data["generated_at"], "records": evidence}
+    (OUT_DIR / f"{name}.evidence.json").write_text(
+        json.dumps(companion, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     if pretty:
         text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
     else:
@@ -1230,13 +1303,13 @@ def _write_preview_adapters() -> None:
 
 
 def _material_record(record: dict) -> dict:
-    """Ignore refresh metadata recursively; retain evidence and substantive dates."""
+    """Ignore refresh/check metadata recursively; retain substantive record changes."""
     return {
         key: _material_record(value) if isinstance(value, dict) else
         [_material_record(item) if isinstance(item, dict) else item for item in value]
         if isinstance(value, list) else value
         for key, value in record.items()
-        if key not in {"captured_at", "generated_at", "last_reviewed", "reviewed_at"}
+        if key not in {"captured_at", "generated_at", "last_reviewed", "reviewed_at", "field_evidence"}
     }
 
 
@@ -1389,6 +1462,7 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
     nbytes = _write_links(payloads, pretty=pretty)
     total += nbytes
     logger.info("Wrote links.json (%d bytes)", nbytes)
+    total += _write_field_sources(payloads)
     _write_preview_adapters()
     _write_agent_files(payloads, today=payloads["projects"].generated_at)
     _stamp_index_date(payloads["projects"].generated_at)

@@ -1,0 +1,99 @@
+{
+  "audit_date": "2026-11-28",
+  "url_count": 2120,
+  "url_classes": {
+    "live": 1842,
+    "blocked": 274,
+    "redirected": 3,
+    "dead": 1
+  },
+  "source_rows": 3547,
+  "quote_checks": {
+    "not_applicable": 2586,
+    "needs_review": 57,
+    "matched": 832,
+    "blocked_or_unreadable": 72
+  },
+  "quotes": {
+    "total": 1607,
+    "matched": 1345,
+    "misses": 127,
+    "unreadable": 135
+  },
+  "record_rows": 2597,
+  "records_without_readable_citation": 164,
+  "records_without_direct_citation": 21,
+  "numeric_signals": {
+    "number_absent_in_readable_citations": 158,
+    "number_present_in_cited_text": 188,
+    "citations_unreadable": 20
+  },
+  "limitations": [
+    "Fresh URL checks and exact-clause matches are not semantic verification of every numeric or legal field.",
+    "Blocked or unreadable sources remain unverified; no replacements or judgments are inferred.",
+    "Numeric signals are a review worklist, not proof of correctness or error.",
+    "Company profiles without a dedicated citation may link to sourced claims, but their summary text is not certified by those links."
+  ],
+  "tests": {
+    "unit": 606,
+    "e2e": 463,
+    "final_news_viewports": [
+      [
+        390,
+        844
+      ],
+      [
+        1366,
+        900
+      ]
+    ],
+    "preview_build": "PASS"
+  },
+  "build_idempotent": true,
+  "interaction_totals_before_after": {
+    "mobile": [
+      99,
+      99
+    ],
+    "tablet": [
+      72,
+      72
+    ],
+    "desktop": [
+      74,
+      74
+    ]
+  },
+  "url_interpretation": {
+    "confirmed_http_404_or_410": 0,
+    "host_dns_failures": 1,
+    "note": "The raw checker labels the DNS failure dead. The official document was readable through the web tool; see manual-source-checks.json."
+  },
+  "field_completeness": {
+    "projects": {
+      "records": 196,
+      "unknown_or_unassessed": {
+        "claimed_investment_usd": 96,
+        "claimed_jobs": 125,
+        "announced_date": 125
+      }
+    },
+    "international": {
+      "records": 73,
+      "unknown_or_unassessed": {
+        "claimed_investment": 47,
+        "claimed_jobs": 65,
+        "announced_date": 46
+      }
+    },
+    "moratoriums": {
+      "records": 363,
+      "unknown_or_unassessed": {
+        "enacted_date": 46,
+        "key_reasons": 192
+      }
+    }
+  },
+  "approved_original_urls": 2112,
+  "additional_urls": 8
+}

@@ -17,19 +17,7 @@ else is reference:
 **Conventions.** Priority is in bold: **high**, **medium**, **low**. Delete an
 item when it ships; git history is the done log. A lead about one place,
 company or site goes under that unit's heading in §3
-(`#### state:GA`, `#### site:meta-los-lunas-nm
-- (2026-11-23) Cited Meta page (Oct 2021) says "nearly $2 billion", "more
-  than 400 operational jobs", "1,100 construction workers on site at peak"
-  and "over $2.3 million in grants and donations" since 2017. The record's
-  $2.5B, claimed_jobs 1,500 (ops + construction summed) and "$4.9M+ since
-  2019 / 210+ grants" are not on it; find their source or rescope.
-- (2026-11-23) Expansion: KOB (undated) says Los Lunas Village Council
-  approved a partnership with tax incentives requiring Meta to invest $350M
-  by year 10, and Meta bought nearly 500 adjacent acres. Needs a dated
-  source (Albuquerque Business First, 2026-03-17 link) before recording.
-
-#### company:meta`, `#### site:<project-id>`). The daily
-- **medium (2026-11-04):** Governor and PSC D3/D5 results/statements added. Both D5 candidates state cost-responsibility protections; no policy difference is inferred from party. Further county-race coverage remains open.
+(`#### state:GA`, `#### company:meta`, `#### site:<project-id>`). The daily
 routine greps those headings, so a lead filed anywhere else never gets worked.
 Dated re-checks ("the Oct 6 hearing") don't go in this file. Add them to the
 review ledger with `scripts/refresh_queue.py --mark … --follow-up` and they
@@ -388,6 +376,7 @@ come first, then locations, companies and sites.
   final vote unknown); Alachua and Orange counties (votes only to draft).
 
 #### state:GA — Georgia
+- **medium (2026-11-04):** Governor and PSC D3/D5 results/statements added. Both D5 candidates state cost-responsibility protections; no policy difference is inferred from party. Further county-race coverage remains open.
 - (2026-10-21) Effingham/OpenAI: the policy record's key
   term 'Electricity rates will not go up for residents because of this
   project' and its '$20 billion, four-building campus' phrasing were not found
@@ -920,6 +909,12 @@ come first, then locations, companies and sites.
 - "Future Is for Everyone Fund" ($1B): company-wide, no site to attach.
 - Honest gap: tax_revenue. Meta executives don't quote tax figures.
 
+#### site:meta-los-lunas-nm
+- (2026-11-23) Expansion: KOB (undated) says Los Lunas Village Council
+  approved a partnership with tax incentives requiring Meta to invest $350M
+  by year 10, and Meta bought nearly 500 adjacent acres. Needs a dated
+  source (Albuquerque Business First, 2026-03-17 link) before recording.
+
 #### company:microsoft
 - (2026-11-09) Site leads not added: Lowell Township MI (WOOD TV page gives no absolute date; Microsoft asked the developer to pause) and a proposed 490-acre Mecklenburg County VA campus (unverified).
 - **medium (2026-11-07):** Silver Springs has a company construction update
@@ -1095,7 +1090,6 @@ come first, then locations, companies and sites.
 - The 400 jobs figure isn't on the cited page.
 
 #### site:google-mayes-county-ok
-- (2026-10-19 validation) $15B and $12M are Oklahoma-wide per Google page. → Scope the figures.
 - The 800 jobs figure isn't on the cited datacenters.google page.
 
 #### site:google-michigan-city-in
@@ -1327,13 +1321,6 @@ come first, then locations, companies and sites.
 #### site:meta-eagle-mountain-ut
 - (2026-10-19 validation) $3B is Meta's total Utah investment per Utah Business. → Scope the figure.
 
-#### site:amazon-vicksburg-ms
-- (2026-11-28) claimed_jobs 200 confirmed on Amazon's Warren County release
-  (aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment,
-  Nov 20 2025). Lead: `announced_date` is 2026-04-09, but that release and
-  the governor's are dated Nov 20 2025; `source_url` is the April statewide
-  page. Curated call: re-date and re-cite (affects pledge eligibility).
-
 #### site:oracle-abilene-tx
 - (2026-10-19 validation) gpu_count 450,000 vs Network World ~400,000 GB200. → Reconcile.
 
@@ -1493,6 +1480,13 @@ come first, then locations, companies and sites.
 
 ## 4. Product and UX
 
+- **Field-level evidence model (2026-11-28).** Compact Community benefits
+  and clearer plan names are implemented. C remains an owner decision:
+  (1) evidence metadata beside existing fields, (2) typed figures/quoted terms,
+  or (3) shared append-only observations. See the follow-up audit for tradeoffs.
+  Plain dated review notes keep current uncertainty visible without selecting
+  the full provenance model. No scores or blanket verified badges.
+
 
 - **Querétaro evidence follow-up (2026-10-14).** The planning guide attributes
   the 2023 assessment's estimated generator emissions and a registry image (concession
@@ -1624,6 +1618,21 @@ navigation.
 ---
 
 ## 6. Data model and schema
+
+- **Remaining evidence review (2026-11-28).** Follow-up covered all 127
+  readable quote misses, 135 unreadable quotations and 178 flagged numeric
+  fields. Ten quotes were corrected; three extraction issues were confirmed;
+  one field's citation was corrected. Two alternate-resource quotations need
+  field ownership under C. There remain 111 unmatched quotations, 135 without
+  readable automated text, and 165 unresolved numeric fields. Original values,
+  URLs and per-item evidence needs are retained in
+  [the follow-up ledger](notes/refresh/2026-11-28/FOLLOWUP.md). Public records
+  carry dated limitations; don't silently turn missing evidence into a grade.
+  A reachable page or a number match alone does not establish scope. **high**
+- **Direct company-summary citations (2026-11-28).** Twenty-one profiles have
+  no direct citation row, although they may link to sourced claims. Establish
+  which source supports each summary before treating that text as verified.
+  See `records.csv` in the audit ledger. **medium**
 
 - **v7 (2026-11-16) migrated the tariff element taxonomy** from the Jan 2025
   LBL brief's 17 elements to the Aug 2026 update's 18 elements + 12
@@ -1797,3 +1806,7 @@ the city FAQ prints 26-0-12, while the older moratorium uses 26-O-12.
   an explicit placeholder; the absence is not a finding of no concerns.
   Curate only reasons supported by each record's source. Unnumbered local
   actions and proposals without enactment dates are not automatically gaps.
+
+### C1 field evidence (approved and implemented, 2026-11-28)
+
+Optional value-bound evidence beside existing fields: statuses `supported` / `unverified`; bases `source_review`, `text_match`, `number_match`, `unreadable`, `unmatched`. Only source review can support a field. Automatic matches retain an explicit limitation. Per-dataset evidence companions keep payloads lazy; UI panels, CSV companions and PDF appendices expose scope, units and separate dates. C2/C3 remain options for a later migration.

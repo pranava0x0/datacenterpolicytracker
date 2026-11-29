@@ -380,3 +380,25 @@ def test_home_next_power_step_is_never_in_the_past():
     today = date(2026, 11, 23)
     nxt = refresh._build_home(payloads, today)["toplines"]["power"]["next"]
     assert nxt is None or nxt["date"] >= today.isoformat()
+
+
+def test_international_site_news_keeps_its_date_source_and_country(tmp_path: Path, monkeypatch) -> None:
+    from schema import SiteUpdate
+
+    payloads = _all_payloads()
+    today = payloads["projects"].generated_at
+    project = payloads["international"].projects[0]
+    project.updates = [
+        SiteUpdate(date=today - timedelta(days=1), kind="news", title="Local construction report",
+                   source_url="https://news.example/site-report", source_title="Local news"),
+        SiteUpdate(date=today + timedelta(days=1), kind="hearing", title="Future hearing",
+                   source_url="https://town.example/hearing", source_title="Town", upcoming=True),
+    ]
+    monkeypatch.setattr(refresh, "OUT_DIR", tmp_path)
+    refresh._write_home(payloads, pretty=False)
+    actions = json.loads((tmp_path / "actions.json").read_text())["actions"]
+    event = next(action for action in actions if action["title"] == "Local construction report")
+    assert event["date"] == (today - timedelta(days=1)).isoformat()
+    assert event["source_url"] == "https://news.example/site-report"
+    assert event["href"] == f"#country/{project.country}"
+    assert not any(action["title"] == "Future hearing" for action in actions)

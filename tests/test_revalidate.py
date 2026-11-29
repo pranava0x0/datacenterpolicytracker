@@ -69,12 +69,42 @@ def test_operator_and_site_evidence_urls_are_in_scope(tmp_path: Path) -> None:
         ("campus", "https://town.test/map", "resource")]
 
 
+def test_project_update_and_tariff_element_keep_their_own_evidence(tmp_path: Path) -> None:
+    (tmp_path / "projects.json").write_text(json.dumps({"projects": [{
+        "id": "campus", "source_url": "https://town.test/announcement",
+        "updates": [{"source_url": "https://town.test/vote"}]}]}))
+    (tmp_path / "tariffs.json").write_text(json.dumps({"tariffs": [{
+        "id": "tariff", "source_url": "https://utility.test/summary",
+        "parameters": {"term": {"source_url": "https://puc.test/order",
+                                  "verbatim": "The customer shall pay a minimum bill."}}}]}))
+    rows = rv.enumerate_sources(tmp_path, ["projects", "tariffs"])
+    by_url = {r["url"]: r for r in rows}
+    assert by_url["https://town.test/vote"]["role"] == "source"
+    assert by_url["https://puc.test/order"]["role"] == "source"
+    assert by_url["https://puc.test/order"]["quotes"] == ["The customer shall pay a minimum bill."]
+
+
 def test_filter_by_kind_list_and_id():
     rows = rv.enumerate_sources()
     assert {r["kind"] for r in rv.filter_rows(rows, only="claims")} >= {"claims"}
     assert {r["list"] for r in rv.filter_rows(rows, only="policies")} == {"policies"}
     one = rv.filter_rows(rows, rec_id=rows[0]["id"])
     assert one and all(r["id"] == rows[0]["id"] for r in one)
+
+
+def test_country_context_and_brief_keep_distinct_provenance(tmp_path: Path) -> None:
+    (tmp_path / "international.json").write_text(json.dumps({"countries": [
+        {"code": "BE", "context": [{"source_url": "https://be.test/grid", "verbatim": "Reserved capacity"}]},
+        {"code": "FI", "context": [{"source_url": "https://fi.test/grid", "verbatim": "Power consumption"}]},
+    ]}))
+    (tmp_path / "tariffs.json").write_text(json.dumps({"tariffs": [], "brief": {
+        "paragraphs": [{"sources": [{"url": "https://puc.test/brief"}]}]}}))
+    rows = rv.enumerate_sources(tmp_path, ["international", "tariffs"])
+    assert [(r["id"], r["url"], r["quotes"]) for r in rows] == [
+        ("BE", "https://be.test/grid", ["Reserved capacity"]),
+        ("FI", "https://fi.test/grid", ["Power consumption"]),
+        ("brief", "https://puc.test/brief", []),
+    ]
 
 
 def test_election_result_and_candidate_quotes_keep_separate_sources(tmp_path):
@@ -226,6 +256,15 @@ def test_empty_cache_is_not_a_clean_pass(tmp_path, monkeypatch, capsys):
                    fetcher=nofetch, cache_dir=tmp_path / "c") == 0
 
 
+def test_absent_cache_entries_are_reported_as_unchecked(tmp_path, monkeypatch):
+    _seed(tmp_path, monkeypatch)
+    rows = rv.enumerate_sources()
+    report = rv.build_report(rows, {}, tmp_path / "cache", stale=[])
+    assert report["urls_checked"] == 0
+    assert [(item["id"], item["error"]) for item in report["unchecked_urls"]] == [
+        ("c0", "no cached check"), ("c1", "no cached check")]
+
+
 def test_full_coverage_has_no_banner(tmp_path, monkeypatch, capsys):
     _seed(tmp_path, monkeypatch)
     rv.main(["--delay", "0", "--fail-on-dead"], fetcher=lambda u: (200, u, LONG), cache_dir=tmp_path / "c")
@@ -374,3 +413,18 @@ def test_save_cache_merges_with_a_concurrent_run(tmp_path) -> None:
     # A newer check on disk is not overwritten by an older one held in memory.
     rv.save_cache(tmp_path, {"https://a.example/": {"checked": "2026-10-01", "class": "dead"}})
     assert _json.loads((tmp_path / "pages.json").read_text())["https://a.example/"]["class"] == "live"
+
+
+def test_field_owned_term_sources_do_not_reassign_other_terms(tmp_path):
+    primary = 'https://example.org/order'
+    alternate = 'https://example.org/fund'
+    (tmp_path / 'policies.json').write_text(json.dumps({'policies': [{
+        'id': 'test', 'source_url': primary, 'key_terms': ['Primary provision.', 'Funding provision.'],
+        'field_evidence': {'key_terms[1]': {'value': 'Funding provision.', 'sources': [
+            {'url': alternate, 'quote': 'Funding provision.'}]}}
+    }]}))
+    rows = rv.enumerate_sources(seed_dir=tmp_path, payload_names=['policies'])
+    by_url = {row['url']: row for row in rows}
+    assert by_url[primary]['quotes'] == ['Primary provision.']
+    assert by_url[alternate]['quotes'] == ['Funding provision.']
+    assert by_url[alternate]['role'] == 'source'

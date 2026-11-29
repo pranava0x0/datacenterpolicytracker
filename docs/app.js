@@ -763,6 +763,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Sub-tab strips are static markup on five views; wire them before any view
   // renders. (v5 shipped with this only reached via the Pledge renderer, so
   // the new strips switched by URL but ignored clicks.)
+  wireNavigationMenus();
   wireSubtabs();
   wireBtn("policy-heat-abroad", () => openWorldPrinciple("heat_reuse"));
   wireBtn("mor-retry", () => loadMoratoriumPane(_activeSubtab.mor));
@@ -874,20 +875,20 @@ const COUNTRY_DEEP_LINK = /^#country\/[A-Za-z]{2}$/;
 function scrollTabIntoView(tabEl) {
   const bar = tabEl.closest(".tabbar");
   if (!bar) return;
-  const tabLeft = tabEl.offsetLeft - bar.offsetLeft;
-  const tabRight = tabLeft + tabEl.offsetWidth;
-  if (tabLeft < bar.scrollLeft) {
-    bar.scrollLeft = tabLeft - 12;
-  } else if (tabRight > bar.scrollLeft + bar.clientWidth) {
-    bar.scrollLeft = tabRight - bar.clientWidth + 12;
-  }
+  const tab = tabEl.closest(".nav-item") || tabEl;
+  const rect = tab.getBoundingClientRect(), bounds = bar.getBoundingClientRect();
+  if (rect.left < bounds.left) bar.scrollLeft += rect.left - bounds.left - 8;
+  else if (rect.right > bounds.right) bar.scrollLeft += rect.right - bounds.right + 8;
 }
 
 function wireTabs() {
   for (const v of VIEWS) {
     document
       .getElementById(v.tab)
-      .addEventListener("click", () => activateView(v.name));
+      .addEventListener("click", (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+        event.preventDefault(); closeNavigationMenus(); activateView(v.name);
+      });
   }
   if (!window._dcbPopWired) {
     window._dcbPopWired = true;
@@ -1316,7 +1317,8 @@ function activateView(name) {
   for (const v of VIEWS) {
     const isActive = v.name === target.name;
     const tabEl = document.getElementById(v.tab);
-    tabEl.setAttribute("aria-selected", String(isActive));
+    if (isActive) tabEl.setAttribute("aria-current", "page");
+    else tabEl.removeAttribute("aria-current");
     document.getElementById(v.section).hidden = !isActive;
     // Scroll the active tab into view within the tabbar (important on mobile
     // where the bar overflows horizontally). scrollIntoView scrolls the page;
@@ -1465,13 +1467,122 @@ function ensureCompanyData() {
   return _companyDataPromise;
 }
 
+let _fieldEvidencePromise = null;
+let _fieldEvidenceModule = null;
+const _fieldEvidenceRecords = new Map();
+function loadFieldEvidenceModule() {
+  if (!_fieldEvidencePromise) {
+    const evidenceModulePath = "./field-evidence.js?v=20261128a";
+    _fieldEvidencePromise = loadViewModule(() => import(evidenceModulePath), evidenceModulePath, "__FIELD_EVIDENCE__")
+      .then((module) => { _fieldEvidenceModule = module; return module; })
+      .catch((error) => { _fieldEvidencePromise = null; throw error; });
+  }
+  return _fieldEvidencePromise;
+}
+
+async function fetchRecordPayload(dataset) {
+  const [payload, evidence] = await Promise.all([
+    fetchJson(`data/${dataset}.json`), fetchJson(`data/${dataset}.evidence.json`), loadFieldEvidenceModule(),
+  ]);
+  for (const item of evidence.records) {
+    const collection = payload[item.collection];
+    const records = Array.isArray(collection) ? collection : [collection];
+    const record = records.find((r) => r && String(r.id || r.slug || r.code || r.name || item.collection) === item.record_id);
+    // A subset or newer record payload may arrive before its companion.
+    if (!record) continue;
+    record.field_evidence = {};
+    for (const [path, evidence] of Object.entries(item.field_evidence)) {
+      let value = record;
+      for (const part of path.match(/[A-Za-z_]\w*|\d+/g) || []) value = value?.[part];
+      if (value === undefined) continue;
+      const stable = (v) => v && typeof v === "object"
+        ? Array.isArray(v) ? v.map(stable) : Object.fromEntries(Object.keys(v).sort().map((k) => [k, stable(v[k])])) : v;
+      record.field_evidence[path] = JSON.stringify(stable(value)) === JSON.stringify(stable(evidence.value)) ? evidence : {
+        ...evidence, value, status: "unverified", basis: "unmatched", scope: null,
+        source_unit: null, as_of: null, event_date: null, checked_at: null,
+        limitation: "Previous evidence describes a different stored value. This field has not been verified against the current value.",
+      };
+    }
+    const identity = {dataset, collection: item.collection, record_id: item.record_id};
+    Object.defineProperty(record, "_fieldEvidenceIdentity", {value: identity});
+    _fieldEvidenceRecords.set(`${dataset}/${item.collection}/${item.record_id}`, record);
+  }
+  wireFieldSourceExports();
+  return payload;
+}
+
+function fieldEvidenceMarkup(record) {
+  if (!_fieldEvidenceModule || !record?.field_evidence) return "";
+  const panel = _fieldEvidenceModule.renderFieldEvidence(record);
+  const identity = record._fieldEvidenceIdentity;
+  if (identity) panel.dataset.fieldRecord = `${identity.dataset}/${identity.collection}/${identity.record_id}`;
+  return panel.outerHTML;
+}
+
+function mountFieldEvidence(anchorId, record) {
+  const anchor = document.getElementById(anchorId);
+  if (!anchor) return;
+  const slotId = `${anchorId}-field-evidence`;
+  document.getElementById(slotId)?.remove();
+  const slot = document.createElement("div");
+  slot.id = slotId;
+  slot.innerHTML = fieldEvidenceMarkup(record);
+  anchor.after(slot);
+}
+
+function evidenceJSON(record) { return _fieldEvidenceModule?.fieldEvidenceJSON(record) || ""; }
+function projectEvidenceRecords(projects) {
+  const ids = new Set(projects.map((p) => p.id));
+  return [...projects, ...state.claims.filter((c) => ids.has(c.project_id))];
+}
+function sourceExportRecords(id) {
+  if (id === "explorer-csv-btn") return projectEvidenceRecords(_filteredProjects());
+  if (id === "policies-csv-btn") return filteredPolicies();
+  if (id === "tariffs-csv-btn") return filteredTariffs();
+  if (id === "rp-export-csv") return projectEvidenceRecords([
+    ...ratepayerAssessedProjects(), ...ratepayerUnassessedProjects(), ...ratepayerPrePledgeProjects(),
+  ]);
+  if (id === "matrix-csv") return state.claims;
+  if (id === "agg-csv-btn") return projectEvidenceRecords(state.projects);
+  return [];
+}
+function wireFieldSourceExports() {
+  for (const id of ["explorer-csv-btn", "policies-csv-btn", "tariffs-csv-btn", "rp-export-csv", "matrix-csv", "agg-csv-btn"]) {
+    const button = document.getElementById(id);
+    if (!button || document.getElementById(`${id}-sources`)) continue;
+    const sources = document.createElement("button");
+    sources.type = "button";
+    sources.id = `${id}-sources`;
+    sources.className = button.className;
+    sources.textContent = "Field sources CSV";
+    sources.addEventListener("click", () => _triggerDownload(
+      _fieldEvidenceModule.buildFieldEvidenceCSV(sourceExportRecords(id)), "field-sources-TODAY.csv"));
+    button.after(sources);
+  }
+}
+document.addEventListener("click", (event) => {
+  const allSources = event.target.closest("#all-field-sources");
+  const embedded = allSources && document.getElementById("preview-field-sources");
+  if (embedded) {
+    event.preventDefault();
+    _triggerDownload(JSON.parse(embedded.textContent), "all-field-sources.csv");
+    return;
+  }
+  const button = event.target.closest(".field-evidence-export");
+  const key = button?.closest("[data-field-record]")?.dataset.fieldRecord;
+  if (!key) return;
+  event.preventDefault();
+  const record = _fieldEvidenceRecords.get(key);
+  if (record) _triggerDownload(_fieldEvidenceModule.buildFieldEvidenceCSV([record]), `${record.id || record.code}-field-sources.csv`);
+});
+
 let _claimsDataPromise = null;
 function ensureClaimsData() {
   if (!_claimsDataPromise) {
     _claimsDataPromise = (async () => {
       const [, claims] = await Promise.all([
         ensureCompanyData(),
-        fetchJson("data/claims.json"),
+        fetchRecordPayload("claims"),
       ]);
       state.claims = claims.claims;
       indexClaimsByProject();
@@ -1532,7 +1643,7 @@ function loadProjectData() {
       // payload arrives second builds the index.
       const [, projects] = await Promise.all([
         ensureCompanyData(),
-        fetchJson("data/projects.json"),
+        fetchRecordPayload("projects"),
       ]);
       state.projects = projects.projects;
       state.projectsById = new Map(state.projects.map((p) => [p.id, p]));
@@ -1845,11 +1956,12 @@ let _pendingElectionId = null;
 function loadElectionsData() {
   if (!_electionsPromise) {
     const root = document.getElementById("elections-content");
-    const modulePath = `./elections.js?v=20261107a${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
-    _electionsPromise = Promise.all([fetchJson("data/elections.json"), loadViewModule(() => import(modulePath), modulePath, "__ELECTION_VIEW__")])
+    const modulePath = `./elections.js?v=20261128c1${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
+    _electionsPromise = Promise.all([fetchRecordPayload("elections"), loadViewModule(() => import(modulePath), modulePath, "__ELECTION_VIEW__")])
       .then(([payload, view]) => {
         _electionsView = view.mount(root, payload, {
           stateNames: STATE_NAMES,
+          renderFieldEvidence: (record, options) => _fieldEvidenceModule.renderFieldEvidence(record, options),
           openMoratorium(id) {
             activateView("moratoriums");
             setActiveSubtab("mor", "directory");
@@ -2403,10 +2515,11 @@ function renderReasonBreakdown(moratoriums) {
   popoutContainer.id = "theme-popout-container";
   container.appendChild(popoutContainer);
 
-  // Auto-click first theme
+  // Set the default without dispatching a click into document-level controls.
   const firstCard = grid.querySelector(".reason-card");
   if (firstCard) {
-    firstCard.click();
+    firstCard.classList.add("active");
+    renderThemePopout(firstCard.dataset.theme);
   }
 }
 
@@ -2610,7 +2723,7 @@ async function loadTariffsData() {
   // here rather than left to reject the whole Promise.all and blank the
   // tariff directory along with them.
   const [payload] = await Promise.all([
-    fetchJson("data/tariffs.json"),
+    fetchRecordPayload("tariffs"),
     loadRateCasesData().catch((err) =>
       console.error("Failed to load rate cases:", err)
     ),
@@ -3099,6 +3212,7 @@ function showTariffDetail(t) {
   setText("td-minload", t.min_load_mw != null ? `${t.min_load_mw.toLocaleString()} MW` : "Not specified");
   setText("td-customers", t.customers && t.customers.length ? t.customers.join(", ") : "Not disclosed");
 
+  mountFieldEvidence("td-summary", t);
   document.getElementById("td-summary").innerHTML = `<p>${escapeHtml(t.summary)}</p>`;
 
   // Surface the coverage tally in the params heading ("9 of 17 addressed").
@@ -3322,6 +3436,7 @@ function buildTariffCSV() {
     "Source URL",
     "Legislation",
     ...TARIFF_PARAMETERS.map((k) => TARIFF_PARAMETER_LABELS[k]),
+    "Field evidence (JSON)",
   ];
   const lines = [headers.map(escapeCSV).join(",")];
   for (const t of filteredTariffs()) {
@@ -3350,6 +3465,7 @@ function buildTariffCSV() {
       String(t.source_url),
       legis,
       ...elemFlags,
+      evidenceJSON(t),
     ];
     lines.push(row.map(escapeCSV).join(","));
   }
@@ -3384,7 +3500,7 @@ let _policySnapshotYear = null;
 function loadPoliciesData() {
   if (!_policyDataPromise) {
     _policyDataPromise = (async () => {
-      const payload = await fetchJson("data/policies.json");
+      const payload = await fetchRecordPayload("policies");
       state.policies = payload.policies || [];
       state.policyPauseExamples = payload.pause_examples || [];
       _policySnapshotYear = /^\d{4}-\d{2}-\d{2}$/.test(payload.generated_at || "")
@@ -3814,9 +3930,9 @@ function renderAgreementCard(p, { compact = false } = {}) {
   const src = `<p class="cba-src"><a href="${escapeAttr(String(p.source_url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(p.source_title)} ↗</a></p>`;
   li.innerHTML = `
     <header class="cba-head">
+      <h3 class="cba-title">${escapeHtml(p.title)}</h3>
       <span class="badge ${POLICY_STATUS_BADGE_CLASS[p.status] || ""}">${escapeHtml(AGREEMENT_STATUS_LABELS[p.status] || p.status)}</span>
       <span class="cba-kind">${escapeHtml(kind)}</span>
-      <h3 class="cba-title">${escapeHtml(p.title)}</h3>
       <p class="cba-facts">${facts.map(escapeHtml).join(" · ")}</p>
     </header>
     ${value}
@@ -3825,6 +3941,7 @@ function renderAgreementCard(p, { compact = false } = {}) {
         ? `${featLine}<details class="cba-more"><summary>Terms and source</summary><p class="cba-summary">${escapeHtml(p.summary)}</p>${terms}${src}</details>`
         : `${terms}<p class="cba-summary">${escapeHtml(p.summary)}</p>${src}<details class="cba-more"><summary>Terms checklist</summary>${featLine}</details>`
     }`;
+  li.insertAdjacentHTML("beforeend", fieldEvidenceMarkup(p));
   if (p.delivered) {
     const d = renderDeliveredPanel(p.delivered);
     const target = compact ? li.querySelector(".cba-more") : li;
@@ -4260,6 +4377,7 @@ function showPolicyDetail(p) {
       (p.community_benefits_framework ? " · community-benefits framework" : "")
   );
   setText("pd-summary", p.summary);
+  mountFieldEvidence("pd-terms", p);
   // Delivered-vs-promised: same panel as the Claims tab. Absent means not
   // yet assessed, so the slot stays hidden rather than showing a placeholder.
   const deliv = document.getElementById("pd-delivered");
@@ -4328,13 +4446,14 @@ function _policyExportRows(list) {
     String(p.source_url),
     p.delivered ? DELIVERED_LABELS[p.delivered.status] || p.delivered.status : "",
     p.captured_at,
+    evidenceJSON(p),
   ]);
 }
 
 const POLICY_EXPORT_HEADERS = [
   "Title", "Type", "Level", "Where", "State", "Status", "Date", "Identifier",
   "Parties", "Principles", "Themes", "Community benefits framework", "Stated value (USD)",
-  "Key terms", "Summary", "Source", "Delivery assessment", "Captured",
+  "Key terms", "Summary", "Source", "Delivery assessment", "Captured", "Field evidence (JSON)",
 ];
 
 function downloadPoliciesCSV() {
@@ -4353,7 +4472,7 @@ async function exportPoliciesToPDF() {
   const headers = keep.map((i) => POLICY_EXPORT_HEADERS[i]);
   const rows = _policyExportRows(list).map((r) => keep.map((i) => r[i]));
   const today = localToday();
-  await _exportToPDF("Data Center Policies & Community Benefit Agreements", _pdfTable(headers, rows), `policies-and-agreements-${today}.pdf`);
+  await _exportToPDF("Data Center Policies & Community Benefit Agreements", _pdfTable(headers, rows), `policies-and-agreements-${today}.pdf`, list);
 }
 
 const _previewScripts = new Map();
@@ -4373,7 +4492,7 @@ function loadPreviewScript(src) {
   return _previewScripts.get(src);
 }
 async function previewData(url) {
-  if (!/^data\/[a-z_]+\.json$/.test(url)) throw new Error("Invalid local data path");
+  if (!/^data\/[a-z_]+(?:\.evidence)?\.json$/.test(url)) throw new Error("Invalid local data path");
   await loadPreviewScript(url.replace(/\.json$/, ".preview.js"));
   const text = window.__DCB_PREVIEW_DATA__?.[url];
   if (typeof text !== "string") throw new Error(`Missing preview data: ${url}`);
@@ -5310,11 +5429,21 @@ function loadPlans() {
   const root = document.getElementById("ben-plans");
   if (!root || root.dataset.loaded === "1") return _plansPromise;
   if (!_plansPromise) {
-    _plansPromise = fetch("community-benefits.html")
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.text();
-      })
+    _plansPromise = (async () => {
+      if (typeof window.__DCB_PLANS_HTML__ === "string") return window.__DCB_PLANS_HTML__;
+      if (location.protocol !== "file:") {
+        try {
+          const response = await fetch("community-benefits.html");
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return await response.text();
+        } catch (error) {
+          if (!canUsePreviewFiles()) throw error;
+        }
+      }
+      await loadPreviewScript("community-benefits.html.js");
+      if (typeof window.__DCB_PLANS_HTML__ !== "string") throw new Error("Missing preview plans");
+      return window.__DCB_PLANS_HTML__;
+    })()
       .then((html) => {
         const doc = new DOMParser().parseFromString(html, "text/html");
         const main = doc.querySelector("main");
@@ -5344,7 +5473,10 @@ function loadPlans() {
           const target = document.getElementById(a.dataset.planAnchor);
           if (!target) return;
           e.preventDefault();
-          target.scrollIntoView({ behavior: "smooth", block: "start" });
+          const heading = target.querySelector("h2, h3") || target;
+          heading.tabIndex = -1;
+          heading.focus({ preventScroll: true });
+          heading.scrollIntoView({ behavior: "instant", block: "start" });
         });
       })
       .catch((err) => {
@@ -5360,8 +5492,81 @@ function loadPlans() {
 }
 
 function selectUserSubtab(group, key) {
+  const owner = Object.keys(VIEW_SUBTAB_GROUP).find(view => VIEW_SUBTAB_GROUP[view] === group)
+    || (group === "cba" ? "benefits" : group === "rp-sites" ? "ratepayer" : null);
+  if (owner && state.activeView !== owner) activateView(owner);
+  if (group === "cba") setActiveSubtab("ben", "agreements");
   if (group === "world") state.pendingCountry = null;
   setActiveSubtab(group, key);
+}
+
+function closeNavigationMenus() {
+  for (const menu of document.querySelectorAll(".nav-submenu")) menu.hidden = true;
+  for (const button of document.querySelectorAll(".nav-menu-toggle")) button.setAttribute("aria-expanded", "false");
+}
+
+function wireNavigationMenus() {
+  for (const view of VIEWS) {
+    const groups = Object.entries(SUBTAB_GROUPS).filter(([group]) =>
+      VIEW_SUBTAB_GROUP[view.name] === group || (view.name === "benefits" && group === "cba")
+      || (view.name === "ratepayer" && group === "rp-sites"));
+    if (!groups.length) continue;
+    const tab = document.getElementById(view.tab);
+    const item = el("div", "nav-item");
+    tab.before(item); item.append(tab);
+    const toggle = el("button", "nav-menu-toggle");
+    toggle.id = `nav-more-${view.name}`; toggle.type = "button";
+    toggle.setAttribute("aria-label", `${tab.textContent.trim()} sections`);
+    toggle.setAttribute("aria-expanded", "false");
+    const menu = el("div", "nav-submenu"); menu.id = `nav-menu-${view.name}`; menu.hidden = true;
+    toggle.setAttribute("aria-controls", menu.id);
+    item.append(toggle); document.querySelector(".topbar").append(menu);
+    for (const [group, keys] of groups) {
+      const strip = document.getElementById(`subtab-${group}-${keys[0]}`)?.closest('[role="tablist"]');
+      if (!strip) continue;
+      strip.className = "nav-submenu-group";
+      strip.setAttribute("aria-orientation", "vertical");
+      menu.append(strip);
+    }
+    const section = document.getElementById(view.section);
+    if (!section.querySelector(".rp-stats, .hero-status")) {
+      const source = menu.querySelector(".subtab-count[id]");
+      if (source) {
+        const line = el("p", "hero-status");
+        line.dataset.countSource = source.id;
+        line.dataset.countLabel = tab.textContent.trim().toLowerCase();
+        section.querySelector(".hero")?.after(line);
+      }
+    }
+    toggle.addEventListener("click", () => {
+      const opening = menu.hidden;
+      closeNavigationMenus();
+      if (!opening) return;
+      menu.hidden = false; toggle.setAttribute("aria-expanded", "true");
+      const anchor = toggle.getBoundingClientRect();
+      menu.style.top = `${Math.min(anchor.bottom + 4, window.innerHeight - 160)}px`;
+      menu.style.left = `${Math.max(8, Math.min(anchor.left, window.innerWidth - menu.offsetWidth - 8))}px`;
+    });
+    toggle.addEventListener("keydown", event => {
+      if (event.key === "Escape") { closeNavigationMenus(); return; }
+      if (event.key !== "ArrowDown") return;
+      event.preventDefault(); if (menu.hidden) toggle.click();
+      menu.querySelector('[aria-selected="true"], .subtab')?.focus();
+    });
+    menu.addEventListener("click", event => {
+      if (!event.target.closest(".subtab")) return;
+      closeNavigationMenus(); toggle.focus({preventScroll: true});
+    });
+    menu.addEventListener("keydown", event => {
+      if (event.key !== "Escape") return;
+      event.preventDefault(); closeNavigationMenus(); toggle.focus({preventScroll: true});
+    });
+  }
+  document.addEventListener("click", event => {
+    if (!event.target.closest(".nav-submenu, .nav-menu-toggle")) closeNavigationMenus();
+  });
+  window.addEventListener("resize", closeNavigationMenus);
+  window.addEventListener("popstate", closeNavigationMenus);
 }
 
 function wireSubtabs() {
@@ -5392,7 +5597,7 @@ function wireSubtabs() {
       btn.addEventListener("click", () => selectUserSubtab(group, key));
       // Arrow keys move between tabs in a tablist, per the ARIA pattern.
       btn.addEventListener("keydown", (e) => {
-        const delta = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        const delta = ["ArrowRight", "ArrowDown"].includes(e.key) ? 1 : ["ArrowLeft", "ArrowUp"].includes(e.key) ? -1 : 0;
         if (!delta) return;
         e.preventDefault();
         const next = keys[(keys.indexOf(key) + delta + keys.length) % keys.length];
@@ -5412,6 +5617,8 @@ function setSubtabCount(id, n) {
   // Same rule as setAccCount: an empty cohort reads "0", not blank. A blank
   // pill on one tab beside numbers on the others reads as a broken tab.
   el.textContent = Number.isFinite(n) ? String(n) : "";
+  const line = document.querySelector(`[data-count-source="${id}"]`);
+  if (line) line.textContent = Number.isFinite(n) ? `${n} ${line.dataset.countLabel}` : "Not stated";
 }
 
 function goToPledgeTarget(name) {
@@ -5448,12 +5655,12 @@ function downloadMatrixCsv() {
     counts.set(key, (counts.get(key) || 0) + 1);
   }
   const rows = [
-    ["company_slug", "company_name", "theme", "theme_label", "claim_count"],
+    ["company_slug", "company_name", "theme", "theme_label", "claim_count", "Field evidence (JSON)"],
   ];
   for (const co of state.companies) {
     for (const t of THEMES) {
       const n = counts.get(`${co.slug}|${t}`) || 0;
-      rows.push([co.slug, co.name, t, THEME_LABELS[t] || t, String(n)]);
+      rows.push([co.slug, co.name, t, THEME_LABELS[t] || t, String(n), JSON.stringify(state.claims.filter((c) => c.company_slug === co.slug && c.theme === t).map((c) => ({id: c.id, field_evidence: c.field_evidence || null})))]);
     }
   }
   const csv = rows.map((r) => r.map(csvCell).join(",")).join("\r\n");
@@ -5480,29 +5687,21 @@ function csvCell(v) {
 // Shared PDF export helper — builds a styled HTML document and saves via
 // html2pdf (same lazy-loader used by moratoriums).
 // --------------------------------------------------------------------------
-async function _exportToPDF(title, bodyHtml, filename) {
-  const element = document.createElement("div");
-  element.style.cssText = "font-family: Arial, sans-serif; font-size: 12px; color: #111;";
-  element.innerHTML = `
-    <h1 style="font-size:18px; margin-bottom:4px;">${escapeHtml(title)}</h1>
-    <p style="color:#666; font-size:11px; margin-bottom:16px;">Exported: ${new Date().toLocaleDateString()} · datacenterbenefits.org</p>
-    ${bodyHtml}
-  `;
+async function _exportToPDF(title, bodyHtml, filename, evidenceRecords = []) {
+  const evidence = await loadFieldEvidenceModule();
   const opt = {
-    margin: 10,
-    filename,
-    image: { type: "jpeg", quality: 0.98 },
+    margin: 10, filename, image: { type: "jpeg", quality: 0.98 },
     html2canvas: { scale: 2 },
     jsPDF: { orientation: "landscape", unit: "mm", format: "a4" },
   };
-  let lib;
-  try { lib = await loadHtml2Pdf(); }
-  catch (err) {
-    console.error(err);
-    alert("Could not load the PDF library. Check your connection and try again.");
-    return;
+  try {
+    const chunks = evidence.buildPDFChunks(title, bodyHtml, evidenceRecords);
+    const lib = await loadHtml2Pdf();
+    await evidence.savePDFChunks(lib, opt, chunks);
+  } catch (error) {
+    console.error(error);
+    alert("Could not create the PDF. Try again or export the field sources CSV.");
   }
-  lib().set(opt).from(element).save();
 }
 
 function _pdfTable(headers, rows) {
@@ -5549,7 +5748,7 @@ async function exportComparisonToPDF() {
   await _exportToPDF(
     "Company × Theme Commitment Matrix",
     _pdfTable(headers, rows),
-    `dcb-matrix-${today}.pdf`
+    `dcb-matrix-${today}.pdf`, state.claims
   );
 }
 
@@ -5578,7 +5777,7 @@ function downloadExplorerCSV() {
   if (!projects.length) { alert("No projects match the current filters."); return; }
   const headers = ["company", "project_name", "city", "state", "status", "announced_year",
     "investment_usd", "power_mw", "jobs", "acreage", "claims_count",
-    "positive_responses", "mixed_responses", "negative_responses", "source_url"];
+    "positive_responses", "mixed_responses", "negative_responses", "source_url", "Field evidence (JSON)"];
   const rows = [headers.map(csvCell).join(",")];
   for (const p of projects) {
     const co = state.companiesBySlug.get(p.company_slug);
@@ -5593,7 +5792,7 @@ function downloadExplorerCSV() {
       resp.filter((r) => r.stance === "positive").length,
       resp.filter((r) => r.stance === "mixed").length,
       resp.filter((r) => r.stance === "negative").length,
-      String(p.source_url),
+      String(p.source_url), evidenceJSON(p),
     ].map(csvCell).join(","));
   }
   _triggerDownload(rows.join("\r\n"), "dcb-projects-TODAY.csv");
@@ -5615,7 +5814,7 @@ async function exportExplorerToPDF() {
     ];
   });
   const today = new Date().toISOString().slice(0, 10);
-  await _exportToPDF("Project Explorer", _pdfTable(headers, rows), `dcb-projects-${today}.pdf`);
+  await _exportToPDF("Project Explorer", _pdfTable(headers, rows), `dcb-projects-${today}.pdf`, projectEvidenceRecords(projects));
 }
 
 // --------------------------------------------------------------------------
@@ -5636,7 +5835,7 @@ async function exportRatepayerToPDF() {
     ];
   });
   const today = new Date().toISOString().slice(0, 10);
-  await _exportToPDF("Ratepayer Protection Pledge Scorecard", _pdfTable(headers, rows), `ratepayer-pledge-${today}.pdf`);
+  await _exportToPDF("Ratepayer Protection Pledge Scorecard", _pdfTable(headers, rows), `ratepayer-pledge-${today}.pdf`, projectEvidenceRecords(assessed));
 }
 
 // --------------------------------------------------------------------------
@@ -5683,7 +5882,7 @@ async function exportTariffsToPDF() {
     (t.summary || "").substring(0, 150),
   ]);
   const today = new Date().toISOString().slice(0, 10);
-  await _exportToPDF("State Utility Tariff Designs for Large Loads", _pdfTable(headers, rows), `utility-tariffs-${today}.pdf`);
+  await _exportToPDF("State Utility Tariff Designs for Large Loads", _pdfTable(headers, rows), `utility-tariffs-${today}.pdf`, list);
 }
 
 // --------------------------------------------------------------------------
@@ -5765,7 +5964,7 @@ async function exportAggregateToPDF() {
       `<h2 style="font-size:14px;margin-top:16px;">By Signatory Category</h2>${sigHtml}` +
       `<h2 style="font-size:14px;margin-top:16px;">By State</h2>${stHtml}` +
       `<h2 style="font-size:14px;margin-top:16px;">By Utility</h2>${utHtml}`,
-    `dcb-aggregate-${today}.pdf`
+    `dcb-aggregate-${today}.pdf`, projectEvidenceRecords(state.projects)
   );
 }
 
@@ -6019,8 +6218,9 @@ function showThemeQuotes(theme, focusSlug, opts = {}) {
         const fig = c.metric ? `<span class="tq-fig">${escapeHtml(formatMetric(c.metric))}</span>` : "";
         return `<li class="tq-quote">
           <blockquote class="claim-quote">${escapeHtml(c.statement)}</blockquote>
+          ${c.review_note ? `<p class="source-review-note">${escapeHtml(c.review_note)}</p>` : ""}
           <p class="tq-meta">${fig}<span>${escapeHtml(where)}</span> · <span>${escapeHtml(formatAsOf(when))}</span> ·
-            <a href="${escapeAttr(c.source_url)}" target="_blank" rel="noopener">${escapeHtml(c.source_title || "Source")} ↗</a></p>
+            <a href="${escapeAttr(c.source_url)}" target="_blank" rel="noopener">${escapeHtml(c.source_title || "Source")} ↗</a></p>${fieldEvidenceMarkup(c)}
         </li>`;
       })
       .join("");
@@ -6211,6 +6411,7 @@ function showMatrixTooltip(cellEl, slug, theme) {
   tooltip.innerHTML = `
     <span class="mtt-theme" style="--theme-color:var(--theme-${escapeAttr(theme)})">${escapeHtml(THEME_LABELS[theme] || theme)}</span>
     <p class="mtt-quote">${escapeHtml(stmt)}</p>
+    ${claim.review_note ? `<p class="source-review-note">${escapeHtml(claim.review_note)}</p>` : ""}
     <span class="mtt-hint">Click to read the quotes</span>
   `;
   tooltip.hidden = false;
@@ -6468,7 +6669,9 @@ function renderClaimCard(c) {
 
   li.appendChild(meta);
   li.appendChild(quote);
+  if (c.review_note) li.appendChild(el("p", "source-review-note", c.review_note));
   li.appendChild(source);
+  li.insertAdjacentHTML("beforeend", fieldEvidenceMarkup(c));
   if (c.delivered) li.appendChild(renderDeliveredPanel(c.delivered));
   return li;
 }
@@ -8848,6 +9051,7 @@ function buildRatepayerCSV() {
     "Paying whether they use the power or not",
     "Investing in local job creation and workforce development",
     "Contributing to electric and community resilience",
+    "Field evidence (JSON)",
   ];
 
   const rows = [headers.map(escapeCSV).join(",")];
@@ -8907,6 +9111,7 @@ function buildRatepayerCSV() {
       evidenceUrl,
       rp.assessed_at,
       ...principleVals,
+      JSON.stringify(projectEvidenceRecords([p]).map((r) => ({id:r.id,field_evidence:r.field_evidence || null}))),
     ];
     rows.push(row.map(escapeCSV).join(","));
   }
@@ -8951,6 +9156,7 @@ function buildRatepayerCSV() {
         projectPledgeDate(p) ? summary : "Signing date unpublished; pledge timing is not established.",
         "", "", "", // Evidence Title, URL, Assessment Date
         ...PRINCIPLE_KEYS.map(() => "N/A"),
+        JSON.stringify(projectEvidenceRecords([p]).map((r) => ({id:r.id,field_evidence:r.field_evidence || null}))),
       ];
       rows.push(row.map(escapeCSV).join(","));
     }
@@ -9228,7 +9434,9 @@ function rpCardSourcesHtml(p) {
         `<a href="${escapeAttr(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} ↗</a>`
     )
     .join('<span class="rp-src-sep"> · </span>');
-  return `<div class="rp-card-sources"><span class="rp-sources-label">Sources:</span> ${anchors}</div>`;
+  const claim = rp?.evidence_claim_id ? state.claims.find(c => c.id === rp.evidence_claim_id) : null;
+  const note = claim?.review_note ? `<p class="source-review-note">${escapeHtml(claim.review_note)}</p>` : "";
+  return `<div class="rp-card-sources"><span class="rp-sources-label">Sources:</span> ${anchors}${note}${fieldEvidenceMarkup(p)}${claim ? fieldEvidenceMarkup(claim) : ""}</div>`;
 }
 
 // Per-claim audit trail: every claim tied to this site, each linked to its own
@@ -9268,7 +9476,7 @@ function rpCardClaimsHtml(p) {
         <span class="rp-claim-theme" style="--theme-color: var(--theme-${escapeAttr(c.theme)});">${escapeHtml(label)}</span>
         <a href="${escapeAttr(String(c.source_url))}" target="_blank" rel="noopener noreferrer" class="rp-claim-link">${escapeHtml(c.source_title || "Source")} ↗</a>
         ${date ? `<span class="rp-claim-date">${escapeHtml(date)}</span>` : ""}
-        ${flag}
+        ${flag}${fieldEvidenceMarkup(c)}
       </li>`;
     })
     .join("");
@@ -10040,6 +10248,7 @@ function selectProject(id) {
   );
   setKvLink("d-source", p.source_url, p.source_title);
   setKv("d-notes", p.notes || null);
+  mountFieldEvidence("project-facts", p);
 
   const claimsCount = renderProjectClaims(p);
   const responsesCount = renderProjectResponses(p);
@@ -10194,10 +10403,12 @@ function autoSummarizeClaims(claims) {
   const withMetric = claims.filter((c) => c.metric);
   if (withMetric.length > 0) {
     // Show up to 2 metric strings joined by " · ".
-    const top = withMetric.slice(0, 2).map((c) => formatMetric(c.metric));
-    return top.join(" · ");
+    const shown = withMetric.slice(0, 2);
+    const top = shown.map((c) => formatMetric(c.metric));
+    return top.join(" · ") + (shown.some(c => c.review_note) ? " (source not reverified)" : "");
   }
   // Fall back to a truncated first claim's statement.
+  if (claims[0].review_note) return "Source not reverified";
   const stmt = claims[0].statement;
   const max = 90;
   return stmt.length > max ? stmt.slice(0, max).trim() + "…" : stmt;
@@ -10459,16 +10670,20 @@ function sourceLine(r) {
   a.target = "_blank";
   a.rel = "noopener noreferrer";
   p.append(a);
+  if (r.review_note) p.append(el("span", "source-review-note", r.review_note));
   if (r.source_lang && r.source_lang !== "en") {
     p.append(el("span", "muted", ` · in ${LANGUAGE_NAMES[r.source_lang] || r.source_lang}`));
   }
-  return p;
+  const wrap = el("div");
+  wrap.append(p);
+  if (r.field_evidence) wrap.insertAdjacentHTML("beforeend", fieldEvidenceMarkup(r));
+  return wrap;
 }
 
 let _intlPromise = null;
 function loadInternationalData() {
   if (!_intlPromise) {
-    _intlPromise = fetchJson("data/international.json")
+    _intlPromise = fetchRecordPayload("international")
       .then((d) => {
         state.intl = d;
         return d;
@@ -10584,6 +10799,15 @@ function intlSiteCard(p, hTag = "h3") {
   ].filter(Boolean);
   if (figs.length) li.append(el("p", "cba-value", figs.join(" · ")));
   if (p.notes) li.append(el("p", "cba-summary", p.notes));
+  if (p.updates?.length) {
+    const updates = el("ul", "world-site-updates");
+    for (const update of p.updates) {
+      const item = el("li");
+      item.append(el("p", null, `${formatAsOf(update.date)} · ${update.title}`), sourceLine(update));
+      updates.append(item);
+    }
+    li.append(updates);
+  }
   for (const c of d.claims.filter((c) => c.project_id === p.id)) {
     li.append(quoteBlock(c.statement, c.statement_lang, c.statement_translation), sourceLine(c));
   }
@@ -10848,6 +11072,7 @@ function openCountry(code, { push = false } = {}) {
     });
     parts.push(p);
   }
+  if (c.field_evidence) { const sources = el("div"); sources.innerHTML = fieldEvidenceMarkup(c); parts.push(sources); }
   body.replaceChildren(...parts);
   document.getElementById("world-country").hidden = false;
   document.getElementById("world-panes").hidden = true;
@@ -11008,6 +11233,11 @@ function civicPlaceRecords(code, r) {
   if (code.includes('/')) { const [region, ...local] = code.split('/'); return civicPlaceRecords(region, r) && [r.raw.city, r.raw.jurisdiction, r.raw.locality].includes(local.join('/')); }
   return code.startsWith('US-') ? r.country === 'US' && r.region === code.slice(3) : r.country === code;
 }
+function civicPlaceCode(r) {
+  if (r.country !== 'US') return r.country;
+  if (r.region === 'XX') return '';
+  return STATE_NAMES[r.region] ? `US-${r.region}` : 'US';
+}
 async function civicRenderSearch() {
   const serial = ++civic.serial;
   const active = civic.params.toString() !== '';
@@ -11024,12 +11254,13 @@ async function civicRenderSearch() {
   const place = civic.params.get('place');
   const browsePlaces = civic.params.get('browse') === 'places';
   const matching = civic.records.filter(r => (!kind || r.kind === kind) && (!place || civicPlaceRecords(place, r)) && terms.every(t => r.search.includes(t)));
-  const places = [...new Set(civic.records.filter(r => r.kind !== 'company').map(r => r.country === 'US' ? (r.region ? `US-${r.region}` : '') : r.country))].filter(Boolean).sort((a,b) => civicPlaceName(a).localeCompare(civicPlaceName(b)));
+  const places = [...new Set(civic.records.filter(r => r.kind !== 'company').map(civicPlaceCode))].filter(Boolean).sort((a,b) => civicPlaceName(a).localeCompare(civicPlaceName(b)));
   if (query) {
     for (const r of civic.records) {
       const locality = r.raw.city || (['city', 'county', 'municipal', 'local'].includes(r.raw.jurisdiction_type || r.raw.scope) ? r.raw.jurisdiction : '');
-      if (!locality || !locality.toLocaleLowerCase().includes(query)) continue;
-      const key = `${r.country === 'US' ? `US-${r.region}` : r.country}/${locality}`;
+      const region = civicPlaceCode(r);
+      if (!region || (r.country === 'US' && region === 'US') || !locality || !locality.toLocaleLowerCase().includes(query)) continue;
+      const key = `${region}/${locality}`;
       if (!places.includes(key)) places.push(key);
     }
   }
