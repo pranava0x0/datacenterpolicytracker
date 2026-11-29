@@ -1,0 +1,394 @@
+{
+  "reviewed_at": "2026-11-28",
+  "method": "Read existing .revalidate_cache text before one bounded Synapse exact-source search. No seed, schema, UI, status, or judgment edits were made.",
+  "verification_semantics": "Each claim-level verified_primary_cached disposition records the historical cached primary evidence. fresh_primary_checks separately records that the same current page was readable and contained the normalized exact words on 2026-11-28; neither result establishes delivery, cost allocation, or a record-wide grade.",
+  "fetched_urls": [
+    "https://sustainability.aboutamazon.com/climate-solutions/renewable-energy",
+    "https://sustainability.aboutamazon.com/natural-resources/water",
+    "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
+    "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+    "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
+    "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+    "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+    "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+    "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+    "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
+    "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs"
+  ],
+  "searches": [
+    {
+      "query": "site:synapse-energy.com Entergy Mississippi Amazon data centers May 2026 report",
+      "result": "No original May 2026 Mississippi report page was returned from Synapse's current public index."
+    }
+  ],
+  "fresh_primary_checks": [
+    {
+      "url": "https://sustainability.aboutamazon.com/climate-solutions/renewable-energy",
+      "final_url": "https://sustainability.aboutamazon.com/climate-solutions/carbon-free-energy",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "9d960ca9c307e5314733c74c510953a31f1e3df3191d2fd5fe230ca20b1cdff3",
+      "claims": [
+        "aws-100-renewable-2025"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The current page labels this as company-wide progress and pairs the claim with Amazon's global carbon-free portfolio; it is not a site supply or rate-allocation statement."
+    },
+    {
+      "url": "https://sustainability.aboutamazon.com/natural-resources/water",
+      "final_url": "https://sustainability.aboutamazon.com/natural-resources/water",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "ad33a7ad0a9f9ee9113d40653cbb6c7493d857d66b9644d9ee5f0804f5fda8e8",
+      "claims": [
+        "aws-water-positive-2030"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "Under the heading ‘AWS water positive by 2030,’ the page says AWS was 75% of the way toward the target in 2025; it remains a company-wide target, not a site outcome."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
+      "final_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "be445e391614144cedd58b2cba3744ee355786902a5d261e061020859a3abb2e",
+      "claims": [
+        "aws-boling-energy-full-costs-2026"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The Wharton County page contains the Texas-wide ‘our operations’ statement; it does not supply a site-specific executed utility agreement."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+      "final_url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "366827d2d6286ff793ca7833d4e544265b7d2f2c6562a747ad6dc776717c5769",
+      "claims": [
+        "aws-loudoun-va-energy-solar"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The quote follows Amazon’s renewable-energy path statement and describes a Virginia solar portfolio ‘once fully operational’; it is not a supply claim for the Loudoun site."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
+      "final_url": "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "33452b1ac77612ca1f5a9526cabfdbff3e9d067ec56f34d5cd4519ed5cd0b3cc",
+      "claims": [
+        "aws-loudoun-va-water-recycled"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The page supports the Loudoun Water approval wording, but does not identify a particular AWS campus or approval date."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "409dedeab3cc1e6240bd88443d2c414f5ca7abeb30812df6834f68b138d0a8ea",
+      "claims": [
+        "aws-new-carlisle-in-energy-cost-coverage"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The primary announcement describes the Northern Indiana project’s claimed cost coverage; it does not publish a tariff or cost-allocation agreement."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "a86c2330fc149a108387cb7674a3981c1bdac454c9ebde6e0a83fe5a140ab91f",
+      "claims": [
+        "amazon-clinton-ms-energy-pay-100pct-2026",
+        "amazon-ridgeland-energy-pay-100pct-2026",
+        "amazon-vicksburg-energy-pay-100pct-2026"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The paragraph follows statewide planned-investment and jobs material, uses plural ‘new data center campuses,’ and then describes a statewide grid initiative. It does not allocate costs to Clinton, Ridgeland, or Vicksburg."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "ebe6b9001acc2f6ace446b89d46040b1be911462e075f7db0425ab7b847a4824",
+      "claims": [
+        "amazon-caddo-energy-pay-100pct-2026",
+        "amazon-bossier-energy-pay-100pct-2026"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The announcement names SWEPCO and an announced Louisiana campus; it does not supply a signed agreement or campus-by-campus allocation."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "d1d998dda9bfc8c7fd812d37bc5e9c138d4d2c374b21d8eb3940a4b99b363c03",
+      "claims": [
+        "amazon-montgomery-city-mo-energy-pay-100pct-2026"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The quote is immediately after the new-campus job and infrastructure description, so it is a project claim, not proof of a tariff outcome."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "6cc22bb90e8924b3a606e74ce47adaa6f1e465d333f5a9d46877b10607ca1353",
+      "claims": [
+        "amazon-built-together-energy-pricing-2026",
+        "amazon-built-together-backup-generators-2026"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "Both quotes appear in a forward-looking ‘Amazon Data Center Commitment’/tenets page. They are company policy statements, not individual compliance determinations."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
+      "status": 200,
+      "accessed_at": "2026-11-28",
+      "text_sha256": "fae61dfae329502e3e3a0419700597627b2f6ce993ee15e0de317c361ab3d121",
+      "claims": [
+        "amazon-pecos-county-energy-statement-2026"
+      ],
+      "exact_words_verified": true,
+      "scope_context": "The fresh page labels the site planned and says grid connection depends on interconnection timelines; it is not an operating-cost outcome."
+    }
+  ],
+  "ratepayer_scope_review": {
+    "records": [
+      "amazon-clinton-ms",
+      "aws-ridgeland-ms"
+    ],
+    "synapse_reporting_urls": [
+      "https://desotocountynews.com/mississippi-news/data-centers-likely-increasing-mississippi-power-rates-new-report-claims/",
+      "https://vicksburgnews.com/study-finds-data-centers-increase-energy-costs/"
+    ],
+    "cached_report_excerpt": "Since 2024, the company has announced four data centers in the state, with locations in Ridgeland, Canton, Clinton and Vicksburg. ... [Synapse] estimates that the data center projects have already increased rates for Entergy Mississippi's residential customers by $10.60 each month. Based on public utility filings, the researchers estimated the utility has charged residential customers in the state a total of about $38 million for data center investments as of March.",
+    "estimate_limitation": "The reporting says the figure is an estimate because much of the agreement information is not public; it does not allocate the $38M or $10.60 to Clinton, Ridgeland, or any individual campus.",
+    "entergy_response_excerpt": "They are fully funding their infrastructure needs, and their presence helps keep bills affordable while supporting reliability improvements across the state. ... [Entergy projects] by 2030 customers' monthly bills will be 16%, or about $30, lower than they would be without Amazon's investment.",
+    "amazon_response_excerpt": "We pay the full cost of the power and infrastructure we use through long-term investments in transmission, substations, grid upgrades, and new energy generation that help strengthen the broader grid for everyone.",
+    "finding": "The cached reporting supports a regional, disputed estimate for four announced Mississippi Amazon sites and records contrary utility and company statements. It does not support a site-specific finding that either Clinton or Ridgeland failed a delivery-infrastructure obligation.",
+    "original_synapse_report": {
+      "disposition": "unresolved",
+      "reason": "The contemporaneous reports identify Synapse Energy Economics and its sponsors, but the original report URL was not retained in the seed/cache and one current Synapse-domain exact search did not locate it.",
+      "evidence_needed": "The May 2026 report PDF or an authenticated report landing page, plus any public Entergy agreement/cost-allocation filing that assigns costs by campus."
+    }
+  },
+  "claim_statement_reviews": [
+    {
+      "id": "amazon-clinton-ms-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "current_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "exact_excerpt": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "scope": "Amazon's new Mississippi data center campuses collectively; not Clinton alone.",
+      "unit": "text",
+      "published_at": "2026-04-09",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "The statement does not disclose the agreement or allocate costs by campus."
+    },
+    {
+      "id": "amazon-ridgeland-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "current_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "exact_excerpt": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "scope": "Amazon's new Mississippi data center campuses collectively; not Ridgeland alone.",
+      "unit": "text",
+      "published_at": "2026-04-09",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "The statement does not disclose the agreement or allocate costs by campus."
+    },
+    {
+      "id": "amazon-vicksburg-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "current_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "exact_excerpt": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "scope": "Amazon's new Mississippi data center campuses collectively.",
+      "unit": "text",
+      "published_at": "2026-04-09",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "No campus-level agreement or allocation is public in the reviewed material."
+    },
+    {
+      "id": "aws-water-positive-2030",
+      "field": "statement",
+      "original_quote": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our data center operations.",
+      "current_quote": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our data center operations.",
+      "primary_url": "https://sustainability.aboutamazon.com/natural-resources/water",
+      "exact_excerpt": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our data center operations.",
+      "scope": "Amazon data center operations; company-wide target.",
+      "unit": "text",
+      "published_at": null,
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "No site-level delivery inference follows from this target."
+    },
+    {
+      "id": "aws-100-renewable-2025",
+      "field": "statement",
+      "original_quote": "100% of the electricity consumed by Amazon was matched with renewable energy sources in 2025, for the third consecutive year",
+      "current_quote": "100% of the electricity consumed by Amazon was matched with renewable energy sources in 2025, for the third consecutive year",
+      "primary_url": "https://sustainability.aboutamazon.com/climate-solutions/renewable-energy",
+      "exact_excerpt": "100% of the electricity consumed by Amazon was matched with renewable energy sources in 2025, for the third consecutive year",
+      "scope": "Amazon electricity consumption in 2025; company-wide matching claim.",
+      "unit": "text",
+      "published_at": null,
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "Matching is not a site-specific supply or cost-allocation finding."
+    },
+    {
+      "id": "amazon-built-together-energy-pricing-2026",
+      "field": "statement",
+      "original_quote": "To ensure that our data centers do not raise electricity bills for people in our communities, we work with local utilities, regulators, policymakers, and grid operators to ensure that the energy prices we pay for our data centers are sufficient to cover both the energy and infrastructure improvements that may be required.",
+      "current_quote": "To ensure that our data centers do not raise electricity bills for people in our communities, we work with local utilities, regulators, policymakers, and grid operators to ensure that the energy prices we pay for our data centers are sufficient to cover both the energy and infrastructure improvements that may be required.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
+      "exact_excerpt": "To ensure that our data centers do not raise electricity bills for people in our communities, we work with local utilities, regulators, policymakers, and grid operators to ensure that the energy prices we pay for our data centers are sufficient to cover both the energy and infrastructure improvements that may be required.",
+      "scope": "Amazon data centers generally; policy/process statement.",
+      "unit": "text",
+      "published_at": "2026-10-02",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "Does not establish a particular rate, agreement, or outcome."
+    },
+    {
+      "id": "amazon-built-together-backup-generators-2026",
+      "field": "statement",
+      "original_quote": "We will utilize backup generators in new sites that meet the EPA's Tier 4 emissions standards (the cleanest EPA emission standard) or the equivalent standards in other regions.",
+      "current_quote": "We will utilize backup generators in new sites that meet the EPA's Tier 4 emissions standards (the cleanest EPA emission standard) or the equivalent standards in other regions.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
+      "exact_excerpt": "We will utilize backup generators in new sites that meet the EPA's Tier 4 emissions standards (the cleanest EPA emission standard) or the equivalent standards in other regions.",
+      "scope": "Amazon new sites generally.",
+      "unit": "text",
+      "published_at": "2026-10-02",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "No individual facility or compliance determination is identified."
+    },
+    {
+      "id": "aws-loudoun-va-water-recycled",
+      "field": "statement",
+      "original_quote": "we worked with local water utility company Loudoun Water to become the first data center operator in the state approved to use recycled water.",
+      "current_quote": "we worked with local water utility company Loudoun Water to become the first data center operator in the state approved to use recycled water.",
+      "primary_url": "https://www.aboutamazon.com/news/aws/aws-data-center-economic-impact-study",
+      "exact_excerpt": "we worked with local water utility company Loudoun Water to become the first data center operator in the state approved to use recycled water.",
+      "scope": "AWS/Loudoun Water approval in Virginia.",
+      "unit": "text",
+      "published_at": null,
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "The cached text does not identify a date or a particular Loudoun campus."
+    },
+    {
+      "id": "aws-loudoun-va-energy-solar",
+      "field": "statement",
+      "original_quote": "18 solar farms in Virginia that, once fully operational, will provide enough energy to power 276,000 U.S. homes",
+      "current_quote": "18 solar farms in Virginia that, once fully operational, will provide enough energy to power 276,000 U.S. homes",
+      "primary_url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+      "exact_excerpt": "18 solar farms in Virginia that, once fully operational, will provide enough energy to power 276,000 U.S. homes",
+      "scope": "AWS Virginia solar portfolio when fully operational.",
+      "unit": "text",
+      "published_at": null,
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "Not a supply claim for a specific Loudoun facility."
+    },
+    {
+      "id": "aws-new-carlisle-in-energy-cost-coverage",
+      "field": "statement",
+      "original_quote": "Amazon will pay fees to use existing power lines and cover the costs for any new power plants, power lines, or equipment needed to serve the data center project—without additional cost to local residents and businesses.",
+      "current_quote": "Amazon will pay fees to use existing power lines and cover the costs for any new power plants, power lines, or equipment needed to serve the data center project—without additional cost to local residents and businesses.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+      "exact_excerpt": "Amazon will pay fees to use existing power lines and cover the costs for any new power plants, power lines, or equipment needed to serve the data center project—without additional cost to local residents and businesses.",
+      "scope": "Amazon's Northern Indiana data center project.",
+      "unit": "text",
+      "published_at": null,
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "No executed tariff or cost allocation was reviewed."
+    },
+    {
+      "id": "amazon-caddo-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "current_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "exact_excerpt": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "scope": "Amazon's announced Louisiana data center campus(es) served by SWEPCO.",
+      "unit": "text",
+      "published_at": "2026-02-23",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "The page does not provide the utility agreement."
+    },
+    {
+      "id": "amazon-bossier-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "current_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "exact_excerpt": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "scope": "Amazon's announced Louisiana data center campus(es) served by SWEPCO.",
+      "unit": "text",
+      "published_at": "2026-02-23",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "The page does not provide the utility agreement."
+    },
+    {
+      "id": "amazon-montgomery-city-mo-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with the local utility, Ameren Missouri, to ensure the costs associated with this new campus are not passed on to other ratepayers.",
+      "current_quote": "Amazon has worked with the local utility, Ameren Missouri, to ensure the costs associated with this new campus are not passed on to other ratepayers.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
+      "exact_excerpt": "Amazon has worked with the local utility, Ameren Missouri, to ensure the costs associated with this new campus are not passed on to other ratepayers.",
+      "scope": "Amazon's new Missouri campus.",
+      "unit": "text",
+      "published_at": "2026-06-15",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "No tariff or agreement was reviewed."
+    },
+    {
+      "id": "amazon-pecos-county-energy-statement-2026",
+      "field": "statement",
+      "original_quote": "Amazon believes in paying the full costs of powering our operations. Our new planned data center campus in Pecos County does just that: It's powered by new on-site generation that won't raise electricity costs for Texas families and is designed to transition to grid-connected service as interconnection timelines allow.",
+      "current_quote": "Amazon believes in paying the full costs of powering our operations. Our new planned data center campus in Pecos County does just that: It's powered by new on-site generation that won't raise electricity costs for Texas families and is designed to transition to grid-connected service as interconnection timelines allow.",
+      "primary_url": "https://www.aboutamazon.com/news/company-news/amazon-pecos-county-texas-data-center-clean-energy-jobs",
+      "exact_excerpt": "Amazon believes in paying the full costs of powering our operations. Our new planned data center campus in Pecos County does just that: It's powered by new on-site generation that won't raise electricity costs for Texas families and is designed to transition to grid-connected service as interconnection timelines allow.",
+      "scope": "Amazon's planned Pecos County, Texas campus.",
+      "unit": "text",
+      "published_at": null,
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "No utility cost allocation or commissioning outcome was reviewed."
+    },
+    {
+      "id": "aws-boling-energy-full-costs-2026",
+      "field": "statement",
+      "original_quote": "Amazon works closely with energy providers in Texas to pay the full costs of powering our operations—so those costs are not passed to other customers. These investments often extend beyond our immediate needs and help modernize the broader grid.",
+      "current_quote": "Amazon works closely with energy providers in Texas to pay the full costs of powering our operations—so those costs are not passed to other customers. These investments often extend beyond our immediate needs and help modernize the broader grid.",
+      "primary_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
+      "exact_excerpt": "Amazon works closely with energy providers in Texas to pay the full costs of powering our operations—so those costs are not passed to other customers. These investments often extend beyond our immediate needs and help modernize the broader grid.",
+      "scope": "Amazon operations in Texas; page is about Wharton County.",
+      "unit": "text",
+      "published_at": "2026-09-10",
+      "event_date": null,
+      "disposition": "verified_primary_cached",
+      "unresolved_reason": "The general Texas statement is not a site-specific agreement."
+    }
+  ]
+}

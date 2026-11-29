@@ -1158,14 +1158,14 @@
       "status": "construction",
       "announced_year": 2024,
       "claimed_investment_usd": 50000000000,
-      "claimed_jobs": 8500,
+      "claimed_jobs": null,
       "notes": "Announced as Meta's largest data center campus; expected to drive significant new electricity demand on Entergy's Louisiana grid. May 9 2026: Meta quietly acquired an additional ~1,400 acres adjacent to the original 2,250-acre Hyperion site for Phase 2 expansion (purchase from George B. Franklin & Sons); cumulative footprint now ~3,650 acres. Entergy's Apr 30 Q1 disclosure attributes ~$15B of its $57B 4-year capital plan to the Meta deal; LPSC-approved order includes $2B in customer-benefit commitments ($140M energy efficiency over 20 years; $60M Power-to-Care bill assistance match). UPDATE (2026-07-13): Meta committed more than $50 billion total (from $10B), expanding the campus to nearly 10 million sq ft and 5 GW of IT capacity — among the largest data centers in the world. Jobs: ~7,500 peak construction, ~1,000 operational, ~1,900 estimated indirect. Meta cites $1.6B already contracted with local Louisiana businesses, $1M+ in direct Richland Parish community investment, a $300K contribution to the Richland Revitalization Board, and $215M toward Entergy's customer bill-assistance programs. Grid buildout for the expansion includes 7 new natural-gas generating plants, 3 grid-scale batteries, and potential nuclear development / Waterford 3 expansion, which Entergy projects will save Entergy Louisiana customers more than $2B. Meta VP Rachel Peterson: 'With more than $1.6 billion already contracted with local companies and thousands of jobs being supported, we're delivering real economic impact alongside the AI infrastructure that will power the future.' Numeric source check, November 28, 2026: jobs, power capacity, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
       "source_title": "Louisiana Economic Development — Meta commits more than $50 billion for North Louisiana project (July 13, 2026)",
       "captured_at": "2026-11-27",
       "project_page_url": "https://datacenters.atmeta.com/richland-parish-data-center/",
       "acreage": 3650,
-      "power_mw": 5000,
+      "power_mw": null,
       "offtaker": "Meta",
       "at_a_glance": {
         "jobs": "$50B+ / ~7,500 peak construction, ~1,000 ops jobs",
@@ -1189,72 +1189,67 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 50000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Richland Parish project; announced commitment; lower bound",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-13",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Announced lower bound, not exact investment or completed spending.",
           "sources": [
             {
               "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
               "title": "Louisiana Economic Development — Meta commits more than $50 billion for North Louisiana project (July 13, 2026)",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/richland-parish-data-center/",
-              "title": null,
-              "quote": null,
+              "quote": "Meta announced it is committing more than $50 billion to its Richland Parish Data Center project",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "more than $50 billion"
         },
         "claimed_jobs": {
-          "value": 8500,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Richland project direct jobs and Northeast Region indirect jobs; categories and scope differ",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "construction; operational; indirect regional (distinct categories)",
+          "as_of": "2026-07-13",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "8,500 adds construction and operational values without a source-stated combined total; additional indirect figure is separate and region-scoped.",
           "sources": [
             {
               "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
               "title": "Louisiana Economic Development — Meta commits more than $50 billion for North Louisiana project (July 13, 2026)",
-              "quote": null,
+              "quote": "The project is expected to support 7,500 construction jobs at peak construction and approximately 1,000 operational jobs. Louisiana Economic Development estimates the project will result in an additional 1,900 indirect new jobs for over 2,900 new job opportunities in the Northeast Region.",
               "published_at": null
             }
           ]
         },
         "power_mw": {
-          "value": 5000,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Richland Parish campus; IT capacity, not electrical demand",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-13",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "5GW is explicitly IT capacity and cannot verify site electrical demand.",
           "sources": [
             {
               "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
               "title": "Louisiana Economic Development — Meta commits more than $50 billion for North Louisiana project (July 13, 2026)",
-              "quote": null,
+              "quote": "expanding the campus to nearly 10 million square feet and 5 gigawatts of IT capacity",
               "published_at": null
             }
           ]
@@ -1262,26 +1257,73 @@
         "acreage": {
           "value": 3650,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Richland Parish campus",
           "unit": "acres",
           "source_unit": null,
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-13",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "Primary announcement gives floor area and IT capacity but no acreage.",
+          "sources": [
+            {
+              "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+              "title": null,
+              "quote": null,
+              "published_at": "2026-07-13"
+            }
+          ]
+        },
+        "construction_jobs": {
+          "value": 7500,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Richland project direct jobs and Northeast Region indirect jobs; categories and scope differ",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": "2026-07-13",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "Projected jobs; construction and operating positions are separate categories.",
           "sources": [
             {
               "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
               "title": "Louisiana Economic Development — Meta commits more than $50 billion for North Louisiana project (July 13, 2026)",
-              "quote": null,
+              "quote": "The project is expected to support 7,500 construction jobs at peak construction and approximately 1,000 operational jobs. Louisiana Economic Development estimates the project will result in an additional 1,900 indirect new jobs for over 2,900 new job opportunities in the Northeast Region.",
               "published_at": null
             }
           ]
+        },
+        "operational_jobs": {
+          "value": 1000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Richland project direct jobs and Northeast Region indirect jobs; categories and scope differ",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": "2026-07-13",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "Projected jobs; construction and operating positions are separate categories.",
+          "sources": [
+            {
+              "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+              "title": "Louisiana Economic Development — Meta commits more than $50 billion for North Louisiana project (July 13, 2026)",
+              "quote": "The project is expected to support 7,500 construction jobs at peak construction and approximately 1,000 operational jobs. Louisiana Economic Development estimates the project will result in an additional 1,900 indirect new jobs for over 2,900 new job opportunities in the Northeast Region.",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "approximately 1,000 operational jobs"
         }
-      }
+      },
+      "construction_jobs": 7500,
+      "operational_jobs": 1000
     },
     {
       "id": "microsoft-la-porte-in",
@@ -2457,8 +2499,8 @@
       "lon": -77.4874,
       "status": "operational",
       "announced_year": 2006,
-      "claimed_investment_usd": 91500000000,
-      "claimed_jobs": 20700,
+      "claimed_investment_usd": null,
+      "claimed_jobs": null,
       "notes": "AWS's largest U.S. presence and the heart of 'Data Center Alley'; concentration has driven both substantial tax revenue and persistent local debate over land use, transmission corridors, and noise. Numeric source check, November 28, 2026: investment, jobs, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
       "source_title": "AWS Global Infrastructure — US East (N. Virginia)",
@@ -2485,45 +2527,45 @@
       ],
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 91500000000,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Virginia statewide, three counties, historical 2011–2021 cohort",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2023-06-07",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "The source is statewide/regional, spans three counties and a past period; it does not support assigning $91.5B to Loudoun alone.",
           "sources": [
             {
-              "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
-              "title": "AWS Global Infrastructure — US East (N. Virginia)",
-              "quote": null,
+              "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+              "title": "www.aboutamazon.com",
+              "quote": "AWS invested $51.9 billion in Virginia from 2011-2021, including capital and operational expenses related to AWS’s data center infrastructure in the state’s Fairfax, Loudoun, and Prince William counties.",
               "published_at": null
             }
           ]
         },
         "claimed_jobs": {
-          "value": 20700,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Virginia statewide local-business annual average; distinct employee and contractor counts also appear",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "FTE jobs",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2023-06-07",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "Source’s job counts are Commonwealth-wide and differ by category; no Loudoun-only 20,700 total.",
           "sources": [
             {
-              "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
-              "title": "AWS Global Infrastructure — US East (N. Virginia)",
-              "quote": null,
+              "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+              "title": "www.aboutamazon.com",
+              "quote": "supporting at least 7,340 full-time equivalent (FTE) jobs on an average annual basis at local businesses throughout the Commonwealth.",
               "published_at": null
             }
           ]
@@ -2531,22 +2573,22 @@
         "power_mw": {
           "value": 1500,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "AWS US-East-1 Northern Virginia region",
           "unit": "MW",
           "source_unit": null,
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2023-06-07",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "The primary Virginia commitment page does not state site/region electrical capacity.",
           "sources": [
             {
-              "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
-              "title": "AWS Global Infrastructure — US East (N. Virginia)",
+              "url": "https://www.aboutamazon.com/news/aws/aws-commitment-to-virginia",
+              "title": null,
               "quote": null,
-              "published_at": null
+              "published_at": "2023-06-07"
             }
           ]
         }
@@ -2951,8 +2993,8 @@
         "claimed_investment_usd": {
           "value": 40000000000,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Abilene data center",
           "unit": "USD",
           "source_unit": null,
           "currency": "USD",
@@ -2960,11 +3002,11 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "The saved citation is secondary and describes a reported $40B Nvidia chip purchase; no Oracle primary page reviewed confirms this as site investment.",
           "sources": [
             {
               "url": "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
-              "title": "Network World — Oracle to spend $40B on Nvidia chips for OpenAI data center in Texas",
+              "title": null,
               "quote": null,
               "published_at": null
             }
@@ -2972,9 +3014,9 @@
         },
         "power_mw": {
           "value": 1200,
-          "status": "supported",
+          "status": "unverified",
           "basis": "source_review",
-          "scope": "Oracle Abilene facility",
+          "scope": "Abilene campus",
           "unit": "MW",
           "source_unit": "GW",
           "currency": null,
@@ -2982,7 +3024,7 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The exact cited passage supports this field at the stated site scope.",
+          "limitation": "The secondary report states 1.2 GW for Abilene. An Oracle primary source has not been verified.",
           "sources": [
             {
               "url": "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
@@ -2995,8 +3037,8 @@
         "gpu_count": {
           "value": 450000,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Abilene campus",
           "unit": "GPUs",
           "source_unit": null,
           "currency": null,
@@ -3004,11 +3046,11 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "An Oracle primary source has not been verified for a 450,000 GPU count for this site.",
           "sources": [
             {
               "url": "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
-              "title": "Network World — Oracle to spend $40B on Nvidia chips for OpenAI data center in Texas",
+              "title": null,
               "quote": null,
               "published_at": null
             }
@@ -3017,8 +3059,8 @@
         "acreage": {
           "value": 1100,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Abilene campus",
           "unit": "acres",
           "source_unit": null,
           "currency": null,
@@ -3026,11 +3068,11 @@
           "as_of": null,
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "An Oracle primary source has not been verified for site acreage.",
           "sources": [
             {
               "url": "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
-              "title": "Network World — Oracle to spend $40B on Nvidia chips for OpenAI data center in Texas",
+              "title": null,
               "quote": null,
               "published_at": null
             }
@@ -3193,8 +3235,8 @@
       "source_title": "O'Leary Digital Forms Joint Venture to Advance 7.5 GW Wonder Valley Utah Campus; Alberta Permitting Underway",
       "captured_at": "2026-11-19",
       "project_page_url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
-      "acreage": 40000,
-      "power_mw": 3000,
+      "acreage": null,
+      "power_mw": null,
       "at_a_glance": {
         "jobs": "40,000 ac private + 1,200 ac military/state",
         "energy": "Phase 1 ~3 GW scaling to 7.5-9 GW; on-site gas via Ruby Pipeline",
@@ -3276,99 +3318,87 @@
         "claimed_investment_usd": {
           "value": 100000000000,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Wonder Valley campus",
           "unit": "USD",
           "source_unit": null,
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-02-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "Company-issued release does not state project investment.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
-              "title": "O'Leary Digital Forms Joint Venture to Advance 7.5 GW Wonder Valley Utah Campus; Alberta Permitting Underway",
+              "title": null,
               "quote": null,
-              "published_at": null
+              "published_at": "2026-02-19"
             }
           ]
         },
         "claimed_jobs": {
           "value": 2000,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Wonder Valley campus",
           "unit": "jobs",
           "source_unit": null,
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-02-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "limitation": "Company-issued release does not state jobs. The cited 2,000 value is from secondary coverage, not used as verification.",
           "sources": [
             {
-              "url": "https://www.heraldextra.com/news/2026/may/20/renderings-show-vision-for-massive-data-center-proposed-in-utah-but-permits-could-take-years/",
+              "url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
               "title": null,
               "quote": null,
-              "published_at": null
+              "published_at": "2026-02-19"
             }
           ]
         },
         "power_mw": {
-          "value": 3000,
+          "value": null,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Wonder Valley is one of two Utah campuses; this is planned generation capacity, not stated data-center load",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-02-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Current 3,000MW is not supported by this company-issued release; 7.5GW is generation capacity and applies to the planned campus.",
           "sources": [
             {
-              "url": "https://www.heraldextra.com/news/2026/may/20/renderings-show-vision-for-massive-data-center-proposed-in-utah-but-permits-could-take-years/",
-              "title": null,
-              "quote": null,
+              "url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
+              "title": "O'Leary Digital Forms Joint Venture to Advance 7.5 GW Wonder Valley Utah Campus; Alberta Permitting Underway",
+              "quote": "each campus will be planned for 7.5 GW of power generation capacity",
               "published_at": null
             }
           ]
         },
         "acreage": {
-          "value": 40000,
+          "value": null,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "O’Leary lands across two jurisdictions/campuses",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-02-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Current 40,000 acres conflicts with company release’s 26,000 acres spanning two jurisdictions; this release does not provide the Box Elder parcel acreage alone.",
           "sources": [
             {
-              "url": "https://www.heraldextra.com/news/2026/may/20/renderings-show-vision-for-massive-data-center-proposed-in-utah-but-permits-could-take-years/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://www.sltrib.com/news/environment/2026/05/29/utah-governor-issues-order-protect",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://www.kpcw.org/state-regional/2026-06-01/utah-leaders-to-increase-standards-walk-back-data-center-footprint",
-              "title": null,
-              "quote": null,
+              "url": "https://www.prnewswire.com/news-releases/oleary-digital-forms-joint-venture-to-advance-7-5-gw-wonder-valley-utah-campus-alberta-permitting-underway-302689592.html",
+              "title": "O'Leary Digital Forms Joint Venture to Advance 7.5 GW Wonder Valley Utah Campus; Alberta Permitting Underway",
+              "quote": "26,000 Acres Under Development in Two Jurisdictions Supporting 15 Gigawatt Initial Power Plan",
               "published_at": null
             }
           ]
@@ -4892,8 +4922,8 @@
       "lon": -90.0353,
       "status": "construction",
       "announced_year": 2024,
-      "claimed_investment_usd": 21000000000,
-      "claimed_jobs": 1700,
+      "claimed_investment_usd": null,
+      "claimed_jobs": null,
       "notes": "Mississippi's largest economic-development project. $11B incremental commitment in April 2026 brings total to $21B for Madison County buildout (1,000+ jobs). Entergy's $300M 'Superpower' grid investment + 616 MW of contracted renewable generation support the site. Canton facility commits to 100% recycled-wastewater cooling by 2027. Numeric source check, November 28, 2026: investment, jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
       "source_title": "Amazon — $25 billion Mississippi data center expansion (Apr 9 2026)",
@@ -4928,45 +4958,45 @@
       ],
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 21000000000,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Mississippi statewide portfolio; Madison, Warren and Hinds counties",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-04-09",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "Current $21B is not stated for Canton; primary source reports statewide $25B and identifies other county amounts.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
               "title": "Amazon — $25 billion Mississippi data center expansion (Apr 9 2026)",
-              "quote": null,
+              "quote": "our total statewide planned investment has reached $25 billion",
               "published_at": null
             }
           ]
         },
         "claimed_jobs": {
-          "value": 1700,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Mississippi statewide operations",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-04-09",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "Current 1,700 is not stated for Canton; source provides only a statewide total.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
               "title": "Amazon — $25 billion Mississippi data center expansion (Apr 9 2026)",
-              "quote": null,
+              "quote": "our total statewide planned investment has reached $25 billion, with plans to create 2,000 high-skilled jobs across all our Mississippi data center operations",
               "published_at": null
             }
           ]
@@ -4986,40 +5016,13 @@
       "announced_year": 2026,
       "claimed_investment_usd": 1000000000,
       "claimed_jobs": 100,
-      "notes": "Retrofit of the former Delphi/Aptiv manufacturing plant in Clinton, MS into an AWS data center; $1B and 100 jobs announced April 9 2026 as part of AWS's broader $25B Mississippi commitment. Reuses existing industrial infrastructure.",
+      "notes": "Retrofit of the former Delphi/Aptiv manufacturing plant in Clinton, MS into an AWS data center; $1B and 100 jobs announced April 9 2026 as part of AWS's broader $25B Mississippi commitment. Reuses existing industrial infrastructure. Amazon’s cost statement covers its Mississippi campuses collectively. A reported regional cost estimate has not been verified for this site.",
       "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
       "source_title": "Amazon — $25 billion Mississippi data center expansion (Apr 9 2026)",
       "captured_at": "2026-10-19",
       "project_page_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
       "offtaker": "AWS",
-      "ratepayer": {
-        "status": "contested",
-        "summary": "Amazon affirms it pays 100% of energy infrastructure costs for the Clinton campus under its Entergy Mississippi agreement, but a May 2026 Synapse Energy Economics report (commissioned by Earthjustice and Environmental Advocates Mississippi) estimates Entergy Mississippi residential customers have already paid roughly $38M (about $10.60/month) toward investments serving Amazon's Mississippi data centers; Entergy and Amazon dispute the finding and project customer bills roughly 16% lower by 2030.",
-        "evidence_claim_id": "amazon-clinton-ms-energy-pay-100pct-2026",
-        "assessed_at": "2026-06-11",
-        "principles": {
-          "new_generation": {
-            "status": "met",
-            "note": "Amazon and Entergy Mississippi confirmed Amazon pays 100% of all new energy infrastructure costs for the Clinton campus."
-          },
-          "delivery_infra": {
-            "status": "not_met",
-            "note": "Synapse Energy Economics (May 2026) estimates ~$38M in data-center-related infrastructure costs already charged to Entergy Mississippi residential customers across Amazon's Mississippi campuses including this site; Amazon maintains it pays the full cost of the power and infrastructure it uses."
-          },
-          "separate_rate": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no separate rate filing or utility agreement captured for this site."
-          },
-          "local_jobs": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no site-specific local hiring or workforce commitment captured."
-          },
-          "grid_resilience": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no site-specific grid coordination or backup commitment captured."
-          }
-        }
-      },
+      "ratepayer": null,
       "announced_date": "2026-03-06",
       "at_a_glance": {
         "jobs": "$1B / 100 direct jobs",
@@ -5114,14 +5117,14 @@
       "status": "construction",
       "announced_year": 2025,
       "claimed_investment_usd": 165000000000,
-      "claimed_jobs": 5500,
+      "claimed_jobs": null,
       "notes": "1,400-acre, four-building campus in Doña Ana County, NM. Bloom Energy fuel-cell-powered as of Apr 27 2026 announcement (~92% NOx reduction vs combined-cycle gas, negligible water use). Up to ~2.4 GW. Closed-loop non-evaporative cooling. 4,000 construction + 1,500 ongoing jobs. Workforce-training partnership with Doña Ana Community College + Oracle Academy at NMSU. $600M+ projected Gross Revenue Tax payments to state + county. OpenAI is the workload tenant. Numeric source check, November 28, 2026: investment, jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
       "source_title": "Oracle — Project Jupiter powered by Bloom Energy fuel cells (Apr 27 2026)",
       "captured_at": "2026-11-24",
       "project_page_url": "https://www.oracle.com/data-centers/",
       "acreage": 1400,
-      "power_mw": 2400,
+      "power_mw": null,
       "offtaker": "OpenAI",
       "at_a_glance": {
         "jobs": "4,000 construction + 1,500 ongoing ops",
@@ -5165,65 +5168,65 @@
         "claimed_investment_usd": {
           "value": 165000000000,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Project Jupiter campus; source does not state investment",
           "unit": "USD",
           "source_unit": null,
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-04-27",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "Oracle’s release reviewed states fuel-cell design and jobs but no investment amount.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
-              "title": "Oracle — Project Jupiter powered by Bloom Energy fuel cells (Apr 27 2026)",
+              "title": null,
               "quote": null,
-              "published_at": null
+              "published_at": "2026-04-27"
             }
           ]
         },
         "claimed_jobs": {
-          "value": 5500,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Project Jupiter; construction and ongoing positions are separate; ongoing includes surrounding community",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "construction; ongoing positions (separate categories)",
+          "as_of": "2026-04-27",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "5,500 is the arithmetic sum, not a source-stated total; preserve categories separately.",
           "sources": [
             {
               "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
               "title": "Oracle — Project Jupiter powered by Bloom Energy fuel cells (Apr 27 2026)",
-              "quote": null,
+              "quote": "Over the life of the project, Oracle expects Project Jupiter to create 4,000 construction jobs and support 1,500 ongoing positions on-site and in the surrounding community.",
               "published_at": null
             }
           ]
         },
         "power_mw": {
-          "value": 2400,
+          "value": null,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Project Jupiter’s installed fuel-cell generation capacity; not stated as campus load",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-04-27",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "2,400MW does not match the newer source figure (up to 2.45GW); moreover source describes installed fuel-cell capacity, not data-center electrical demand.",
           "sources": [
             {
-              "url": "https://www.abqjournal.com/business/new-mexico-supreme-court-lifts-stays-on-project-jupiter-dealing-setback-to-opponents/3124024",
-              "title": null,
-              "quote": null,
+              "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+              "title": "Oracle — Project Jupiter powered by Bloom Energy fuel cells (Apr 27 2026)",
+              "quote": "the data center will be supported by up to 2.45 GW of installed Bloom fuel cell capacity.",
               "published_at": null
             }
           ]
@@ -5231,26 +5234,50 @@
         "acreage": {
           "value": 1400,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Project Jupiter",
           "unit": "acres",
           "source_unit": null,
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-04-27",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "No acreage stated in Oracle release reviewed; prior acreage value was supported only by secondary coverage.",
           "sources": [
             {
-              "url": "https://www.abqjournal.com/business/new-mexico-supreme-court-lifts-stays-on-project-jupiter-dealing-setback-to-opponents/3124024",
+              "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
               "title": null,
               "quote": null,
-              "published_at": null
+              "published_at": "2026-04-27"
             }
           ]
+        },
+        "construction_jobs": {
+          "value": 4000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Project Jupiter; construction and ongoing positions are separate; ongoing includes surrounding community",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": "2026-04-27",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "Projected construction jobs. The separately reported ongoing positions include roles in the surrounding community.",
+          "sources": [
+            {
+              "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+              "title": "Oracle — Project Jupiter powered by Bloom Energy fuel cells (Apr 27 2026)",
+              "quote": "Over the life of the project, Oracle expects Project Jupiter to create 4,000 construction jobs and support 1,500 ongoing positions on-site and in the surrounding community.",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "4,000 construction jobs"
         }
-      }
+      },
+      "construction_jobs": 4000
     },
     {
       "id": "qts-eagle-mountain-ut",
@@ -7322,7 +7349,7 @@
       "source_title": "Vantage Data Centers — Frontier $25B mega-campus in Texas",
       "captured_at": "2026-11-15",
       "acreage": 1200,
-      "power_mw": 1400,
+      "power_mw": null,
       "offtaker": "OpenAI",
       "at_a_glance": {
         "jobs": "$25B / 5,000 jobs (Stargate Frontier, Vantage developer)",
@@ -7332,87 +7359,88 @@
         "claimed_investment_usd": {
           "value": 25000000000,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Vantage Frontier campus; planned development; lower-bound investment",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2025-08-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Vantage’s release says over $25B, not exactly $25B. Source has only company release text from local review; the current page could not be accessed.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/",
               "title": "Vantage Data Centers — Frontier $25B mega-campus in Texas",
-              "quote": null,
+              "quote": "today announced its largest investment to date of over $25 billion to develop a mega-scale 1.4GW data center campus in Shackelford County, Texas.",
               "published_at": null
             }
           ]
         },
         "claimed_jobs": {
           "value": 5000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Vantage Frontier campus; construction and ongoing operations combined",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "construction and ongoing operations (combined)",
+          "as_of": "2025-08-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "limitation": "Company release explicitly combines the categories; current 5,000 is the stated lower-bound threshold. Source date and scope are direct.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/",
               "title": "Vantage Data Centers — Frontier $25B mega-campus in Texas",
-              "quote": null,
+              "quote": "employ more than 5,000 individuals across construction and ongoing operations.",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "more than 5,000 individuals across construction and ongoing operations"
         },
         "power_mw": {
-          "value": 1400,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Vantage Frontier campus; release also calls it GPU compute capacity",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2025-08-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "1.4GW is a project/campus scale or GPU compute capacity in the release, not stated electrical demand; cannot verify electrical demand.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/",
               "title": "Vantage Data Centers — Frontier $25B mega-campus in Texas",
-              "quote": null,
+              "quote": "1.4GW data center campus",
               "published_at": null
             }
           ]
         },
         "acreage": {
           "value": 1200,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Frontier campus physical site",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2025-08-19",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Exact company-stated acreage for the campus. Source date and scope are direct.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/",
               "title": "Vantage Data Centers — Frontier $25B mega-campus in Texas",
-              "quote": null,
+              "quote": "Situated on 1,200 acres, Vantage’s Frontier campus is the largest across its global portfolio.",
               "published_at": null
             }
           ]
@@ -8281,39 +8309,12 @@
       "announced_year": 2026,
       "claimed_investment_usd": 11000000000,
       "claimed_jobs": 700,
-      "notes": "Part of Amazon's $25B Mississippi commitment announced April 9, 2026. Expansion of Amazon's existing Madison County operations cluster in Ridgeland, served by Entergy Mississippi. Amazon says it \"worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses\" (Amazon, Apr 9 2026). MPB News (Apr 9 2026) reports the $11B Madison County expansion is expected to create 700 jobs. Mississippi Free Press (Apr 2026) reports Amazon estimates the Ridgeland facility will use 93 million gallons of water annually upon completion, and that a private agreement between the company and the city could allow significantly more water use at the site.",
+      "notes": "Part of Amazon's $25B Mississippi commitment announced April 9, 2026. Expansion of Amazon's existing Madison County operations cluster in Ridgeland, served by Entergy Mississippi. Amazon says it \"worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses\" (Amazon, Apr 9 2026). MPB News (Apr 9 2026) reports the $11B Madison County expansion is expected to create 700 jobs. Mississippi Free Press (Apr 2026) reports Amazon estimates the Ridgeland facility will use 93 million gallons of water annually upon completion, and that a private agreement between the company and the city could allow significantly more water use at the site. Amazon’s cost statement covers its Mississippi campuses collectively. A reported regional cost estimate has not been verified for this site.",
       "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
       "source_title": "Amazon — $25 billion Mississippi data centers announcement (Apr 2026)",
       "captured_at": "2026-11-19",
       "offtaker": "Amazon",
-      "ratepayer": {
-        "status": "contested",
-        "summary": "Amazon affirms it pays 100% of grid infrastructure costs for the Ridgeland/Madison County expansion under its Entergy Mississippi agreement, but a May 2026 Synapse Energy Economics report (commissioned by Earthjustice and Environmental Advocates Mississippi) estimates Entergy Mississippi residential customers have already paid roughly $38M (about $10.60/month) toward investments serving Amazon's Mississippi data centers; Entergy and Amazon dispute the finding and project customer bills roughly 16% lower by 2030.",
-        "evidence_claim_id": "amazon-ridgeland-energy-pay-100pct-2026",
-        "assessed_at": "2026-06-11",
-        "principles": {
-          "new_generation": {
-            "status": "met",
-            "note": "Amazon's April 2026 Mississippi announcement covers all Ridgeland/Madison campuses; Amazon pays 100% of energy infrastructure costs."
-          },
-          "delivery_infra": {
-            "status": "not_met",
-            "note": "Synapse Energy Economics (May 2026) estimates ~$38M in data-center-related infrastructure costs already charged to Entergy Mississippi residential customers across Amazon's Mississippi campuses including this site; Amazon maintains it pays the full cost of the power and infrastructure it uses."
-          },
-          "separate_rate": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no separate rate filing or utility agreement captured for this site."
-          },
-          "local_jobs": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no site-specific local hiring or workforce commitment captured."
-          },
-          "grid_resilience": {
-            "status": "partial",
-            "note": "Covered by Amazon's national pledge; no site-specific grid coordination or backup commitment captured."
-          }
-        }
-      },
+      "ratepayer": null,
       "announced_date": "2026-04-09",
       "at_a_glance": {
         "jobs": "$11B / 700 direct jobs — Madison County expansion",
@@ -11151,43 +11152,43 @@
         "claimed_investment_usd": {
           "value": 20000000000,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Project Camellia, Effingham County",
           "unit": "USD",
           "source_unit": null,
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-22",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "OpenAI primary project announcement gives no investment amount; cited $20B comes from a non-primary source.",
           "sources": [
             {
-              "url": "https://www.selc.org/press-release/residents-conservation-groups-sue-effingham-county-development-authority-over-secretive-approval-of-openai-data-center/",
+              "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
               "title": null,
               "quote": null,
-              "published_at": null
+              "published_at": "2026-07-22"
             }
           ]
         },
         "power_mw": {
           "value": 3200,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Project Camellia, Effingham County; contracted utility power, phased 2028–2032",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-22",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "3.2GW converts to 3,200MW; source explicitly identifies contracted project power and delivery phasing.",
           "sources": [
             {
-              "url": "https://www.wsbtv.com/news/local/utility-officials-approve-georgia-power-openai-data-center-agreement/4NP2SSOKQNFUBJOQZJYMHRYTRU/",
-              "title": null,
-              "quote": null,
+              "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+              "title": "OpenAI -- Building AI infrastructure with the Effingham County community",
+              "quote": "we are contracting with Georgia Power Company for 3.2 gigawatts of power which will be delivered in phases between 2028 and 2032.",
               "published_at": null
             }
           ]
@@ -11251,14 +11252,14 @@
       "announced_year": 2026,
       "announced_date": "2026-03-20",
       "claimed_investment_usd": 67200000000,
-      "claimed_jobs": 37500,
+      "claimed_jobs": null,
       "notes": "Built on ~2,700 acres of private land adjacent to the DOE Portsmouth Site (former uranium-enrichment site). Groundbreaking held March 20, 2026. Planned buildout up to 10 GW total (800 MW first phase). $67.2B is the full-campus figure (data center + a paired 9.2 GW / ~$33B natural-gas generation plant + $4.2B in AEP Ohio transmission infrastructure, which SB Energy is paying for so the cost doesn't fall on Ohio ratepayers) tied to the campus's FAST-41 federal-permitting designation (June 16, 2026). Jobs figures vary by source and scope: DOE's own March 2026 article (tied to a smaller 189-acre initial federal parcel) cites 10,000 construction / 2,000+ permanent; SB Energy's own current site (tied to the larger 2,700-acre full campus) cites 35,000 construction / 2,500 operating -- used here as the more current, company-published, full-scope figure. Aug 17 2026: OpenAI named as tenant — SB Energy 'will build, own and operate the data center under a 20-year lease to OpenAI', with NVIDIA providing credit support on land, power and shell buildout for an initial 4.25 IT-GW (option on the remaining 3.75 IT-GW; 'OpenAI will be the customer for 8-IT GW'), investing $1.5B in SB Energy, and capacity coming online in phases from 2028; OpenAI added an incremental $40M to the $40M community benefits fund ($80M total). Local reporting (Scioto Valley Guardian, Mar 2026) notes no water-use plan or environmental impact assessment had been made public as of the groundbreaking, on a site with a legacy of radiation-exposure contamination claims (RECA). Numeric source check, November 28, 2026: investment, jobs, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
       "source_title": "U.S. Department of Energy -- Partnership Ensures Affordable Energy, Powers AI Future at Portsmouth Site",
       "captured_at": "2026-09-22",
       "project_page_url": "https://portscampus.com/",
-      "acreage": 2700,
-      "power_mw": 10000,
+      "acreage": null,
+      "power_mw": null,
       "offtaker": "OpenAI",
       "serving_utility": "AEP Ohio",
       "at_a_glance": {
@@ -11271,92 +11272,115 @@
         "claimed_investment_usd": {
           "value": 67200000000,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "PORTS Technology Campus",
           "unit": "USD",
           "source_unit": null,
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-03-24",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "DOE primary page does not state a project investment amount.",
           "sources": [
             {
               "url": "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
-              "title": "U.S. Department of Energy -- Partnership Ensures Affordable Energy, Powers AI Future at Portsmouth Site",
+              "title": null,
               "quote": null,
-              "published_at": null
+              "published_at": "2026-03-24"
             }
           ]
         },
         "claimed_jobs": {
-          "value": 37500,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "PORTS project; construction and permanent regional jobs are separate; permanent jobs described regionally",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "construction; permanent (separate categories)",
+          "as_of": "2026-03-24",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "37,500 is not stated in this primary page; do not combine categories or infer a total.",
           "sources": [
             {
               "url": "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
               "title": "U.S. Department of Energy -- Partnership Ensures Affordable Energy, Powers AI Future at Portsmouth Site",
-              "quote": null,
+              "quote": "The project is expected to generate 10,000 construction jobs and more than 2,000 permanent positions for the region.",
               "published_at": null
             }
           ]
         },
         "power_mw": {
-          "value": 10000,
+          "value": null,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "PORTS-linked new generation connecting to local grid",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-03-24",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Current 10,000MW numerically converts from source but describes generation, not data-center demand; DOE caption calls the data center 10GW but narrative gives no electrical load figure.",
           "sources": [
             {
               "url": "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
               "title": "U.S. Department of Energy -- Partnership Ensures Affordable Energy, Powers AI Future at Portsmouth Site",
-              "quote": null,
+              "quote": "committed to build 10 gigawatts of new power generation that will connect to the local grid",
               "published_at": null
             }
           ]
         },
         "acreage": {
-          "value": 2700,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Initial phase only, not full campus footprint",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-03-24",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "The primary page states 189 acres for initial phase, not the current 2,700-acre project footprint; full campus acreage is unstated.",
           "sources": [
             {
               "url": "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
               "title": "U.S. Department of Energy -- Partnership Ensures Affordable Energy, Powers AI Future at Portsmouth Site",
-              "quote": null,
+              "quote": "Development of the AI data center is expected to begin this year with an initial phase on 189 acres on the Portsmouth Site.",
+              "published_at": null
+            }
+          ]
+        },
+        "construction_jobs": {
+          "value": 10000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "PORTS project; construction and permanent regional jobs are separate; permanent jobs described regionally",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": "2026-03-24",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "Projected jobs; construction and operating positions are separate categories.",
+          "sources": [
+            {
+              "url": "https://www.energy.gov/em/articles/partnership-ensures-affordable-energy-powers-ai-future-portsmouth-site",
+              "title": "U.S. Department of Energy -- Partnership Ensures Affordable Energy, Powers AI Future at Portsmouth Site",
+              "quote": "The project is expected to generate 10,000 construction jobs and more than 2,000 permanent positions for the region.",
               "published_at": null
             }
           ]
         }
-      }
+      },
+      "construction_jobs": 10000
     },
     {
       "id": "brookfield-paducah-ky",
@@ -11371,7 +11395,7 @@
       "announced_year": 2026,
       "announced_date": "2026-07-29",
       "claimed_investment_usd": 100000000000,
-      "claimed_jobs": 8600,
+      "claimed_jobs": null,
       "notes": "DOE selected Brookfield to lease, develop, and operate a data-center campus (~600 acres) at the former Paducah Gaseous Diffusion Plant site in McCracken County, roughly 10 miles west of Paducah, KY, announced July 29, 2026. DOE, Brookfield, and NextEra Energy's releases are explicit that Brookfield develops/operates the data center while NextEra Energy separately builds and owns the paired generation (up to 2 GW gas, up to 2.6 GW battery storage) -- NextEra is not a data-center operator here, and is tracked in this dataset only as a Ratepayer Pledge signatory (joined the July 23, 2026 expansion track), not as a second company slug for this project. Big Rivers Electric Power Corporation (wholesale) and Jackson Purchase Energy Cooperative (retail) are named utility partners; Paducah Power System is named as a coalition partner without a specified functional role. 1.8 GW utility capacity, 1.2+ GW compute. Completion timeline is inconsistent across otherwise-reliable sources (initial operations ~2028; full build-out cited as either 2031 or 2032). Same-day reactions: Gov. Andy Beshear's office said it had not been briefed and had questions on power, environmental impact, jobs, and local tax benefit; Senate candidate Charles Booker raised cost and health/environmental concerns; Paducah's mayor and Kentucky's federal delegation were supportive. Numeric source check, November 28, 2026: jobs, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
       "source_title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
@@ -11388,93 +11412,141 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 100000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Paducah DOE Site data-center/energy project; announced, privately funded",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-29",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Exact announced project figure and site scope stated by project partners.",
           "sources": [
             {
               "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
               "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
-              "quote": null,
+              "quote": "The $100 billion privately-funded project repurposes land at the former enrichment site",
               "published_at": null
             }
           ]
         },
         "claimed_jobs": {
-          "value": 8600,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Paducah development; projected construction and full-time operations jobs are distinct",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "construction; full-time operations (separate categories)",
+          "as_of": "2026-07-29",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "8,600 is their sum, not a source-stated undifferentiated job total.",
           "sources": [
             {
               "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
               "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
-              "quote": null,
+              "quote": "The development is expected to create approximately 8,000 construction jobs and 600 full-time operations jobs.",
               "published_at": null
             }
           ]
         },
         "power_mw": {
           "value": 1800,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Paducah campus at full construction in 2032; utility capacity distinguished from compute capacity and generation",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-29",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "1,800MW is the converted upper bound for campus utility capacity; do not substitute 1.2GW compute or 4.6GW generation.",
           "sources": [
             {
               "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
               "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
-              "quote": null,
+              "quote": "Once fully constructed in 2032, the campus will support up to 1.8 gigawatts (GW) of utility capacity and over 1.2 GW of compute capacity — backed by up to 4.6 GW of dedicated generation resources",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "up to 1.8 gigawatts (GW)"
         },
         "acreage": {
           "value": 600,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "DOE Paducah Site; land area not quantified",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-29",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "The primary announcement gives no acreage; cannot verify the 600-acre value.",
           "sources": [
             {
               "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
               "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
-              "quote": null,
+              "quote": "repurposes land at the former enrichment site",
+              "published_at": null
+            }
+          ]
+        },
+        "construction_jobs": {
+          "value": 8000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Paducah development; projected construction and full-time operations jobs are distinct",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": "2026-07-29",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "Projected jobs; construction and operating positions are separate categories.",
+          "sources": [
+            {
+              "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+              "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
+              "quote": "The development is expected to create approximately 8,000 construction jobs and 600 full-time operations jobs.",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "approximately 8,000 construction jobs"
+        },
+        "operational_jobs": {
+          "value": 600,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Paducah development; projected construction and full-time operations jobs are distinct",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": "2026-07-29",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "Projected jobs; construction and operating positions are separate categories.",
+          "sources": [
+            {
+              "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+              "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
+              "quote": "The development is expected to create approximately 8,000 construction jobs and 600 full-time operations jobs.",
               "published_at": null
             }
           ]
         }
-      }
+      },
+      "construction_jobs": 8000,
+      "operational_jobs": 600
     },
     {
       "id": "aws-ashburn-gwu-va",
@@ -12844,54 +12916,103 @@
       "state": "TX",
       "announced_date": "2026-07-13",
       "claimed_investment_usd": 10000000000,
-      "claimed_jobs": 7350,
+      "claimed_jobs": null,
       "notes": "More than $10 billion announced investment, up to 7,000 construction jobs and about 350 permanent jobs. Lancium owns the campus and supplies electrical/civil infrastructure; QTS designs, builds and operates the data center buildings. The campus is outside Turkey city limits. An October 9 agreement provides $10.5 million in city payments through 2032, up to $5 million in additional infrastructure assistance and a separate one-time water-tower/sewer contribution. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Hall County/Turkey campus; regional benefit; lower bound",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-07-13",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "Announced lower bound, not exact investment or completed spending.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
               "title": "QTS / Lancium Hall County Data Center Campus — company announcement",
-              "quote": null,
+              "quote": "campus expected to bring more than $10 billion in capital investment to the region",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "more than $10 billion"
+        },
+        "claimed_jobs": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Hall County campus; separate peak construction and permanent estimates",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction; permanent (separate categories)",
+          "as_of": "2026-07-13",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "7,350 sums two separate estimates; source does not state a combined total.",
+          "sources": [
+            {
+              "url": "https://q.com/news/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
+              "title": "QTS / Lancium Hall County Data Center Campus — company announcement",
+              "quote": "Create up to 7,000 estimated construction jobs at peak construction and approximately 350 permanent jobs which includes QTS employees, maintenance, security and tenant jobs.",
               "published_at": null
             }
           ]
         },
-        "claimed_jobs": {
-          "value": 7350,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+        "construction_jobs": {
+          "value": 7000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Hall County campus; separate peak construction and permanent estimates",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "construction",
+          "as_of": "2026-07-13",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "Up to 7,000 jobs at peak construction; approximately 350 permanent jobs. These estimates are separate categories.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
               "title": "QTS / Lancium Hall County Data Center Campus — company announcement",
-              "quote": null,
+              "quote": "Create up to 7,000 estimated construction jobs at peak construction and approximately 350 permanent jobs which includes QTS employees, maintenance, security and tenant jobs.",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "up to 7,000 estimated construction jobs at peak construction"
+        },
+        "operational_jobs": {
+          "value": 350,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Hall County campus; separate peak construction and permanent estimates",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": "2026-07-13",
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "Up to 7,000 jobs at peak construction; approximately 350 permanent jobs. These estimates are separate categories.",
+          "sources": [
+            {
+              "url": "https://q.com/news/qts-and-lancium-announce-data-center-campus-in-hall-county-texas/",
+              "title": "QTS / Lancium Hall County Data Center Campus — company announcement",
+              "quote": "Create up to 7,000 estimated construction jobs at peak construction and approximately 350 permanent jobs which includes QTS employees, maintenance, security and tenant jobs.",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "approximately 350 permanent jobs"
         }
-      }
+      },
+      "construction_jobs": 7000,
+      "operational_jobs": 350
     },
     {
       "captured_at": "2026-11-07",
@@ -13005,47 +13126,49 @@
       "field_evidence": {
         "power_mw": {
           "value": 6000,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Proposed SU26-22 campus; applicant estimate at full build-out; pending review",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "GW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-11-12",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "limitation": "6GW equals 6,000MW; county explicitly labels it estimated electrical demand and applicant-provided, not independently verified or approved.",
           "sources": [
             {
               "url": "https://www.cochise.az.gov/1014/Data-Centers",
               "title": "Cochise County — SU26-22 application status, November 6, 2026",
-              "quote": null,
+              "quote": "with an estimated electrical demand of 6 gigawatts at full build-out",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "estimated electrical demand of 6 gigawatts at full build-out"
         },
         "acreage": {
           "value": 747,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Proposed SU26-22 project site; approximate acreage",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-11-12",
           "event_date": null,
           "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "limitation": "County page states approximate project acreage and warns proposal is applicant-provided and not independently verified.",
           "sources": [
             {
               "url": "https://www.cochise.az.gov/1014/Data-Centers",
               "title": "Cochise County — SU26-22 application status, November 6, 2026",
-              "quote": null,
+              "quote": "on approximately 747 acres along U.S. Highway 191 near Cochise, Arizona.",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 747 acres"
         }
       }
     },

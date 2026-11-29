@@ -707,3 +707,20 @@ Refresh emits these entries into lazy `<dataset>.evidence.json` companions and
 a normalized `field_sources.csv`; do not hand-edit either. The November 28
 backfill is a historical migration with input/metadata fingerprints and must
 not overwrite later curation. Review metadata is not a news event.
+
+### Primary scope review — 2026-11-28
+
+A regional study does not justify a site-specific failure assessment. The
+Clinton/Ridgeland ratepayer assessments were removed after the original
+Synapse study could not be obtained and the cited reporting proved regional.
+Company statements and response sources remain available; absence is not a
+replacement grade.
+
+`construction_jobs` and `operational_jobs` are separate projected categories;
+never manufacture a combined total by adding them. `value_as_stated` on field
+evidence preserves source qualifiers such as “more than,” “up to,” and
+“approximately,” including the original unit. Show it in the UI and exports;
+clear it with the rest of the evidence if the bound value changes. Generation
+and IT capacity do not verify `power_mw` electricity-demand figures. Removing
+an unsupported figure leaves null, not zero; archive the original in the
+curation ledger. Do not rerun the historical backfill after later curation.

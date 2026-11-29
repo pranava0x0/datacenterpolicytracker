@@ -1,6 +1,16 @@
 # DESIGN.md — Design system & editorial rubric
 
 
+## Current owner refinement — 2026-11-28
+
+One primary row, with the active section's horizontal subnav beneath it.
+No caret dropdowns or hover-selected destinations. Other sections' choices
+stay hidden. Sites has a full Directory with record-type filters, without a
+“contested” label. Utility tariffs & rate cases opens on sourced tariff
+terms. Agreement templates and the Querétaro impact case study identify
+their different purposes directly. The Pledge top line reports the roster,
+without inferred failure counts or a promised assessment queue.
+
 ## Current interface direction — owner approved 2026-11-21
 
 This section supersedes historical visual instructions below. Use Aicher's

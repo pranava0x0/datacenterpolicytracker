@@ -498,7 +498,7 @@ const RATEPAYER_STATUSES = ["affirmed", "pledge_only", "contested"];
 const RATEPAYER_LABELS = {
   affirmed: "Site-specific commitment",
   pledge_only: "National pledge only",
-  contested: "Contested",
+  contested: "Cost estimate disputed",
 };
 const RATEPAYER_DESCRIPTIONS = {
   affirmed:
@@ -506,7 +506,7 @@ const RATEPAYER_DESCRIPTIONS = {
   pledge_only:
     "Covered by the national pledge signature; no site-specific commitment captured.",
   contested:
-    "A credible third party documents this site shifting costs to ratepayers despite the pledge.",
+    "Published sources disagree about cost allocation. See the cited sources and their geographic scope.",
 };
 
 // v1.XX: Per-pledge-principle fulfillment breakdown. Must mirror
@@ -763,7 +763,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Sub-tab strips are static markup on five views; wire them before any view
   // renders. (v5 shipped with this only reached via the Pledge renderer, so
   // the new strips switched by URL but ignored clicks.)
-  wireNavigationMenus();
+  wireSectionNavigation();
   wireSubtabs();
   wireBtn("policy-heat-abroad", () => openWorldPrinciple("heat_reuse"));
   wireBtn("mor-retry", () => loadMoratoriumPane(_activeSubtab.mor));
@@ -887,7 +887,7 @@ function wireTabs() {
       .getElementById(v.tab)
       .addEventListener("click", (event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
-        event.preventDefault(); closeNavigationMenus(); activateView(v.name);
+        event.preventDefault(); activateView(v.name);
       });
   }
   if (!window._dcbPopWired) {
@@ -1312,6 +1312,7 @@ function activateView(name) {
   // (or re-entering by its tab) shows the list again.
   if (!state._routing && (target.name !== state.activeView || state.openCountry)) closeCountry({ restoreFocus: target.name === "world" });
   state.activeView = target.name;
+  syncSectionNavigation();
   state.navGen = (state.navGen || 0) + 1;
 
   for (const v of VIEWS) {
@@ -1472,7 +1473,7 @@ let _fieldEvidenceModule = null;
 const _fieldEvidenceRecords = new Map();
 function loadFieldEvidenceModule() {
   if (!_fieldEvidencePromise) {
-    const evidenceModulePath = "./field-evidence.js?v=20261128a";
+    const evidenceModulePath = "./field-evidence.js?v=20261128b";
     _fieldEvidencePromise = loadViewModule(() => import(evidenceModulePath), evidenceModulePath, "__FIELD_EVIDENCE__")
       .then((module) => { _fieldEvidenceModule = module; return module; })
       .catch((error) => { _fieldEvidencePromise = null; throw error; });
@@ -1498,7 +1499,7 @@ async function fetchRecordPayload(dataset) {
       const stable = (v) => v && typeof v === "object"
         ? Array.isArray(v) ? v.map(stable) : Object.fromEntries(Object.keys(v).sort().map((k) => [k, stable(v[k])])) : v;
       record.field_evidence[path] = JSON.stringify(stable(value)) === JSON.stringify(stable(evidence.value)) ? evidence : {
-        ...evidence, value, status: "unverified", basis: "unmatched", scope: null,
+        ...evidence, value, value_as_stated: null, status: "unverified", basis: "unmatched", scope: null,
         source_unit: null, as_of: null, event_date: null, checked_at: null,
         limitation: "Previous evidence describes a different stored value. This field has not been verified against the current value.",
       };
@@ -2846,6 +2847,21 @@ function renderRateCases() {
     perma.title = "Link to this rate case";
     meta.append(" ", src, " ", perma);
     li.append(meta);
+    const related = el("p", "rc-related");
+    if (rc.related_tariff_id) {
+      const tariff = state.tariffs.find(t => t.id === rc.related_tariff_id);
+      const link = el("a", "", tariff ? tariff.tariff_name : "Related tariff");
+      link.href = recordHref("tariff", rc.related_tariff_id);
+      related.append(link);
+    }
+    (rc.related_project_ids || []).forEach((id, index) => {
+      if (related.childNodes.length) related.append(" · ");
+      const site = state.projectsById.get(id);
+      const link = el("a", "", site?.name || `Site record${rc.related_project_ids.length > 1 ? ` ${index + 1}` : ""}`);
+      link.href = recordHref("project", id);
+      related.append(link);
+    });
+    if (related.childNodes.length) li.append(related);
 
     // Next step leads, date first: it is what a reader of a pending case came
     // for. The regulator's milestone prose can run to a paragraph, so both it
@@ -2979,6 +2995,7 @@ function renderTariffStats(tariffs) {
   // v7: three numbers, each answering one question. The full counts live in
   // the sub-tab pills and filters; eight tiles read as noise.
   const tiles = [
+    [tariffs.length, "Tariff records", true],
     [rateCases.filter((rc) => rc.status === "pending").length, "Rate cases pending", true],
     [by("approved"), "State tariffs approved", true],
     [statesCovered, "States with a tariff", true],
@@ -3131,6 +3148,16 @@ function filteredTariffs() {
     .sort(tariffSort);
 }
 
+function tariffKeyTerms(t) {
+  const priority = ["min_contract_duration", "min_billing_demand"];
+  const keys = [...priority, ...TARIFF_PARAMETERS.filter(key => !priority.includes(key) && !TARIFF_PARAMETER_PARENT[key])];
+  return keys.filter(key => t.parameters?.[key]?.verbatim).slice(0, 2).map(key => {
+    const field = `parameters.${key}.verbatim`;
+    const reviewed = t.field_evidence?.[field]?.status === "supported";
+    return `<p class="tariff-row-term"><strong>${escapeHtml(TARIFF_PARAMETER_LABELS[key])}</strong>: <q>${escapeHtml(t.parameters[key].verbatim)}</q> <span class="muted">${reviewed ? "Source reviewed" : "Unverified"}</span></p>`;
+  }).join("") || '<span class="muted">Key terms not recorded</span>';
+}
+
 function renderTariffsTable() {
   const tbody = document.getElementById("tariffs-tbody");
   if (!tbody) return;
@@ -3160,7 +3187,7 @@ function renderTariffsTable() {
     tr.innerHTML = `
       <td>${escapeHtml(t.utility)}</td>
       <td><span class="badge badge-jurisdiction-type">${escapeHtml(t.state)}</span>${fedTag}</td>
-      <td><span class="tariff-row-name">${escapeHtml(t.tariff_name)}</span>${typeLine}</td>
+      <td><span class="tariff-row-name">${escapeHtml(t.tariff_name)}</span>${typeLine}${tariffKeyTerms(t)}</td>
       <td><span class="badge badge-tariff-status-${t.status}">${escapeHtml(TARIFF_STATUS_LABELS[t.status] || t.status)}</span></td>
       <td class="num">${minLoad}</td>
       <td class="tariff-date">${escapeHtml(tariffDateLine(t))}</td>
@@ -3213,7 +3240,9 @@ function showTariffDetail(t) {
   setText("td-customers", t.customers && t.customers.length ? t.customers.join(", ") : "Not disclosed");
 
   mountFieldEvidence("td-summary", t);
-  document.getElementById("td-summary").innerHTML = `<p>${escapeHtml(t.summary)}</p>`;
+  document.getElementById("td-summary").innerHTML = `<p>${escapeHtml(t.summary)}</p>` +
+    (state.rateCases || []).filter(rc => rc.related_tariff_id === t.id).map(rc =>
+      `<p><a href="${escapeAttr(recordHref("rate_case", rc.id))}">${escapeHtml(rc.title)}</a></p>`).join("");
 
   // Surface the coverage tally in the params heading ("9 of 17 addressed").
   const paramsHeading = document.getElementById("td-params-heading");
@@ -4796,8 +4825,8 @@ function renderLedgerMarks(tl) {
       const item = el("span", `mark-key-item mark-key--${k}`, `${RATEPAYER_LABELS[k]} ${bs[k]}`);
       key.append(item);
     }
-    pledge.replaceChildren(bar, key);
-    pledge.hidden = total === 0;
+    pledge.replaceChildren();
+    pledge.hidden = true;
   }
   const mor = document.querySelector('[data-mark-for="moratoriums"]');
   const months = tl.moratoriums && tl.moratoriums.monthly;
@@ -4830,8 +4859,7 @@ function renderPledgeStatus() {
   if (!p || !pl) return;
   const bs = pl.by_status || {};
   p.textContent =
-    `${pl.signers.toLocaleString()} signers${pl.as_of ? ` as of ${formatAsOf(pl.as_of)}` : ""}. ` +
-    `${pl.assessed} sites assessed: ${bs.affirmed || 0} site-specific, ${bs.pledge_only || 0} national pledge only, ${bs.contested || 0} contested.`;
+    `${pl.signers.toLocaleString()} signers${pl.as_of ? ` as of ${formatAsOf(pl.as_of)}` : ""}.`;
 }
 
 function renderHome() {
@@ -4848,9 +4876,9 @@ function renderHome() {
     pledge: [pl.signers, "signers"],
     moratoriums: [mo.in_force, "in force"],
     agreements: [ag.signed, "signed agreements"],
-    tariffs: [pw.pending, "rate cases pending"],
+    tariffs: [pw.tariffs, "tariff records"],
     policies: [po.in_effect, "in effect"],
-    sites: [t.sites, `${t.contested_sites} contested`],
+    sites: [t.sites, "sites recorded"],
     companies: [t.companies, "operators"],
     world: [t.international_countries, "countries plus EU rules"],
     elections: [t.election_winners, `officeholders · ${t.election_measures} measures`],
@@ -4863,9 +4891,7 @@ function renderHome() {
   }
   const bs = pl.by_status || {};
   const lines = {
-    pledge: pl.assessed != null
-      ? `${fmt(pl.assessed)} sites assessed: ${fmt(bs.affirmed)} with a site-specific commitment, ${fmt(bs.pledge_only)} national pledge only, ${fmt(bs.contested)} contested.`
-      : "",
+    pledge: "",
     moratoriums: mo.states != null
       ? `In ${fmt(mo.states)} states. ${fmt(mo.last_90_days)} enacted in the last 90 days; ${fmt(mo.total)} recorded in all.`
       : "",
@@ -4875,7 +4901,7 @@ function renderHome() {
   };
   for (const [key, text] of Object.entries(lines)) {
     const p = document.querySelector(`[data-line-for="${key}"]`);
-    if (p) p.textContent = text;
+    if (p) { p.textContent = text; p.hidden = !text; }
   }
   // The digest is built once a day and can outlive its first milestone:
   // fall back to the next unexpired rate-case date in Coming up, or none.
@@ -5139,7 +5165,7 @@ const SUBTAB_GROUPS = {
   "rp-sites": ["assessed", "unassessed", "pre-pledge", "non-signatory"],
   co: ["profiles", "commitments", "footprint"],
   sites: ["map", "contested", "states"],
-  tar: ["ratecases", "tariffs", "elements"],
+  tar: ["tariffs", "ratecases", "elements"],
   // Community agreements share the Policy view; pauses have their own directory.
   pol: ["principles", "latest", "rules"],
   ben: ["agreements", "plans", "compare"],
@@ -5258,7 +5284,7 @@ function loadPlanningGuide(key) {
   const root = document.getElementById(`subpane-cba-${key}`);
   if (!_planningGuidePromise) {
     // Browsers cache a failed module fetch by URL; a new URL permits retry.
-    const path = _planningGuideRetries ? `./community-plans.js?retry=${_planningGuideRetries}` : "./community-plans.js";
+    const path = _planningGuideRetries ? `./community-plans.js?v=20261128b&retry=${_planningGuideRetries}` : "./community-plans.js?v=20261128b";
     _planningGuidePromise = loadViewModule(() => import(path), path, "__PLANNING_GUIDE__").catch((err) => {
       _planningGuidePromise = null;
       _planningGuideRetries += 1;
@@ -5500,73 +5526,49 @@ function selectUserSubtab(group, key) {
   setActiveSubtab(group, key);
 }
 
-function closeNavigationMenus() {
-  for (const menu of document.querySelectorAll(".nav-submenu")) menu.hidden = true;
-  for (const button of document.querySelectorAll(".nav-menu-toggle")) button.setAttribute("aria-expanded", "false");
+function syncSectionNavigation() {
+  for (const nav of document.querySelectorAll('.section-navigation')) {
+    nav.hidden = nav.dataset.view !== state.activeView;
+    const nested = nav.querySelector('[data-group="cba"]');
+    if (nested) nested.hidden = benefitsPane() !== "agreements";
+  }
 }
 
-function wireNavigationMenus() {
+function wireSectionNavigation() {
   for (const view of VIEWS) {
     const groups = Object.entries(SUBTAB_GROUPS).filter(([group]) =>
       VIEW_SUBTAB_GROUP[view.name] === group || (view.name === "benefits" && group === "cba")
       || (view.name === "ratepayer" && group === "rp-sites"));
     if (!groups.length) continue;
-    const tab = document.getElementById(view.tab);
-    const item = el("div", "nav-item");
-    tab.before(item); item.append(tab);
-    const toggle = el("button", "nav-menu-toggle");
-    toggle.id = `nav-more-${view.name}`; toggle.type = "button";
-    toggle.setAttribute("aria-label", `${tab.textContent.trim()} sections`);
-    toggle.setAttribute("aria-expanded", "false");
-    const menu = el("div", "nav-submenu"); menu.id = `nav-menu-${view.name}`; menu.hidden = true;
-    toggle.setAttribute("aria-controls", menu.id);
-    item.append(toggle); document.querySelector(".topbar").append(menu);
+    const nav = el("div", "section-navigation");
+    nav.id = `sections-${view.name}`;
+    nav.dataset.view = view.name;
+    nav.hidden = true;
+    nav.setAttribute("role", "region");
+    nav.setAttribute("aria-label", `${document.getElementById(view.tab).textContent.trim()} sections`);
     for (const [group, keys] of groups) {
       const strip = document.getElementById(`subtab-${group}-${keys[0]}`)?.closest('[role="tablist"]');
       if (!strip) continue;
-      strip.className = "nav-submenu-group";
-      strip.setAttribute("aria-orientation", "vertical");
-      menu.append(strip);
+      strip.className = "section-navigation-group";
+      strip.dataset.group = group;
+      for (const key of keys) strip.append(document.getElementById(`subtab-${group}-${key}`));
+      strip.setAttribute("aria-orientation", "horizontal");
+      nav.append(strip);
     }
+    document.querySelector('.primary-nav').append(nav);
     const section = document.getElementById(view.section);
     if (!section.querySelector(".rp-stats, .hero-status")) {
-      const source = menu.querySelector(".subtab-count[id]");
+      const source = nav.querySelector(".subtab-count[id]");
       if (source) {
         const line = el("p", "hero-status");
         line.dataset.countSource = source.id;
-        line.dataset.countLabel = tab.textContent.trim().toLowerCase();
+        line.dataset.countLabel = document.getElementById(view.tab).textContent.trim().toLowerCase();
         section.querySelector(".hero")?.after(line);
       }
     }
-    toggle.addEventListener("click", () => {
-      const opening = menu.hidden;
-      closeNavigationMenus();
-      if (!opening) return;
-      menu.hidden = false; toggle.setAttribute("aria-expanded", "true");
-      const anchor = toggle.getBoundingClientRect();
-      menu.style.top = `${Math.min(anchor.bottom + 4, window.innerHeight - 160)}px`;
-      menu.style.left = `${Math.max(8, Math.min(anchor.left, window.innerWidth - menu.offsetWidth - 8))}px`;
-    });
-    toggle.addEventListener("keydown", event => {
-      if (event.key === "Escape") { closeNavigationMenus(); return; }
-      if (event.key !== "ArrowDown") return;
-      event.preventDefault(); if (menu.hidden) toggle.click();
-      menu.querySelector('[aria-selected="true"], .subtab')?.focus();
-    });
-    menu.addEventListener("click", event => {
-      if (!event.target.closest(".subtab")) return;
-      closeNavigationMenus(); toggle.focus({preventScroll: true});
-    });
-    menu.addEventListener("keydown", event => {
-      if (event.key !== "Escape") return;
-      event.preventDefault(); closeNavigationMenus(); toggle.focus({preventScroll: true});
-    });
   }
-  document.addEventListener("click", event => {
-    if (!event.target.closest(".nav-submenu, .nav-menu-toggle")) closeNavigationMenus();
-  });
-  window.addEventListener("resize", closeNavigationMenus);
-  window.addEventListener("popstate", closeNavigationMenus);
+  document.addEventListener("dcb:subtab", syncSectionNavigation);
+  syncSectionNavigation();
 }
 
 function wireSubtabs() {
@@ -5776,7 +5778,7 @@ function downloadExplorerCSV() {
   const projects = _filteredProjects();
   if (!projects.length) { alert("No projects match the current filters."); return; }
   const headers = ["company", "project_name", "city", "state", "status", "announced_year",
-    "investment_usd", "power_mw", "jobs", "acreage", "claims_count",
+    "investment_usd", "power_mw", "jobs", "construction_jobs", "operational_jobs", "acreage", "claims_count",
     "positive_responses", "mixed_responses", "negative_responses", "source_url", "Field evidence (JSON)"];
   const rows = [headers.map(csvCell).join(",")];
   for (const p of projects) {
@@ -5787,7 +5789,7 @@ function downloadExplorerCSV() {
       co ? co.name : p.company_slug,
       p.name, p.city, p.state, p.status,
       p.announced_year, p.claimed_investment_usd ?? "",
-      p.power_mw ?? "", p.claimed_jobs ?? "", p.acreage ?? "",
+      p.power_mw ?? "", p.claimed_jobs ?? "", p.construction_jobs ?? "", p.operational_jobs ?? "", p.acreage ?? "",
       claims.length,
       resp.filter((r) => r.stance === "positive").length,
       resp.filter((r) => r.stance === "mixed").length,
@@ -5945,7 +5947,7 @@ async function exportAggregateToPDF() {
       r.jobs ?? "—", r.positive, r.mixed, r.negative])
   );
   const sigHtml = _pdfTable(
-    ["Category", "Companies", "Sites", "Power", "Investment", "Assessed", "Contested"],
+    ["Category", "Companies", "Sites", "Power", "Investment", "Commitment records", "Cost estimates disputed"],
     buildSignatoryCategoryRollups().map((r) => [r.label, r.companies.size, r.projects,
       r.power_mw ? formatPower(r.power_mw) : "—",
       r.capex ? formatUsd(r.capex) : "—",
@@ -6213,13 +6215,13 @@ function showThemeQuotes(theme, focusSlug, opts = {}) {
     const quotes = shown
       .map((c) => {
         const proj = c.project_id && state.projectsById ? state.projectsById.get(c.project_id) : null;
-        const where = proj ? `${proj.city}, ${proj.state}` : "Company-wide";
+        const where = proj ? `<a href="#site/${encodeURIComponent(proj.id)}">${escapeHtml(proj.city)}, ${escapeHtml(proj.state)}</a>` : "Company-wide";
         const when = c.published_at || c.captured_at;
         const fig = c.metric ? `<span class="tq-fig">${escapeHtml(formatMetric(c.metric))}</span>` : "";
         return `<li class="tq-quote">
           <blockquote class="claim-quote">${escapeHtml(c.statement)}</blockquote>
           ${c.review_note ? `<p class="source-review-note">${escapeHtml(c.review_note)}</p>` : ""}
-          <p class="tq-meta">${fig}<span>${escapeHtml(where)}</span> · <span>${escapeHtml(formatAsOf(when))}</span> ·
+          <p class="tq-meta">${fig}<span>${where}</span> · <span>${escapeHtml(formatAsOf(when))}</span> ·
             <a href="${escapeAttr(c.source_url)}" target="_blank" rel="noopener">${escapeHtml(c.source_title || "Source")} ↗</a></p>${fieldEvidenceMarkup(c)}
         </li>`;
       })
@@ -6290,12 +6292,13 @@ function renderCompanyCards() {
       return `<li><button type="button" class="depth-chip depth-${level}" data-theme="${t}" title="${escapeAttr(`${THEME_LABELS[t]}: ${DEPTH_LABELS[level]}`)}">${escapeHtml(THEME_LABELS[t])}</button></li>`;
     }).join("");
 
+    const hasUnverified = field => sites.some(p => p[field] != null && p.field_evidence?.[field]?.status !== "supported");
     const facts = r
       ? `<dl class="co-facts">
           <div><dt>Sites tracked</dt><dd>${r.projects}<span class="co-sub">${escapeHtml(statusWords(r))}${abroadWords(co.slug)}</span></dd></div>
-          <div><dt>Announced power</dt><dd>${r.power_mw ? formatSummaryGW(r.power_mw) : "Not disclosed"}</dd></div>
-          <div><dt>Announced investment</dt><dd>${r.capex ? formatSummaryUsd(r.capex) : "Not disclosed"}</dd></div>
-          <div><dt>Jobs claimed</dt><dd>${r.jobs ? r.jobs.toLocaleString() : "Not disclosed"}</dd></div>
+          <div><dt>Power${hasUnverified("power_mw") ? " (unverified)" : " reported"}</dt><dd>${r.power_mw ? formatSummaryGW(r.power_mw) : "Not disclosed"}</dd></div>
+          <div><dt>Investment${hasUnverified("claimed_investment_usd") ? " (unverified)" : " reported"}</dt><dd>${r.capex ? formatSummaryUsd(r.capex) : "Not disclosed"}</dd></div>
+          <div><dt>Jobs${hasUnverified("claimed_jobs") ? " (unverified)" : " reported"}</dt><dd>${r.jobs ? r.jobs.toLocaleString() : "Not disclosed"}</dd></div>
         </dl>`
       : projectsLoaded
       ? `<p class="co-sub muted">No sites tracked yet.</p>`
@@ -6336,9 +6339,9 @@ function renderCompanyCards() {
       ${response}
       <footer class="co-card-foot">
         <button type="button" class="btn-ghost co-open">Profile &amp; summary</button>
-        ${sites.length ? `<button type="button" class="btn-link co-sites">Sites →</button>` : ""}
+        ${sites.length ? `<button type="button" class="btn-link co-sites">Map →</button><button type="button" class="btn-link co-contested">Site directory →</button>` : ""}
         ${co.ratepayer_pledge_signatory ? '<button type="button" class="btn-link co-roster">Pledge record →</button>' : ""}
-        ${contested ? `<button type="button" class="btn-link co-contested">${contested} contested →</button>` : ""}
+
       </footer>`;
     li.querySelector(".co-open").addEventListener("click", () => selectCompany(co.slug));
     for (const chip of li.querySelectorAll(".depth-chip[data-theme]")) {
@@ -6942,7 +6945,7 @@ function renderTimelineInto(ol, p, limit) {
 }
 
 function contestedSites() {
-  return state.projects.filter(isContestedSite);
+  return state.projects;
 }
 
 function latestActivity(p) {
@@ -6966,7 +6969,7 @@ function populateContestedFilters(sites) {
     const present = new Set(sites.map((p) => p.company_slug));
     for (const c of state.companies) if (present.has(c.slug)) co.add(new Option(c.name, c.slug));
   }
-  for (const id of ["c-state", "c-company", "c-sort"]) {
+  for (const id of ["c-state", "c-company", "c-sort", "c-records"]) {
     const sel = document.getElementById(id);
     if (sel && sel.dataset.wired !== "1") {
       sel.dataset.wired = "1";
@@ -6996,8 +6999,12 @@ function renderContestedSites() {
   const fState = (document.getElementById("c-state") || {}).value || "";
   const fCo = (coSel || {}).value || "";
   const sort = (document.getElementById("c-sort") || {}).value || "recent";
+  const recordKind = document.getElementById("c-records")?.value || "";
 
   let sites = all.filter((p) => (!fState || p.state === fState) && (!fCo || p.company_slug === fCo));
+  sites = sites.filter(p => !recordKind || (recordKind === "responses"
+    ? (state.responsesByProject.get(p.id) || []).length > 0
+    : (p.updates || []).some(u => recordKind === "lawsuit" ? u.kind === "lawsuit" : true)));
   const negCount = (p) =>
     ((state.responsesByProject.get(p.id) || []).filter((r) => r.stance === "negative")).length;
   if (sort === "critical") {
@@ -7014,12 +7021,12 @@ function renderContestedSites() {
 
   list.innerHTML = "";
   if (!sites.length) {
-    list.innerHTML = `<li class="muted">No contested sites match these filters.</li>`;
+    list.innerHTML = `<li class="muted">No sites match these filters.</li>`;
     return;
   }
   // Paged: all 58 cards with timelines ran ~47,000px on a phone. A filter
   // change resets to the first page (the key captures every filter).
-  const key = `${fState}|${fCo}|${sort}`;
+  const key = `${fState}|${fCo}|${sort}|${recordKind}`;
   if (state.contestedPageKey !== key) {
     state.contestedPageKey = key;
     state.contestedShown = CONTESTED_PAGE_SIZE;
@@ -7048,18 +7055,17 @@ function renderContestedCard(p) {
   const facts = [
     `${p.city}, ${p.state}`,
     STATUS_LABELS[p.status] || p.status,
-    p.power_mw ? formatPower(p.power_mw) : null,
-    p.claimed_investment_usd ? formatUsd(p.claimed_investment_usd) : null,
+    p.power_mw ? formatProjectField(p, "power_mw", formatPower) : null,
+    p.claimed_investment_usd ? formatProjectField(p, "claimed_investment_usd", formatUsd) : null,
   ].filter(Boolean);
   const next = nextUpcoming(p);
-  const reasons = contestedReasons(p)
-    .map((r) => `<li class="reason-chip">${escapeHtml(r)}</li>`)
-    .join("");
+  const responses = state.responsesByProject.get(p.id) || [];
+  const reasons = responses.length ? `<li class="reason-chip">${responses.length} community response${responses.length === 1 ? "" : "s"}</li>` : "";
   li.innerHTML = `
     <header class="contested-head">
       <h3 class="contested-name">${escapeHtml(p.name)}</h3>
       <p class="contested-facts">${[co ? co.name : p.company_slug, ...facts].map(escapeHtml).join(" · ")}</p>
-      <ul class="reason-chips" role="list" aria-label="Why it is contested">${reasons}</ul>
+      <ul class="reason-chips" role="list" aria-label="Related records">${reasons}</ul>
     </header>
     ${
       next
@@ -7806,14 +7812,14 @@ function renderProjectCard(p) {
     .join("");
 
   const figures = [
-    p.power_mw ? formatPower(p.power_mw) : null,
-    p.claimed_investment_usd ? formatUsd(p.claimed_investment_usd) : null,
+    p.power_mw ? formatProjectField(p, "power_mw", formatPower) : null,
+    p.claimed_investment_usd ? formatProjectField(p, "claimed_investment_usd", formatUsd) : null,
   ].filter(Boolean);
 
   li.innerHTML = `
     <div class="project-card-top">
       <span class="status-pill status-${escapeAttr(p.status)}">${escapeHtml(STATUS_LABELS[p.status] || p.status)}</span>
-      ${contested ? `<span class="reason-chip">Contested</span>` : ""}
+
     </div>
     <p class="project-name"><button type="button" class="project-card-btn" aria-label="${escapeAttr(p.name)} — view details">${escapeHtml(p.name)}</button></p>
     <div class="project-meta">
@@ -9328,7 +9334,7 @@ function renderRatepayerScorecard() {
     if (unassessed.length === 0) {
       const li = document.createElement("li");
       li.className = "muted";
-      li.textContent = "No unassessed signatory sites.";
+      li.textContent = "No other signatory sites recorded.";
       unassessedUl.appendChild(li);
     } else {
       for (const p of unassessed) {
@@ -10119,7 +10125,7 @@ function renderSignatoryCategoryRollup() {
   const sub = document.getElementById("agg-signatory-sub");
   if (sub) {
     const tracked = new Set((state.projects || []).map((p) => p.company_slug)).size;
-    sub.textContent = `The ${tracked} tracked companies only. Contested sites are a subset of assessed ones.`;
+    sub.textContent = `The ${tracked} tracked companies only.`;
   }
 }
 
@@ -10235,12 +10241,16 @@ function selectProject(id) {
     STATUS_LABELS[p.status] || p.status;
   document.getElementById("d-year").textContent = p.announced_year;
 
-  setKv("d-investment", formatUsd(p.claimed_investment_usd));
-  setKv("d-jobs", p.claimed_jobs == null ? null : p.claimed_jobs.toLocaleString());
-  setKv("d-acreage", formatAcreage(p.acreage));
-  setKv("d-power", formatPower(p.power_mw));
-  setKv("d-gpus", formatGpuCount(p.gpu_count));
-  setKv("d-offtaker", p.offtaker || null);
+  setKv("d-investment", formatProjectField(p, "claimed_investment_usd", formatUsd));
+  setKv("d-jobs", formatProjectField(p, "claimed_jobs", n => n.toLocaleString()));
+  setKv("d-construction-jobs", formatProjectField(p, "construction_jobs", n => n.toLocaleString()));
+  setKv("d-operational-jobs", formatProjectField(p, "operational_jobs", n => n.toLocaleString()));
+  setKv("d-acreage", formatProjectField(p, "acreage", formatAcreage));
+  setKv("d-power", formatProjectField(p, "power_mw", formatPower));
+  setKv("d-gpus", formatProjectField(p, "gpu_count", formatGpuCount));
+  const offtaker = state.companies.find(company => company.name === p.offtaker || company.slug === p.offtaker?.toLowerCase());
+  if (offtaker) setKvLink("d-offtaker", recordHref("company", offtaker.slug), offtaker.name);
+  else setKv("d-offtaker", p.offtaker || null);
   setKvLink(
     "d-project-page",
     p.project_page_url,
@@ -10323,6 +10333,13 @@ function formatAcreage(v) {
   // Round to whole acres for display; preserve decimals only below 10.
   const rounded = v >= 10 ? Math.round(v) : Math.round(v * 10) / 10;
   return `${rounded.toLocaleString()} acres`;
+}
+
+function formatProjectField(project, field, formatter) {
+  const evidence = project.field_evidence?.[field];
+  if (project[field] == null) return evidence?.status === "unverified" ? "Not verified" : null;
+  const value = evidence?.value_as_stated || formatter(project[field]);
+  return value + (evidence?.status === "supported" ? "" : " · Unverified");
 }
 
 function formatPower(v) {
@@ -10792,7 +10809,7 @@ function intlSiteCard(p, hTag = "h3") {
   );
   li.append(head);
   const figs = [
-    p.power_mw ? formatPower(p.power_mw) : null,
+    p.power_mw ? formatProjectField(p, "power_mw", formatPower) : null,
     p.import_capacity_mva ? `${p.import_capacity_mva} MVA` : null,
     p.claimed_investment ? formatMoney(p.claimed_investment) : null,
     p.claimed_jobs ? `${p.claimed_jobs.toLocaleString()} jobs claimed` : null,

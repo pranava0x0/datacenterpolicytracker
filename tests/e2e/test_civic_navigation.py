@@ -12,23 +12,22 @@ def test_one_top_navigation_with_section_menus(page, base_url, width):
     page.goto(base_url)
     expect(page.locator('.topbar nav')).to_have_count(1)
     expect(page.locator('main .subtabs')).to_have_count(0)
-    trigger = page.locator('#nav-more-benefits')
-    trigger.click()
-    expect(page.locator('#nav-menu-benefits')).to_be_visible()
-    expect(page.locator('#subtab-ben-plans')).to_have_text('Community plans')
-    expect(page.locator('#subtab-cba-drafts')).to_have_text('County/state drafts')
+    expect(page.locator('.nav-menu-toggle')).to_have_count(0)
+    expect(page.locator('.section-navigation:visible')).to_have_count(0)
+    page.click('#tab-benefits')
+    expect(page.locator('#sections-benefits')).to_be_visible()
+    expect(page.locator('#subtab-cba-drafts')).to_have_text('Agreement templates')
     select_section(page, '#subtab-cba-drafts')
     expect(page.locator('#draft-plan-decision')).to_be_visible()
     expect(page).to_have_url(re.compile('#benefits/drafts$'))
-    expect(page.locator('#nav-menu-benefits')).to_be_hidden()
-    expect(trigger).to_have_attribute('aria-expanded', 'false')
-    trigger.press('ArrowDown')
-    expect(page.locator('#nav-menu-benefits')).to_be_visible()
-    page.keyboard.press('ArrowDown')
-    expect(page.locator('#subtab-ben-plans')).to_be_focused()
-    page.keyboard.press('Escape')
-    expect(trigger).to_be_focused()
-    expect(page.locator('#nav-menu-benefits')).to_be_hidden()
+    page.click('#tab-moratoriums')
+    expect(page.locator('#sections-benefits')).to_be_hidden()
+    expect(page.locator('.section-navigation:visible')).to_have_count(1)
+    expect(page.locator('#sections-moratoriums')).to_be_visible()
+    page.locator('#subtab-mor-directory').focus()
+    page.keyboard.press('ArrowRight')
+    expect(page.locator('#subtab-mor-map')).to_be_focused()
+    expect(page.locator('#subtab-mor-map')).to_have_attribute('aria-selected', 'true')
 
 
 @pytest.mark.parametrize('width', [390, 1366])
@@ -97,8 +96,8 @@ def test_phone_primary_navigation_and_updates(page, base_url):
     page.set_viewport_size({'width': 375, 'height': 812})
     page.goto(base_url)
     # The first top line is readable on the first phone screen.
-    expect(page.locator('[data-line-for="pledge"]')).not_to_be_empty()
-    assert page.locator('[data-line-for="pledge"]').bounding_box()['y'] < 600
+    expect(page.locator('[data-count-for="pledge"]')).not_to_be_empty()
+    assert page.locator('[data-count-for="pledge"]').bounding_box()['y'] < 600
     for name in ['Overview', 'The Pledge']:
         expect(page.get_by_role('link', name=name, exact=True)).to_be_in_viewport()
     # Updates has no tab (2026-11-23); Home's Latest links to it.
@@ -149,3 +148,18 @@ def test_international_news_source_is_visible_on_site_and_updates(page, base_url
         page.locator('#civic-updates-more').click()
         expect(rows).not_to_have_count(count)
     expect(link).to_be_visible()
+
+
+def test_rate_case_links_to_explicit_tariff_and_site_records(page, base_url):
+    page.goto(base_url + '/#ratecase/va-scc-dominion-biennial-2025')
+    case=page.locator('#rc-va-scc-dominion-biennial-2025')
+    expect(case.locator('a[href="#tariff/dominion-virginia-gs5-rate-class"]')).to_be_visible()
+    site=case.locator('a[href="#site/google-chesterfield-va"]')
+    expect(site).to_be_visible()
+    site.click()
+    expect(page.locator('#project-detail')).to_be_visible()
+    assert 'google-chesterfield-va' in page.url
+    assert page.evaluate('state.selectedProjectId') == 'google-chesterfield-va'
+    page.reload()
+    expect(page.locator('#project-detail')).to_be_visible()
+    assert page.evaluate('state.selectedProjectId') == 'google-chesterfield-va'

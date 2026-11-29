@@ -1810,3 +1810,18 @@ the city FAQ prints 26-0-12, while the older moratorium uses 26-O-12.
 ### C1 field evidence (approved and implemented, 2026-11-28)
 
 Optional value-bound evidence beside existing fields: statuses `supported` / `unverified`; bases `source_review`, `text_match`, `number_match`, `unreadable`, `unmatched`. Only source review can support a field. Automatic matches retain an explicit limitation. Per-dataset evidence companions keep payloads lazy; UI panels, CSV companions and PDF appendices expose scope, units and separate dates. C2/C3 remain options for a later migration.
+
+## 2026-11-28 — remaining primary evidence and scope work
+
+- Continue the unverified fields in `docs/data/field_sources.csv`, starting
+  with the remaining large capital, power and jobs estimates. The 39-field
+  priority review records blocked/missing primary sources and exact scope
+  limits in `notes/refresh/2026-11-28/priority-numerics-review.json`.
+- Obtain the original Synapse Mississippi study and underlying public utility
+  agreement before making any site-specific cost-allocation finding. Do not
+  reinstate Clinton/Ridgeland failure assessments from regional reporting.
+- Separate typed electrical demand, IT capacity and generation; preserve
+  phase/cohort boundaries and ranges before using those figures in totals.
+- Consider one canonical statement linked to multiple explicit site IDs to
+  avoid duplicate regional quotations. Keep existing IDs and URLs stable;
+  never infer a site relationship from proximity or a utility territory.

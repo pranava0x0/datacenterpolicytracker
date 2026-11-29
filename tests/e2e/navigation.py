@@ -1,11 +1,11 @@
-"""Reader actions for the top navigation's section disclosure menus."""
+"""Reader actions for the current section's persistent subnav."""
 
 
 def open_section_menu(page, selector):
     target = page.locator(selector)
-    menu = target.evaluate("node => node.closest('.nav-submenu')?.id")
-    if menu and not page.locator(f"#{menu}").is_visible():
-        page.locator(f'[aria-controls="{menu}"]').click()
+    owner = target.evaluate("node => node.closest('.section-navigation')?.dataset.view")
+    if owner and not page.locator(f"#sections-{owner}").is_visible():
+        page.locator(f"#tab-{owner}").click()
     return target
 
 

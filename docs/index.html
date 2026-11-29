@@ -8,7 +8,7 @@
     <title>Data Center Policy Tracker: the US and selected countries</title>
     <meta
       name="description"
-      content="Data-center moratoriums, state and local policies, community benefit agreements, utility tariffs and rate cases, elections, and operators' commitments at contested sites in the U.S. and selected countries."
+      content="Data-center moratoriums, state and local policies, community benefit agreements, utility tariffs and rate cases, elections, and operators' commitments at individual sites in the U.S. and selected countries."
     />
     <link rel="canonical" href="https://pranava0x0.github.io/datacenterpolicytracker/" />
     <link rel="alternate" type="text/markdown" title="Plain-text guide for AI agents" href="llms.txt" />
@@ -35,10 +35,10 @@
       }
     </script>
     <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261128-field-evidence" />
+    <link rel="stylesheet" href="styles.css?v=20261128-priority-scope" />
     <!-- html2pdf is lazy-loaded on demand by the moratorium PDF export (see
          loadHtml2Pdf in app.js) so it doesn't block first paint or tests. -->
-    <script defer src="app.js?v=20261128-field-evidence"></script>
+    <script defer src="app.js?v=20261128-priority-scope"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -61,7 +61,7 @@
           <a id="tab-moratoriums" class="tab" aria-label="Moratoriums" aria-controls="view-moratoriums" href="#moratoriums">Moratoriums</a>
           <a id="tab-benefits" class="tab" aria-controls="view-benefits" href="#benefits">Community benefits</a>
           <a id="tab-policies" class="tab" aria-label="Policy" aria-controls="view-policies" href="#policies">Policy</a>
-          <a id="tab-tariffs" class="tab" aria-label="Power Costs" aria-controls="view-tariffs" href="#tariffs">Power Costs</a>
+          <a id="tab-tariffs" class="tab" aria-label="Utility tariffs &amp; rate cases" aria-controls="view-tariffs" href="#tariffs">Utility tariffs &amp; rate cases</a>
           <a id="tab-elections" class="tab" aria-controls="view-elections" href="#elections">Elections</a>
           <a id="tab-comparison" class="tab" aria-controls="view-comparison" href="#comparison">Companies</a>
           <a id="tab-explorer" class="tab" aria-controls="view-explorer" href="#explorer">Sites</a>
@@ -131,7 +131,7 @@
                 <span class="home-card-sub" data-sub-for="agreements"></span>
               </button>
               <div class="ledger-body"><p class="ledger-line" data-line-for="agreements"></p><p class="ledger-latest" data-latest-for="agreements"></p>
-                <p class="ledger-links home-tasks"><button type="button" data-guide-target="strongest">Signed agreements</button><button type="button" data-guide-target="drafts">County and state drafts</button><button type="button" data-guide-target="evidence">Impact claims</button></p>
+                <p class="ledger-links home-tasks"><button type="button" data-guide-target="strongest">Signed agreements</button><button type="button" data-guide-target="drafts">Agreement templates</button><button type="button" data-guide-target="evidence">Impact case study</button></p>
               </div>
               <div class="ledger-mark" data-mark-for="agreements"></div>
             </li>
@@ -146,7 +146,7 @@
             </li>
             <li class="ledger-row" data-topic="tariffs">
               <button class="home-card ledger-head" type="button" data-path-target="tariffs">
-                <span class="home-card-title">Power Costs</span>
+                <span class="home-card-title">Utility tariffs &amp; rate cases</span>
                 <span class="home-card-num" data-count-for="tariffs">&mdash;</span>
                 <span class="home-card-sub" data-sub-for="tariffs"></span>
               </button>
@@ -257,6 +257,7 @@
         </div>
 
         <div class="subtab-panel" id="subpane-co-footprint" role="tabpanel" aria-labelledby="subtab-co-footprint" hidden>
+          <p class="acc-sub">Totals include unverified estimates; regional and site scopes may overlap.</p>
           <div class="table-controls">
             <p class="acc-sub">What each operator has announced across the sites tracked here.</p>
             <span class="export-btns">
@@ -352,7 +353,7 @@
             Map &amp; list <span class="subtab-count" id="sites-map-count"></span>
           </button>
           <button class="subtab" role="tab" type="button" id="subtab-sites-contested" aria-selected="false" tabindex="-1" aria-controls="subpane-sites-contested">
-            Contested <span class="subtab-count" id="sites-contested-count"></span>
+            Directory <span class="subtab-count" id="sites-contested-count"></span>
           </button>
           <button class="subtab" role="tab" type="button" id="subtab-sites-states" aria-selected="false" tabindex="-1" aria-controls="subpane-sites-states">
             By state <span class="subtab-count" id="agg-state-count"></span>
@@ -515,6 +516,8 @@
               <dd id="d-investment">—</dd>
               <dt>Claimed jobs</dt>
               <dd id="d-jobs">—</dd>
+              <dt>Construction jobs</dt><dd id="d-construction-jobs">—</dd>
+              <dt>Operating jobs</dt><dd id="d-operational-jobs">—</dd>
               <dt>Acreage</dt>
               <dd id="d-acreage">—</dd>
               <dt>Power capacity</dt>
@@ -590,9 +593,9 @@
 
         <div class="subtab-panel" id="subpane-sites-contested" role="tabpanel" aria-labelledby="subtab-sites-contested" hidden>
           <p class="acc-sub">
-            Sites with documented pushback: a critical community response, disputed ratepayer costs, a disputed promise, or a lawsuit. Each carries a dated local timeline of hearings, votes, permits, filings and coverage.
+            All recorded sites, with links to company statements, community responses and dated events.
           </p>
-          <div class="filter-bar filter-bar--slim" role="group" aria-label="Filter contested sites">
+          <div class="filter-bar filter-bar--slim" role="group" aria-label="Filter sites">
             <label class="filter">
               <span class="sr-only">State</span>
               <select id="c-state"><option value="">All states</option></select>
@@ -606,8 +609,11 @@
               <select id="c-sort">
                 <option value="recent">Most recent activity</option>
                 <option value="upcoming">Next date first</option>
-                <option value="critical">Most critical responses</option>
+
               </select>
+            </label>
+            <label class="filter"><span class="sr-only">Related records</span>
+              <select id="c-records"><option value="">All sites</option><option value="responses">With community responses</option><option value="lawsuit">With legal proceedings</option><option value="updates">With dated events</option></select>
             </label>
             <span class="filter-bar-meta" role="status" id="contested-meta"></span>
           </div>
@@ -615,6 +621,7 @@
         </div>
 
         <div class="subtab-panel" id="subpane-sites-states" role="tabpanel" aria-labelledby="subtab-sites-states" hidden>
+          <p class="acc-sub">Totals include unverified estimates; regional and site scopes may overlap.</p>
           <div id="sites-by-state-section">
             <div class="table-scroll">
               <table class="agg-table" id="agg-state-table" aria-label="State rollup">
@@ -691,7 +698,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 >White House Ratepayer Protection Pledge</a
-              >. Counts cover assessed sites only.
+              >. Counts cover sites with recorded electricity commitments.
             </p>
           </div>
         </details>
@@ -790,7 +797,7 @@
                 tabindex="0"
                 aria-controls="subpane-rp-sites-assessed"
               >
-                Assessed <span class="subtab-count" id="rp-scorecard-count"></span>
+                Recorded commitments <span class="subtab-count" id="rp-scorecard-count"></span>
               </button>
               <button
                 class="subtab"
@@ -801,7 +808,7 @@
                 tabindex="-1"
                 aria-controls="subpane-rp-sites-unassessed"
               >
-                Awaiting assessment
+                Other signatory sites
                 <span class="subtab-count" id="rp-unassessed-count"></span>
               </button>
               <button
@@ -881,7 +888,7 @@
               hidden
             >
               <p class="acc-sub">
-                Not yet assessed. Each card identifies pledge-era timing or an unpublished signing date.
+                No site-specific electricity commitment recorded. Signing dates are shown where published.
               </p>
               <ul id="rp-unassessed" class="rp-pre-pledge-list"></ul>
             </div>
@@ -941,8 +948,8 @@
                     <th scope="col" class="num">Sites</th>
                     <th scope="col" class="num">Power</th>
                     <th scope="col" class="num">Investment</th>
-                    <th scope="col" class="num">Assessed</th>
-                    <th scope="col" class="num">Contested</th>
+                    <th scope="col" class="num">Commitment records</th>
+                    <th scope="col" class="num">Cost estimates disputed</th>
                   </tr>
                 </thead>
                 <tbody id="agg-signatory-tbody"></tbody>
@@ -1040,7 +1047,7 @@
       >
         <div class="hero">
 
-          <h2 class="hero-title">Power Costs</h2>
+          <h2 class="hero-title">Utility tariffs &amp; rate cases</h2>
           <p class="hero-dek">
 
             <a
@@ -1071,7 +1078,7 @@
             Tariffs <span class="subtab-count" id="tariffs-count"></span>
           </button>
           <button class="subtab" role="tab" type="button" id="subtab-tar-elements" aria-selected="false" tabindex="-1" aria-controls="subpane-tar-elements">
-            Elements <span class="subtab-count" id="tariff-coverage-count"></span>
+            Key terms <span class="subtab-count" id="tariff-coverage-count"></span>
           </button>
         </div>
 
@@ -1132,7 +1139,7 @@
                 <tr>
                   <th>Utility</th>
                   <th>State</th>
-                  <th>Tariff</th>
+                  <th>Tariff &amp; key terms</th>
                   <th>Status</th>
                   <th class="num">Min load</th>
                   <th>Decision</th>
@@ -1370,8 +1377,8 @@
           <button class="subtab" role="tab" type="button" id="subtab-cba-features" aria-selected="false" tabindex="-1" aria-controls="subpane-cba-features">
             Terms
           </button>
-          <button class="subtab" role="tab" type="button" id="subtab-cba-drafts" aria-selected="false" tabindex="-1" aria-controls="subpane-cba-drafts">County/state drafts</button>
-          <button class="subtab" role="tab" type="button" id="subtab-cba-evidence" aria-selected="false" tabindex="-1" aria-controls="subpane-cba-evidence">Impact evidence</button>
+          <button class="subtab" role="tab" type="button" id="subtab-cba-drafts" aria-selected="false" tabindex="-1" aria-controls="subpane-cba-drafts">Agreement templates</button>
+          <button class="subtab" role="tab" type="button" id="subtab-cba-evidence" aria-selected="false" tabindex="-1" aria-controls="subpane-cba-evidence">Impact case study</button>
         </div>
 
         <div class="subtab-panel" id="subpane-cba-strongest" role="tabpanel" aria-labelledby="subtab-cba-strongest">

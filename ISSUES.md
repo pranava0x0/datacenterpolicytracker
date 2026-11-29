@@ -1,15 +1,17 @@
 # ISSUES.md — Data Audit Report
 Generated: 2026-11-28
-Total projects needing attention: 167
+Total projects needing attention: 174
 
 ## Critical Missing Commitment Details
-(73 projects)
+(75 projects)
 
 Projects missing required fields based on status:
 - **amazon-bossier-parish-la** (construction): claimed_investment_usd
+- **amazon-canton-ms** (construction): claimed_investment_usd
 - **amazon-falls-twp-pa** (construction): claimed_investment_usd
 - **aws-caroline-va** (construction): claimed_investment_usd
 - **aws-cumberland-pa** (construction): claimed_investment_usd
+- **aws-loudoun-va** (operational): claimed_investment_usd
 - **aws-umatilla-or** (operational): power_mw
 - **coreweave-ellendale-nd** (construction): claimed_investment_usd
 - **coreweave-muskogee-ok** (construction): claimed_investment_usd
@@ -81,12 +83,11 @@ Projects missing required fields based on status:
 - **xai-memphis-tn** (operational): claimed_investment_usd
 
 ## Medium Priority Missing Details
-(94 projects)
+(99 projects)
 
 Projects with important gaps:
 - **amazon-boardman-or** (announced): claimed_investment_usd, claimed_jobs, power_mw
 - **amazon-caddo-parish-la** (construction): power_mw
-- **amazon-canton-ms** (construction): power_mw
 - **amazon-clinton-ms** (announced): power_mw
 - **amazon-floydada-tx** (announced): claimed_jobs, power_mw
 - **amazon-fort-stockton-tx** (announced): claimed_jobs, power_mw
@@ -104,10 +105,11 @@ Projects with important gaps:
 - **aws-king-george-va** (announced): power_mw, at_a_glance
 - **aws-kline-township-pa** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
 - **aws-louisa-county-va** (announced): claimed_jobs, power_mw, at_a_glance
-- **aws-ridgeland-ms** (construction): power_mw
+- **aws-ridgeland-ms** (construction): power_mw, ratepayer
 - **aws-somervell-tx** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
 - **aws-wallula-wa** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
 - **aws-wilmington-oh** (announced): power_mw
+- **brookfield-paducah-ky** (announced): claimed_jobs
 - **coreweave-cedar-creek-tx** (construction): claimed_jobs, power_mw, at_a_glance
 - **coreweave-hammond-in** (announced): claimed_investment_usd, claimed_jobs
 - **crusoe-childress-tx** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
@@ -145,6 +147,7 @@ Projects with important gaps:
 - **meta-jeffersonville-in** (construction): claimed_jobs, power_mw, at_a_glance
 - **meta-mason-county-ky** (announced): power_mw, at_a_glance
 - **meta-montgomery-al** (construction): power_mw
+- **meta-richland-la** (construction): claimed_jobs, power_mw
 - **meta-rosemount-mn** (construction): claimed_jobs, power_mw, at_a_glance
 - **meta-tulsa-ok** (construction): power_mw
 - **microsoft-castroville-tx** (announced): claimed_jobs, power_mw
@@ -162,7 +165,9 @@ Projects with important gaps:
 - **openai-effingham-county-ga** (announced): claimed_jobs
 - **openai-lordstown-oh** (construction): power_mw
 - **openai-milam-county-tx** (construction): claimed_jobs
+- **openai-shackelford-tx** (construction): power_mw
 - **oracle-abilene-tx** (construction): claimed_jobs
+- **oracle-dona-ana-nm** (construction): claimed_jobs, power_mw
 - **prologis-coweta-ga** (announced): claimed_jobs
 - **prologis-san-jose-ca** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
 - **prologis-shelbyville-in** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
@@ -172,10 +177,12 @@ Projects with important gaps:
 - **qts-dane-county-wi** (announced): claimed_jobs
 - **qts-eagle-mountain-ut** (construction): power_mw
 - **qts-fayetteville-ga** (announced): claimed_investment_usd, power_mw
-- **qts-hall-county-tx** (announced): power_mw, at_a_glance
+- **qts-hall-county-tx** (announced): claimed_jobs, power_mw, at_a_glance
 - **qts-salem-twp-pa** (announced): claimed_jobs, power_mw
 - **qts-wilmer-tx** (construction): claimed_jobs
 - **qts-york-county-sc** (construction): power_mw
+- **sb-energy-piketon-oh** (construction): claimed_jobs, power_mw
+- **wonder-valley-box-elder-ut** (announced): power_mw
 - **xai-cochise-az** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
 - **xai-southaven-ms** (construction): claimed_jobs, power_mw
 

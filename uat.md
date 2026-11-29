@@ -672,3 +672,35 @@ Release validation passed 625 unit tests and the complete 477-case browser
 suite, including all device journey budgets. After the last source-note copy
 changes, all 625 unit tests and seven source/export browser checks passed
 again; record facts and quotations remained identical.
+
+
+## 2026-11-28 — primary scope and persistent section navigation
+
+Reviewed 15 quotations against 11 fresh primary pages and 39 numeric fields
+across 12 large projects. Removed 16 unsupported values and two unsupported
+site-level cost assessments. Eight source-backed job categories stay
+separate; exact source wording preserves bounds, approximation and units.
+C1 now has 1,981 entries: 59 supported and 1,922 explicitly unverified.
+Cleared numeric values say Not verified; source panels retain the reason and
+old values remain in the dated audit ledger. Numeric totals identify
+unverified estimates and overlapping scopes rather than implying comparability.
+
+One primary row now has the active section's persistent horizontal subnav.
+There are no caret dropdowns or hover selections on unrelated sections.
+Sites' Directory includes all records, with filters for community responses,
+legal proceedings and dated events. Utility tariffs & rate cases opens on
+tariffs with quoted terms. Agreement templates and Impact case study have
+distinct names and headings. Rate cases, tariffs, sites and named offtakers
+use existing explicit IDs; no utility territory or project relationship was
+inferred.
+
+All 78 checks across 375×812, 390×844, 820×1180, 1024×768, 1366×900 and
+1920×1080 passed without page errors or document overflow. Screenshots were
+visually reviewed. Interaction totals fell mobile **116→102**, tablet
+**83→72**, desktop **79→72**. Lowered 29 path budgets by measured savings,
+retaining prior margins; none were raised. Every default and expanded path
+completed. Home still shows three of five top lines on the first phone
+screen and all five on tablet/desktop. The Pledge task now reads the roster
+count, not the removed assessment sentence.
+
+Source serialization also preserves audited nulls and treats null/absence as equivalent in history comparison. Repeat refresh/preview generation is byte-identical across 85 tracked data/adapter files. All 627 unit tests passed.
