@@ -10260,10 +10260,10 @@
       "announced_year": 2007,
       "claimed_investment_usd": 1300000000,
       "claimed_jobs": 900,
-      "notes": "Mount Holly Commerce Park campus, online since 2008; ~900 workers. Cumulative Google South Carolina investment $13B+ since 2007. 2024 expansion added $1.3B at Berkeley County (part of a $3.3B Lowcountry announcement including Dorchester County). STAR skilled-trades program partners with Trident Tech and Palmetto Goodwill. Berkeley site used ~2M gallons/day for cooling in 2023. Power capacity per Santee Cooper's own rate-dispute testimony: the site \"consumes more power than all other industrial businesses on its system combined, at more than 380 megawatts\" — a floor, not an exact nameplate figure (Post and Courier, 2026). Numeric source check, November 28, 2026: investment, jobs, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Mount Holly Commerce Park campus, online since 2008; ~900 workers. Cumulative Google South Carolina investment $13B+ since 2007. 2024 expansion added $1.3B at Berkeley County (part of a $3.3B Lowcountry announcement including Dorchester County). STAR skilled-trades program partners with Trident Tech and Palmetto Goodwill. Berkeley site used ~2M gallons/day for cooling in 2023. Power capacity per Santee Cooper's own rate-dispute testimony: the site \"consumes more power than all other industrial businesses on its system combined, at more than 380 megawatts\" — a floor, not an exact nameplate figure (Post and Courier, 2026). Numeric source check, November 28, 2026: investment, jobs, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Oct 13, 2025: Google announced \"a new $9 billion investment in South Carolina through 2027\" that \"will expand our Berkeley County data center campus\" and continue two Dorchester County sites; no Berkeley-only share stated, so claimed_investment_usd keeps the 2024 $1.3B expansion figure (Google blog).",
       "source_url": "https://datacenters.google/locations/berkeley-county-south-carolina/",
       "source_title": "Google Data Centers — Berkeley County, South Carolina location page",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-11-29",
       "project_page_url": "https://datacenters.google/locations/berkeley-county-south-carolina/",
       "offtaker": "Google",
       "at_a_glance": {
@@ -10277,23 +10277,24 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1300000000,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "value_as_stated": "$1.3 billion",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "2024 expansion of the Berkeley County campus (part of a $3.3B South Carolina announcement)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2024-09-26",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "An announced expansion investment, not cumulative or completed spending at the campus.",
           "sources": [
             {
-              "url": "https://datacenters.google/locations/berkeley-county-south-carolina/",
-              "title": "Google Data Centers — Berkeley County, South Carolina location page",
-              "quote": null,
-              "published_at": null
+              "url": "https://governor.sc.gov/node/4236",
+              "title": "Office of Gov. Henry McMaster — Google grows South Carolina footprint (Sept. 26, 2024)",
+              "quote": "In Berkeley County, Google will invest $1.3 billion to expand its existing data center campus, located in the Mount Holly Commerce Park in Moncks Corner, and support continued job growth.",
+              "published_at": "2024-09-26"
             }
           ]
         },

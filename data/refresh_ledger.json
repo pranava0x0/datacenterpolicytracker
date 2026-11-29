@@ -127,6 +127,10 @@
       "last_reviewed": "2026-10-31",
       "summary": "Search found only Apr 2026 abatement/reaction coverage already on record; no construction start found. Unchanged."
     },
+    "site:google-berkeley-county-sc": {
+      "last_reviewed": "2026-11-29",
+      "summary": "Re-fetched Google location page ($13B+ statewide since 2007, STAR program confirmed). Governor's Sept 26 2024 release confirms the $1.3B Berkeley expansion: claimed_investment_usd evidence now supported. Added Oct 13 2025 $9B statewide announcement to notes (no Berkeley-only share). Jobs (900) and power (380 MW) still unverified at site scope; no 2026 Santee Cooper news found."
+    },
     "site:google-botetourt-va": {
       "last_reviewed": "2026-11-19",
       "summary": "Checked county Google Data Center page + botetourtcountydatacenter.com. Status announced→construction (grading began Sept 2026); announced_date 2025-06-24; acreage 312; project_page_url set; notes appended (air-cooled bldg 1, performance agreement). Lead: performance agreement as Policy."
