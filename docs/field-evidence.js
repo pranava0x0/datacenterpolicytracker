@@ -41,7 +41,7 @@ function humanizePath(path, record = {}) {
   if (context) return `Background quotation ${Number(context[1]) + 1}`;
   const label = String(path).replace(/^parameters\./, "").replace(/\.verbatim$/, "")
     .replaceAll("_", " ").replaceAll(".", " · ")
-    .replace(/\b(usd|mw|mva|gpu|gpus)\b/gi, (unit) => unit.toUpperCase());
+    .replace(/\b(usd|mw|mva|gpu|gpus|it)\b/gi, (unit) => unit.toUpperCase());
   return label.charAt(0).toUpperCase() + label.slice(1);
 }
 
