@@ -806,3 +806,5 @@ reviews should check where a record is discoverable, not only its text.
 | Terra independent model/export review | Yes | Flagged the completeness audit's legacy-only capacity check; corrected. No other actionable alias/export issue found. Read-only, tokens unavailable. | Include downstream audit consumers in model migrations. |
 
 | Terra final model/export confirmation | Yes | Six-read cap, no new findings after the audit/null/zero-count fixes. Confirmed live-site counts, explicit nulls, aliases and source exports. No edits or tests; tokens unavailable. | Keep the final pass narrow after full validation. |
+
+| Automated PR review | Yes | Found two raw-seed consumers omitted by the attribute-only search: refresh queue and research coverage. Both now recognize every shared membership; queue ownership and mixed-format coverage regression checks pass. Tokens unavailable. | Search dictionary access as well as model attributes before completing a reference migration. |

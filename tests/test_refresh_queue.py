@@ -93,11 +93,15 @@ def test_every_claim_and_policy_lands_in_a_unit() -> None:
     placed = {(payload, rid) for u in units.values()
               for payload, ids in u.records.items() for rid in ids}
     claims = json.loads((SEED / "claims.json").read_text())["claims"]
+    from schema import Claim
     for c in claims:
-        if c.get("project_id"):
-            assert c["id"] in units[f"site:{c['project_id']}"].records.get("claims", []), c["id"]
+        site_ids = Claim.model_validate(c).project_ids
+        if site_ids:
+            for pid in site_ids:
+                assert c["id"] in units[f"site:{pid}"].records.get("claims", []), c["id"]
+            assert c["id"] not in units[f"company:{c['company_slug']}"].records.get("claims", [])
         else:
-            assert ("claims", c["id"]) in placed, c["id"]
+            assert c["id"] in units[f"company:{c['company_slug']}"].records.get("claims", []), c["id"]
     policies = json.loads((SEED / "policies.json").read_text())["policies"]
     assert {p["id"] for p in policies} <= {rid for payload, rid in placed if payload == "policies"}
 

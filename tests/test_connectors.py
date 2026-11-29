@@ -388,3 +388,18 @@ def test_tariff_fingerprints_strip_generic_utility_words(tmp_path, monkeypatch):
     assert "energy" not in tokens
     title = "Indiana regulators weigh new large load energy tariff"
     assert scout.match_existing(title, fps) is None
+
+
+
+def test_research_coverage_recognizes_shared_and_legacy_site_memberships(monkeypatch):
+    from connectors import research
+    data = {
+        "projects": [{"id": id} for id in ["shared-a", "shared-b", "legacy", "gap"]],
+        "claims": [{"project_ids": ["shared-a", "shared-b"]},
+                   {"project_id": "legacy"}, {"project_ids": []}],
+        "responses": [{"project_id": "shared-a"}],
+    }
+    monkeypatch.setattr(research, "_load", lambda name: data[name])
+    coverage = research._coverage()
+    assert [p["id"] for p in coverage["no_claims"]] == ["gap"]
+    assert {p["id"] for p in coverage["no_feedback"]} == {"shared-b", "legacy", "gap"}

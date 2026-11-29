@@ -54,7 +54,7 @@ blocked pages or skips. No delivery, ratepayer or community-stance grade was
 created by this migration.
 
 
-Validation: 637 unit tests and 486 browser tests passed. The preview verifier
+Validation: 638 unit tests and 486 browser tests passed. The preview verifier
 passed; 78 layout checks at 375, 390, 820, 1024, 1366 and 1920 px showed no
 document overflow or page errors. Default interaction totals are unchanged:
 mobile 102 → 102, tablet 72 → 72, desktop 72 → 72 across 33 journeys per device.

@@ -87,7 +87,8 @@ def _coverage() -> dict:
     projects = _load("projects")
     claims = _load("claims")
     responses = _load("responses")
-    claim_pids = {c.get("project_id") for c in claims}
+    claim_pids = {pid for c in claims
+                  for pid in c.get("project_ids") or ([c["project_id"]] if c.get("project_id") else [])}
     resp_pids = {r["project_id"] for r in responses}
     no_feedback = [p for p in projects if p["id"] not in resp_pids]
     no_claims = [p for p in projects if p["id"] not in claim_pids]

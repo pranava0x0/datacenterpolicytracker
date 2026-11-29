@@ -709,7 +709,7 @@ The final full browser suite passed all 480 cases, including the tightened devic
 
 ## 2026-11-29 — capacity types and canonical source statements
 
-637 unit and 486 browser tests passed; the evidence gate found all 18 applied
+638 unit and 486 browser tests passed; the evidence gate found all 18 applied
 quotations (zero missing, blocked or skipped). Six widths, 375–1920 px,
 passed 78 layout checks with no document overflow or page errors. Capacity
 qualifiers, shared-site links, alias exports, stale site-list reviews and

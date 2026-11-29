@@ -138,8 +138,8 @@ def derive_units() -> dict[str, Unit]:
     units: dict[str, Unit] = {}
     by_project: dict[str, dict[str, list[str]]] = {}
     for c in claims:
-        if c.get("project_id"):
-            by_project.setdefault(c["project_id"], {}).setdefault("claims", []).append(c["id"])
+        for pid in c.get("project_ids") or ([c["project_id"]] if c.get("project_id") else []):
+            by_project.setdefault(pid, {}).setdefault("claims", []).append(c["id"])
     for r in responses:
         by_project.setdefault(r["project_id"], {}).setdefault("responses", []).append(r["id"])
 
@@ -156,12 +156,12 @@ def derive_units() -> dict[str, Unit]:
         slug = c["slug"]
         n_projects = sum(p["company_slug"] == slug for p in projects)
         # A company unit owns what no site does: its company-level claims (no
-        # project_id) and the company plans that name it. Without them, 95
+        # site memberships) and the company plans that name it. Without them, 95
         # claims and 10 plans sat in no unit and were never re-checked
         # (Codex review, PR #49).
         owned = {
             "projects": [p["id"] for p in projects if p["company_slug"] == slug],
-            "claims": [cl["id"] for cl in claims if cl["company_slug"] == slug and not cl.get("project_id")],
+            "claims": [cl["id"] for cl in claims if cl["company_slug"] == slug and not (cl.get("project_ids") or cl.get("project_id"))],
             "policies": [pol["id"] for pol in policies if slug in (pol.get("company_slugs") or [])],
         }
         units[f"company:{slug}"] = Unit(

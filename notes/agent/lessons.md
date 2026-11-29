@@ -395,3 +395,11 @@ Normalize legacy references before evidence validation. An after-validator
 that expands `project_id` into `project_ids` can change the bound value after
 its source snapshot was checked. Claim now normalizes before the shared
 evidence guard; an empty-site snapshot cannot certify a legacy one-site record.
+
+
+A model migration's consumer search must include dictionary access such as
+`get("project_id")`, not just `.project_id`. The review queue and research
+coverage read raw seed dictionaries; both now iterate every explicit site
+membership with the legacy fallback. Their contract tests use schema-derived
+memberships and synthetic shared/legacy/company-only records to avoid
+certifying the same outdated lookup in both code and tests.
