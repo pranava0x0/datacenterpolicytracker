@@ -500,3 +500,14 @@ belong under Zoning and siting. A temporary restriction belongs under the
 subject it affects: Oregon HB 4084 restricts tax incentives, not construction.
 Keep the full directories one tab away and the international heat-reuse link
 outside the US grid.
+
+
+## Capacity and statement scope — 2026-11-29
+
+Site facts distinguish electrical, IT and generation capacity and preserve
+source qualifiers. The legacy unclassified row is hidden once its value has
+been reclassified; its archived value and review remain in field sources.
+Company/state/category capacity columns count recorded electrical disclosures,
+not mixed MW totals. Canonical statements link every recorded site, identify
+unverified applicability and preserve earlier IDs in source panels and exports.
+The existing primary navigation and current-section submenus remain unchanged.

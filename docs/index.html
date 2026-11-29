@@ -26,7 +26,7 @@
         "description": "Data-center moratoriums, policies, benefit agreements, utility tariffs, rate cases, elections, operators' published commitments to host communities and community responses, each linked to its primary source.",
         "url": "https://pranava0x0.github.io/datacenterpolicytracker/",
         "isAccessibleForFree": true,
-        "dateModified": "2026-11-28",
+        "dateModified": "2026-11-29",
         "creator": { "@type": "Person", "name": "pranava0x0", "url": "https://github.com/pranava0x0" },
         "spatialCoverage": "United States and selected countries",
         "distribution": [
@@ -35,10 +35,10 @@
       }
     </script>
     <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261128-priority-scope" />
+    <link rel="stylesheet" href="styles.css?v=20261129-capacity-types" />
     <!-- html2pdf is lazy-loaded on demand by the moratorium PDF export (see
          loadHtml2Pdf in app.js) so it doesn't block first paint or tests. -->
-    <script defer src="app.js?v=20261128-priority-scope"></script>
+    <script defer src="app.js?v=20261129-capacity-types"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -271,7 +271,7 @@
                   <tr>
                     <th scope="col" data-sort-key="name" data-sort-table="company" class="sortable">Company <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="projects" data-sort-table="company">Projects <span class="sort-ind" aria-hidden="true"></span></th>
-                    <th scope="col" class="num sortable" data-sort-key="power_mw" data-sort-table="company">Power <span class="sort-ind" aria-hidden="true"></span></th>
+                    <th scope="col" class="num sortable" data-sort-key="electrical_capacity_sites" data-sort-table="company">Sites with electrical capacity <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="capex" data-sort-table="company">Investment <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="jobs" data-sort-table="company">Jobs <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="claims" data-sort-table="company">Claims <span class="sort-ind" aria-hidden="true"></span></th>
@@ -520,8 +520,11 @@
               <dt>Operating jobs</dt><dd id="d-operational-jobs">—</dd>
               <dt>Acreage</dt>
               <dd id="d-acreage">—</dd>
-              <dt>Power capacity</dt>
+              <dt>Capacity (type unverified)</dt>
               <dd id="d-power">—</dd>
+              <dt>Electrical capacity</dt><dd id="d-electrical-capacity">—</dd>
+              <dt>IT capacity</dt><dd id="d-it-capacity">—</dd>
+              <dt>Generation capacity</dt><dd id="d-generation-capacity">—</dd>
               <dt>GPU / accelerator count</dt>
               <dd id="d-gpus">—</dd>
               <dt>Offtaker</dt>
@@ -630,7 +633,7 @@
                     <th scope="col" data-sort-key="state" data-sort-table="state" class="sortable">State <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="companies" data-sort-table="state">Companies <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="projects" data-sort-table="state">Projects <span class="sort-ind" aria-hidden="true"></span></th>
-                    <th scope="col" class="num sortable" data-sort-key="power_mw" data-sort-table="state">Power <span class="sort-ind" aria-hidden="true"></span></th>
+                    <th scope="col" class="num sortable" data-sort-key="electrical_capacity_sites" data-sort-table="state">Sites with electrical capacity <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="capex" data-sort-table="state">Investment <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num sortable" data-sort-key="jobs" data-sort-table="state">Jobs <span class="sort-ind" aria-hidden="true"></span></th>
                     <th scope="col" class="num responses-col sortable" data-sort-key="responses" data-sort-table="state" title="Community responses by stance">Responses <span class="sort-ind" aria-hidden="true"></span></th>
@@ -946,7 +949,7 @@
                     <th scope="col">Category</th>
                     <th scope="col" class="num">Companies</th>
                     <th scope="col" class="num">Sites</th>
-                    <th scope="col" class="num">Power</th>
+                    <th scope="col" class="num">Sites with electrical capacity</th>
                     <th scope="col" class="num">Investment</th>
                     <th scope="col" class="num">Commitment records</th>
                     <th scope="col" class="num">Cost estimates disputed</th>

@@ -378,3 +378,28 @@ Change-history comparison must normalize null and omitted optional values
 before comparing snapshots; otherwise every refresh adds an empty “changed”
 row. A number cleared to null is a real correction once; null-to-absence is
 not a subsequent update. The repeat-build check caught this interaction.
+
+
+## Capacity migrations must update audits and null serialization (2026-11-29)
+
+A presence audit keyed only to legacy `power_mw` reports false gaps after a
+correct capacity migration. Derive the typed field set from `Project.model_fields`
+and check capacity presence separately from source support. A compact serializer
+that drops null also turns an explicit metadata conflict into the old False
+default; Claim preserves null agreement status even with `exclude_none=True`.
+Quote linkage lists need their own bound evidence so a cached site-list change
+cannot inherit a quotation's supported status.
+
+
+Normalize legacy references before evidence validation. An after-validator
+that expands `project_id` into `project_ids` can change the bound value after
+its source snapshot was checked. Claim now normalizes before the shared
+evidence guard; an empty-site snapshot cannot certify a legacy one-site record.
+
+
+A model migration's consumer search must include dictionary access such as
+`get("project_id")`, not just `.project_id`. The review queue and research
+coverage read raw seed dictionaries; both now iterate every explicit site
+membership with the legacy fallback. Their contract tests use schema-derived
+memberships and synthetic shared/legacy/company-only records to avoid
+certifying the same outdated lookup in both code and tests.

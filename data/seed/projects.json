@@ -1320,10 +1320,32 @@
             }
           ],
           "value_as_stated": "approximately 1,000 operational jobs"
+        },
+        "it_capacity_mw": {
+          "value": 5000,
+          "value_as_stated": "5 gigawatts",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Announced Richland Parish campus expansion; IT capacity",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-07-13",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "IT capacity does not establish electrical demand.",
+          "sources": [
+            {
+              "url": "https://www.opportunitylouisiana.gov/news/meta-commits-more-than-50-billion-for-north-louisiana-project-becoming-one-of-the-largest-data-centers-in-history",
+              "title": "Louisiana Economic Development — Meta commits more than $50 billion for North Louisiana project (July 13, 2026)",
+              "quote": "Meta announced it is committing more than $50 billion to its Richland Parish Data Center project, expanding the campus to nearly 10 million square feet and 5 gigawatts of IT capacity.",
+              "published_at": "2026-07-13"
+            }
+          ]
         }
       },
       "construction_jobs": 7500,
-      "operational_jobs": 1000
+      "operational_jobs": 1000,
+      "it_capacity_mw": 5000
     },
     {
       "id": "microsoft-la-porte-in",
@@ -2714,16 +2736,23 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Amazon says 2.4 GW data-center capacity “in the region”; surrounding page also distinguishes 3 GW of new NIPSCO generation. Regional scope and lack of IT/electrical label prevent assigning to New Carlisle site power_mw.",
           "sources": [
             {
               "url": "https://www.insideindianabusiness.com/articles/amazon-web-services-plans-11b-data-center-campus-near-south-bend",
               "title": "Inside INdiana Business — Amazon Web Services plans $11B data center campus near South Bend (Apr 2024)",
               "quote": null,
               "published_at": null
+            },
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-15-billion-indiana-data-centers",
+              "title": "Amazon — Indiana data-center investment",
+              "quote": "The new project will add 2.4 gigawatts of data center capacity in the region.",
+              "published_at": "2025-11-24"
             }
-          ]
+          ],
+          "value_as_stated": null
         },
         "gpu_count": {
           "value": 500000,
@@ -2821,8 +2850,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Official Salem Township campus page was fetched; no MW text was found. Saved 1,920 MW remains unverified.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
@@ -2830,7 +2859,8 @@
               "quote": null,
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         },
         "acreage": {
           "value": 1200,
@@ -3875,8 +3905,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Google source concerns Michigan clean-energy/reliability partnership; it does not identify the saved 1,000 MW as campus electrical load in the captured excerpt.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-reliability-michigan/",
@@ -3884,7 +3914,8 @@
               "quote": null,
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         },
         "acreage": {
           "value": 282,
@@ -5275,9 +5306,31 @@
             }
           ],
           "value_as_stated": "4,000 construction jobs"
+        },
+        "generation_capacity_mw": {
+          "value": 2450,
+          "value_as_stated": "up to 2.45 GW",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Project Jupiter planned installed Bloom fuel-cell capacity",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-04-27",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Announced upper bound on generation, not electrical demand or IT load.",
+          "sources": [
+            {
+              "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/",
+              "title": "Oracle — Project Jupiter powered by Bloom Energy fuel cells (Apr 27 2026)",
+              "quote": "the data center will be supported by up to 2.45 GW of installed Bloom fuel cell capacity.",
+              "published_at": "2026-04-27"
+            }
+          ]
         }
       },
-      "construction_jobs": 4000
+      "construction_jobs": 4000,
+      "generation_capacity_mw": 2450
     },
     {
       "id": "qts-eagle-mountain-ut",
@@ -6405,7 +6458,7 @@
         },
         "power_mw": {
           "value": 1000,
-          "status": "supported",
+          "status": "unverified",
           "basis": "source_review",
           "scope": "Meta Lebanon site; published capacity; converted GW to MW",
           "unit": "MW",
@@ -6414,8 +6467,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The exact cited passage supports this field at the stated site scope.",
+          "checked_at": "2026-11-29",
+          "limitation": "Meta newsroom page fetched; no exact capacity excerpt captured for the saved 1,000 MW. Unresolved pending primary-context evidence.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
@@ -6423,7 +6476,8 @@
               "quote": "“designed to deliver 1GW of capacity”",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         }
       }
     },
@@ -6526,8 +6580,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Meta newsroom page fetched; no exact capacity excerpt captured for the saved 1,000 MW. Unresolved pending primary-context evidence.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
@@ -6535,7 +6589,8 @@
               "quote": null,
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         }
       }
     },
@@ -7151,6 +7206,16 @@
           "upcoming": false,
           "source_url": "https://vicksburgnews.com/?p=377090",
           "source_title": "Vicksburg News — Amazon data center community meeting, September 2026"
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "news",
+          "title": "Amazon reports opening of Warren County school learning space",
+          "summary": "Amazon reports that it and the Vicksburg Warren School District opened a Think Big Space at Warren Central Intermediate School earlier in November. The exact opening day is not stated; November 18 is the live-blog entry date.",
+          "authority": "Amazon / Vicksburg Warren School District",
+          "upcoming": false,
+          "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+          "source_title": "Amazon — November 18 Warren County community update"
         }
       ],
       "field_evidence": {
@@ -7213,6 +7278,27 @@
               "title": null,
               "quote": null,
               "published_at": null
+            }
+          ]
+        },
+        "updates[3].summary": {
+          "value": "Amazon reports that it and the Vicksburg Warren School District opened a Think Big Space at Warren Central Intermediate School earlier in November. The exact opening day is not stated; November 18 is the live-blog entry date.",
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Warren Central Intermediate School, Vicksburg; company report of a community education space, not a data-center capacity change",
+          "unit": "text",
+          "source_unit": "text",
+          "as_of": "2026-11-18",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Entry dated November 18, 2026; page-level Published date is November 23. Exact opening date is not stated.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+              "title": "Amazon — November 18 Warren County community update",
+              "quote": "Earlier this month, Amazon and the Vicksburg Warren School District opened a new Amazon Think Big Space at Warren Central Intermediate School in Vicksburg, Mississippi. It is the first Think Big Space in Warren County and Amazon’s first outdoor Think Big Space.",
+              "published_at": "2026-11-18"
             }
           ]
         }
@@ -8152,8 +8238,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "PR Newswire source is attributed to Missouri Partnership, not Google-hosted. Fetch confirms announcement and scope but not a verifiable primary typed capacity; do not retain 1,200 MW as electrical demand.",
           "sources": [
             {
               "url": "https://www.prnewswire.com/news-releases/google-deepens-missouri-roots-with-new-data-center-energy-and-community-investments-302778322.html",
@@ -8161,7 +8247,8 @@
               "quote": null,
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         },
         "acreage": {
           "value": 934,
@@ -8633,7 +8720,7 @@
       "captured_at": "2026-06-08",
       "project_page_url": "https://openai.com/index/stargate-michigan-data-center/",
       "acreage": 1000,
-      "power_mw": 1400,
+      "power_mw": 1000,
       "gpu_count": null,
       "offtaker": "OpenAI",
       "at_a_glance": {
@@ -8739,24 +8826,23 @@
           ]
         },
         "power_mw": {
-          "value": 1400,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "value": 1000,
+          "value_as_stated": "1 GW (type not stated)",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "The Barn campus, Saline Township; capacity type not stated in the June groundbreaking announcement",
           "unit": "MW",
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "source_unit": "GW",
+          "as_of": "2026-06-01",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Replaces an unverified 1,400 MW figure. The source says 1 GW campus, without distinguishing electrical demand, IT or generation.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-michigan-data-center/",
               "title": "OpenAI — Stargate Michigan",
-              "quote": null,
-              "published_at": null
+              "quote": "a 1GW data center campus in Saline, Michigan.",
+              "published_at": "2026-06-01"
             }
           ]
         },
@@ -9175,8 +9261,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Google source is an energy center announcement; current project record’s 1,000 MW needs typed source context. Do not treat generation-project capacity as data-center load absent explicit site linkage.",
           "sources": [
             {
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/meitner-energy-center/",
@@ -9184,7 +9270,8 @@
               "quote": null,
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         }
       }
     },
@@ -9465,8 +9552,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Vantage page returned 403 in primary-page fetch; no extractable excerpt to verify the saved 1,300 MW or its type.",
           "sources": [
             {
               "url": "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
@@ -9474,7 +9561,8 @@
               "quote": null,
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         },
         "acreage": {
           "value": 672,
@@ -11092,7 +11180,7 @@
       "source_url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
       "source_title": "OpenAI -- Building AI infrastructure with the Effingham County community",
       "captured_at": "2026-10-21",
-      "power_mw": 3200,
+      "power_mw": null,
       "offtaker": "OpenAI",
       "at_a_glance": {
         "energy": "3.2 GW via 25-yr Georgia Power PSA, phased 2028-2032",
@@ -11172,28 +11260,49 @@
           ]
         },
         "power_mw": {
-          "value": 3200,
-          "status": "supported",
+          "value": null,
+          "value_as_stated": null,
+          "status": "unverified",
           "basis": "source_review",
-          "scope": "Project Camellia, Effingham County; contracted utility power, phased 2028–2032",
+          "scope": "Project Camellia; OpenAI says it is contracting with Georgia Power for phased delivery between 2028 and 2032",
           "unit": "MW",
           "source_unit": "GW",
-          "currency": null,
-          "job_category": null,
           "as_of": "2026-07-22",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "3.2GW converts to 3,200MW; source explicitly identifies contracted project power and delivery phasing.",
+          "checked_at": "2026-11-29",
+          "limitation": "Legacy figure 3200 MW reclassified as electrical capacity mw; see that field and its source. No additional unclassified capacity is recorded.",
           "sources": [
             {
               "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
               "title": "OpenAI -- Building AI infrastructure with the Effingham County community",
-              "quote": "we are contracting with Georgia Power Company for 3.2 gigawatts of power which will be delivered in phases between 2028 and 2032.",
-              "published_at": null
+              "quote": "To support the data center, we are contracting with Georgia Power Company for 3.2 gigawatts of power which will be delivered in phases between 2028 and 2032.",
+              "published_at": "2026-07-22"
+            }
+          ]
+        },
+        "electrical_capacity_mw": {
+          "value": 3200,
+          "value_as_stated": "3.2 gigawatts",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Project Camellia; OpenAI says it is contracting with Georgia Power for phased delivery between 2028 and 2032",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-07-22",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Company statement about contracted future power; not operating demand or a separately inspected executed utility contract.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+              "title": "OpenAI -- Building AI infrastructure with the Effingham County community",
+              "quote": "To support the data center, we are contracting with Georgia Power Company for 3.2 gigawatts of power which will be delivered in phases between 2028 and 2032.",
+              "published_at": "2026-07-22"
             }
           ]
         }
-      }
+      },
+      "electrical_capacity_mw": 3200
     },
     {
       "id": "prologis-san-jose-ca",
@@ -11378,9 +11487,31 @@
               "published_at": null
             }
           ]
+        },
+        "generation_capacity_mw": {
+          "value": 10000,
+          "value_as_stated": "planned 10 GW",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "SB Energy planned new generation at Portsmouth Site, including 9.2 GW natural gas",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-03-20",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "The separately described 10 GW data-center development is untyped; no electrical-demand or IT value established.",
+          "sources": [
+            {
+              "url": "https://www.energy.gov/articles/energy-department-announces-partnership-ensure-affordable-energy-and-power-americas-ai",
+              "title": "U.S. Department of Energy -- Partnership Ensures Affordable Energy, Powers AI Future at Portsmouth Site",
+              "quote": "SB Energy, a SoftBank Group company, is planning to build 10 gigawatts (GW) of new power generation—including 9.2 GW of natural gas generation—that will connect to the local grid and provide power to a new 10 GW data center development at the Portsmouth Site in Pike County, Ohio at no cost to American families.",
+              "published_at": "2026-03-20"
+            }
+          ]
         }
       },
-      "construction_jobs": 10000
+      "construction_jobs": 10000,
+      "generation_capacity_mw": 10000
     },
     {
       "id": "brookfield-paducah-ky",
@@ -11396,17 +11527,17 @@
       "announced_date": "2026-07-29",
       "claimed_investment_usd": 100000000000,
       "claimed_jobs": null,
-      "notes": "DOE selected Brookfield to lease, develop, and operate a data-center campus (~600 acres) at the former Paducah Gaseous Diffusion Plant site in McCracken County, roughly 10 miles west of Paducah, KY, announced July 29, 2026. DOE, Brookfield, and NextEra Energy's releases are explicit that Brookfield develops/operates the data center while NextEra Energy separately builds and owns the paired generation (up to 2 GW gas, up to 2.6 GW battery storage) -- NextEra is not a data-center operator here, and is tracked in this dataset only as a Ratepayer Pledge signatory (joined the July 23, 2026 expansion track), not as a second company slug for this project. Big Rivers Electric Power Corporation (wholesale) and Jackson Purchase Energy Cooperative (retail) are named utility partners; Paducah Power System is named as a coalition partner without a specified functional role. 1.8 GW utility capacity, 1.2+ GW compute. Completion timeline is inconsistent across otherwise-reliable sources (initial operations ~2028; full build-out cited as either 2031 or 2032). Same-day reactions: Gov. Andy Beshear's office said it had not been briefed and had questions on power, environmental impact, jobs, and local tax benefit; Senate candidate Charles Booker raised cost and health/environmental concerns; Paducah's mayor and Kentucky's federal delegation were supportive. Numeric source check, November 28, 2026: jobs, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "DOE selected Brookfield to lease, develop, and operate a data-center campus (~600 acres) at the former Paducah Gaseous Diffusion Plant site in McCracken County, roughly 10 miles west of Paducah, KY, announced July 29, 2026. DOE, Brookfield, and NextEra Energy's releases are explicit that Brookfield develops/operates the data center while NextEra Energy separately builds and owns the paired generation (up to 2 GW gas, up to 2.6 GW battery storage) -- NextEra is not a data-center operator here, and is tracked in this dataset only as a Ratepayer Pledge signatory (joined the July 23, 2026 expansion track), not as a second company slug for this project. Big Rivers Electric Power Corporation (wholesale) and Jackson Purchase Energy Cooperative (retail) are named utility partners; Paducah Power System is named as a coalition partner without a specified functional role. 1.8 GW utility capacity, 1.2+ GW compute. Completion timeline is inconsistent across otherwise-reliable sources (initial operations ~2028; full build-out cited as either 2031 or 2032). Same-day reactions: Gov. Andy Beshear's office said it had not been briefed and had questions on power, environmental impact, jobs, and local tax benefit; Senate candidate Charles Booker raised cost and health/environmental concerns; Paducah's mayor and Kentucky's federal delegation were supportive.",
       "source_url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
       "source_title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
       "captured_at": "2026-11-26",
       "acreage": 600,
-      "power_mw": 1800,
+      "power_mw": null,
       "offtaker": null,
       "serving_utility": "Big Rivers Electric Corporation",
       "at_a_glance": {
         "jobs": "~8,000 construction / 600 permanent",
-        "energy": "1.8 GW utility capacity; up to 4.6 GW dedicated generation (gas + battery)"
+        "energy": "Up to 1.8 GW utility capacity; over 1.2 GW compute; up to 2 GW gas generation plus up to 2.6 GW battery storage, planned by 2032."
       },
       "serving_utility_signatory_id": "big-rivers-electric-corporation",
       "field_evidence": {
@@ -11455,27 +11586,25 @@
           ]
         },
         "power_mw": {
-          "value": 1800,
-          "status": "supported",
+          "value": null,
+          "value_as_stated": null,
+          "status": "unverified",
           "basis": "source_review",
-          "scope": "Paducah campus at full construction in 2032; utility capacity distinguished from compute capacity and generation",
+          "scope": "Paducah campus utility capacity at full construction in 2032",
           "unit": "MW",
           "source_unit": "GW",
-          "currency": null,
-          "job_category": null,
           "as_of": "2026-07-29",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "1,800MW is the converted upper bound for campus utility capacity; do not substitute 1.2GW compute or 4.6GW generation.",
+          "checked_at": "2026-11-29",
+          "limitation": "Legacy figure 1800 MW reclassified as electrical capacity mw; see that field and its source. No additional unclassified capacity is recorded.",
           "sources": [
             {
               "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
               "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
-              "quote": "Once fully constructed in 2032, the campus will support up to 1.8 gigawatts (GW) of utility capacity and over 1.2 GW of compute capacity — backed by up to 4.6 GW of dedicated generation resources",
-              "published_at": null
+              "quote": "Once fully constructed in 2032, the campus will support up to 1.8 gigawatts (GW) of utility capacity and over 1.2 GW of compute capacity — backed by up to 4.6 GW of dedicated generation resources paid for and built specifically for the project, protecting customers from costs and fulfilling President Trump’s Ratepayer Protection Pledge.",
+              "published_at": "2026-07-29"
             }
-          ],
-          "value_as_stated": "up to 1.8 gigawatts (GW)"
+          ]
         },
         "acreage": {
           "value": 600,
@@ -11543,10 +11672,76 @@
               "published_at": null
             }
           ]
+        },
+        "electrical_capacity_mw": {
+          "value": 1800,
+          "value_as_stated": "up to 1.8 GW",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Paducah campus utility capacity at full construction in 2032",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-07-29",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Source says utility capacity; upper bound, not current use. Project subject to negotiation and execution of definitive documentation.",
+          "sources": [
+            {
+              "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+              "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
+              "quote": "Once fully constructed in 2032, the campus will support up to 1.8 gigawatts (GW) of utility capacity and over 1.2 GW of compute capacity — backed by up to 4.6 GW of dedicated generation resources paid for and built specifically for the project, protecting customers from costs and fulfilling President Trump’s Ratepayer Protection Pledge.",
+              "published_at": "2026-07-29"
+            }
+          ]
+        },
+        "it_capacity_mw": {
+          "value": 1200,
+          "value_as_stated": "over 1.2 GW",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Paducah campus compute capacity at full construction in 2032",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-07-29",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Source gives a lower bound, not an exact total. Project subject to definitive documentation.",
+          "sources": [
+            {
+              "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+              "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
+              "quote": "Once fully constructed in 2032, the campus will support up to 1.8 gigawatts (GW) of utility capacity and over 1.2 GW of compute capacity — backed by up to 4.6 GW of dedicated generation resources paid for and built specifically for the project, protecting customers from costs and fulfilling President Trump’s Ratepayer Protection Pledge.",
+              "published_at": "2026-07-29"
+            }
+          ]
+        },
+        "generation_capacity_mw": {
+          "value": 2000,
+          "value_as_stated": "up to 2 GW",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "NextEra planned natural-gas generation associated with Paducah campus",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-07-29",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Source also includes up to 2.6 GW battery storage in its 4.6 GW dedicated-resource figure; storage is not added to this generation field. Project subject to definitive documentation.",
+          "sources": [
+            {
+              "url": "https://newsroom.nexteraenergy.com/2026-07-29-DOE-Site-in-Western-Kentucky-Revitalized-with-Data-Center-Campus-and-Dedicated-Energy-Project,-Creating-Jobs-and-Protecting-Residents-and-Businesses-from-Costs",
+              "title": "NextEra Energy / Brookfield / DOE -- DOE Site in Western Kentucky Revitalized with Data Center Campus and Dedicated Energy Project",
+              "quote": "DOE also selected NextEra Energy to build and own the dedicated generation resources to power the campus, including up to 2 GW of natural gas and up to 2.6 GW of battery energy storage systems.",
+              "published_at": "2026-07-29"
+            }
+          ]
         }
       },
       "construction_jobs": 8000,
-      "operational_jobs": 600
+      "operational_jobs": 600,
+      "electrical_capacity_mw": 1800,
+      "it_capacity_mw": 1200,
+      "generation_capacity_mw": 2000
     },
     {
       "id": "aws-ashburn-gwu-va",
@@ -12400,6 +12595,16 @@
           "upcoming": false,
           "source_url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
           "source_title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project"
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "news",
+          "title": "Google announces Wyoming data center with contracted 702 MW fuel-cell development",
+          "summary": "Google describes a contracted AEP fuel-cell development and a $17 billion statewide investment, without a campus cost allocation. The announcement does not name Tembo or Switchgrass; its existing linkage to this record remains unverified.",
+          "authority": "Google",
+          "upcoming": false,
+          "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+          "source_title": "Google — Our first data center in Wyoming"
         }
       ],
       "project_page_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
@@ -12447,8 +12652,51 @@
               "published_at": null
             }
           ]
+        },
+        "generation_capacity_mw": {
+          "value": null,
+          "value_as_stated": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Google Wyoming announcement; contracted AEP fuel-cell development, planned capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "as_of": "2026-11-05",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Google states a contracted 702 MW fuel-cell development for its Wyoming project but does not identify Tembo, Switchgrass or Jupiter Star. That individual-site linkage could not be verified from a primary filing; the site generation field remains empty. No electrical demand or IT capacity is established.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+              "title": "Google — Our first data center in Wyoming",
+              "quote": "The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS)",
+              "published_at": "2026-11-05"
+            }
+          ]
+        },
+        "updates[1].summary": {
+          "value": "Google describes a contracted AEP fuel-cell development and a $17 billion statewide investment, without a campus cost allocation. The announcement does not name Tembo or Switchgrass; its existing linkage to this record remains unverified.",
+          "value_as_stated": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Google announcement; individual-site linkage unverified",
+          "unit": "text",
+          "source_unit": "text",
+          "as_of": "2026-11-05",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Publication/announcement date, not commissioning date. This primary announcement does not name the individual site.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+              "title": "Google — Our first data center in Wyoming",
+              "quote": "The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS)",
+              "published_at": "2026-11-05"
+            }
+          ]
         }
-      }
+      },
+      "generation_capacity_mw": null
     },
     {
       "id": "meta-mason-county-ky",
@@ -13109,11 +13357,11 @@
       "announced_year": 2026,
       "announced_date": "2026-11-02",
       "acreage": 747,
-      "power_mw": 6000,
+      "power_mw": null,
       "source_url": "https://www.cochise.az.gov/1014/Data-Centers",
       "source_title": "Cochise County — SU26-22 application status, November 6, 2026",
       "captured_at": "2026-11-07",
-      "notes": "Tombstone Resources submitted application SU26-22 on October 30; Cochise County disclosed it on November 2. The applicant proposes nine computing buildings in four phases with 6 GW demand at full build-out. The county identifies these as unverified applicant estimates and has made no approval decision. DCD identifies Tombstone Resources as a SpaceXAI affiliate; the applicant’s community-meeting statement names SpaceX. Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Tombstone Resources submitted application SU26-22 on October 30; Cochise County disclosed it on November 2. The applicant proposes nine computing buildings in four phases with 6 GW demand at full build-out. The county identifies these as unverified applicant estimates and has made no approval decision. DCD identifies Tombstone Resources as a SpaceXAI affiliate; the applicant’s community-meeting statement names SpaceX.",
       "updates": [
         {
           "date": "2026-11-06",
@@ -13125,27 +13373,25 @@
       ],
       "field_evidence": {
         "power_mw": {
-          "value": 6000,
-          "status": "supported",
+          "value": null,
+          "value_as_stated": null,
+          "status": "unverified",
           "basis": "source_review",
-          "scope": "Proposed SU26-22 campus; applicant estimate at full build-out; pending review",
+          "scope": "Proposed SU26-22 campus; applicant estimate at full build-out, pending county review",
           "unit": "MW",
           "source_unit": "GW",
-          "currency": null,
-          "job_category": null,
           "as_of": "2026-11-12",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "6GW equals 6,000MW; county explicitly labels it estimated electrical demand and applicant-provided, not independently verified or approved.",
+          "checked_at": "2026-11-29",
+          "limitation": "Legacy figure 6000 MW reclassified as electrical capacity mw; see that field and its source. No additional unclassified capacity is recorded.",
           "sources": [
             {
               "url": "https://www.cochise.az.gov/1014/Data-Centers",
               "title": "Cochise County — SU26-22 application status, November 6, 2026",
-              "quote": "with an estimated electrical demand of 6 gigawatts at full build-out",
-              "published_at": null
+              "quote": "According to information submitted by the applicant, the proposed development includes up to nine computing buildings constructed in four phases, with an estimated electrical demand of 6 gigawatts at full build-out.",
+              "published_at": "2026-11-12"
             }
-          ],
-          "value_as_stated": "estimated electrical demand of 6 gigawatts at full build-out"
+          ]
         },
         "acreage": {
           "value": 747,
@@ -13169,8 +13415,30 @@
             }
           ],
           "value_as_stated": "approximately 747 acres"
+        },
+        "electrical_capacity_mw": {
+          "value": 6000,
+          "value_as_stated": "estimated 6 GW at full build-out",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Proposed SU26-22 campus; applicant estimate at full build-out, pending county review",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-11-12",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "County posts applicant-provided information; not independently verified or approved. County page last updated November 12, 2026.",
+          "sources": [
+            {
+              "url": "https://www.cochise.az.gov/1014/Data-Centers",
+              "title": "Cochise County — SU26-22 application status, November 6, 2026",
+              "quote": "According to information submitted by the applicant, the proposed development includes up to nine computing buildings constructed in four phases, with an estimated electrical demand of 6 gigawatts at full build-out.",
+              "published_at": "2026-11-12"
+            }
+          ]
         }
-      }
+      },
+      "electrical_capacity_mw": 6000
     },
     {
       "id": "meta-mesa-az",
@@ -14796,8 +15064,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-11-29",
+          "limitation": "Crusoe primary release calls this a 1 GW data-center campus, but that label alone does not distinguish electrical demand, IT/compute or generation capacity.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
@@ -14805,7 +15073,8 @@
               "quote": null,
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": null
         },
         "acreage": {
           "value": 270,

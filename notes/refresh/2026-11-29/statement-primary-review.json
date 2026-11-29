@@ -1,0 +1,184 @@
+{
+  "reviewed_at": "2026-11-29",
+  "method": "Fetched the four exact primary URLs with scripts/probe.py and inspected the readable cached text. No search queries, record edits, or judgment changes were made. Quotations below are literal source text; scope is limited to what the source names.",
+  "sources": [
+    {
+      "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+      "final_url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+      "status": 200,
+      "capture_date": "2026-11-29",
+      "text_sha256": "c67f48f74419984f0d1baca151e305314c7595ae9224a6674521303b99e08d80",
+      "publication_date": "2026-04-14",
+      "explicitly_named_places": ["Cheyenne", "Wyoming"],
+      "source_excerpt": "CHEYENNE, Wyo.-April 14, 2026-Microsoft Corp. on Tuesday announced its intent to purchase approximately 3,200 acres of land to develop a datacenter in Cheyenne, Wyoming."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "status": 200,
+      "capture_date": "2026-11-29",
+      "text_sha256": "ebe6b9001acc2f6ace446b89d46040b1be911462e075f7db0425ab7b847a4824",
+      "publication_date": "2026-02-23",
+      "updated_date": "2026-08-18",
+      "explicitly_named_places": ["Caddo Parish", "Bossier Parish", "Shreveport", "northwest Louisiana"],
+      "source_excerpt": "Amazon today announced it is increasing its planned investment in northwest Louisiana to $18 billion, expanding the scope of its data center campuses across Caddo and Bossier Parishes to a third planned campus in Shreveport."
+    },
+    {
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "final_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "status": 200,
+      "capture_date": "2026-11-29",
+      "text_sha256": "a86c2330fc149a108387cb7674a3981c1bdac454c9ebde6e0a83fe5a140ab91f",
+      "publication_date": "2026-04-09",
+      "explicitly_named_places": ["Mississippi", "Madison County", "Warren County", "Hinds County", "Canton"],
+      "source_excerpt": "Today, we're proud to share that our total statewide planned investment has reached $25 billion, with plans to create 2,000 high-skilled jobs across all our Mississippi data center operations."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/",
+      "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/",
+      "status": 200,
+      "capture_date": "2026-11-29",
+      "text_sha256": "63f55a1f4fa1335def33f983a72bde9688ba10591b5425e56c770e3cd530c07e",
+      "publication_date": "2026-04-30",
+      "explicitly_named_places": ["Muskogee", "Stillwater", "Oklahoma"],
+      "source_excerpt": "This new collaboration will support our under-construction data center campuses in Muskogee and Stillwater."
+    }
+  ],
+  "records": [
+    {
+      "id": "microsoft-infrastructure-cheyenne-offsite",
+      "field": "statement",
+      "original_quote": "Microsoft has committed over $68M in completed and future off-site infrastructure improvements across Cheyenne.",
+      "current_quote": "Microsoft has committed over $68M in completed and future off-site infrastructure improvements across Cheyenne.",
+      "source_url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+      "disposition": "verified_exact_primary",
+      "scope": "Citywide Cheyenne off-site improvements; the passage does not allocate an amount to an individual campus.",
+      "exact_excerpt": "Microsoft has committed over $68M in completed and future off-site infrastructure improvements across Cheyenne.",
+      "source_publication_date": "2026-04-14",
+      "limitations": "The source establishes a company commitment, not a formal agreement."
+    },
+    {
+      "id": "microsoft-cheyenne-wy-infrastructure-offsite",
+      "field": "statement",
+      "original_quote": "Microsoft has committed over $68M in completed and future off-site infrastructure improvements across Cheyenne.",
+      "current_quote": "Microsoft has committed over $68M in completed and future off-site infrastructure improvements across Cheyenne.",
+      "source_url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+      "disposition": "verified_exact_primary",
+      "scope": "Citywide Cheyenne off-site improvements; source discusses Cheyenne expansion and an existing footprint, but does not allocate the $68M to this single project record.",
+      "exact_excerpt": "Microsoft has committed over $68M in completed and future off-site infrastructure improvements across Cheyenne.",
+      "source_publication_date": "2026-04-14",
+      "limitations": "The source establishes a company commitment, not a formal agreement."
+    },
+    {
+      "id": "amazon-caddo-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "current_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "disposition": "verified_exact_primary_collective_scope",
+      "scope": "Amazon's northwest-Louisiana campus program, whose page explicitly names Caddo and Bossier Parishes; quote does not assign a separate cost share to Caddo.",
+      "exact_excerpt": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "source_publication_date": "2026-02-23",
+      "limitations": "The page was updated 2026-08-18; its stated original-publication date matches the record, but the current page describes an expanded three-campus program."
+    },
+    {
+      "id": "amazon-bossier-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "current_quote": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "disposition": "verified_exact_primary_collective_scope",
+      "scope": "Amazon's northwest-Louisiana campus program, whose page explicitly names Caddo and Bossier Parishes; quote does not assign a separate cost share to Bossier.",
+      "exact_excerpt": "Amazon has worked with the local utility, Southwestern Electric Power Company (SWEPCO), to ensure we pay 100% of the costs associated with our new data center campus in Louisiana. This includes covering all expenses for new energy infrastructure and upgrades required to serve the data centers.",
+      "source_publication_date": "2026-02-23",
+      "limitations": "The page was updated 2026-08-18; its stated original-publication date matches the record, but the current page describes an expanded three-campus program."
+    },
+    {
+      "id": "amazon-vicksburg-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "current_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "disposition": "verified_exact_primary_collective_scope",
+      "scope": "Collective new Amazon data-center campuses in Mississippi. The page names Warren County, but the quotation supplies no Vicksburg-specific allocation or agreement term.",
+      "exact_excerpt": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "source_publication_date": "2026-04-09",
+      "limitations": "Do not read the statewide/company assertion as a site-specific finding."
+    },
+    {
+      "id": "amazon-clinton-ms-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "current_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "disposition": "verified_exact_primary_collective_scope",
+      "scope": "Collective new Amazon data-center campuses in Mississippi; the page explicitly names Hinds County, but the quotation supplies no Clinton-specific allocation or agreement term.",
+      "exact_excerpt": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "source_publication_date": "2026-04-09",
+      "limitations": "Do not read the statewide/company assertion as a site-specific finding."
+    },
+    {
+      "id": "amazon-ridgeland-energy-pay-100pct-2026",
+      "field": "statement",
+      "original_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "current_quote": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "disposition": "verified_exact_primary_collective_scope",
+      "scope": "Collective new Amazon data-center campuses in Mississippi; the page explicitly names Madison County, but the quotation supplies no Ridgeland-specific allocation or agreement term.",
+      "exact_excerpt": "Amazon has worked with Entergy Mississippi to ensure we pay 100% of the costs associated with our new data center campuses, covering all expenses for new energy infrastructure and upgrades that also strengthen overall grid reliability for all customers.",
+      "source_publication_date": "2026-04-09",
+      "limitations": "Do not read the statewide/company assertion as a site-specific finding."
+    },
+    {
+      "id": "amazon-mississippi-infrastructure-zapolsky-2026",
+      "field": "statement",
+      "original_quote": "We're covering all our energy expenses, increasing our investment in Madison County, expanding into Warren County, and transforming a former manufacturing plant in Hinds County—producing reliable infrastructure that will serve Mississippi for generations.",
+      "current_quote": "We're covering all our energy expenses, increasing our investment in Madison County, expanding into Warren County, and transforming a former manufacturing plant in Hinds County—producing reliable infrastructure that will serve Mississippi for generations.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "disposition": "verified_exact_primary_collective_scope",
+      "scope": "Company executive's Mississippi-wide statement naming Madison, Warren, and Hinds Counties; it does not name or quantify an allocation for the record's Canton project.",
+      "exact_excerpt": "We're covering all our energy expenses, increasing our investment in Madison County, expanding into Warren County, and transforming a former manufacturing plant in Hinds County—producing reliable infrastructure that will serve Mississippi for generations.",
+      "source_publication_date": "2026-04-09",
+      "limitations": "Treat as collective company context, not a Canton-specific undertaking."
+    },
+    {
+      "id": "google-muskogee-county-ok-infrastructure-costs-2026",
+      "field": "statement",
+      "original_quote": "Under the new agreement, we’re making a long-term financial commitment to pay for the infrastructure built to serve our growth.",
+      "current_quote": "Under the new agreement, we’re making a long-term financial commitment to pay for the infrastructure built to serve our growth.",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/",
+      "disposition": "verified_exact_primary_shared_agreement",
+      "scope": "One Google/OG&E collaboration supporting under-construction campuses in Muskogee and Stillwater; source explicitly names both, but does not allocate costs by campus.",
+      "exact_excerpt": "Under the new agreement, we're making a long-term financial commitment to pay for the infrastructure built to serve our growth.",
+      "source_publication_date": "2026-04-30",
+      "limitations": "Source supports the shared agreement and named cities, not a separate Muskogee-only amount or term."
+    },
+    {
+      "id": "google-stillwater-ok-infrastructure-costs-2026",
+      "field": "statement",
+      "original_quote": "Under the new agreement, we’re making a long-term financial commitment to pay for the infrastructure built to serve our growth.",
+      "current_quote": "Under the new agreement, we’re making a long-term financial commitment to pay for the infrastructure built to serve our growth.",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement/",
+      "disposition": "verified_exact_primary_shared_agreement",
+      "scope": "One Google/OG&E collaboration supporting under-construction campuses in Muskogee and Stillwater; source explicitly names both, but does not allocate costs by campus.",
+      "exact_excerpt": "Under the new agreement, we're making a long-term financial commitment to pay for the infrastructure built to serve our growth.",
+      "source_publication_date": "2026-04-30",
+      "limitations": "Source supports the shared agreement and named cities, not a separate Stillwater-only amount or term."
+    }
+  ],
+  "unresolved_conflicts": [
+    {
+      "records": ["microsoft-infrastructure-cheyenne-offsite", "microsoft-cheyenne-wy-infrastructure-offsite"],
+      "conflict": "Duplicate quotations/source URL differ in source title, publication-date completeness, project linkage, and formal_agreement value.",
+      "primary_evidence": "The page identifies itself as Microsoft Source, dates the announcement April 14, 2026, and says Microsoft has committed; it does not call the commitment a formal agreement.",
+      "recommendation": "Preserve the exact quotation but resolve metadata/project-linkage duplication separately. Do not use this source alone to establish formal_agreement."
+    }
+  ],
+  "counts": {
+    "primary_urls_fetched": 4,
+    "search_queries": 0,
+    "record_fields_reviewed": 10,
+    "exact_primary_text_verified": 10,
+    "site_specific_cost_allocations_verified": 0
+  }
+}

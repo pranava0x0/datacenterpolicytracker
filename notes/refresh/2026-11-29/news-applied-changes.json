@@ -1,0 +1,550 @@
+[
+  {
+    "record_id": "google-cheyenne-tembo-wy",
+    "before": {
+      "id": "google-cheyenne-tembo-wy",
+      "company_slug": "google",
+      "name": "Project Tembo (formerly Project Jade), Switchgrass Industrial Park",
+      "city": "Cheyenne",
+      "state": "WY",
+      "country": "US",
+      "lat": 41.1399,
+      "lon": -104.8202,
+      "status": "announced",
+      "announced_year": 2026,
+      "notes": "Formerly Project Jade, a 2.7-gigawatt data center campus about 8 miles south of Cheyenne. A June 30, 2026 site-plan amendment filed with Laramie County names Jupiter Star Holdings, LLC, a wholly owned Google subsidiary, as builder of the facilities; planning documents describe a 716-acre campus with a planned completion date of 2031. The earlier developer of record, Crusoe, left the project (see crusoe-cheyenne-wy). On November 5, Google announced a long-term $17 billion Wyoming investment alongside its first data center in the state. The announcement does not separately allocate campus construction costs. Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "source_url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+      "source_title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project (Jul 8, 2026)",
+      "captured_at": "2026-11-07",
+      "acreage": 716.0,
+      "power_mw": 2700.0,
+      "updates": [
+        {
+          "date": "2026-06-30",
+          "kind": "filing",
+          "title": "Laramie County site-plan amendment names Google subsidiary as builder of Project Tembo",
+          "summary": "A June 30 site-plan amendment filed with Laramie County Planning and Development identifies Jupiter Star Holdings, LLC, a wholly owned subsidiary of Google, as the builder, for a 716-acre campus in the Switchgrass Industrial Park with a planned completion date of 2031.",
+          "authority": "Laramie County Planning and Development",
+          "upcoming": false,
+          "source_url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+          "source_title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project"
+        }
+      ],
+      "project_page_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "field_evidence": {
+        "power_mw": {
+          "value": 2700.0,
+          "status": "unverified",
+          "basis": "unmatched",
+          "scope": null,
+          "unit": "MW",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "sources": [
+            {
+              "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+              "title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project (Jul 8, 2026)",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "acreage": {
+          "value": 716.0,
+          "status": "unverified",
+          "basis": "number_match",
+          "scope": null,
+          "unit": "acres",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "sources": [
+            {
+              "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+              "title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project (Jul 8, 2026)",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "id": "google-cheyenne-tembo-wy",
+      "company_slug": "google",
+      "name": "Project Tembo (formerly Project Jade), Switchgrass Industrial Park",
+      "city": "Cheyenne",
+      "state": "WY",
+      "country": "US",
+      "lat": 41.1399,
+      "lon": -104.8202,
+      "status": "announced",
+      "announced_year": 2026,
+      "notes": "Formerly Project Jade, a 2.7-gigawatt data center campus about 8 miles south of Cheyenne. A June 30, 2026 site-plan amendment filed with Laramie County names Jupiter Star Holdings, LLC, a wholly owned Google subsidiary, as builder of the facilities; planning documents describe a 716-acre campus with a planned completion date of 2031. The earlier developer of record, Crusoe, left the project (see crusoe-cheyenne-wy). On November 5, Google announced a long-term $17 billion Wyoming investment alongside its first data center in the state. The announcement does not separately allocate campus construction costs. Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "source_url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+      "source_title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project (Jul 8, 2026)",
+      "captured_at": "2026-11-07",
+      "acreage": 716.0,
+      "power_mw": 2700.0,
+      "updates": [
+        {
+          "date": "2026-06-30",
+          "kind": "filing",
+          "title": "Laramie County site-plan amendment names Google subsidiary as builder of Project Tembo",
+          "summary": "A June 30 site-plan amendment filed with Laramie County Planning and Development identifies Jupiter Star Holdings, LLC, a wholly owned subsidiary of Google, as the builder, for a 716-acre campus in the Switchgrass Industrial Park with a planned completion date of 2031.",
+          "authority": "Laramie County Planning and Development",
+          "upcoming": false,
+          "source_url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+          "source_title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project"
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "news",
+          "title": "Google announces Wyoming data center with contracted 702 MW fuel-cell development",
+          "summary": "Google describes a contracted AEP fuel-cell development and a $17 billion statewide investment, without a campus cost allocation. The announcement does not name Tembo or Switchgrass; its existing linkage to this record remains unverified.",
+          "authority": "Google",
+          "upcoming": false,
+          "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+          "source_title": "Google — Our first data center in Wyoming"
+        }
+      ],
+      "project_page_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+      "field_evidence": {
+        "power_mw": {
+          "value": 2700.0,
+          "status": "unverified",
+          "basis": "unmatched",
+          "scope": null,
+          "unit": "MW",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "sources": [
+            {
+              "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+              "title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project (Jul 8, 2026)",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "acreage": {
+          "value": 716.0,
+          "status": "unverified",
+          "basis": "number_match",
+          "scope": null,
+          "unit": "acres",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "sources": [
+            {
+              "url": "https://cowboystatedaily.com/2026/07/08/google-revealed-as-owner-of-wyomings-largest-data-center-now-project-tembo/",
+              "title": "Cowboy State Daily — Say Hello To Google, The Mystery Owner Behind Wyoming's Largest Data Center Project (Jul 8, 2026)",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "generation_capacity_mw": {
+          "value": null,
+          "value_as_stated": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Google Wyoming announcement; contracted AEP fuel-cell development, planned capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "as_of": "2026-11-05",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Google states a contracted 702 MW fuel-cell development for its Wyoming project but does not identify Tembo, Switchgrass or Jupiter Star. That individual-site linkage could not be verified from a primary filing; the site generation field remains empty. No electrical demand or IT capacity is established.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+              "title": "Google — Our first data center in Wyoming",
+              "quote": "The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS)",
+              "published_at": "2026-11-05"
+            }
+          ]
+        },
+        "updates[1].summary": {
+          "value": "Google describes a contracted AEP fuel-cell development and a $17 billion statewide investment, without a campus cost allocation. The announcement does not name Tembo or Switchgrass; its existing linkage to this record remains unverified.",
+          "value_as_stated": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Google announcement; individual-site linkage unverified",
+          "unit": "text",
+          "source_unit": "text",
+          "as_of": "2026-11-05",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Publication/announcement date, not commissioning date. This primary announcement does not name the individual site.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/",
+              "title": "Google — Our first data center in Wyoming",
+              "quote": "The project is contracted with AEP to feature a first-of-its-kind, commercial-scale, 702 MW fuel cell development with carbon capture and storage (CCS)",
+              "published_at": "2026-11-05"
+            }
+          ]
+        }
+      },
+      "generation_capacity_mw": null
+    },
+    "disposition": "702 MW source figure retained in quotation, not assigned to this campus; primary identity linkage remains unverified."
+  },
+  {
+    "record_id": "amazon-vicksburg-ms",
+    "before": {
+      "id": "amazon-vicksburg-ms",
+      "company_slug": "amazon",
+      "name": "AWS Warren County Data Center",
+      "city": "Vicksburg",
+      "state": "MS",
+      "country": "US",
+      "lat": 32.3526,
+      "lon": -90.8779,
+      "status": "announced",
+      "announced_year": 2025,
+      "claimed_investment_usd": 3000000000,
+      "claimed_jobs": 200,
+      "notes": "Amazon announced at least $3B for a Warren County campus on November 20, 2025. The announcement projects at least 200 campus jobs plus more than 300 additional full-time-equivalent positions in the Warren County community. Amazon also committed $150,000 to a Warren County Community Fund administered by ChangeX, with grants up to $10,000. The original campus announcement predates Amazon’s March 2026 pledge signature; the April 9, 2026 release reports a later statewide investment update.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+      "source_title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
+      "captured_at": "2026-11-28",
+      "offtaker": "AWS",
+      "announced_date": "2025-11-20",
+      "at_a_glance": {
+        "community_grants": "$150,000 Warren County Community Fund committed; grants up to $10,000",
+        "energy": "100% electricity cost coverage claimed (Entergy Mississippi) — contested by May 2026 Synapse ratepayer report"
+      },
+      "serving_utility": "Entergy Mississippi",
+      "serving_utility_signatory_id": "entergy-corporation",
+      "updates": [
+        {
+          "date": "2025-11-20",
+          "kind": "news",
+          "title": "Gov. Reeves announces Amazon plans $3B data center campus in Warren County",
+          "authority": "Office of Gov. Tate Reeves",
+          "upcoming": false,
+          "source_url": "https://governorreeves.ms.gov/?p=1566",
+          "source_title": "Governor Tate Reeves — Amazon $3 billion Warren County data center announcement"
+        },
+        {
+          "date": "2026-04-09",
+          "kind": "news",
+          "title": "Amazon publishes a statewide Mississippi investment update",
+          "upcoming": false,
+          "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+          "source_title": "Amazon Newsroom — $25 billion Mississippi data centers"
+        },
+        {
+          "date": "2026-09-16",
+          "kind": "hearing",
+          "title": "Community meeting on Amazon data center set for Sept. 16 at Hinds Community College",
+          "summary": "A community meeting on the Amazon data center project was scheduled for Wednesday, Sept. 16.",
+          "upcoming": false,
+          "source_url": "https://vicksburgnews.com/?p=377090",
+          "source_title": "Vicksburg News — Amazon data center community meeting, September 2026"
+        }
+      ],
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": 3000000000,
+          "status": "unverified",
+          "basis": "number_match",
+          "scope": null,
+          "unit": "USD",
+          "source_unit": null,
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+              "title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
+              "quote": null,
+              "published_at": null
+            },
+            {
+              "url": "https://governorreeves.ms.gov/?p=1566",
+              "title": null,
+              "quote": null,
+              "published_at": null
+            },
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+              "title": null,
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "claimed_jobs": {
+          "value": 200,
+          "status": "unverified",
+          "basis": "number_match",
+          "scope": null,
+          "unit": "jobs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+              "title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
+              "quote": null,
+              "published_at": null
+            },
+            {
+              "url": "https://governorreeves.ms.gov/?p=1566",
+              "title": null,
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "id": "amazon-vicksburg-ms",
+      "company_slug": "amazon",
+      "name": "AWS Warren County Data Center",
+      "city": "Vicksburg",
+      "state": "MS",
+      "country": "US",
+      "lat": 32.3526,
+      "lon": -90.8779,
+      "status": "announced",
+      "announced_year": 2025,
+      "claimed_investment_usd": 3000000000,
+      "claimed_jobs": 200,
+      "notes": "Amazon announced at least $3B for a Warren County campus on November 20, 2025. The announcement projects at least 200 campus jobs plus more than 300 additional full-time-equivalent positions in the Warren County community. Amazon also committed $150,000 to a Warren County Community Fund administered by ChangeX, with grants up to $10,000. The original campus announcement predates Amazon’s March 2026 pledge signature; the April 9, 2026 release reports a later statewide investment update.",
+      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+      "source_title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
+      "captured_at": "2026-11-28",
+      "offtaker": "AWS",
+      "announced_date": "2025-11-20",
+      "at_a_glance": {
+        "community_grants": "$150,000 Warren County Community Fund committed; grants up to $10,000",
+        "energy": "100% electricity cost coverage claimed (Entergy Mississippi) — contested by May 2026 Synapse ratepayer report"
+      },
+      "serving_utility": "Entergy Mississippi",
+      "serving_utility_signatory_id": "entergy-corporation",
+      "updates": [
+        {
+          "date": "2025-11-20",
+          "kind": "news",
+          "title": "Gov. Reeves announces Amazon plans $3B data center campus in Warren County",
+          "authority": "Office of Gov. Tate Reeves",
+          "upcoming": false,
+          "source_url": "https://governorreeves.ms.gov/?p=1566",
+          "source_title": "Governor Tate Reeves — Amazon $3 billion Warren County data center announcement"
+        },
+        {
+          "date": "2026-04-09",
+          "kind": "news",
+          "title": "Amazon publishes a statewide Mississippi investment update",
+          "upcoming": false,
+          "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+          "source_title": "Amazon Newsroom — $25 billion Mississippi data centers"
+        },
+        {
+          "date": "2026-09-16",
+          "kind": "hearing",
+          "title": "Community meeting on Amazon data center set for Sept. 16 at Hinds Community College",
+          "summary": "A community meeting on the Amazon data center project was scheduled for Wednesday, Sept. 16.",
+          "upcoming": false,
+          "source_url": "https://vicksburgnews.com/?p=377090",
+          "source_title": "Vicksburg News — Amazon data center community meeting, September 2026"
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "news",
+          "title": "Amazon reports opening of Warren County school learning space",
+          "summary": "Amazon reports that it and the Vicksburg Warren School District opened a Think Big Space at Warren Central Intermediate School earlier in November. The exact opening day is not stated; November 18 is the live-blog entry date.",
+          "authority": "Amazon / Vicksburg Warren School District",
+          "upcoming": false,
+          "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+          "source_title": "Amazon — November 18 Warren County community update"
+        }
+      ],
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": 3000000000,
+          "status": "unverified",
+          "basis": "number_match",
+          "scope": null,
+          "unit": "USD",
+          "source_unit": null,
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+              "title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
+              "quote": null,
+              "published_at": null
+            },
+            {
+              "url": "https://governorreeves.ms.gov/?p=1566",
+              "title": null,
+              "quote": null,
+              "published_at": null
+            },
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+              "title": null,
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "claimed_jobs": {
+          "value": 200,
+          "status": "unverified",
+          "basis": "number_match",
+          "scope": null,
+          "unit": "jobs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-11-28",
+          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+              "title": "Amazon Newsroom — $3 billion Warren County campus (November 20, 2025)",
+              "quote": null,
+              "published_at": null
+            },
+            {
+              "url": "https://governorreeves.ms.gov/?p=1566",
+              "title": null,
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "updates[3].summary": {
+          "value": "Amazon reports that it and the Vicksburg Warren School District opened a Think Big Space at Warren Central Intermediate School earlier in November. The exact opening day is not stated; November 18 is the live-blog entry date.",
+          "value_as_stated": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Warren Central Intermediate School, Vicksburg; company report of a community education space, not a data-center capacity change",
+          "unit": "text",
+          "source_unit": "text",
+          "as_of": "2026-11-18",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Entry dated November 18, 2026; page-level Published date is November 23. Exact opening date is not stated.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+              "title": "Amazon — November 18 Warren County community update",
+              "quote": "Earlier this month, Amazon and the Vicksburg Warren School District opened a new Amazon Think Big Space at Warren Central Intermediate School in Vicksburg, Mississippi. It is the first Think Big Space in Warren County and Amazon’s first outdoor Think Big Space.",
+              "published_at": "2026-11-18"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "record_id": "gb-brookfield-drax-north-yorkshire",
+    "before": null,
+    "after": {
+      "id": "gb-brookfield-drax-north-yorkshire",
+      "company_slug": "brookfield",
+      "name": "Drax Power Station AI data centre partnership",
+      "city": "Drax, North Yorkshire",
+      "country": "GB",
+      "subdivision": "GB-ENG",
+      "locality": "North Yorkshire",
+      "status": "announced",
+      "announced_year": 2026,
+      "announced_date": "2026-11-03",
+      "captured_at": "2026-11-29",
+      "source_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+      "source_title": "Drax — Strategic partnership for GW-scale data centre (RNS 5051B)",
+      "project_page_url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+      "power_mw": 1000,
+      "it_capacity_mw": 100,
+      "notes": "Drax says it signed a strategic-partnership agreement with Brookfield and Radiant, targeting more than 1 GW of data-centre capacity on the power-station estate. Phase 1 targets up to 100 MW of compute capacity from early 2028, subject to planning and regulatory approvals, a tenant, commercial agreements and a final investment decision. An additional 500 MW in 2028–2031 is an ambition to develop options, not a committed capacity contract. The station’s 4 GW of grid access and 2.6 GW of existing generation are not recorded as data-centre demand or dedicated new generation; potential investment over £20 billion includes chips and is not treated as campus construction cost.",
+      "field_evidence": {
+        "power_mw": {
+          "value": 1000,
+          "value_as_stated": "more than 1 GW target (type not stated)",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Drax Power Station estate; overall data-centre partnership target, not an approved or operating campus",
+          "unit": "MW",
+          "source_unit": "GW",
+          "as_of": "2026-11-03",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "The source does not specify electrical versus IT basis for the overall >1 GW target. Signed partnership does not establish a tenant capacity contract or final investment decision.",
+          "sources": [
+            {
+              "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+              "title": "Drax — Strategic partnership for GW-scale data centre (RNS 5051B)",
+              "quote": "Strategic partnership targeting development of >1GW data centre at Drax Power Station",
+              "published_at": "2026-11-03"
+            }
+          ]
+        },
+        "it_capacity_mw": {
+          "value": 100,
+          "value_as_stated": "up to 100 MW (Phase 1 target)",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Drax estate Phase 1 only; target for commercial operations from early 2028",
+          "unit": "MW",
+          "source_unit": "MW",
+          "as_of": "2026-11-03",
+          "event_date": null,
+          "checked_at": "2026-11-29",
+          "limitation": "Conditional target, subject to consents, tenant, commercial agreements and final investment decision. This is not the whole-campus >1 GW figure.",
+          "sources": [
+            {
+              "url": "https://www.drax.com/news/strategic-partnership-for-gw-scale-data-centre/",
+              "title": "Drax — Strategic partnership for GW-scale data centre (RNS 5051B)",
+              "quote": "Phase 1 targets a data centre with up to 100MW of compute capacity",
+              "published_at": "2026-11-03"
+            }
+          ]
+        }
+      }
+    }
+  }
+]

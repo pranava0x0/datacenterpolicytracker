@@ -793,3 +793,18 @@ reviews should check where a record is discoverable, not only its text.
 | Luna priority numeric review | Yes | Covered 39 fields on 12 large projects with 14 primary page attempts; found job-category sums and generation/IT-capacity mismatches. Parent removed sixteen unsupported values, added separate job categories and retained source qualifiers. Tokens unavailable. | A focused source review can establish what a figure means even when it cannot verify the stored figure. |
 
 | Luna final source-model and crosslink review | Yes | Six-call read-only review found no correctness issues in scoped values, separate job categories, null serialization, stale source wording or explicit-ID links. Tokens unavailable. | Review evidence joining and main-display precision together. |
+
+
+### 2026-11-29 — typed capacities, canonical statements and site news
+
+| Run | Worked | Result and cost | Next time |
+| --- | --- | --- | --- |
+| Terra shared-statement primary review | Yes | Ten original quote fields, four freshly fetched primary URLs; preserved collective scope and Microsoft metadata conflict. Tokens unavailable. | Verify the quotation and individual-site applicability separately. |
+| Luna capacity source review | Partly | Sixteen site findings, eighteen URL attempts/four searches; seven initial typed observations. Parent corrected the Portsmouth ID, re-fetched eight originals, caught Paducah's storage component, verified Cochise after a transient timeout and checked the exact Saline excerpt. Tokens unavailable. | Retain full context and distinguish battery storage from gas generation; use literal extracted excerpts rather than dropping inline link text. |
+| Luna recent-news review | Yes | Eight searches and sixteen page fetches; Drax conditional target, Google generation announcement and Warren County school report. Parent confirmed exact sources and retained unknown event dates and site identity. Tokens unavailable. | Check exact source URLs against existing inventory before calling a site new. |
+| Luna Tembo identity follow-up | Yes | Two searches/four URL attempts did not find a primary filing bridging Tembo to Google's 702 MW release; campus generation stays null. Tokens unavailable. | A shared county and an existing URL association are not primary identity proof. |
+| Terra independent model/export review | Yes | Flagged the completeness audit's legacy-only capacity check; corrected. No other actionable alias/export issue found. Read-only, tokens unavailable. | Include downstream audit consumers in model migrations. |
+
+| Terra final model/export confirmation | Yes | Six-read cap, no new findings after the audit/null/zero-count fixes. Confirmed live-site counts, explicit nulls, aliases and source exports. No edits or tests; tokens unavailable. | Keep the final pass narrow after full validation. |
+
+| Automated PR review | Yes | Found two raw-seed consumers omitted by the attribute-only search: refresh queue and research coverage. Both now recognize every shared membership; queue ownership and mixed-format coverage regression checks pass. Tokens unavailable. | Search dictionary access as well as model attributes before completing a reference migration. |

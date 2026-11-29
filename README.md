@@ -117,6 +117,16 @@ record. `Claim.published_at` (optional, v1.4+) is the source's own
 publication date when known — frontend prefers it. `CommunityResponse.date`
 is always the publication / event date.
 
+**Capacity and shared statements (2026-11-29):** `electrical_capacity_mw`,
+`it_capacity_mw` and `generation_capacity_mw` are separate source quantities.
+Legacy `power_mw` is retained only for capacity whose type is not established.
+Field evidence preserves the source's qualifiers, phase, stage, unit and date.
+Company/state tables count sites with recorded electrical capacity rather than
+adding overlapping or differently scoped campus figures. Canonical statements
+use `project_ids`; retired duplicate IDs remain in `aliases`. Quotation review
+and site-linkage review are separate. Conflicting formal-agreement metadata is
+null and explicitly unverified; the migration ledger preserves both originals.
+
 ### Companies tracked
 
 **Eight hyperscalers (locked):** Meta, Google, Microsoft, Amazon (AWS),
@@ -162,7 +172,7 @@ addition checklist.
   output went through human review, not directly to disk. Community
   responses stay curated forever; no automated sentiment classification.
 - **Schema is the contract.** Pydantic `extra="forbid"` catches any
-  drift in seed JSON before write. Cross-references (`Claim.project_id`
+  drift in seed JSON before write. Cross-references (`Claim.project_ids`
   → `Project.id`, `CommunityResponse.project_id` → `Project.id`,
   `*.company_slug` → `Company.slug`) are checked in `refresh.py`.
 
@@ -263,7 +273,8 @@ python -m pytest tests/e2e/                     # Playwright e2e only
    `notes`, `project_page_url` (the canonical page on the company's own
    site, distinct from `source_url`).
 4. Once the project exists, you can add `Claim` records that reference
-   `project_id`, and `CommunityResponse` records that reference it too.
+   `project_ids` (all explicitly linked sites), and `CommunityResponse` records
+   with a single `project_id`. Existing statement IDs may resolve through `aliases`.
 
 ### Adding a non-hyperscaler company
 

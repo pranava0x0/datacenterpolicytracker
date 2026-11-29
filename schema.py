@@ -16,7 +16,7 @@ from datetime import date as Date
 from typing import Literal, Optional
 import re
 
-from pydantic import BaseModel, ConfigDict, Field, HttpUrl, JsonValue, field_validator, model_validator
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl, JsonValue, field_validator, model_serializer, model_validator
 
 
 # ---------------------------------------------------------------------------
@@ -837,8 +837,10 @@ class Claim(_EvidenceRecord):
     metric: Optional[Metric] = None
     project_id: Optional[str] = Field(
         default=None,
-        description="If this claim is tied to a specific project, the project id.",
+        description="Legacy single-site reference. Use project_ids for new records.",
     )
+    project_ids: list[str] = Field(default_factory=list, description="Source-linked sites; applicability and scope are reviewed separately in field_evidence. Empty means no site linkage recorded.")
+    aliases: list[str] = Field(default_factory=list, description="Retired duplicate statement IDs, retained for stable references.")
     delivered: Optional[Delivered] = Field(
         default=None,
         description=(
@@ -848,7 +850,7 @@ class Claim(_EvidenceRecord):
             "implied success)."
         ),
     )
-    formal_agreement: bool = Field(
+    formal_agreement: Optional[bool] = Field(
         default=False,
         description=(
             "True when this claim is backed by a formally published pledge, "
@@ -881,8 +883,35 @@ class Claim(_EvidenceRecord):
         description="Required when statement_lang != 'en'; labelled by who translated it.",
     )
 
+    @model_serializer(mode="wrap")
+    def _preserve_unknown_agreement(self, handler):
+        data = handler(self)
+        # Null records a metadata conflict, while omission restores the legacy
+        # False default. Preserve the distinction even in compact payloads.
+        if self.formal_agreement is None:
+            data["formal_agreement"] = None
+        return data
+
+    @model_validator(mode="before")
+    @classmethod
+    def _legacy_site_membership(cls, data):
+        if isinstance(data, dict) and data.get("project_id"):
+            data = dict(data)
+            sites = [data["project_id"]]
+            if data.get("project_ids") and data["project_ids"] != sites:
+                raise ValueError("project_id conflicts with project_ids; omit the legacy field for a multi-site statement")
+            # Normalize before _EvidenceRecord checks bound field values.
+            data["project_ids"] = sites
+        return data
+
     @model_validator(mode="after")
     def _language(self) -> "Claim":
+        if any(not value for value in self.project_ids + self.aliases):
+            raise ValueError("site references and aliases must be nonempty")
+        if len(self.project_ids) != len(set(self.project_ids)) or len(self.aliases) != len(set(self.aliases)):
+            raise ValueError("duplicate site references or aliases")
+        if self.id in self.aliases:
+            raise ValueError("a statement cannot alias itself")
         _check_jurisdiction(self.id, self.country, None)
         _check_lang(self.id, self.statement_lang)
         if self.statement_lang != "en" and self.statement_translation is None:
@@ -1021,8 +1050,11 @@ class Project(_EvidenceRecord):
     power_mw: Optional[float] = Field(
         default=None,
         ge=0,
-        description="Total announced electrical capacity in megawatts. Latest known number.",
+        description="Legacy reported capacity whose type has not been established. Never aggregate with electrical, IT or generation capacity.",
     )
+    electrical_capacity_mw: Optional[float] = Field(default=None, ge=0, description="Site electrical demand or utility supply in MW; source scope, qualifiers and stage belong in field_evidence.")
+    it_capacity_mw: Optional[float] = Field(default=None, ge=0, description="IT/compute equipment capacity in MW, distinct from total electrical demand.")
+    generation_capacity_mw: Optional[float] = Field(default=None, ge=0, description="Associated power generation capacity in MW; does not establish site electrical demand or IT capacity.")
     gpu_count: Optional[int] = Field(
         default=None,
         ge=0,
@@ -2657,7 +2689,7 @@ class ClaimsPayload(_StrictBase):
     @field_validator("claims")
     @classmethod
     def _ids_unique(cls, v: list[Claim]) -> list[Claim]:
-        ids = [c.id for c in v]
+        ids = [identifier for c in v for identifier in [c.id, *c.aliases]]
         if len(ids) != len(set(ids)):
             dup = [i for i in ids if ids.count(i) > 1]
             raise ValueError(f"Duplicate claim ids: {sorted(set(dup))}")
@@ -2797,10 +2829,14 @@ class InternationalPayload(_StrictBase):
                 raise ValueError(f"response {r.id!r}: unknown project {r.project_id!r}")
         project_country = {p.id: p.country for p in self.projects}
         for c in self.claims:
-            if c.project_id and c.project_id not in project_ids:
-                raise ValueError(f"claim {c.id!r}: unknown project {c.project_id!r}")
-            if c.project_id and project_country[c.project_id] != c.country:
-                raise ValueError(f"claim {c.id!r}: country differs from its site's")
+            for pid in c.project_ids:
+                if pid not in project_ids:
+                    raise ValueError(f"claim {c.id!r}: unknown project {pid!r}")
+                if project_country[pid] != c.country:
+                    raise ValueError(f"claim {c.id!r}: country differs from its site's")
+        claim_ids = [identifier for c in self.claims for identifier in [c.id, *c.aliases]]
+        if len(claim_ids) != len(set(claim_ids)):
+            raise ValueError("duplicate claim ids or aliases in international.json")
         for p in [*self.policies, *self.rate_cases]:
             for pid in p.related_project_ids or []:
                 if pid not in project_ids:

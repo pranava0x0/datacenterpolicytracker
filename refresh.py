@@ -48,6 +48,7 @@ from schema import (
     TopicPauseExample,
     InternationalPayload,
     ProjectsPayload,
+    Project,
     RateCasesPayload,
     ResponsesPayload,
     SignatoriesPayload,
@@ -212,17 +213,17 @@ def _check_cross_refs(
 
     company_slugs = {c.slug for c in companies.companies}
     project_ids = {p.id for p in projects.projects}
-    claim_ids = {c.id for c in claims.claims}
+    claims_by_id = {identifier: c for c in claims.claims for identifier in [c.id, *c.aliases]}
+    claim_ids = set(claims_by_id)
 
     for c in claims.claims:
         if c.company_slug not in company_slugs:
             errors.append(
                 f"claims.json: claim {c.id!r} references unknown company_slug {c.company_slug!r}"
             )
-        if c.project_id is not None and c.project_id not in project_ids:
-            errors.append(
-                f"claims.json: claim {c.id!r} references unknown project_id {c.project_id!r}"
-            )
+        for pid in c.project_ids:
+            if pid not in project_ids:
+                errors.append(f"claims.json: claim {c.id!r} references unknown project_id {pid!r}")
         if c.theme not in THEMES:
             errors.append(
                 f"claims.json: claim {c.id!r} has theme {c.theme!r} not in THEMES vocabulary"
@@ -249,12 +250,12 @@ def _check_cross_refs(
                         f"{rp.evidence_claim_id!r} not found in claims.json"
                     )
             if rp.evidence_claim_id is not None and rp.evidence_claim_id in claim_ids:
-                claim = next(c for c in claims.claims if c.id == rp.evidence_claim_id)
-                if claim.project_id != p.id:
+                claim = claims_by_id[rp.evidence_claim_id]
+                if p.id not in claim.project_ids:
                     errors.append(
                         f"projects.json: project {p.id!r} ratepayer.evidence_claim_id "
                         f"{rp.evidence_claim_id!r} belongs to project "
-                        f"{claim.project_id!r}, not this one"
+                        f"{claim.project_ids!r}, not this one"
                     )
 
     for r in responses.responses:
@@ -339,18 +340,25 @@ def _audit_missing_commitments(
     # Key commitment fields to check
     EXPECTATIONS = {
         "operational": {
-            "required": ["claimed_investment_usd", "power_mw"],
+            "required": ["claimed_investment_usd", "capacity"],
             "important": ["claimed_jobs", "at_a_glance", "ratepayer"],
         },
         "construction": {
             "required": ["claimed_investment_usd"],
-            "important": ["claimed_jobs", "power_mw", "at_a_glance", "ratepayer"],
+            "important": ["claimed_jobs", "capacity", "at_a_glance", "ratepayer"],
         },
         "announced": {
             "required": [],
-            "important": ["claimed_investment_usd", "claimed_jobs", "power_mw", "at_a_glance"],
+            "important": ["claimed_investment_usd", "claimed_jobs", "capacity", "at_a_glance"],
         },
     }
+
+    capacity_fields = [name for name in Project.model_fields if name.endswith("_capacity_mw")] + ["power_mw"]
+
+    def missing(project, field):
+        if field == "capacity":
+            return all(getattr(project, name) is None for name in capacity_fields)
+        return getattr(project, field, None) is None
 
     critical = {}
     medium = {}
@@ -365,13 +373,13 @@ def _audit_missing_commitments(
         missing_medium = []
 
         for field in required:
-            if getattr(p, field, None) is None:
+            if missing(p, field):
                 missing_critical.append(field)
 
         for field in important:
             if field == "ratepayer" and not _is_ratepayer_eligible(p, signed_dates):
                 continue
-            if getattr(p, field, None) is None:
+            if missing(p, field):
                 missing_medium.append(field)
 
         if missing_critical:
@@ -673,8 +681,8 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
 
     neg = {r.project_id for r in responses if r.stance == "negative"}
     disputed = {
-        c.project_id for c in claims
-        if c.project_id and c.delivered and c.delivered.status in ("contested", "shortfall")
+        pid for c in claims for pid in c.project_ids
+        if c.delivered and c.delivered.status in ("contested", "shortfall")
     }
     contested = [p for p in projects if _is_contested(p, neg, disputed)]
     orgs = [s for s in sig.signatories if s.category != "governor"]
@@ -709,7 +717,7 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
         # sites, rate cases and company-wide statements (Codex review, #84).
         "international_records": sum(
             len(getattr(intl, k)) for k in ("policies", "moratoriums", "projects", "rate_cases")
-        ) + sum(1 for c in intl.claims if not c.project_id),
+        ) + sum(1 for c in intl.claims if not c.project_ids),
         "pledge_organizations": len(orgs),
         "pledge_governors": len(sig.signatories) - len(orgs),
         "roster_as_of": sig.roster_as_of.isoformat() if sig.roster_as_of else None,
@@ -1216,7 +1224,7 @@ def _strip_v6_defaults(name: str, data: dict) -> dict:
 
 
 FIELD_EVIDENCE_EXPORT_HEADERS = (
-    "dataset", "collection", "record_id", "record_name", "company_slug", "field_path", "value", "value_as_stated",
+    "dataset", "collection", "record_id", "record_name", "company_slug", "statement_aliases", "related_site_ids", "field_path", "value", "value_as_stated",
     "status", "basis", "scope", "unit", "source_unit", "currency", "job_category", "as_of",
     "event_date", "checked_at", "limitation", "source_url", "source_title", "source_quote", "source_published_at",
 )
@@ -1255,7 +1263,8 @@ def _write_field_sources(payloads: dict) -> int:
                 for source in evidence["sources"]:
                     row = dict(dataset=name, collection=collection, record_id=_evidence_identity(record, collection),
                                record_name=record.get("name") or record.get("title") or record.get("jurisdiction") or record.get("tariff_name") or record.get("code"),
-                               company_slug=record.get("company_slug"), field_path=path)
+                               company_slug=record.get("company_slug"), statement_aliases=record.get("aliases"),
+                               related_site_ids=record.get("project_ids") or ([record["project_id"]] if record.get("project_id") else None), field_path=path)
                     row.update({k: evidence.get(k) for k in FIELD_EVIDENCE_EXPORT_HEADERS if k in evidence and k != "sources"})
                     row.update(source_url=source["url"], source_title=source.get("title"),
                                source_quote=source.get("quote"), source_published_at=source.get("published_at"))
@@ -1309,6 +1318,14 @@ def _write_preview_adapters() -> None:
 
 def _material_record(record: dict) -> dict:
     """Ignore refresh/check metadata recursively; retain substantive record changes."""
+    if "statement" in record and "theme" in record:
+        record = dict(record)
+        legacy_site = record.pop("project_id", None)
+        if legacy_site and not record.get("project_ids"):
+            record["project_ids"] = [legacy_site]
+        if not record.get("project_ids"):
+            record.pop("project_ids", None)
+        record.pop("aliases", None)
     return {
         key: _material_record(value) if isinstance(value, dict) else
         [_material_record(item) if isinstance(item, dict) else item for item in value]
@@ -1349,7 +1366,10 @@ def _write_changes(payloads: dict, *, today: date) -> None:
             current = _strip_v6_defaults(name, {bucket: current})[bucket]
             old = {r.get("id", r.get("slug", r.get("code"))): _material_record(r) for r in previous}
             new = {r.get("id", r.get("slug", r.get("code"))): _material_record(r) for r in current}
+            retired_ids = {alias for r in current for alias in r.get("aliases", [])}
             for key in sorted(old.keys() | new.keys()):
+                if key in retired_ids and key not in new:
+                    continue  # Canonicalization retains this ID as an alias; the statement was not removed.
                 before, after = old.get(key, {}), new.get(key, {})
                 if before == after:
                     continue

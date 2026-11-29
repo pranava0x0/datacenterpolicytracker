@@ -1473,7 +1473,7 @@ let _fieldEvidenceModule = null;
 const _fieldEvidenceRecords = new Map();
 function loadFieldEvidenceModule() {
   if (!_fieldEvidencePromise) {
-    const evidenceModulePath = "./field-evidence.js?v=20261128b";
+    const evidenceModulePath = "./field-evidence.js?v=20261129a";
     _fieldEvidencePromise = loadViewModule(() => import(evidenceModulePath), evidenceModulePath, "__FIELD_EVIDENCE__")
       .then((module) => { _fieldEvidenceModule = module; return module; })
       .catch((error) => { _fieldEvidencePromise = null; throw error; });
@@ -1534,7 +1534,7 @@ function mountFieldEvidence(anchorId, record) {
 function evidenceJSON(record) { return _fieldEvidenceModule?.fieldEvidenceJSON(record) || ""; }
 function projectEvidenceRecords(projects) {
   const ids = new Set(projects.map((p) => p.id));
-  return [...projects, ...state.claims.filter((c) => ids.has(c.project_id))];
+  return [...projects, ...state.claims.filter((c) => claimProjectIds(c).some(id => ids.has(id)))];
 }
 function sourceExportRecords(id) {
   if (id === "explorer-csv-btn") return projectEvidenceRecords(_filteredProjects());
@@ -1604,15 +1604,31 @@ function ensureClaimsData() {
 }
 
 // claimsByProject needs both payloads; whichever lands second builds it.
+function claimProjectIds(claim) {
+  return claim.project_ids?.length ? claim.project_ids : claim.project_id ? [claim.project_id] : [];
+}
+
+function claimHasId(claim, id) {
+  return claim.id === id || (claim.aliases || []).includes(id);
+}
+
+function claimSiteLinks(claim) {
+  const projects = [...state.projects, ...(state.intl?.projects || [])];
+  return claimProjectIds(claim).map(id => {
+    const project = projects.find(p => p.id === id);
+    const href = project?.country && project.country !== "US" ? `#country/${project.country}` : `#site/${encodeURIComponent(id)}`;
+    return `<a href="${href}">${escapeHtml(project?.name || id)}</a>`;
+  }).join(" · ");
+}
+
 function indexClaimsByProject() {
   state.claimsByProject = new Map();
   if (!state.projects.length) return;
   for (const c of state.claims) {
-    if (!c.project_id) continue;
-    if (!state.claimsByProject.has(c.project_id)) {
-      state.claimsByProject.set(c.project_id, []);
+    for (const id of claimProjectIds(c)) {
+      if (!state.claimsByProject.has(id)) state.claimsByProject.set(id, []);
+      state.claimsByProject.get(id).push(c);
     }
-    state.claimsByProject.get(c.project_id).push(c);
   }
 }
 
@@ -5778,7 +5794,7 @@ function downloadExplorerCSV() {
   const projects = _filteredProjects();
   if (!projects.length) { alert("No projects match the current filters."); return; }
   const headers = ["company", "project_name", "city", "state", "status", "announced_year",
-    "investment_usd", "power_mw", "jobs", "construction_jobs", "operational_jobs", "acreage", "claims_count",
+    "investment_usd", "unclassified_capacity_mw", "electrical_capacity_mw", "it_capacity_mw", "generation_capacity_mw", "jobs", "construction_jobs", "operational_jobs", "acreage", "claims_count",
     "positive_responses", "mixed_responses", "negative_responses", "source_url", "Field evidence (JSON)"];
   const rows = [headers.map(csvCell).join(",")];
   for (const p of projects) {
@@ -5789,7 +5805,7 @@ function downloadExplorerCSV() {
       co ? co.name : p.company_slug,
       p.name, p.city, p.state, p.status,
       p.announced_year, p.claimed_investment_usd ?? "",
-      p.power_mw ?? "", p.claimed_jobs ?? "", p.construction_jobs ?? "", p.operational_jobs ?? "", p.acreage ?? "",
+      p.power_mw ?? "", p.electrical_capacity_mw ?? "", p.it_capacity_mw ?? "", p.generation_capacity_mw ?? "", p.claimed_jobs ?? "", p.construction_jobs ?? "", p.operational_jobs ?? "", p.acreage ?? "",
       claims.length,
       resp.filter((r) => r.stance === "positive").length,
       resp.filter((r) => r.stance === "mixed").length,
@@ -5803,14 +5819,14 @@ function downloadExplorerCSV() {
 async function exportExplorerToPDF() {
   const projects = _filteredProjects();
   if (!projects.length) { alert("No projects match the current filters."); return; }
-  const headers = ["Company", "Project", "City", "State", "Status", "Investment", "Power", "Jobs", "Responses"];
+  const headers = ["Company", "Project", "City", "State", "Status", "Investment", "Capacity by type", "Jobs", "Responses"];
   const rows = projects.map((p) => {
     const co = state.companiesBySlug.get(p.company_slug);
     const resp = state.responsesByProject.get(p.id) || [];
     return [
       co ? co.name : p.company_slug, p.name, p.city, p.state, p.status,
       p.claimed_investment_usd ? formatUsd(p.claimed_investment_usd) : "—",
-      p.power_mw != null ? formatPower(p.power_mw) : "—",
+      projectCapacitySummary(p) || "—",
       p.claimed_jobs ?? "—",
       `+${resp.filter(r=>r.stance==="positive").length} ±${resp.filter(r=>r.stance==="mixed").length} -${resp.filter(r=>r.stance==="negative").length}`,
     ];
@@ -5895,27 +5911,27 @@ function downloadAggregateCSV() {
   const coRows = buildCompanyRollups();
   const stRows = buildStateRollups();
   let csv = "BY COMPANY\r\n";
-  const coHeaders = ["company", "projects", "power_mw", "investment_usd", "jobs", "claims", "positive", "mixed", "negative"];
+  const coHeaders = ["company", "projects", "electrical_capacity_sites", "investment_usd", "jobs", "claims", "positive", "mixed", "negative"];
   csv += coHeaders.map(csvCell).join(",") + "\r\n";
   for (const r of coRows) {
-    csv += [r.name, r.projects, r.power_mw ?? "", r.capex ?? "", r.jobs ?? "",
+    csv += [r.name, r.projects, r.electrical_capacity_sites ?? "", r.capex ?? "", r.jobs ?? "",
       r.claims, r.positive, r.mixed, r.negative].map(csvCell).join(",") + "\r\n";
   }
   // All THREE advertised rollups, not two. A reader who selects the signatory
   // tab and hits Export was getting a file that omitted the table they were
   // looking at.
   csv += "\r\nBY SIGNATORY CATEGORY\r\n";
-  const sigHeaders = ["category", "companies", "sites", "power_mw", "investment_usd", "assessed", "contested"];
+  const sigHeaders = ["category", "companies", "sites", "electrical_capacity_sites", "investment_usd", "assessed", "contested"];
   csv += sigHeaders.map(csvCell).join(",") + "\r\n";
   for (const r of buildSignatoryCategoryRollups()) {
-    csv += [r.label, r.companies.size, r.projects, r.power_mw || "", r.capex || "",
+    csv += [r.label, r.companies.size, r.projects, r.electrical_capacity_sites, r.capex || "",
       r.assessed, r.contested].map(csvCell).join(",") + "\r\n";
   }
   csv += "\r\nBY STATE\r\n";
-  const stHeaders = ["state", "companies", "projects", "power_mw", "investment_usd", "jobs", "positive", "mixed", "negative"];
+  const stHeaders = ["state", "companies", "projects", "electrical_capacity_sites", "investment_usd", "jobs", "positive", "mixed", "negative"];
   csv += stHeaders.map(csvCell).join(",") + "\r\n";
   for (const r of stRows) {
-    csv += [r.state, r.companies, r.projects, r.power_mw ?? "", r.capex ?? "",
+    csv += [r.state, r.companies, r.projects, r.electrical_capacity_sites ?? "", r.capex ?? "",
       r.jobs ?? "", r.positive, r.mixed, r.negative].map(csvCell).join(",") + "\r\n";
   }
   csv += "\r\nBY UTILITY\r\n";
@@ -5933,23 +5949,23 @@ async function exportAggregateToPDF() {
   const coRows = buildCompanyRollups();
   const stRows = buildStateRollups();
   const coHtml = _pdfTable(
-    ["Company", "Projects", "Power", "Investment", "Jobs", "Claims", "+", "±", "−"],
+    ["Company", "Projects", "Sites with electrical capacity recorded", "Investment", "Jobs", "Claims", "+", "±", "−"],
     coRows.map((r) => [r.name, r.projects,
-      r.power_mw != null ? formatPower(r.power_mw) : "—",
+      r.electrical_capacity_sites != null ? String(r.electrical_capacity_sites) : "—",
       r.capex != null ? formatUsd(r.capex) : "—",
       r.jobs ?? "—", r.claims, r.positive, r.mixed, r.negative])
   );
   const stHtml = _pdfTable(
-    ["State", "Companies", "Projects", "Power", "Investment", "Jobs", "+", "±", "−"],
+    ["State", "Companies", "Projects", "Sites with electrical capacity recorded", "Investment", "Jobs", "+", "±", "−"],
     stRows.map((r) => [r.state, r.companies, r.projects,
-      r.power_mw != null ? formatPower(r.power_mw) : "—",
+      r.electrical_capacity_sites != null ? String(r.electrical_capacity_sites) : "—",
       r.capex != null ? formatUsd(r.capex) : "—",
       r.jobs ?? "—", r.positive, r.mixed, r.negative])
   );
   const sigHtml = _pdfTable(
-    ["Category", "Companies", "Sites", "Power", "Investment", "Commitment records", "Cost estimates disputed"],
+    ["Category", "Companies", "Sites", "Sites with electrical capacity recorded", "Investment", "Commitment records", "Cost estimates disputed"],
     buildSignatoryCategoryRollups().map((r) => [r.label, r.companies.size, r.projects,
-      r.power_mw ? formatPower(r.power_mw) : "—",
+      String(r.electrical_capacity_sites),
       r.capex ? formatUsd(r.capex) : "—",
       r.assessed, r.contested || "—"])
   );
@@ -6214,8 +6230,7 @@ function showThemeQuotes(theme, focusSlug, opts = {}) {
     const shown = focusCo ? ranked : ranked.slice(0, 2);
     const quotes = shown
       .map((c) => {
-        const proj = c.project_id && state.projectsById ? state.projectsById.get(c.project_id) : null;
-        const where = proj ? `<a href="#site/${encodeURIComponent(proj.id)}">${escapeHtml(proj.city)}, ${escapeHtml(proj.state)}</a>` : "Company-wide";
+        const where = claimSiteLinks(c) || "No site linkage recorded";
         const when = c.published_at || c.captured_at;
         const fig = c.metric ? `<span class="tq-fig">${escapeHtml(formatMetric(c.metric))}</span>` : "";
         return `<li class="tq-quote">
@@ -6296,7 +6311,7 @@ function renderCompanyCards() {
     const facts = r
       ? `<dl class="co-facts">
           <div><dt>Sites tracked</dt><dd>${r.projects}<span class="co-sub">${escapeHtml(statusWords(r))}${abroadWords(co.slug)}</span></dd></div>
-          <div><dt>Power${hasUnverified("power_mw") ? " (unverified)" : " reported"}</dt><dd>${r.power_mw ? formatSummaryGW(r.power_mw) : "Not disclosed"}</dd></div>
+          <div><dt>Sites with electrical capacity recorded</dt><dd>${r.electrical_capacity_sites}</dd></div>
           <div><dt>Investment${hasUnverified("claimed_investment_usd") ? " (unverified)" : " reported"}</dt><dd>${r.capex ? formatSummaryUsd(r.capex) : "Not disclosed"}</dd></div>
           <div><dt>Jobs${hasUnverified("claimed_jobs") ? " (unverified)" : " reported"}</dt><dd>${r.jobs ? r.jobs.toLocaleString() : "Not disclosed"}</dd></div>
         </dl>`
@@ -6654,6 +6669,7 @@ function renderClaimCard(c) {
     </span>
     <span title="${c.published_at ? 'Published' : 'Recorded'}: ${escapeHtml(displayDate)}">${escapeHtml(displayDate)}</span>
     ${c.metric ? renderMetricBadge(c.metric) : ""}
+    ${c.formal_agreement === null ? `<span class="claim-agreement-unknown">Agreement status unverified</span>` : ""}
     ${c.formal_agreement ? `<span class="claim-cba-badge" title="Backed by a formally published pledge or signed community benefit agreement">Formal agreement</span>` : ""}
   `;
 
@@ -6672,6 +6688,12 @@ function renderClaimCard(c) {
 
   li.appendChild(meta);
   li.appendChild(quote);
+  const siteLinks = claimSiteLinks(c);
+  if (siteLinks) {
+    const sites = el("p", "claim-sites");
+    sites.innerHTML = `Related sites${c.field_evidence?.project_ids?.status === "unverified" ? " (linkage unverified)" : ""}: ${siteLinks}`;
+    li.appendChild(sites);
+  }
   if (c.review_note) li.appendChild(el("p", "source-review-note", c.review_note));
   li.appendChild(source);
   li.insertAdjacentHTML("beforeend", fieldEvidenceMarkup(c));
@@ -7055,7 +7077,7 @@ function renderContestedCard(p) {
   const facts = [
     `${p.city}, ${p.state}`,
     STATUS_LABELS[p.status] || p.status,
-    p.power_mw ? formatProjectField(p, "power_mw", formatPower) : null,
+    projectCapacitySummary(p),
     p.claimed_investment_usd ? formatProjectField(p, "claimed_investment_usd", formatUsd) : null,
   ].filter(Boolean);
   const next = nextUpcoming(p);
@@ -7812,7 +7834,7 @@ function renderProjectCard(p) {
     .join("");
 
   const figures = [
-    p.power_mw ? formatProjectField(p, "power_mw", formatPower) : null,
+    projectCapacitySummary(p),
     p.claimed_investment_usd ? formatProjectField(p, "claimed_investment_usd", formatUsd) : null,
   ].filter(Boolean);
 
@@ -7950,8 +7972,8 @@ function refreshMapMarkers() {
 
     // Scale marker radius by power capacity (5–20 MW = size 6, 1000+ MW = size 14)
     let radius = 8;
-    if (p.power_mw) {
-      radius = Math.min(14, Math.max(6, 6 + (p.power_mw / 100)));
+    if (p.electrical_capacity_mw) {
+      radius = Math.min(14, Math.max(6, 6 + (p.electrical_capacity_mw / 100)));
     }
 
     // Opacity reflects status: announced=0.4, construction=0.65, operational=0.9
@@ -7973,7 +7995,7 @@ function refreshMapMarkers() {
     // Rich tooltip with key metrics
     let tooltip = `<strong>${p.name}</strong><br>`;
     tooltip += `<small>${p.city}, ${p.state} · ${p.status}</small>`;
-    if (p.power_mw) tooltip += `<br>⚡ ${p.power_mw} MW`;
+    if (projectCapacitySummary(p)) tooltip += `<br>${escapeHtml(projectCapacitySummary(p))}`;
     if (p.claimed_jobs) tooltip += `<br>👥 ${p.claimed_jobs} jobs`;
     if (p.claimed_investment_usd) tooltip += `<br>💰 $${(p.claimed_investment_usd / 1e9).toFixed(1)}B`;
 
@@ -9043,7 +9065,8 @@ function buildRatepayerCSV() {
     "Announced Date",
     "First Pledge Reference",
     "Claimed Investment (USD)",
-    "Claimed Power (MW)",
+    "Unclassified capacity (MW)",
+    "Electrical capacity (MW)", "IT capacity (MW)", "Generation capacity (MW)",
     "Acreage",
     "Claimed Jobs",
     "Water / Cooling Type",
@@ -9071,7 +9094,7 @@ function buildRatepayerCSV() {
     let evidenceTitle = "";
     let evidenceUrl = "";
     if (rp.evidence_claim_id) {
-      const claim = state.claims.find((c) => c.id === rp.evidence_claim_id);
+      const claim = state.claims.find((c) => claimHasId(c, rp.evidence_claim_id));
       if (claim) {
         evidenceTitle = claim.source_title;
         evidenceUrl = String(claim.source_url);
@@ -9107,7 +9130,7 @@ function buildRatepayerCSV() {
       announcedDate,
       rp.assessed_at || "",
       p.claimed_investment_usd,
-      p.power_mw,
+      p.power_mw, p.electrical_capacity_mw, p.it_capacity_mw, p.generation_capacity_mw,
       p.acreage,
       p.claimed_jobs,
       waterNote,
@@ -9154,7 +9177,7 @@ function buildRatepayerCSV() {
         announcedDate,
         "", // First Pledge Reference — not captured
         p.claimed_investment_usd,
-        p.power_mw,
+        p.power_mw, p.electrical_capacity_mw, p.it_capacity_mw, p.generation_capacity_mw,
         p.acreage,
         p.claimed_jobs,
         p.at_a_glance?.water || "",
@@ -9426,7 +9449,7 @@ function rpCardSourcesHtml(p) {
     links.push([u, label]);
   };
   if (rp && rp.evidence_claim_id) {
-    const claim = state.claims.find((c) => c.id === rp.evidence_claim_id);
+    const claim = state.claims.find((c) => claimHasId(c, rp.evidence_claim_id));
     if (claim) add(claim.source_url, claim.source_title || "Site commitment source");
   }
   add(p.project_page_url, "Company project page");
@@ -9440,7 +9463,7 @@ function rpCardSourcesHtml(p) {
         `<a href="${escapeAttr(u)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)} ↗</a>`
     )
     .join('<span class="rp-src-sep"> · </span>');
-  const claim = rp?.evidence_claim_id ? state.claims.find(c => c.id === rp.evidence_claim_id) : null;
+  const claim = rp?.evidence_claim_id ? state.claims.find(c => claimHasId(c, rp.evidence_claim_id)) : null;
   const note = claim?.review_note ? `<p class="source-review-note">${escapeHtml(claim.review_note)}</p>` : "";
   return `<div class="rp-card-sources"><span class="rp-sources-label">Sources:</span> ${anchors}${note}${fieldEvidenceMarkup(p)}${claim ? fieldEvidenceMarkup(claim) : ""}</div>`;
 }
@@ -9461,7 +9484,7 @@ function rpCardClaimsHtml(p) {
       .filter(
         (c) =>
           c.company_slug === p.company_slug &&
-          !c.project_id &&
+          !claimProjectIds(c).length &&
           RATEPAYER_CLAIM_KEYWORDS.some((k) => c.statement.toLowerCase().includes(k))
       )
       .slice(0, 3);
@@ -9474,7 +9497,7 @@ function rpCardClaimsHtml(p) {
     .map((c) => {
       const label = THEME_LABELS[c.theme] || c.theme;
       const date = c.published_at || c.captured_at || "";
-      const isEvidence = !isCompanyFallback && evidenceId && c.id === evidenceId;
+      const isEvidence = !isCompanyFallback && evidenceId && claimHasId(c, evidenceId);
       const flag = isEvidence
         ? `<span class="rp-claim-flag" title="Cited as this site's ratepayer evidence">Site evidence</span>`
         : "";
@@ -9592,7 +9615,7 @@ function renderRatepayerCard(p) {
 
   // Resolve evidence claim once — used for "met" principle source links.
   const evidenceClaim = rp.evidence_claim_id
-    ? state.claims.find((c) => c.id === rp.evidence_claim_id)
+    ? state.claims.find((c) => claimHasId(c, rp.evidence_claim_id))
     : null;
 
   const loc = `${escapeHtml(p.city)}, ${escapeHtml(p.state)}`;
@@ -9935,7 +9958,7 @@ function buildCompanyRollups() {
       withdrawn: 0,
       capex: 0,
       jobs: 0,
-      power_mw: 0,
+      electrical_capacity_sites: 0,
       claims: 0,
       positive: 0,
       mixed: 0,
@@ -9950,7 +9973,7 @@ function buildCompanyRollups() {
     if (!isLiveProject(p)) continue;
     if (p.claimed_investment_usd) r.capex += p.claimed_investment_usd;
     if (p.claimed_jobs) r.jobs += p.claimed_jobs;
-    if (p.power_mw) r.power_mw += p.power_mw;
+    if (p.electrical_capacity_mw != null) r.electrical_capacity_sites += 1;
   }
   for (const c of state.claims) {
     const r = map.get(c.company_slug);
@@ -9984,7 +10007,7 @@ function buildStateRollups() {
         withdrawn: 0,
         capex: 0,
         jobs: 0,
-        power_mw: 0,
+        electrical_capacity_sites: 0,
         positive: 0,
         mixed: 0,
         negative: 0,
@@ -9997,7 +10020,7 @@ function buildStateRollups() {
     if (!isLiveProject(p)) continue;
     if (p.claimed_investment_usd) r.capex += p.claimed_investment_usd;
     if (p.claimed_jobs) r.jobs += p.claimed_jobs;
-    if (p.power_mw) r.power_mw += p.power_mw;
+    if (p.electrical_capacity_mw != null) r.electrical_capacity_sites += 1;
   }
   for (const resp of state.responses) {
     const proj = state.projects.find((p) => p.id === resp.project_id);
@@ -10018,13 +10041,13 @@ function aggTotals(rows) {
     (t, r) => {
       t.capex += r.capex;
       t.jobs += r.jobs;
-      t.power_mw += r.power_mw;
+      t.electrical_capacity_sites += r.electrical_capacity_sites;
       t.positive += r.positive;
       t.mixed += r.mixed;
       t.negative += r.negative;
       return t;
     },
-    { capex: 0, jobs: 0, power_mw: 0, positive: 0, mixed: 0, negative: 0 }
+    { capex: 0, jobs: 0, electrical_capacity_sites: 0, positive: 0, mixed: 0, negative: 0 }
   );
 }
 
@@ -10061,7 +10084,7 @@ function buildSignatoryCategoryRollups() {
         label,
         companies: new Set(),
         projects: 0,
-        power_mw: 0,
+        electrical_capacity_sites: 0,
         capex: 0,
         assessed: 0,
         contested: 0,
@@ -10079,7 +10102,7 @@ function buildSignatoryCategoryRollups() {
     const r = touch(key, label);
     r.companies.add(p.company_slug);
     r.projects += 1;
-    if (p.power_mw) r.power_mw += p.power_mw;
+    if (p.electrical_capacity_mw != null) r.electrical_capacity_sites += 1;
     if (p.claimed_investment_usd) r.capex += p.claimed_investment_usd;
     if (p.ratepayer) {
       r.assessed += 1;
@@ -10107,7 +10130,7 @@ function renderSignatoryCategoryRollup() {
         r.label,
         String(r.companies.size),
         String(r.projects),
-        r.power_mw ? formatSummaryGW(r.power_mw) : "—",
+        String(r.electrical_capacity_sites),
         r.capex ? formatSummaryUsd(r.capex) : "—",
         String(r.assessed),
         r.contested ? String(r.contested) : "—",
@@ -10149,7 +10172,7 @@ function renderCompanyRollup(preRows) {
         ${r.projects}
         <span class="agg-status-words">${escapeHtml(statusWords(r))}</span>
       </td>
-      <td class="num">${r.power_mw ? formatSummaryGW(r.power_mw) : "—"}</td>
+      <td class="num">${String(r.electrical_capacity_sites)}</td>
       <td class="num">${r.capex ? formatSummaryUsd(r.capex) : "—"}</td>
       <td class="num">${fmtJobs(r.jobs)}</td>
       <td class="num">${r.claims}</td>
@@ -10161,7 +10184,7 @@ function renderCompanyRollup(preRows) {
   tfoot.innerHTML = `<tr class="agg-total-row">
     <td class="name-col"><strong>Total</strong></td>
     <td class="num"><strong>${rows.reduce((s, r) => s + r.projects, 0)}</strong></td>
-    <td class="num"><strong>${formatSummaryGW(tot.power_mw)}</strong></td>
+    <td class="num"><strong>${String(tot.electrical_capacity_sites)}</strong></td>
     <td class="num"><strong>${formatSummaryUsd(tot.capex)}</strong></td>
     <td class="num"><strong>${tot.jobs.toLocaleString()}</strong></td>
     <td class="num"><strong>${rows.reduce((s, r) => s + r.claims, 0)}</strong></td>
@@ -10187,7 +10210,7 @@ function renderStateRollup(preRows) {
         ${r.projects}
         <span class="agg-status-words">${escapeHtml(statusWords(r))}</span>
       </td>
-      <td class="num">${r.power_mw ? formatSummaryGW(r.power_mw) : "—"}</td>
+      <td class="num">${String(r.electrical_capacity_sites)}</td>
       <td class="num">${r.capex ? formatSummaryUsd(r.capex) : "—"}</td>
       <td class="num">${fmtJobs(r.jobs)}</td>
       <td class="num responses-col">${stanceSpan(r.positive, r.mixed, r.negative)}</td>
@@ -10199,7 +10222,7 @@ function renderStateRollup(preRows) {
     <td class="name-col"><strong>Total</strong></td>
     <td class="num"><strong>${new Set(state.projects.map((p) => p.company_slug)).size}</strong></td>
     <td class="num"><strong>${rows.reduce((s, r) => s + r.projects, 0)}</strong></td>
-    <td class="num"><strong>${formatSummaryGW(tot.power_mw)}</strong></td>
+    <td class="num"><strong>${String(tot.electrical_capacity_sites)}</strong></td>
     <td class="num"><strong>${formatSummaryUsd(tot.capex)}</strong></td>
     <td class="num"><strong>${tot.jobs.toLocaleString()}</strong></td>
     <td class="num responses-col">${stanceSpan(tot.positive, tot.mixed, tot.negative)}</td>
@@ -10247,6 +10270,13 @@ function selectProject(id) {
   setKv("d-operational-jobs", formatProjectField(p, "operational_jobs", n => n.toLocaleString()));
   setKv("d-acreage", formatProjectField(p, "acreage", formatAcreage));
   setKv("d-power", formatProjectField(p, "power_mw", formatPower));
+  setKv("d-electrical-capacity", formatProjectField(p, "electrical_capacity_mw", formatPower));
+  setKv("d-it-capacity", formatProjectField(p, "it_capacity_mw", formatPower));
+  setKv("d-generation-capacity", formatProjectField(p, "generation_capacity_mw", formatPower));
+  const legacyCapacity = document.getElementById("d-power");
+  const reclassifiedCapacity = p.power_mw == null && PROJECT_CAPACITY_FIELDS.some(([field]) => field !== "power_mw" && p[field] != null);
+  legacyCapacity.hidden = reclassifiedCapacity;
+  legacyCapacity.previousElementSibling.hidden = reclassifiedCapacity;
   setKv("d-gpus", formatProjectField(p, "gpu_count", formatGpuCount));
   const offtaker = state.companies.find(company => company.name === p.offtaker || company.slug === p.offtaker?.toLowerCase());
   if (offtaker) setKvLink("d-offtaker", recordHref("company", offtaker.slug), offtaker.name);
@@ -10333,6 +10363,18 @@ function formatAcreage(v) {
   // Round to whole acres for display; preserve decimals only below 10.
   const rounded = v >= 10 ? Math.round(v) : Math.round(v * 10) / 10;
   return `${rounded.toLocaleString()} acres`;
+}
+
+const PROJECT_CAPACITY_FIELDS = Object.freeze([
+  ["electrical_capacity_mw", "Electrical"],
+  ["it_capacity_mw", "IT"],
+  ["generation_capacity_mw", "Generation"],
+  ["power_mw", "Capacity (type unverified)"],
+]);
+
+function projectCapacitySummary(project) {
+  return PROJECT_CAPACITY_FIELDS.filter(([field]) => project[field] != null)
+    .map(([field, label]) => `${label}: ${formatProjectField(project, field, formatPower)}`).join(" · ");
 }
 
 function formatProjectField(project, field, formatter) {
@@ -10438,7 +10480,7 @@ function renderProjectClaims(p) {
   // Claims tied directly to this project + claims tied at company level.
   const direct = state.claimsByProject.get(p.id) || [];
   const companyLevel = state.claims.filter(
-    (c) => c.company_slug === p.company_slug && !c.project_id
+    (c) => c.company_slug === p.company_slug && !claimProjectIds(c).length
   );
   const all = [...direct, ...companyLevel];
 
@@ -10725,7 +10767,7 @@ function intlRecordsFor(code) {
     projects: d.projects.filter(inCountry),
     rateCases: (d.rate_cases || []).filter(inCountry),
     // Company-wide statements for this country (not tied to one site).
-    statements: d.claims.filter((c) => inCountry(c) && !c.project_id),
+    statements: d.claims.filter((c) => inCountry(c) && !claimProjectIds(c).length),
     eu,
   };
 }
@@ -10809,7 +10851,7 @@ function intlSiteCard(p, hTag = "h3") {
   );
   li.append(head);
   const figs = [
-    p.power_mw ? formatProjectField(p, "power_mw", formatPower) : null,
+    projectCapacitySummary(p),
     p.import_capacity_mva ? `${p.import_capacity_mva} MVA` : null,
     p.claimed_investment ? formatMoney(p.claimed_investment) : null,
     p.claimed_jobs ? `${p.claimed_jobs.toLocaleString()} jobs claimed` : null,
@@ -10825,7 +10867,7 @@ function intlSiteCard(p, hTag = "h3") {
     }
     li.append(updates);
   }
-  for (const c of d.claims.filter((c) => c.project_id === p.id)) {
+  for (const c of d.claims.filter((c) => claimProjectIds(c).includes(p.id))) {
     li.append(quoteBlock(c.statement, c.statement_lang, c.statement_translation), sourceLine(c));
   }
   const resps = d.responses.filter((r) => r.project_id === p.id);

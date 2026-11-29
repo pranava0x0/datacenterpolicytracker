@@ -1,5 +1,5 @@
 # ISSUES.md — Data Audit Report
-Generated: 2026-11-28
+Generated: 2026-11-29
 Total projects needing attention: 174
 
 ## Critical Missing Commitment Details
@@ -12,7 +12,7 @@ Projects missing required fields based on status:
 - **aws-caroline-va** (construction): claimed_investment_usd
 - **aws-cumberland-pa** (construction): claimed_investment_usd
 - **aws-loudoun-va** (operational): claimed_investment_usd
-- **aws-umatilla-or** (operational): power_mw
+- **aws-umatilla-or** (operational): capacity
 - **coreweave-ellendale-nd** (construction): claimed_investment_usd
 - **coreweave-muskogee-ok** (construction): claimed_investment_usd
 - **crusoe-goodnight-tx** (construction): claimed_investment_usd
@@ -20,58 +20,58 @@ Projects missing required fields based on status:
 - **google-armstrong-tx** (construction): claimed_investment_usd
 - **google-botetourt-va** (construction): claimed_investment_usd
 - **google-chesterfield-va** (construction): claimed_investment_usd
-- **google-columbus-oh** (operational): claimed_investment_usd, power_mw
-- **google-council-bluffs-ia** (operational): power_mw
-- **google-douglas-county-ga** (operational): claimed_investment_usd, power_mw
-- **google-ellis-county-tx** (operational): claimed_investment_usd, power_mw
-- **google-fort-wayne-in** (operational): power_mw
+- **google-columbus-oh** (operational): claimed_investment_usd, capacity
+- **google-council-bluffs-ia** (operational): capacity
+- **google-douglas-county-ga** (operational): claimed_investment_usd, capacity
+- **google-ellis-county-tx** (operational): claimed_investment_usd, capacity
+- **google-fort-wayne-in** (operational): capacity
 - **google-gray-county-tx** (construction): claimed_investment_usd
 - **google-haskell-tx** (construction): claimed_investment_usd
-- **google-henderson-nv** (operational): claimed_investment_usd, power_mw
-- **google-lancaster-oh** (operational): claimed_investment_usd, power_mw
-- **google-lenoir-nc** (operational): power_mw
-- **google-lincoln-ne** (operational): claimed_investment_usd, power_mw
-- **google-loudoun-county-va** (operational): claimed_investment_usd, power_mw
-- **google-mayes-county-ok** (operational): claimed_investment_usd, power_mw
-- **google-montgomery-county-tn** (operational): claimed_investment_usd, power_mw
+- **google-henderson-nv** (operational): claimed_investment_usd, capacity
+- **google-lancaster-oh** (operational): claimed_investment_usd, capacity
+- **google-lenoir-nc** (operational): capacity
+- **google-lincoln-ne** (operational): claimed_investment_usd, capacity
+- **google-loudoun-county-va** (operational): claimed_investment_usd, capacity
+- **google-mayes-county-ok** (operational): claimed_investment_usd, capacity
+- **google-montgomery-county-tn** (operational): claimed_investment_usd, capacity
 - **google-morgan-county-in** (construction): claimed_investment_usd
 - **google-muskogee-county-ok** (construction): claimed_investment_usd
-- **google-new-albany-oh** (operational): claimed_investment_usd, power_mw
-- **google-omaha-ne** (operational): claimed_investment_usd, power_mw
-- **google-papillion-ne** (operational): claimed_investment_usd, power_mw
+- **google-new-albany-oh** (operational): claimed_investment_usd, capacity
+- **google-omaha-ne** (operational): claimed_investment_usd, capacity
+- **google-papillion-ne** (operational): claimed_investment_usd, capacity
 - **google-pine-hill-ridgeville-sc** (construction): claimed_investment_usd
 - **google-red-oak-tx** (construction): claimed_investment_usd
-- **google-storey-county-nv** (operational): claimed_investment_usd, power_mw
-- **google-the-dalles-or** (operational): power_mw
+- **google-storey-county-nv** (operational): claimed_investment_usd, capacity
+- **google-the-dalles-or** (operational): capacity
 - **google-winding-woods-st-george-sc** (construction): claimed_investment_usd
-- **meta-altoona-ia** (operational): power_mw
-- **meta-dekalb-il** (operational): power_mw
-- **meta-eagle-mountain-ut** (operational): power_mw
-- **meta-forest-city-nc** (operational): power_mw
-- **meta-fort-worth-tx** (operational): power_mw
-- **meta-gallatin-tn** (operational): power_mw
-- **meta-henrico-va** (operational): power_mw
-- **meta-huntsville-al** (operational): power_mw
-- **meta-kansas-city-mo** (operational): power_mw
-- **meta-kuna-id** (operational): power_mw
-- **meta-los-lunas-nm** (operational): claimed_investment_usd, power_mw
-- **meta-mesa-az** (operational): power_mw
-- **meta-new-albany-oh** (operational): power_mw
-- **meta-prineville-or** (operational): power_mw
-- **meta-sarpy-ne** (operational): power_mw
-- **microsoft-boydton-va** (operational): power_mw
+- **meta-altoona-ia** (operational): capacity
+- **meta-dekalb-il** (operational): capacity
+- **meta-eagle-mountain-ut** (operational): capacity
+- **meta-forest-city-nc** (operational): capacity
+- **meta-fort-worth-tx** (operational): capacity
+- **meta-gallatin-tn** (operational): capacity
+- **meta-henrico-va** (operational): capacity
+- **meta-huntsville-al** (operational): capacity
+- **meta-kansas-city-mo** (operational): capacity
+- **meta-kuna-id** (operational): capacity
+- **meta-los-lunas-nm** (operational): claimed_investment_usd, capacity
+- **meta-mesa-az** (operational): capacity
+- **meta-new-albany-oh** (operational): capacity
+- **meta-prineville-or** (operational): capacity
+- **meta-sarpy-ne** (operational): capacity
+- **microsoft-boydton-va** (operational): capacity
 - **microsoft-douglasville-ga** (construction): claimed_investment_usd
-- **microsoft-el-mirage-az** (operational): claimed_investment_usd, power_mw
-- **microsoft-fayetteville-ga** (operational): claimed_investment_usd, power_mw
+- **microsoft-el-mirage-az** (operational): claimed_investment_usd, capacity
+- **microsoft-fayetteville-ga** (operational): claimed_investment_usd, capacity
 - **microsoft-heath-oh** (construction): claimed_investment_usd
 - **microsoft-hebron-oh** (construction): claimed_investment_usd
 - **microsoft-la-porte-in** (construction): claimed_investment_usd
 - **microsoft-new-albany-oh** (construction): claimed_investment_usd
-- **microsoft-san-antonio-tx** (operational): power_mw
-- **microsoft-west-des-moines-ia** (operational): power_mw
+- **microsoft-san-antonio-tx** (operational): capacity
+- **microsoft-west-des-moines-ia** (operational): capacity
 - **ms-goodyear-az** (operational): claimed_investment_usd
-- **ms-mt-pleasant-wi** (operational): power_mw
-- **ms-quincy-wa** (operational): claimed_investment_usd, power_mw
+- **ms-mt-pleasant-wi** (operational): capacity
+- **ms-quincy-wa** (operational): claimed_investment_usd, capacity
 - **nscale-madison-nc** (construction): claimed_investment_usd
 - **nscale-ward-county-tx** (operational): claimed_investment_usd
 - **openai-abilene-tx** (construction): claimed_investment_usd
@@ -86,130 +86,130 @@ Projects missing required fields based on status:
 (99 projects)
 
 Projects with important gaps:
-- **amazon-boardman-or** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **amazon-caddo-parish-la** (construction): power_mw
-- **amazon-clinton-ms** (announced): power_mw
-- **amazon-floydada-tx** (announced): claimed_jobs, power_mw
-- **amazon-fort-stockton-tx** (announced): claimed_jobs, power_mw
-- **amazon-montgomery-city-mo** (announced): power_mw
-- **amazon-richmond-county-nc** (construction): power_mw
-- **amazon-shreveport-la** (announced): power_mw
-- **amazon-vicksburg-ms** (announced): power_mw
-- **amazon-wheatfield-in** (announced): claimed_jobs, power_mw
+- **amazon-boardman-or** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **amazon-caddo-parish-la** (construction): capacity
+- **amazon-clinton-ms** (announced): capacity
+- **amazon-floydada-tx** (announced): claimed_jobs, capacity
+- **amazon-fort-stockton-tx** (announced): claimed_jobs, capacity
+- **amazon-montgomery-city-mo** (announced): capacity
+- **amazon-richmond-county-nc** (construction): capacity
+- **amazon-shreveport-la** (announced): capacity
+- **amazon-vicksburg-ms** (announced): capacity
+- **amazon-wheatfield-in** (announced): claimed_jobs, capacity
 - **anthropic-hawesville-ky** (announced): claimed_investment_usd, claimed_jobs
-- **anthropic-xai-infrastructure-partnership** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **aws-boling-tx** (announced): power_mw
-- **aws-butts-county-ga** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **aws-douglas-county-ga** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **aws-homer-city-pa** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **aws-king-george-va** (announced): power_mw, at_a_glance
-- **aws-kline-township-pa** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **aws-louisa-county-va** (announced): claimed_jobs, power_mw, at_a_glance
-- **aws-ridgeland-ms** (construction): power_mw, ratepayer
-- **aws-somervell-tx** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **aws-wallula-wa** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **aws-wilmington-oh** (announced): power_mw
+- **anthropic-xai-infrastructure-partnership** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **aws-boling-tx** (announced): capacity
+- **aws-butts-county-ga** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **aws-douglas-county-ga** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **aws-homer-city-pa** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **aws-king-george-va** (announced): capacity, at_a_glance
+- **aws-kline-township-pa** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **aws-louisa-county-va** (announced): claimed_jobs, capacity, at_a_glance
+- **aws-ridgeland-ms** (construction): capacity, ratepayer
+- **aws-somervell-tx** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **aws-wallula-wa** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **aws-wilmington-oh** (announced): capacity
 - **brookfield-paducah-ky** (announced): claimed_jobs
-- **coreweave-cedar-creek-tx** (construction): claimed_jobs, power_mw, at_a_glance
+- **coreweave-cedar-creek-tx** (construction): claimed_jobs, capacity, at_a_glance
 - **coreweave-hammond-in** (announced): claimed_investment_usd, claimed_jobs
 - **crusoe-childress-tx** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
-- **crusoe-inl-id** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **crusoe-springfield-oh** (announced): claimed_investment_usd, power_mw
-- **crusoe-warrenton-mo** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **google-barber-county-ks** (announced): claimed_investment_usd, power_mw, at_a_glance
-- **google-cedar-rapids-ia** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
+- **crusoe-inl-id** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **crusoe-springfield-oh** (announced): claimed_investment_usd, capacity
+- **crusoe-warrenton-mo** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **google-barber-county-ks** (announced): claimed_investment_usd, capacity, at_a_glance
+- **google-cedar-rapids-ia** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **google-cheyenne-tembo-wy** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
 - **google-clay-county-mo** (construction): claimed_jobs
-- **google-columbia-county-ga** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **google-franklin-furnace-oh** (announced): claimed_jobs, power_mw
-- **google-goochland-va** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
+- **google-columbia-county-ga** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **google-franklin-furnace-oh** (announced): claimed_jobs, capacity
+- **google-goochland-va** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **google-hermantown-mn** (announced): claimed_jobs
-- **google-jackson-county-al** (construction): claimed_jobs, power_mw
+- **google-jackson-county-al** (construction): claimed_jobs, capacity
 - **google-lagrange-ga** (construction): claimed_jobs
-- **google-lea-county-nm** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **google-lima-oh** (announced): claimed_jobs, power_mw
-- **google-linn-county-ia** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **google-little-rock-ar** (announced): claimed_jobs, power_mw
+- **google-lea-county-nm** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **google-lima-oh** (announced): claimed_jobs, capacity
+- **google-linn-county-ia** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **google-little-rock-ar** (announced): claimed_jobs, capacity
 - **google-mesa-az** (operational): claimed_jobs
-- **google-michigan-city-in** (construction): power_mw
-- **google-owasso-ok** (construction): claimed_jobs, power_mw
-- **google-pine-island-mn** (announced): claimed_investment_usd, power_mw
-- **google-putnam-county-wv** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **google-roanoke-county-va** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **google-sand-springs-ok** (announced): claimed_investment_usd, power_mw
-- **google-spacex-gpu-partnership** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **google-stillwater-ok** (announced): claimed_jobs, power_mw
+- **google-michigan-city-in** (construction): capacity
+- **google-owasso-ok** (construction): claimed_jobs, capacity
+- **google-pine-island-mn** (announced): claimed_investment_usd, capacity
+- **google-putnam-county-wv** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **google-roanoke-county-va** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **google-sand-springs-ok** (announced): claimed_investment_usd, capacity
+- **google-spacex-gpu-partnership** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **google-stillwater-ok** (announced): claimed_jobs, capacity
 - **google-van-buren-mi** (announced): claimed_investment_usd, claimed_jobs
-- **google-wilbarger-tx** (announced): claimed_investment_usd, power_mw
-- **meta-aiken-sc** (construction): claimed_jobs, power_mw, at_a_glance
-- **meta-bowling-green-oh** (construction): claimed_jobs, power_mw, at_a_glance
-- **meta-cheyenne-wy** (construction): claimed_jobs, power_mw, at_a_glance
-- **meta-jeffersonville-in** (construction): claimed_jobs, power_mw, at_a_glance
-- **meta-mason-county-ky** (announced): power_mw, at_a_glance
-- **meta-montgomery-al** (construction): power_mw
-- **meta-richland-la** (construction): claimed_jobs, power_mw
-- **meta-rosemount-mn** (construction): claimed_jobs, power_mw, at_a_glance
-- **meta-tulsa-ok** (construction): power_mw
-- **microsoft-castroville-tx** (announced): claimed_jobs, power_mw
-- **microsoft-cheyenne-wy** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **microsoft-dorr-township-mi** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **microsoft-gaines-township-mi** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **microsoft-gainesville-va** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **microsoft-lowell-township-mi** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
+- **google-wilbarger-tx** (announced): claimed_investment_usd, capacity
+- **meta-aiken-sc** (construction): claimed_jobs, capacity, at_a_glance
+- **meta-bowling-green-oh** (construction): claimed_jobs, capacity, at_a_glance
+- **meta-cheyenne-wy** (construction): claimed_jobs, capacity, at_a_glance
+- **meta-jeffersonville-in** (construction): claimed_jobs, capacity, at_a_glance
+- **meta-mason-county-ky** (announced): capacity, at_a_glance
+- **meta-montgomery-al** (construction): capacity
+- **meta-richland-la** (construction): claimed_jobs
+- **meta-rosemount-mn** (construction): claimed_jobs, capacity, at_a_glance
+- **meta-tulsa-ok** (construction): capacity
+- **microsoft-castroville-tx** (announced): claimed_jobs, capacity
+- **microsoft-cheyenne-wy** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **microsoft-dorr-township-mi** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **microsoft-gaines-township-mi** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **microsoft-gainesville-va** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **microsoft-lowell-township-mi** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **microsoft-pecos-tx** (announced): claimed_investment_usd
-- **microsoft-person-county-nc** (announced): claimed_investment_usd, claimed_jobs, power_mw
-- **microsoft-tyrone-ga** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **microsoft-union-city-ga** (construction): claimed_jobs, power_mw
-- **microsoft-woodward-ia** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **nscale-monarch-mason-wv** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
+- **microsoft-person-county-nc** (announced): claimed_investment_usd, claimed_jobs, capacity
+- **microsoft-tyrone-ga** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **microsoft-union-city-ga** (construction): claimed_jobs, capacity
+- **microsoft-woodward-ia** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **nscale-monarch-mason-wv** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **openai-effingham-county-ga** (announced): claimed_jobs
-- **openai-lordstown-oh** (construction): power_mw
+- **openai-lordstown-oh** (construction): capacity
 - **openai-milam-county-tx** (construction): claimed_jobs
-- **openai-shackelford-tx** (construction): power_mw
+- **openai-shackelford-tx** (construction): capacity
 - **oracle-abilene-tx** (construction): claimed_jobs
-- **oracle-dona-ana-nm** (construction): claimed_jobs, power_mw
+- **oracle-dona-ana-nm** (construction): claimed_jobs
 - **prologis-coweta-ga** (announced): claimed_jobs
 - **prologis-san-jose-ca** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
-- **prologis-shelbyville-in** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
-- **prologis-yorkville-il** (announced): claimed_investment_usd, claimed_jobs, power_mw, at_a_glance
+- **prologis-shelbyville-in** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
+- **prologis-yorkville-il** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **qts-blakely-ga** (announced): claimed_jobs
-- **qts-clinton-ia** (announced): claimed_jobs, power_mw
+- **qts-clinton-ia** (announced): claimed_jobs, capacity
 - **qts-dane-county-wi** (announced): claimed_jobs
-- **qts-eagle-mountain-ut** (construction): power_mw
-- **qts-fayetteville-ga** (announced): claimed_investment_usd, power_mw
-- **qts-hall-county-tx** (announced): claimed_jobs, power_mw, at_a_glance
-- **qts-salem-twp-pa** (announced): claimed_jobs, power_mw
+- **qts-eagle-mountain-ut** (construction): capacity
+- **qts-fayetteville-ga** (announced): claimed_investment_usd, capacity
+- **qts-hall-county-tx** (announced): claimed_jobs, capacity, at_a_glance
+- **qts-salem-twp-pa** (announced): claimed_jobs, capacity
 - **qts-wilmer-tx** (construction): claimed_jobs
-- **qts-york-county-sc** (construction): power_mw
-- **sb-energy-piketon-oh** (construction): claimed_jobs, power_mw
-- **wonder-valley-box-elder-ut** (announced): power_mw
+- **qts-york-county-sc** (construction): capacity
+- **sb-energy-piketon-oh** (construction): claimed_jobs
+- **wonder-valley-box-elder-ut** (announced): capacity
 - **xai-cochise-az** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
-- **xai-southaven-ms** (construction): claimed_jobs, power_mw
+- **xai-southaven-ms** (construction): claimed_jobs, capacity
 
 ## Stale Pending Records
 (23 records)
 
 `proposed` moratoriums/tariffs/policies or `pending` rate cases not re-verified in 21+ days — status may have changed (signed/vetoed/enacted/rejected). Re-check source and update:
-- **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 67 days ago
-- **ferc-rm26-4-large-loads** (rate_case, US): captured 2026-09-25, 64 days ago
-- **tuscaloosa-county-al-applied-digital-delta-forge-2-2026** (policy, Brookwood / Tuscaloosa County, AL): captured 2026-10-08, 51 days ago
-- **swatara-township-pa-corscale-cba-2026** (policy, Swatara Township (Dauphin County), PA): captured 2026-10-18, 41 days ago
-- **rogersville-al-2026-07** (moratorium, Rogersville): captured 2026-10-19, 40 days ago
-- **hastings-mn-2026-08** (moratorium, Hastings): captured 2026-10-19, 40 days ago
-- **mchenry-county-il-2026-10** (moratorium, McHenry County): captured 2026-10-19, 40 days ago
-- **knoxville-tn-2026-08** (moratorium, Knoxville): captured 2026-10-19, 40 days ago
-- **agawam-city-ma-2026-08** (moratorium, Agawam): captured 2026-10-19, 40 days ago
-- **ashville-oh-edgeconnex-term-summary-resolution-2026** (policy, Ashville, OH (Pickaway County)): captured 2026-10-19, 40 days ago
-- **coeur-dalene-id-datacenter-non-approval-2026** (policy, Coeur d'Alene, ID): captured 2026-10-19, 40 days ago
-- **morton-county-nd-datacenter-ordinance-2026-08** (policy, Morton County): captured 2026-10-19, 40 days ago
-- **federal-sanders-ocasio-cortez-2026-03** (moratorium, Federal): captured 2026-10-21, 38 days ago
-- **ohio-state-amendment-2024** (moratorium, Ohio): captured 2026-10-21, 38 days ago
-- **virginia-state-2026-01** (moratorium, Virginia): captured 2026-10-21, 38 days ago
-- **az-acc-aps-rate-case-2025** (rate_case, AZ): captured 2026-10-21, 38 days ago
-- **in-iurc-im-base-rate-reduction-2026** (rate_case, IN): captured 2026-10-21, 38 days ago
-- **dane-county-wi-qts-community-commitment-2025** (policy, Dane County / Town of Vienna / DeForest, WI): captured 2026-10-21, 38 days ago
-- **chicago-city-il-2026-09** (moratorium, Chicago): captured 2026-10-26, 33 days ago
-- **ny-state-2026-06** (moratorium, New York): captured 2026-11-06, 22 days ago
-- **south-carolina-state-2026-01** (moratorium, South Carolina): captured 2026-11-06, 22 days ago
-- **west-vincent-twp-pa-ordinance-227-2026** (policy, West Vincent Township): captured 2026-11-07, 21 days ago
-- **oracle-jupiter-epe-credit-proposal-2026** (policy, New Mexico — El Paso Electric residential and small-business customers): captured 2026-11-07, 21 days ago
+- **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 68 days ago
+- **ferc-rm26-4-large-loads** (rate_case, US): captured 2026-09-25, 65 days ago
+- **tuscaloosa-county-al-applied-digital-delta-forge-2-2026** (policy, Brookwood / Tuscaloosa County, AL): captured 2026-10-08, 52 days ago
+- **swatara-township-pa-corscale-cba-2026** (policy, Swatara Township (Dauphin County), PA): captured 2026-10-18, 42 days ago
+- **rogersville-al-2026-07** (moratorium, Rogersville): captured 2026-10-19, 41 days ago
+- **hastings-mn-2026-08** (moratorium, Hastings): captured 2026-10-19, 41 days ago
+- **mchenry-county-il-2026-10** (moratorium, McHenry County): captured 2026-10-19, 41 days ago
+- **knoxville-tn-2026-08** (moratorium, Knoxville): captured 2026-10-19, 41 days ago
+- **agawam-city-ma-2026-08** (moratorium, Agawam): captured 2026-10-19, 41 days ago
+- **ashville-oh-edgeconnex-term-summary-resolution-2026** (policy, Ashville, OH (Pickaway County)): captured 2026-10-19, 41 days ago
+- **coeur-dalene-id-datacenter-non-approval-2026** (policy, Coeur d'Alene, ID): captured 2026-10-19, 41 days ago
+- **morton-county-nd-datacenter-ordinance-2026-08** (policy, Morton County): captured 2026-10-19, 41 days ago
+- **federal-sanders-ocasio-cortez-2026-03** (moratorium, Federal): captured 2026-10-21, 39 days ago
+- **ohio-state-amendment-2024** (moratorium, Ohio): captured 2026-10-21, 39 days ago
+- **virginia-state-2026-01** (moratorium, Virginia): captured 2026-10-21, 39 days ago
+- **az-acc-aps-rate-case-2025** (rate_case, AZ): captured 2026-10-21, 39 days ago
+- **in-iurc-im-base-rate-reduction-2026** (rate_case, IN): captured 2026-10-21, 39 days ago
+- **dane-county-wi-qts-community-commitment-2025** (policy, Dane County / Town of Vienna / DeForest, WI): captured 2026-10-21, 39 days ago
+- **chicago-city-il-2026-09** (moratorium, Chicago): captured 2026-10-26, 34 days ago
+- **ny-state-2026-06** (moratorium, New York): captured 2026-11-06, 23 days ago
+- **south-carolina-state-2026-01** (moratorium, South Carolina): captured 2026-11-06, 23 days ago
+- **west-vincent-twp-pa-ordinance-227-2026** (policy, West Vincent Township): captured 2026-11-07, 22 days ago
+- **oracle-jupiter-epe-credit-proposal-2026** (policy, New Mexico — El Paso Electric residential and small-business customers): captured 2026-11-07, 22 days ago
