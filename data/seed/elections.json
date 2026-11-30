@@ -814,7 +814,7 @@
       "office": "Governor",
       "level": "governor",
       "election_date": "2026-11-03",
-      "captured_at": "2026-11-24",
+      "captured_at": "2026-11-30",
       "candidates": [
         {
           "name": "David Bronson",
@@ -842,23 +842,23 @@
         }
       ],
       "result": {
-        "status": "reported",
+        "status": "certified",
         "winner": "Jonathan Kreiss-Tomkins",
         "evidence": {
-          "statement": "Democrat Jonathan Kreiss-Tomkins, a former state representative from the small island community of Sitka, won the race for Alaska governor, according to a race call by the Associated Press.",
-          "source_url": "https://www.kyuk.org/2026-11-13/democrat-jonathan-kreiss-tomkins-wins-race-for-alaska-governor-replaces-a-republican",
-          "source_title": "KYUK (Alaska Public Media) — Democrat Jonathan Kreiss-Tomkins wins race for Alaska governor, replaces a Republican",
-          "captured_at": "2026-11-24",
-          "published_at": "2026-11-13"
+          "statement": "Kreiss-Tomkins/Johnson DEM/NON 145,546",
+          "source_url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
+          "source_title": "Alaska Division of Elections — 2026 General Election official results summary report",
+          "captured_at": "2026-11-30"
         },
-        "source_type": "news"
+        "source_type": "official",
+        "certified_on": "2026-11-23"
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "AP race call reported Nov 13 2026; he passed 50% of first choices, so no ranked-choice tabulation was needed (Alaska Public Media, Nov 12). Replaces term-limited Republican Gov. Mike Dunleavy. Certification not verified in this pass.",
+      "notes": "Kreiss-Tomkins/Johnson received 145,546 of 284,905 votes for Governor / Lieutenant Governor in the official summary report; the Division of Elections results page lists the 2026 general as \"Results Status: Official\". ADN (Nov 23 2026) reports the Division certified the general election that Monday, Nov 23: \"Also certified were the results of the governor’s race, in which Democrat Jonathan Kreiss-Tomkins bested three GOP opponents.\" He passed 50% of first choices, so no ranked-choice tabulation was needed. Replaces term-limited Republican Gov. Mike Dunleavy; sworn in Dec 7 2026 per the Division calendar.",
       "field_evidence": {
         "result.evidence.statement": {
-          "value": "Democrat Jonathan Kreiss-Tomkins, a former state representative from the small island community of Sitka, won the race for Alaska governor, according to a race call by the Associated Press.",
+          "value": "Kreiss-Tomkins/Johnson DEM/NON 145,546",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -868,13 +868,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-11-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.kyuk.org/2026-11-13/democrat-jonathan-kreiss-tomkins-wins-race-for-alaska-governor-replaces-a-republican",
+              "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf",
               "title": null,
-              "quote": "Democrat Jonathan Kreiss-Tomkins, a former state representative from the small island community of Sitka, won the race for Alaska governor, according to a race call by the Associated Press.",
+              "quote": "Kreiss-Tomkins/Johnson DEM/NON 145,546",
               "published_at": null
             }
           ]

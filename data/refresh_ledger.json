@@ -385,15 +385,9 @@
     },
     "state:AK": {
       "last_check": {
-        "date": "2026-11-24",
-        "summary": "AP called governor race for Jonathan Kreiss-Tomkins (KYUK/Alaska Public Media, Nov 13); >50% first choices, no RCV tally. ak-governor-2026 result set to reported. Certification (scheduled Nov 25) not verified."
-      },
-      "follow_ups": [
-        {
-          "due": "2026-11-30",
-          "what": "Check Alaska Division of Elections certification of the 2026 governor result (scheduled Nov 25)."
-        }
-      ]
+        "date": "2026-11-30",
+        "summary": "Nov 30: Division of Elections certified the 2026 general on Nov 23 (ADN); official summary PDF shows Kreiss-Tomkins/Johnson 145,546 of 284,905. ak-governor-2026 set to certified."
+      }
     },
     "state:AR": {
       "last_check": {
@@ -403,17 +397,17 @@
     },
     "state:AZ": {
       "last_check": {
-        "date": "2026-10-21",
-        "summary": "Oct 21: APS rate case milestones re-confirmed (ROO late Nov, vote by Dec 31)."
+        "date": "2026-11-30",
+        "summary": "Nov 30: APS newsroom (Nov 27) says the ALJ issued the ROO; ACC open-meeting vote scheduled Dec 17, 2026. next_milestone updated."
       },
       "follow_ups": [
         {
-          "due": "2026-11-30",
-          "what": "ALJ ROO issuance"
-        },
-        {
           "due": "2026-12-16",
           "what": "Pima County board hearing on extending the 120-day moratorium (pima-county-az-2026-09)"
+        },
+        {
+          "due": "2026-12-18",
+          "what": "ACC vote on the APS rate case ROO at the Dec 17 open meeting (az-acc-aps-rate-case-2025)"
         }
       ]
     },
@@ -488,6 +482,10 @@
           "what": "Retry OpenAI Camellia primary quote via archive or other route"
         },
         {
+          "due": "2026-12-07",
+          "what": "Forest Park Nov 16 council minutes: was TA-2026-04 (data center zoning regulations) adopted, and did the moratorium lapse or get extended? (forest-park-ga-2026-08)"
+        },
+        {
           "due": "2027-01-01",
           "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
         }
@@ -495,8 +493,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-11-05",
-        "summary": "Nov 5: openai.com still 403; OpenAI quote not verified, no change. Needs non-403 route (archive/PDF)."
+        "date": "2026-11-30",
+        "summary": "Nov 30: Forest Park moratorium (forest-park-ga-2026-08) computed end. Nov 16 council regular-session agenda lists TA-2026-04, a zoning text amendment establishing data center regulations to follow the Aug 31 moratorium; outcome not yet published (no minutes). No record change."
       }
     },
     "state:IA": {
