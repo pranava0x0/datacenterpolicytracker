@@ -69,12 +69,18 @@ def test_tab_name_is_the_same_everywhere(page: Page, base_url: str):
     )
     target_of = {"ratepayer": "pledge", "comparison": "companies"}
     llms = (ROOT / "docs" / "llms.txt").read_text(encoding="utf-8")
+    # 2026-11-30: the five Government actions areas share one Home card,
+    # named like the primary tab that holds them; it opens the first area.
+    gov = page.evaluate("() => GOV_VIEWS")
+    gov_label = page.locator("#tab-government").inner_text().strip()
+    assert cards.get(gov[0]) == gov_label, (cards, gov_label)
     for t in tabs:
         if t["aria"]:
             assert t["aria"] == t["label"], t
         card = cards.get(target_of.get(t["name"], t["name"]))
         if t["name"] not in ("overview", "compare", "updates"):
-            assert card == t["label"], (t, card)
+            if t["name"] not in gov:
+                assert card == t["label"], (t, card)
             assert f"[{t['label']}](" in llms, f"llms.txt names {t['name']} differently"
         if t["hero"] is not None and t["name"] != "elections":
             assert t["hero"].strip() == t["label"], t

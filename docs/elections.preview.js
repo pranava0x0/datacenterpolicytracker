@@ -331,9 +331,17 @@ function mount(root, data, hooks) {
     return [row, detail];
   }
 
+  // Government actions' level filter: races for governor or utility
+  // regulator are state; county races and town measures are local.
+  let level = "";
+  function levelOf(record) {
+    if (record.kind === "race") return ["governor", "utility_regulator"].includes(record.level) ? "state" : "local";
+    return record.jurisdiction === hooks.stateNames[record.state_code] ? "state" : "local";
+  }
   function render() {
     const query = search.value.trim().toLocaleLowerCase();
     const filtered = records.filter((record) => {
+      if (level && levelOf(record) !== level) return false;
       if (summaryFilter === "pauses" && !record.pause_proposal_topic) return false;
       if (summaryFilter === "passed" && (record.kind !== "measure" || record.result.outcome !== "passed")) return false;
       if (summaryFilter === "changes" && !["New officeholder", "Party change"].includes(change(record))) return false;
@@ -377,12 +385,18 @@ function mount(root, data, hooks) {
   }
   render();
   return {
+    setLevel(next) {
+      level = next || "";
+      render();
+    },
     openRecord(id) {
       if (!records.some((record) => record.id === id)) {
         count.textContent = "Policy record unavailable.";
         return false;
       }
       clear();
+      level = "";
+      render();
       const row = document.getElementById(`election-${id}`);
       const toggle = row.querySelector(".election-toggle");
       toggle.click();

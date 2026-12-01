@@ -359,6 +359,8 @@ def test_agreements_tab_is_wired(js) -> None:
     # 2026-11-23: agreements moved from Policy to the Community benefits tab.
     assert 'id="subtab-ben-agreements"' in html and 'id="subpane-ben-agreements"' in html
     assert '"#agreements"' in js and '"#policies/agreements"' in js
+    # 2026-11-30: Home's Government actions row links to each area.
+    assert 'data-path-target="benefits"' in html
     assert 'data-guide-target="strongest"' in html
 
 

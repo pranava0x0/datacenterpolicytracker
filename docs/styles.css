@@ -7133,17 +7133,6 @@ body { border-top: 3px solid var(--text); }
 .mark-col:last-child { opacity: .55; }
 .mark-axis { display: flex; justify-content: space-between; margin: 4px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
 
-.ledger-row--more { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 32px; padding: 14px 0; }
-.ledger-row--more .home-card {
-  display: grid; grid-template-columns: auto 1fr; grid-template-areas: "title num" "sub sub";
-  align-items: baseline; gap: 0 10px; background: none; border: 0; padding: 6px 0; min-height: 44px;
-  text-align: left; cursor: pointer; color: var(--text); font: inherit;
-}
-.ledger-row--more .home-card-title { grid-area: title; font-size: var(--fs-base); font-weight: 600; }
-.ledger-row--more .home-card-num { grid-area: num; font-size: var(--fs-base); font-weight: 600; font-variant-numeric: tabular-nums; color: var(--text-muted); }
-.ledger-row--more .home-card-sub { grid-area: sub; font-size: var(--fs-xs); color: var(--text-muted); }
-.ledger-row--more .home-card:hover .home-card-title { color: var(--accent); text-decoration: underline; }
-.ledger-row--more .home-card:hover { background: none; }
 
 .home-latest { margin-top: 32px; }
 .home-h { font-size: var(--fs-lg); font-weight: 600; padding-bottom: 8px; border-bottom: 2px solid var(--text); margin: 0; }
@@ -7155,7 +7144,6 @@ body { border-top: 3px solid var(--text); }
 @media (max-width: 960px) {
   .ledger-row { grid-template-columns: minmax(170px, 200px) minmax(0, 1fr); }
   .ledger-mark { grid-column: 2; }
-  .ledger-row--more { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   body { border-top-width: 2px; }
@@ -7176,7 +7164,6 @@ body { border-top: 3px solid var(--text); }
   .ledger-mark { grid-column: 1; padding-top: 2px; }
   .ledger-line { font-size: var(--fs-base); }
   .mark-cols { height: 32px; }
-  .ledger-row--more { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; }
 }
 
 /* The pledge's commitments read as a ruled section, not a dark slab. */
@@ -7288,6 +7275,18 @@ details[open] > .pb-topic-toggle::before { transform: rotate(90deg); }
 .section-navigation-group + .section-navigation-group { border-left: 1px solid var(--border); padding-left: 16px; }
 .section-navigation .subtab { min-height: 44px; padding: 8px 0; border: 0; border-bottom: 2px solid transparent; text-align: left; white-space: nowrap; font-size: var(--fs-sm); }
 .section-navigation .subtab[aria-selected="true"] { color: var(--text); font-weight: 600; background: none; border-bottom-color: var(--accent); }
+/* Government actions: its five areas take their own row above the open area's subtabs. */
+.section-navigation:has(> .gov-areas) { flex-wrap: wrap; row-gap: 0; }
+.gov-areas { display: flex; gap: 12px; align-items: stretch; flex: 1 0 100%; overflow-x: auto; scrollbar-width: thin; }
+#gov-areas > a, #gov-areas > .gov-level { flex: 0 0 auto; order: 0; }
+#gov-areas > .gov-level { order: 1; }
+.section-navigation-row { display: flex; gap: 16px; flex: 1 0 100%; overflow-x: auto; scrollbar-width: thin; border-top: 1px solid var(--border); }
+.gov-areas a.subtab { display: inline-flex; align-items: center; color: var(--text-muted); text-decoration: none; }
+.section-navigation:has(> .gov-areas) { overflow-y: hidden; }
+.gov-level { display: inline-flex; align-items: center; gap: 0; margin-left: auto; padding-left: 16px; }
+.gov-level button { min-height: 32px; padding: 0 10px; border: 1px solid var(--border); background: none; color: var(--text-muted); font-size: var(--fs-sm); margin-left: -1px; }
+.gov-level button[aria-pressed="true"] { color: var(--text); border-color: var(--accent); position: relative; font-weight: 600; }
+.gov-areas a.subtab[aria-current="page"] { color: var(--text); font-weight: 600; border-bottom-color: var(--accent); }
 #cba-stats { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px 16px; padding: 0 0 16px; margin: 0 0 16px; border-bottom: 2px solid var(--text); }
 #cba-stats .rp-stat { display: flex; align-items: baseline; gap: 6px; grid-column: span 2; padding: 0; border: 0; background: none; }
 #cba-stats .rp-stat-value { font-size: var(--fs-lg); }
@@ -7317,3 +7316,9 @@ details[open] > .pb-topic-toggle::before { transform: rotate(90deg); }
 @media (pointer: coarse) { .field-evidence > summary, .field-evidence-export { min-height: 44px; } }
 
 .tariff-row-term { margin: 6px 0; font-size: var(--fs-sm); white-space: normal; overflow-wrap: anywhere; }
+
+/* Company actions > Company plans: one row per company-wide plan. */
+.co-plans { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--text); }
+.co-plan { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.co-plan-title { font-size: var(--fs-md); text-align: left; }
+.co-plan-meta { margin: 4px 0 0; color: var(--text-muted); font-size: var(--fs-sm); }

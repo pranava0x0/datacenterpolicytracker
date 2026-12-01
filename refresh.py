@@ -696,8 +696,9 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
         "moratoriums": len(morats),
         # mirrors effectiveStatus() in app.js: a lifted record is not enacted
         "moratoriums_enacted": sum(m.status == "enacted" and not m.lifted_date for m in morats),
-        "policies": len(policies),
-        "policies_in_effect": sum(p.status == "in_effect" for p in policies),
+        # Laws and orders: company-wide plans are Company actions.
+        "policies": sum(p.scope != "company" for p in policies),
+        "policies_in_effect": sum(p.status == "in_effect" and p.scope != "company" for p in policies),
         "agreements": sum(_is_agreement(p) for p in policies),
         # Same cohort as the Benefits tab's "Signed agreements" tile
         # (agreementRecords → benefit_agreement → in_effect), so Home and the
@@ -724,6 +725,14 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
         "election_races": len(payloads["elections"].races),
         "election_winners": sum(bool(r.result.winner) for r in payloads["elections"].races),
         "election_measures": len(payloads["elections"].measures),
+        # Company actions / Sites / International actions top lines on Home.
+        "claims": len(claims),
+        "company_plans": sum(p.scope == "company" for p in policies),
+        "sites_announced": sum(p.status == "announced" for p in projects),
+        "sites_construction": sum(p.status == "construction" for p in projects),
+        "sites_operational": sum(p.status == "operational" for p in projects),
+        "international_policies": len(intl.policies),
+        "international_sites": len(intl.projects),
         "election_results_verified": sum(
             contest.result.status != "unverified"
             for contest in [*payloads["elections"].races, *payloads["elections"].measures]
@@ -905,7 +914,8 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
     # Power costs: the next regulator-announced step, from the Coming up list.
     nxt = next((u for u in upcoming if u["type"] == "Rate case"), None)
 
-    # Policy: the Policy tab's stat row.
+    # Policy: the Laws and orders stat row.
+    gov_policies = [p for p in policies if p.scope != "company"]
     newest_p = max(
         (p for p in policies if p.status == "in_effect" and p.date and p.date <= today
          and not _is_agreement(p) and p.instrument != "company_plan"),
@@ -945,8 +955,10 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
                       "date": nxt["date"], "place": nxt["place"]} if nxt else None),
         },
         "policy": {
-            "in_effect": sum(p.status == "in_effect" for p in policies),
-            "total": len(policies),
+            # Laws and orders: governments' own records; company-wide plans
+            # sit under Company actions (governmentPolicies() in app.js).
+            "in_effect": sum(p.status == "in_effect" for p in gov_policies),
+            "total": len(gov_policies),
             "states": len({p.state_code for p in policies if p.scope == "state" and p.state_code}),
             "newest": _ref("policy", newest_p.id, newest_p.title, newest_p.date,
                            newest_p.state_code or "") if newest_p else None,
@@ -1120,16 +1132,16 @@ SITE_URL = "https://pranava0x0.github.io/datacenterpolicytracker/"
 # derives the expected set from app.js VIEWS).
 VIEW_GUIDE = {
     "overview": ("Overview", "Search records and places, the top lines for each topic, latest actions and dated upcoming decisions."),
-    "benefits": ("Community benefits", "Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs."),
+    "benefits": ("Community agreements", "Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs."),
     "updates": ("Updates", "Dated actions and material changes to published records."),
     "elections": ("Elections", "Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures."),
-    "ratepayer": ("The Pledge", "The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard."),
-    "policies": ("Policy", "Laws, bills, executive orders, regulations and local rules, by topic."),
+    "ratepayer": ("Ratepayer Pledge", "The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard."),
+    "policies": ("Laws and orders", "Federal, state and local laws, bills, executive orders, regulations and rules, by topic."),
     "moratoriums": ("Moratoriums", "Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends."),
-    "tariffs": ("Utility tariffs & rate cases", "Large-load electricity tariff terms, source documents and related rate cases."),
-    "comparison": ("Companies", "What each operator has published about jobs, tax, energy, water, grants, infrastructure, education and engagement, with quotes."),
+    "tariffs": ("Tariffs and rate cases", "Large-load electricity tariff terms, source documents and related rate cases."),
+    "comparison": ("Company actions", "What each operator has published about jobs, tax, energy, water, grants, infrastructure, education and engagement, with quotes, and company-wide community plans."),
     "explorer": ("Sites", "Individual data-center sites on a map, with status, claims, community responses and a dated timeline."),
-    "world": ("International", "Policies, pauses, sites and company statements outside the US, with original-language quotes and labelled translations."),
+    "world": ("International actions", "Policies, pauses, sites and company statements outside the US, with original-language quotes and labelled translations."),
 }
 
 

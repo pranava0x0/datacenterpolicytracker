@@ -39,20 +39,26 @@ Those files were moved out of CLAUDE.md and AGENTS.md verbatim on
   when it changes what the reader understands (a promise vs an obligation,
   adoption vs effectiveness, a cohort boundary). "Conference postponed."
   "Source." "No date announced."
-- One primary navigation row, with a persistent horizontal subnav for the
-  current section. No caret dropdowns or hover menus. Overview, The Pledge,
-  Moratoriums, Community benefits, Policy, Utility tariffs & rate cases,
-  Elections, Companies, Sites, International. Hide other sections' subnavs.
-  Tariffs opens first; Sites' Directory includes all sites. Keep legacy URLs.
-  Community benefits distinguishes Agreement templates from Impact case study.
-  Updates has no tab (`#updates`, linked from Home's Latest).
+- One primary navigation row of six (owner, 2026-11-30): Overview, Ratepayer
+  Pledge, Government actions, Company actions, Sites, International actions.
+  Government actions carries its five areas (Moratoriums, Laws and orders,
+  Community agreements, Tariffs and rate cases, Elections) plus an All /
+  Federal / State / Local level filter in its own subnav row (`GOV_VIEWS`,
+  `govLevel()` in app.js); the open area's subtabs sit on the row below.
+  Company-wide plans are Company actions > Company plans, not Laws and orders.
+  No caret dropdowns or hover menus. Hide other sections' subnavs. Tariffs
+  opens first; Sites' Directory includes all sites. Keep legacy URLs.
+  Community agreements distinguishes Agreement templates from Impact case
+  study. Updates has no tab (`#updates`, linked from Home's Latest).
 - No stacked sub-lines. A heading gets no subtitle unless it carries a fact;
   a figure's unit sits beside it ("350 signers"), not on a line of its own;
   stat tiles are number + label, without a breakdown line.
-- Home is a ledger: search, then five top lines (The Pledge, Moratoriums,
-  Community benefits, Policy, Utility tariffs & rate cases), each a large tabular figure and
-  the newest or next dated item; add a status sentence where sourced. The
-  Pledge reports the roster without an assessment queue or failure counts; then Latest / Coming up.
+- Home is a ledger: search, then one top line per tab (Ratepayer Pledge,
+  Government actions, Company actions, Sites, International actions), each a
+  large tabular figure, a line of supporting figures and, where dated, the
+  newest or next item. Government actions leads with moratoriums in force and
+  links to its five areas. The Pledge reports the roster without an
+  assessment queue or failure counts; then Latest / Coming up.
   The figures come from `toplines` in `data/home.json` (built by
   `refresh.py::_build_toplines`) under the same rule the tab uses, and
   `test_home_card_numbers_match_their_tab` checks that.

@@ -2,21 +2,21 @@
 
 > A sourced public record of data-center policy — what governments, utilities and residents have done, and what operators have promised host communities — in the US and selected countries. Every record links to its primary source and carries a capture date; company statements are quoted verbatim.
 
-Last refreshed 2026-11-30. Record counts: 196 sites, 17 companies, 363 moratoriums (313 enacted), 166 policies, 34 benefit agreements, 29 tariffs, 21 rate cases, 327 pledge signatories, 160 international records across 24 countries.
+Last refreshed 2026-11-30. Record counts: 196 sites, 17 companies, 363 moratoriums (313 enacted), 153 policies, 34 benefit agreements, 29 tariffs, 21 rate cases, 327 pledge signatories, 160 international records across 24 countries.
 
 ## Sections
 
 - [Overview](https://pranava0x0.github.io/datacenterpolicytracker/#overview): Search records and places, the top lines for each topic, latest actions and dated upcoming decisions.
-- [Community benefits](https://pranava0x0.github.io/datacenterpolicytracker/#benefits): Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs.
+- [Community agreements](https://pranava0x0.github.io/datacenterpolicytracker/#benefits): Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs.
 - [Updates](https://pranava0x0.github.io/datacenterpolicytracker/#updates): Dated actions and material changes to published records.
 - [Elections](https://pranava0x0.github.io/datacenterpolicytracker/#elections): Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures.
-- [The Pledge](https://pranava0x0.github.io/datacenterpolicytracker/#ratepayer): The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard.
-- [Policy](https://pranava0x0.github.io/datacenterpolicytracker/#policies): Laws, bills, executive orders, regulations and local rules, by topic.
+- [Ratepayer Pledge](https://pranava0x0.github.io/datacenterpolicytracker/#ratepayer): The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard.
+- [Laws and orders](https://pranava0x0.github.io/datacenterpolicytracker/#policies): Federal, state and local laws, bills, executive orders, regulations and rules, by topic.
 - [Moratoriums](https://pranava0x0.github.io/datacenterpolicytracker/#moratoriums): Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends.
-- [Utility tariffs & rate cases](https://pranava0x0.github.io/datacenterpolicytracker/#tariffs): Large-load electricity tariff terms, source documents and related rate cases.
-- [Companies](https://pranava0x0.github.io/datacenterpolicytracker/#comparison): What each operator has published about jobs, tax, energy, water, grants, infrastructure, education and engagement, with quotes.
+- [Tariffs and rate cases](https://pranava0x0.github.io/datacenterpolicytracker/#tariffs): Large-load electricity tariff terms, source documents and related rate cases.
+- [Company actions](https://pranava0x0.github.io/datacenterpolicytracker/#comparison): What each operator has published about jobs, tax, energy, water, grants, infrastructure, education and engagement, with quotes, and company-wide community plans.
 - [Sites](https://pranava0x0.github.io/datacenterpolicytracker/#explorer): Individual data-center sites on a map, with status, claims, community responses and a dated timeline.
-- [International](https://pranava0x0.github.io/datacenterpolicytracker/#world): Policies, pauses, sites and company statements outside the US, with original-language quotes and labelled translations.
+- [International actions](https://pranava0x0.github.io/datacenterpolicytracker/#world): Policies, pauses, sites and company statements outside the US, with original-language quotes and labelled translations.
 
 ## Data (JSON records, evidence companions and source CSV)
 

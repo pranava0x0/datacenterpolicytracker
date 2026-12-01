@@ -721,3 +721,7 @@ tablet 72→72 and desktop 72→72. No default/expanded path errors and no budge
 increases. Home first-screen coverage remains 3/5 mobile and 5/5 tablet/desktop.
 The direct tool report is saved in `uat/interaction_costs.json`; the dated
 comparison is in `notes/refresh/2026-11-29/interaction-review.json`.
+
+## 2026-11-30 — six-tab navigation (Government actions)
+
+Primary nav cut from ten tabs to six: Overview, Ratepayer Pledge, Government actions (Moratoriums, Laws and orders, Community agreements, Tariffs and rate cases, Elections, plus an All / Federal / State / Local filter), Company actions (adds Company plans), Sites, International actions. Home rows follow the tabs; the Government actions row links to each area and keeps the Signed agreements / Agreement templates / Impact case study links. Interaction cost: no task got more expensive; 19 device-task budgets lowered to measured (e.g. mobile election_result 3→1, ratecase_milestone 2→1, site_comment 7→6). Paths that start on another tab and go to a Government area cost one extra tap (Government actions, then the area); the measured journeys start on Home, which links straight to each area.

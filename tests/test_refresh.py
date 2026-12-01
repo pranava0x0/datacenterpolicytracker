@@ -260,7 +260,10 @@ class TestHomeDigest:
         t = home["totals"]
         assert t["sites"] == len(_json.loads((data / "projects.json").read_text())["projects"])
         assert t["moratoriums"] == len(_json.loads((data / "moratoriums.json").read_text())["moratoriums"])
-        assert t["policies"] == len(_json.loads((data / "policies.json").read_text())["policies"])
+        # Laws and orders count governments' records; company-wide plans are
+        # Company actions (2026-11-30).
+        assert t["policies"] == sum(
+            p["scope"] != "company" for p in _json.loads((data / "policies.json").read_text())["policies"])
         assert 0 < t["contested_sites"] <= t["sites"]
 
     def test_latest_is_newest_first_and_mixed(self, home) -> None:
