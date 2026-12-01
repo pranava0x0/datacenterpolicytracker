@@ -6796,7 +6796,7 @@
       "source_title": "Microsoft Local — Growing together: How Microsoft's datacenters are empowering communities in Sandviken and Gävle",
       "captured_at": "2026-10-19",
       "source_lang": "en",
-      "notes": "Microsoft's blog says the three planned facilities will create an estimated 300 permanent skilled technician jobs in Sandviken. The blog is undated; The listed year 2021 is the Sweden region announcement year from a search summary that was not probed. Construction status was not verified.",
+      "notes": "Microsoft's blog says the three planned facilities will create an estimated 300 permanent skilled technician jobs in Sandviken. The blog is undated; the listed year 2021 is the Sweden region announcement year from a search summary that was not probed. Construction status was not verified.",
       "subdivision": "SE-X",
       "locality": "Sandviken",
       "claimed_jobs": 300,
@@ -7697,7 +7697,7 @@
         "as_stated": "€1.4B"
       },
       "project_page_url": "https://datacenters.atmeta.com/all-locations/",
-      "notes": "Meta's two-page English fact sheet states the investment as €1.4B, 300+ operational jobs supported and 1,500 skilled trade workers on site at peak construction (company-reported). The fact sheet is undated; The listed year 2016 comes from Meta's newsroom post of 24 January 2016 (about.fb.com/news/2016/01/county-meath/), which announces Clonee as the site of its first Irish data centre. Subdivision: Clonee is in Co. Meath.",
+      "notes": "Meta's two-page English fact sheet states the investment as €1.4B, 300+ operational jobs supported and 1,500 skilled trade workers on site at peak construction (company-reported). The fact sheet is undated; the listed year 2016 comes from Meta's newsroom post of 24 January 2016 (about.fb.com/news/2016/01/county-meath/), which announces Clonee as the site of its first Irish data centre. Subdivision: Clonee is in Co. Meath.",
       "field_evidence": {
         "claimed_investment": {
           "value": {
@@ -7753,7 +7753,7 @@
         "as_stated": "8.7B+ SEK"
       },
       "project_page_url": "https://datacenters.atmeta.com/europe/",
-      "notes": "Meta's English fact sheet states 8.7B+ SEK of investment and 300+ operational jobs supported (company-reported); the Europe fleet page repeats both. The sheet's second table row is garbled in the PDF and is not used. The fact sheet is undated; The listed year 2011 comes from Meta's Europe data-centre page (datacenters.atmeta.com/europe/), which lists Luleå with a 2011 groundbreaking year, and from Data Center Knowledge (29 February 2012), which says the project was announced in October 2011. No Meta announcement post was located.",
+      "notes": "Meta's English fact sheet states 8.7B+ SEK of investment and 300+ operational jobs supported (company-reported); the Europe fleet page repeats both. The sheet's second table row is garbled in the PDF and is not used. The fact sheet is undated; the listed year 2011 comes from Meta's Europe data-centre page (datacenters.atmeta.com/europe/), which lists Luleå with a 2011 groundbreaking year, and from Data Center Knowledge (29 February 2012), which says the project was announced in October 2011. No Meta announcement post was located.",
       "field_evidence": {
         "claimed_investment": {
           "value": {
@@ -8179,7 +8179,7 @@
       "source_lang": "es",
       "source_url": "https://www.merca2.es/2026/07/16/centro-datos-amazon-aragon-permiso-ambiental-2418205/",
       "source_title": "Merca2 — Centro de datos de Amazon en Aragón: permiso ambiental (16 Jul 2026)",
-      "notes": "Secondary reporting (Merca2, 16 Jul 2026) on an Inaga environmental resolution for AWS's campus near Zaragoza; The listed year is the article year and the resolution's own date is unverified against the BOA. The 3,280 GWh per year electricity estimate and the 204,697 m3 per year industrial-water cap are the article's figures, the cap attributed to Zaragoza City Council.",
+      "notes": "Secondary reporting (Merca2, 16 Jul 2026) on an Inaga environmental resolution for AWS's campus near Zaragoza; the listed year is the article year and the resolution's own date is unverified against the BOA. The 3,280 GWh per year electricity estimate and the 204,697 m3 per year industrial-water cap are the article's figures, the cap attributed to Zaragoza City Council.",
       "updates": [
         {
           "date": "2026-07-16",
@@ -8307,7 +8307,7 @@
         "currency": "INR",
         "as_stated": "Rs 1.08 trillion"
       },
-      "notes": "Indian Infrastructure (21 May 2026) reports that the Andhra Pradesh government approved the allotment of over 800 acres in Vizianagaram district to Reliance Industries at a 25 per cent discount, for an AI data centre with a stated investment of Rs 1.08 trillion. The acreage is a lower bound, so acreage is left empty. The government order number and date were not found; The listed year is the report year. No site coordinates are published.",
+      "notes": "Indian Infrastructure (21 May 2026) reports that the Andhra Pradesh government approved the allotment of over 800 acres in Vizianagaram district to Reliance Industries at a 25 per cent discount, for an AI data centre with a stated investment of Rs 1.08 trillion. The acreage is a lower bound, so acreage is left empty. The government order number and date were not found; the listed year is the report year. No site coordinates are published.",
       "source_url": "https://indianinfrastructure.com/2026/05/21/andhra-pradesh-government-allots-800-acres-to-reliance-for-rs-1-08-trillion-ai-data-centre-in-vizianagaram/",
       "source_title": "Indian Infrastructure — Andhra Pradesh government allots 800 acres to Reliance for Rs 1.08 trillion AI data centre in Vizianagaram (21 May 2026)",
       "captured_at": "2026-10-19",
@@ -8363,7 +8363,7 @@
       "status": "construction",
       "announced_year": 2025,
       "power_mw": 64,
-      "notes": "W.Media, reporting a Colt DCS press release, says construction of Mumbai 3 is underway, ground preparation began in December 2025, and the facility will deliver 64 MW of secured contracted power on completion. It is part of the Colt DCS and RMZ joint venture announced in 2024 to invest US$1.7 billion in Indian data centres; that figure covers the venture, not this site, so no site investment is recorded. The customer is unnamed. The article carries no date in its text; The listed year is the year ground preparation began. No site coordinates are published.",
+      "notes": "W.Media, reporting a Colt DCS press release, says construction of Mumbai 3 is underway, ground preparation began in December 2025, and the facility will deliver 64 MW of secured contracted power on completion. It is part of the Colt DCS and RMZ joint venture announced in 2024 to invest US$1.7 billion in Indian data centres; that figure covers the venture, not this site, so no site investment is recorded. The customer is unnamed. The article carries no date in its text; the listed year is the year ground preparation began. No site coordinates are published.",
       "source_url": "https://www.coltdatacentres.net/en-GB/press-releases/data-centres/2026/10/coltdcs-and-rmz-begins-construction-third-dc-in-mumbai",
       "source_title": "Colt DCS — Construction begins on Mumbai 3, October 15, 2026",
       "captured_at": "2026-11-07",
@@ -8635,7 +8635,7 @@
       "announced_date": "2026-06-02",
       "claimed_jobs": 100,
       "project_page_url": "https://datacenters.google/locations/horndal/",
-      "notes": "Google broke ground on 2 June 2026; The listed year is the groundbreaking year, not the year the land was acquired. The release says the facility is designed for off-site heat recovery; no heat off-taker is named and no delivery agreement was verified. The jobs figure is the release's 100 direct full-time jobs. No site coordinates are recorded. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Google broke ground on 2 June 2026; the listed year is the groundbreaking year, not the year the land was acquired. The release says the facility is designed for off-site heat recovery; no heat off-taker is named and no delivery agreement was verified. The jobs figure is the release's 100 direct full-time jobs. No site coordinates are recorded. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.googlecloudpresscorner.com/2026-06-02-Google-Breaks-Ground-on-Data-Center-in-Horndal,-Sweden",
       "source_title": "Google Cloud Press Corner — Google Breaks Ground on Data Center in Horndal, Sweden (2 Jun 2026)",
       "captured_at": "2026-10-19",
