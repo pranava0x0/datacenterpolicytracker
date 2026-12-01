@@ -1,9 +1,9 @@
 # ISSUES.md — Data Audit Report
-Generated: 2026-11-30
+Generated: 2026-12-01
 Total projects needing attention: 174
 
 ## Critical Missing Commitment Details
-(75 projects)
+(76 projects)
 
 Projects missing required fields based on status:
 - **amazon-bossier-parish-la** (construction): claimed_investment_usd
@@ -43,6 +43,7 @@ Projects missing required fields based on status:
 - **google-red-oak-tx** (construction): claimed_investment_usd
 - **google-storey-county-nv** (operational): claimed_investment_usd, capacity
 - **google-the-dalles-or** (operational): capacity
+- **google-wilbarger-tx** (construction): claimed_investment_usd
 - **google-winding-woods-st-george-sc** (construction): claimed_investment_usd
 - **meta-altoona-ia** (operational): capacity
 - **meta-dekalb-il** (operational): capacity
@@ -83,7 +84,7 @@ Projects missing required fields based on status:
 - **xai-memphis-tn** (operational): claimed_investment_usd
 
 ## Medium Priority Missing Details
-(99 projects)
+(98 projects)
 
 Projects with important gaps:
 - **amazon-boardman-or** (announced): claimed_investment_usd, claimed_jobs, capacity
@@ -140,7 +141,6 @@ Projects with important gaps:
 - **google-spacex-gpu-partnership** (announced): claimed_investment_usd, claimed_jobs, capacity
 - **google-stillwater-ok** (announced): claimed_jobs, capacity
 - **google-van-buren-mi** (announced): claimed_investment_usd, claimed_jobs
-- **google-wilbarger-tx** (announced): claimed_investment_usd, capacity
 - **meta-aiken-sc** (construction): claimed_jobs, capacity, at_a_glance
 - **meta-bowling-green-oh** (construction): claimed_jobs, capacity, at_a_glance
 - **meta-cheyenne-wy** (construction): claimed_jobs, capacity, at_a_glance
@@ -190,27 +190,27 @@ Projects with important gaps:
 (24 records)
 
 `proposed` moratoriums/tariffs/policies or `pending` rate cases not re-verified in 21+ days — status may have changed (signed/vetoed/enacted/rejected). Re-check source and update:
-- **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 69 days ago
-- **ferc-rm26-4-large-loads** (rate_case, US): captured 2026-09-25, 66 days ago
-- **tuscaloosa-county-al-applied-digital-delta-forge-2-2026** (policy, Brookwood / Tuscaloosa County, AL): captured 2026-10-08, 53 days ago
-- **swatara-township-pa-corscale-cba-2026** (policy, Swatara Township (Dauphin County), PA): captured 2026-10-18, 43 days ago
-- **rogersville-al-2026-07** (moratorium, Rogersville): captured 2026-10-19, 42 days ago
-- **hastings-mn-2026-08** (moratorium, Hastings): captured 2026-10-19, 42 days ago
-- **mchenry-county-il-2026-10** (moratorium, McHenry County): captured 2026-10-19, 42 days ago
-- **knoxville-tn-2026-08** (moratorium, Knoxville): captured 2026-10-19, 42 days ago
-- **agawam-city-ma-2026-08** (moratorium, Agawam): captured 2026-10-19, 42 days ago
-- **ashville-oh-edgeconnex-term-summary-resolution-2026** (policy, Ashville, OH (Pickaway County)): captured 2026-10-19, 42 days ago
-- **coeur-dalene-id-datacenter-non-approval-2026** (policy, Coeur d'Alene, ID): captured 2026-10-19, 42 days ago
-- **morton-county-nd-datacenter-ordinance-2026-08** (policy, Morton County): captured 2026-10-19, 42 days ago
-- **federal-sanders-ocasio-cortez-2026-03** (moratorium, Federal): captured 2026-10-21, 40 days ago
-- **ohio-state-amendment-2024** (moratorium, Ohio): captured 2026-10-21, 40 days ago
-- **virginia-state-2026-01** (moratorium, Virginia): captured 2026-10-21, 40 days ago
-- **in-iurc-im-base-rate-reduction-2026** (rate_case, IN): captured 2026-10-21, 40 days ago
-- **dane-county-wi-qts-community-commitment-2025** (policy, Dane County / Town of Vienna / DeForest, WI): captured 2026-10-21, 40 days ago
-- **chicago-city-il-2026-09** (moratorium, Chicago): captured 2026-10-26, 35 days ago
-- **ny-state-2026-06** (moratorium, New York): captured 2026-11-06, 24 days ago
-- **south-carolina-state-2026-01** (moratorium, South Carolina): captured 2026-11-06, 24 days ago
-- **west-vincent-twp-pa-ordinance-227-2026** (policy, West Vincent Township): captured 2026-11-07, 23 days ago
-- **oracle-jupiter-epe-credit-proposal-2026** (policy, New Mexico — El Paso Electric residential and small-business customers): captured 2026-11-07, 23 days ago
-- **spartanburg-county-sc-valara-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-09, 21 days ago
-- **nj-s4304-data-center-nda-ban-2026** (policy, New Jersey): captured 2026-11-09, 21 days ago
+- **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 70 days ago
+- **ferc-rm26-4-large-loads** (rate_case, US): captured 2026-09-25, 67 days ago
+- **tuscaloosa-county-al-applied-digital-delta-forge-2-2026** (policy, Brookwood / Tuscaloosa County, AL): captured 2026-10-08, 54 days ago
+- **swatara-township-pa-corscale-cba-2026** (policy, Swatara Township (Dauphin County), PA): captured 2026-10-18, 44 days ago
+- **rogersville-al-2026-07** (moratorium, Rogersville): captured 2026-10-19, 43 days ago
+- **hastings-mn-2026-08** (moratorium, Hastings): captured 2026-10-19, 43 days ago
+- **mchenry-county-il-2026-10** (moratorium, McHenry County): captured 2026-10-19, 43 days ago
+- **knoxville-tn-2026-08** (moratorium, Knoxville): captured 2026-10-19, 43 days ago
+- **agawam-city-ma-2026-08** (moratorium, Agawam): captured 2026-10-19, 43 days ago
+- **ashville-oh-edgeconnex-term-summary-resolution-2026** (policy, Ashville, OH (Pickaway County)): captured 2026-10-19, 43 days ago
+- **coeur-dalene-id-datacenter-non-approval-2026** (policy, Coeur d'Alene, ID): captured 2026-10-19, 43 days ago
+- **morton-county-nd-datacenter-ordinance-2026-08** (policy, Morton County): captured 2026-10-19, 43 days ago
+- **federal-sanders-ocasio-cortez-2026-03** (moratorium, Federal): captured 2026-10-21, 41 days ago
+- **ohio-state-amendment-2024** (moratorium, Ohio): captured 2026-10-21, 41 days ago
+- **virginia-state-2026-01** (moratorium, Virginia): captured 2026-10-21, 41 days ago
+- **in-iurc-im-base-rate-reduction-2026** (rate_case, IN): captured 2026-10-21, 41 days ago
+- **dane-county-wi-qts-community-commitment-2025** (policy, Dane County / Town of Vienna / DeForest, WI): captured 2026-10-21, 41 days ago
+- **chicago-city-il-2026-09** (moratorium, Chicago): captured 2026-10-26, 36 days ago
+- **ny-state-2026-06** (moratorium, New York): captured 2026-11-06, 25 days ago
+- **south-carolina-state-2026-01** (moratorium, South Carolina): captured 2026-11-06, 25 days ago
+- **west-vincent-twp-pa-ordinance-227-2026** (policy, West Vincent Township): captured 2026-11-07, 24 days ago
+- **oracle-jupiter-epe-credit-proposal-2026** (policy, New Mexico — El Paso Electric residential and small-business customers): captured 2026-11-07, 24 days ago
+- **spartanburg-county-sc-valara-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-09, 22 days ago
+- **nj-s4304-data-center-nda-ban-2026** (policy, New Jersey): captured 2026-11-09, 22 days ago

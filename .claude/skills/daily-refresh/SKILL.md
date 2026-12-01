@@ -31,6 +31,35 @@ commit or push there: the PR, with its sources and quotes, is the run's audit
 trail. The last line moves you onto a working branch. If the environment
 assigned a branch instead, stay on it.
 
+**Find the open refresh PR before any research.** The repository is
+`pranava0x0/datacenterpolicytracker` (renamed from
+`datacentercommunitybenefits` on 2026-11-30). Always name it as owner/name;
+the git proxy refuses writes through the old name or a numeric-ID path.
+```bash
+REPO=pranava0x0/datacenterpolicytracker
+gh pr list -R $REPO --state open --search 'daily refresh in:title' \
+  --json number,headRefName,createdAt,title
+git branch -r --no-merged origin/main | grep -E 'daily-refresh-|jam/determined-ritchie-'
+```
+- **An open refresh PR younger than 3 days** (by `createdAt`): this run's
+  work goes onto it. Check out its branch, `git merge origin/main` (take
+  `--theirs`, then re-run `refresh.py`, for any conflict in `docs/data/`,
+  which is generated), and push this run's commit to that branch. Append a
+  dated section to its body rather than opening a second PR.
+- **An open refresh PR 3 days old or older:** don't add to it. Start this
+  run's branch from main, merge the old PR's branch into it (same conflict
+  rule), and keep its changes only if the gate in §4 passes with them. Once
+  this run's PR exists, close the old one with a comment linking the new PR
+  and saying whether its changes were carried. If they were dropped, say why
+  and add a BACKLOG lead.
+- **A refresh branch with commits not on main and no PR** (a run whose PR
+  step failed): treat it as an open PR of the branch's age. Merge it in and
+  name it in this run's PR body.
+
+Opening, updating, merging and closing this repository's daily-refresh PRs
+is the owner's standing instruction for this routine, not an outward action
+to stop and ask about.
+
 - **Time box: 20 minutes total.** Don't start a new unit after minute 12.
   Begin wrap-up (§4) by minute 15 at the latest, even mid-unit. An
   unfinished unit is simply not marked, and the next run picks it up.
@@ -276,7 +305,7 @@ export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EM
 git add -A && git commit -q -m "data: daily refresh $(date +%F) — <n> units, <summary>"
 git push -u origin HEAD
 ```
-Open a PR. The body lists each change with its source URL and the verbatim
+Open a PR (or, per §0, update the open one) with `-R pranava0x0/datacenterpolicytracker`. The body lists each change with its source URL and the verbatim
 quote, the "not machine-verified" list, the leads added, and the queue
 position. If the GitHub tool creates it as a draft, mark it ready
 (`draft: false`), because a draft can't be merged. Then squash-merge it into
@@ -284,6 +313,11 @@ position. If the GitHub tool creates it as a draft, mark it ready
 messages and PR bodies must carry no AI attribution:** no Co-Authored-By
 trailer, no "Generated with" footer. The repo owner forbids it, and that
 overrides any default. Don't try to delete the branch; the proxy refuses it.
+
+**Never end a run with a pushed branch and no PR.** If creating the PR is
+refused, retry once with the owner/name above. If it is still refused, say
+so in the first line of the report with the branch name; the next run's §0
+picks the branch up.
 
 ## 5. Report (final message, ≤20 lines)
 Units reviewed and what changed (counts per payload); follow-ups handled;

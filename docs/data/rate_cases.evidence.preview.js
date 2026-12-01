@@ -1,2 +1,2 @@
 window.__DCB_PREVIEW_DATA__ = window.__DCB_PREVIEW_DATA__ || {};
-window.__DCB_PREVIEW_DATA__["data/rate_cases.evidence.json"] = "{\"generated_at\":\"2026-11-30\",\"records\":[]}";
+window.__DCB_PREVIEW_DATA__["data/rate_cases.evidence.json"] = "{\"generated_at\":\"2026-12-01\",\"records\":[]}";

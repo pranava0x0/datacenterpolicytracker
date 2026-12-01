@@ -274,11 +274,11 @@
       "announced_year": 2026,
       "claimed_investment_usd": null,
       "claimed_jobs": 1000,
-      "notes": "827-acre, three-phase campus near the Tulsa County / Creek County border, ~8 miles west of downtown Tulsa. City of Sand Springs approved rezoning in February 2026; construction targeted for 2027. Up to ~$3B total across phases. Google pays 100% of new grid infrastructure costs (dedicated substation + transmission upgrades) so no costs shift to existing utility customers. 25-year PILOT tax agreement: $1.3M–$3.9M per facility per year. Separate site from google-stillwater-ok. Up to 1,000 temporary construction jobs at peak, per the project's own site (projectspringok.com) — construction jobs specifically, not a permanent-ops figure. Numeric source check, November 28, 2026: jobs, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "827-acre, three-phase campus near the Tulsa County / Creek County border, ~8 miles west of downtown Tulsa. City of Sand Springs approved rezoning in February 2026; construction targeted for 2027. Up to ~$3B total across phases. Google pays 100% of new grid infrastructure costs (dedicated substation + transmission upgrades) so no costs shift to existing utility customers. 25-year PILOT tax agreement: $1.3M–$3.9M per facility per year. Separate site from google-stillwater-ok. Up to 1,000 temporary construction jobs at peak, per the project's own site (projectspringok.com) — construction jobs specifically, not a permanent-ops figure. Source check, December 1, 2026: the project site (projectspringok.com) states the 827-acre property at 5615 OK-97, up to one thousand temporary construction jobs at peak, and that power will be supplied by PSO. Jan 27 2026: the Sand Springs Planning Commission voted 6-1 to recommend rezoning (Public Radio Tulsa). May 2026: the Sand Springs school board approved a tax-incentive agreement with the city, Tulsa Tech and the two developing companies, with a $500,000 Google payment to the district (Sand Springs Line, May 21). Feb 13, 2026: an Osage County judge denied the city's motion to dismiss Protect Sand Springs Alliance's annexation lawsuit and moved the case to Tulsa County (KJRH). News 9 reported Oct 14, 2026 that the Oklahoma Attorney General's office filed a motion to intervene in the annexation case, which is pending in Tulsa County District Court and had not yet had a hearing.",
       "source_url": "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/",
       "source_title": "Data Center Dynamics — Google gets greenlight for data center near Tulsa, Oklahoma",
-      "captured_at": "2026-07-15",
-      "project_page_url": null,
+      "captured_at": "2026-12-01",
+      "project_page_url": "https://projectspringok.com/",
       "acreage": 827,
       "power_mw": null,
       "gpu_count": null,
@@ -305,49 +305,50 @@
       "field_evidence": {
         "claimed_jobs": {
           "value": 1000,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Project Spring site, Sand Springs",
           "unit": "jobs",
           "source_unit": null,
           "currency": null,
-          "job_category": null,
+          "job_category": "temporary construction (peak)",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-11-30",
+          "limitation": "The cited passage gives temporary construction jobs at peak, not permanent operations jobs.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/",
-              "title": "Data Center Dynamics — Google gets greenlight for data center near Tulsa, Oklahoma",
-              "quote": null,
+              "url": "https://projectspringok.com/",
+              "title": "Project Spring — project site",
+              "quote": "Project Spring will create up to one thousand temporary construction jobs at peak.",
               "published_at": null
             }
           ]
         },
         "acreage": {
           "value": 827,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Project Spring site, Sand Springs",
           "unit": "acres",
           "source_unit": null,
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-11-30",
+          "limitation": "The exact cited passage supports this field at the stated site scope.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/",
-              "title": "Data Center Dynamics — Google gets greenlight for data center near Tulsa, Oklahoma",
-              "quote": null,
+              "url": "https://projectspringok.com/",
+              "title": "Project Spring — project site",
+              "quote": "Project Spring will be located on an 827-acre property located at 5615 OK-97, Sand Springs, OK 74063.",
               "published_at": null
             }
           ]
         }
-      }
+      },
+      "serving_utility": "Public Service Company of Oklahoma"
     },
     {
       "id": "google-wilbarger-tx",
@@ -358,14 +359,14 @@
       "country": "US",
       "lat": 34.1551,
       "lon": -99.2982,
-      "status": "announced",
+      "status": "construction",
       "announced_year": 2026,
       "claimed_investment_usd": null,
       "claimed_jobs": 50,
-      "notes": "Part of Google's $40B Texas investment package announced February 24, 2026. Air-cooled campus in Wilbarger County, Texas Panhandle. Co-located with AES clean energy generation under a 20-year power purchase agreement. On ERCOT grid. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Part of Google's $40B Texas investment package announced February 24, 2026. Air-cooled campus in Wilbarger County, Texas Panhandle. Co-located with AES clean energy generation under a 20-year power purchase agreement. On ERCOT grid. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Source check, December 1, 2026: Google's Feb 24, 2026 post describes 'a new data center under construction in Wilbarger County' and air cooling that limits water consumption to critical campus operations.",
       "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-center-wilbarger-county/",
       "source_title": "Google Blog — Wilbarger County, Texas data center announcement (Feb 2026)",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-12-01",
       "offtaker": "Google",
       "ratepayer": {
         "status": "affirmed",
