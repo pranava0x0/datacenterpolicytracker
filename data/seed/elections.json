@@ -7383,7 +7383,7 @@
       "jurisdiction": "Grove City",
       "title": "Issue 28 — Voter approval for large developments",
       "election_date": "2026-11-03",
-      "captured_at": "2026-11-04",
+      "captured_at": "2026-12-01",
       "effect": "binding",
       "ballot_evidence": {
         "statement": "establish a mandatory public referendum process as a condition of approval",
@@ -7396,16 +7396,16 @@
         "status": "reported",
         "outcome": "passed",
         "evidence": {
-          "statement": "It was approved.",
-          "source_url": "https://ballotpedia.org/Grove_City,_Ohio,_Issue_28,_Voter_Approval_Requirements_for_Certain_Developments_Initiative_(November_2026)",
-          "source_title": "Ballotpedia — Issue 28 — Voter approval for large developments",
-          "captured_at": "2026-11-04"
+          "statement": "Yes 11,146 54.64% 2,246 1,136 7,554 210 No 9,254 45.36%",
+          "source_url": "https://vote.franklincountyohio.gov/getmedia/ffc90b30-02a8-47b3-99de-e020a0ff1220/Franklin-Only-Official-Group-Detail",
+          "source_title": "Franklin County Board of Elections — 2026 General Election official results, group detail",
+          "captured_at": "2026-12-01"
         },
-        "source_type": "news"
+        "source_type": "official"
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Results are reported, not independently verified as certified. Legal effect is described separately from certification.",
+      "notes": "Franklin County Board of Elections official results (report dated 11/19/2026, Franklin County only, 30 of 30 precincts): Yes 11,146 (54.64%), No 9,254 (45.36%). The report does not state a certification date, so the result is recorded as reported from an official source. Legal effect is described separately.",
       "field_evidence": {
         "ballot_evidence.statement": {
           "value": "establish a mandatory public referendum process as a condition of approval",
@@ -7430,7 +7430,7 @@
           ]
         },
         "result.evidence.statement": {
-          "value": "It was approved.",
+          "value": "Yes 11,146 54.64% 2,246 1,136 7,554 210 No 9,254 45.36%",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -7440,13 +7440,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-01",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://ballotpedia.org/Grove_City,_Ohio,_Issue_28,_Voter_Approval_Requirements_for_Certain_Developments_Initiative_(November_2026)",
-              "title": null,
-              "quote": "It was approved.",
+              "url": "https://vote.franklincountyohio.gov/getmedia/ffc90b30-02a8-47b3-99de-e020a0ff1220/Franklin-Only-Official-Group-Detail",
+              "title": "Franklin County Board of Elections — 2026 General Election official results, group detail",
+              "quote": "Yes 11,146 54.64% 2,246 1,136 7,554 210 No 9,254 45.36%",
               "published_at": null
             }
           ]

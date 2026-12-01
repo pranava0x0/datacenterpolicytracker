@@ -191,6 +191,10 @@
       "last_reviewed": "2026-11-10",
       "summary": "Added Sept 29 2026 county commission resolution (WV MetroNews); no new permits/filings found in search; Aug 5 Google Buffalo investments not added."
     },
+    "site:google-sand-springs-ok": {
+      "last_reviewed": "2026-12-01",
+      "summary": "Checked project site (projectspringok.com), Public Radio Tulsa, Sand Springs Line, news since Jul 15. Set project_page_url and serving_utility (PSO, per project site); verified 827 acres and up-to-1,000 temporary construction jobs on the project site; added Planning Commission 6-1 recommendation (Jan 27) and school-board incentive agreement (May 18) responses. DCD source_url 403 to curl (blocked, not dead). Leads: Osage Mineral Council review outcome; council Feb 3 vote and the city PILOT agreement text."
+    },
     "site:google-the-dalles-or": {
       "last_reviewed": "2026-09-30",
       "summary": "Checked status/figures/news; added resp-google-dalles-mthood-water-2026 (OPB, Jan 2026): Google's Dalles water use now ~1/3 of city supply, city seeking federal legislation to expand Mount Hood reservoir without standard Forest Service review, WaterWatch/Bark objected; captured_at bumped."
@@ -202,6 +206,10 @@
         "date": "2026-10-15",
         "summary": "Planning Commission approved final site plan 5-1 on Oct 14 (Detroit News via Yahoo); update + response added."
       }
+    },
+    "site:google-wilbarger-tx": {
+      "last_reviewed": "2026-12-01",
+      "summary": "Checked Google's Feb 24 post, TDLR, news. Status announced -> construction (Google: 'a new data center under construction in Wilbarger County'). Jobs (50) still not on Google's post. Lead: TDLR TABS2026025297 'Rise 2A' at FM 2897 S, Vernon, owner Platon Investments LLC, $500M, 3/31/2026-3/31/2028; Google link only via DCD (403)."
     },
     "site:meta-beaver-dam-wi": {
       "last_reviewed": "2026-11-11",
@@ -493,8 +501,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-11-30",
-        "summary": "Nov 30: Forest Park moratorium (forest-park-ga-2026-08) computed end. Nov 16 council regular-session agenda lists TA-2026-04, a zoning text amendment establishing data center regulations to follow the Aug 31 moratorium; outcome not yet published (no minutes). No record change."
+        "date": "2026-12-01",
+        "summary": "Dec 1: Forest Park (forest-park-ga-2026-08) 90-day term ended Nov 29-30; two searches found no report of TA-2026-04 adoption, an extension or a lapse; Nov 16 minutes not yet located (search surfaced only July 2025 minutes). No record change; Dec 7 minutes follow-up stands."
       }
     },
     "state:IA": {
@@ -535,13 +543,17 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-11-17",
-        "summary": "Eliot commencement still unconfirmed: the town's Question 5 ordinance PDF is a scanned image with no extractable text, and no clerk notice or minutes found by search; no record added"
+        "date": "2026-12-01",
+        "summary": "Dec 1: Eliot Question 5 commencement: one search, no clerk notice, minutes or press stating commencement; no record added. Brunswick (brunswick-city-me-2026-06) 180-day term ends ~Nov 28-Dec 1; search found no extension or permanent ordinance reported. No record change."
       },
       "follow_ups": [
         {
-          "due": "2026-12-01",
-          "what": "Eliot: find a text source (clerk notice, Select Board minutes, local press) for when the Question 5 moratorium commenced and its 180-day window"
+          "due": "2026-12-15",
+          "what": "Brunswick: did the council extend the June 1 180-day moratorium or adopt data center rules? (town council minutes)"
+        },
+        {
+          "due": "2027-01-05",
+          "what": "Eliot: commencement date of the Question 5 moratorium (clerk notice or Select Board minutes)"
         },
         {
           "due": "2027-03-20",
@@ -616,8 +628,8 @@
     "state:OH": {
       "follow_ups": [
         {
-          "due": "2026-11-30",
-          "what": "Record certified Nov 3 Ohio local data-center measure results"
+          "due": "2026-12-15",
+          "what": "Official canvasses for Trenton Issue 17 (Butler), Pataskala/Granville (Licking), Conneaut Issue 10 (Ashtabula); BOE pages 403 to curl on Dec 1"
         },
         {
           "due": "2027-01-29",
@@ -629,21 +641,21 @@
         }
       ],
       "last_check": {
-        "date": "2026-11-05",
-        "summary": "Nov 5: Trenton Issue 17 already in elections.json (passed, unofficial ~80%). Other Ohio local measures (reports say 14-18 passed) not individually verified; counts differ by outlet; certified results due ~3 weeks after election."
+        "date": "2026-12-01",
+        "summary": "Dec 1: Grove City Issue 28 updated to Franklin County BOE official results (report dated 11/19/2026: Yes 11,146 / 54.64%, No 9,254 / 45.36%); certification date not stated, so status stays reported. Butler (Trenton), Licking (Pataskala, Granville) and Ashtabula (Conneaut) BOE pages 403 to curl; still on unofficial canvasses."
       },
       "last_reviewed": "2026-11-15",
       "summary": "Wilmington: added Jul 14 federal order + Sep 4 Brooks suit as lawsuit updates (WYSO, FOX19); abatement final vote still unread. Ashville referendum: only unofficial tracker counts, BOE 403; waits on Nov 30 follow-up. Tax-exemption pause: no change found since May. Amendment record already current (2027 target). Moratoriums captured Nov 7, not re-checked."
     },
     "state:OK": {
       "last_check": {
-        "date": "2026-10-30",
-        "summary": "2026-10-30: OG&E large-load tariff OCC cause number still absent from OG&E's Jun 18 release, Frontier and OK Energy Today (no PUD number stated); held, EEI lead PUD2026-000046 unverified"
+        "date": "2026-12-01",
+        "summary": "Dec 1: OG&E large-load tariff OCC cause number still not stated on any fetched page (OCC Data Center Customer Ratepayer Protection Act page lists no PUD numbers; Longbridge/PUBT brief of Jun 18 filing gives none). OCC page lists notices of intent incl. 'Google, LLC - Tulsa County - October 15, 2026' (lead)."
       },
       "follow_ups": [
         {
-          "due": "2026-11-30",
-          "what": "OG&E large-load tariff: OCC cause number via OCC case search (OG&E release and press give none)"
+          "due": "2027-01-15",
+          "what": "OG&E large-load tariff: OCC cause number and any hearing/order (search reports a Jan 12 commission meeting; unverified)"
         }
       ]
     },
@@ -679,17 +691,17 @@
     },
     "state:TN": {
       "last_check": {
-        "date": "2026-11-20",
-        "summary": "Shelby County Commission second reading: no report found (two searches, Nov 20). Memphis Ord 18: City of Memphis Oct 23 bulletin confirms the 135-day pause and exemptions but gives no ordinance number or effective date; added as resource."
+        "date": "2026-12-01",
+        "summary": "Dec 1: Crossville moratorium: UCNow (Jul 28) confirms second reading of a 24-month moratorium on new data centers, third reading set for the August council meeting. Final-reading report (1025wowcountry, Aug 12 per search) now 404s; no ordinance number or final date on a fetched page. No record added."
       },
       "follow_ups": [
         {
-          "due": "2026-11-30",
-          "what": "Crossville moratorium: final-reading date and ordinance number from city minutes"
-        },
-        {
           "due": "2026-12-04",
           "what": "Shelby County Commission unincorporated data center moratorium: second/third reading outcome (commission minutes)"
+        },
+        {
+          "due": "2026-12-15",
+          "what": "Crossville: final (August) reading date and ordinance number from city minutes; add moratorium record once a fetched page states the date"
         }
       ]
     },
