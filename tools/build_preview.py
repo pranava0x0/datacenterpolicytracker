@@ -142,6 +142,8 @@ def verify() -> int:
         checks["moratorium_rows"] = page.locator("#moratoriums-tbody tr").count()
         page.locator("#tab-ratepayer").click(); page.wait_for_timeout(600)
         checks["ratepayer_cards"] = page.locator("#rp-scorecard .rp-card").count()
+        # Area links live in Government actions' own row, hidden elsewhere.
+        page.locator("#tab-government").click(); page.wait_for_timeout(300)
         page.locator("#tab-tariffs").click(); page.wait_for_timeout(500)
         checks["tariff_rows"] = page.locator("#tariffs-table tbody tr").count()
         page.locator("#tab-overview").click()

@@ -1871,3 +1871,33 @@ Optional value-bound evidence beside existing fields: statuses `supported` / `un
   campus capacity. The source's >£20B includes chips; it is not campus capex.
 - Continue the large legacy/unclassified values in the capacity review ledger;
   unreadable, regional and unspecified-capacity sources remain unverified.
+
+## 2026-11-30 — International deep dive: deferred
+
+Full audit in `notes/intl-audit-2026-11-30/` (policies, sites, gaps, ui).
+Shipped in the same PR: Kakao Ansan operational, KR AIDC Act dates, NITI to
+proposed, Finland tense, Jeju English source, AWS Querétaro water figure, three
+Amazon India quotes made contiguous, three stances to mixed, field names out
+of site notes, country rules newest first, "Date not stated", stat row first.
+
+- **New records (English sources):** CN Green DC Action Plan (gov.cn), GB
+  data centres as Critical National Infrastructure (gov.uk), TW Taipower 5 MW
+  limit (Taipei Times); then DE Energy Efficiency Act duties, BR Redata, TH
+  BOI rules once the primary text is fetched. Leads: NL, ES, IT, KE, AU, NO, MY
+  (see gaps.md).
+- **Held, non-English evidence only:** KR grid impact assessment in force
+  16 Nov 2026 (75-point capital-region pass mark); AR Super RIGI Diputados
+  half-sanction 130–106; BR Pecém public civil action 10 Sep 2026.
+- **Alberta:** both `ca-ab-*` records quote a page since rewritten; cite the
+  AESO page for the 1,200 MW interim limit or retire them.
+- **Weak sources:** ~14 records on press or aggregator pages (policies.md,
+  "WEAK SOURCE"); swap to the government page where one exists.
+- **Stances still to review:** `in-resp-vizag-clearance-guardian-2026-09`,
+  `in-resp-vizag-moratorium-demand-2026-10`, `cl-resp-huechuraba-tribunal`
+  (name the speaker or set mixed).
+- **UI:** record deep links that open the record, not the country page
+  (and `#pause/`, `#ratecase/` routes); a National / State or province /
+  Local / EU-wide level chip and filter; one line for sparse countries in
+  place of empty sections; a country filter on Sites; EU rules out of a
+  member's card count.
+- **Refresh queue:** most `country:*` units have never been reviewed.
