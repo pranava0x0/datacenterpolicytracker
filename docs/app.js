@@ -873,7 +873,7 @@ function govLevel(kind, r) {
   const by = { federal: "federal", state: "state", county: "local", city: "local" };
   if (kind === "moratorium") return by[r.jurisdiction_type] || "";
   if (kind === "policy") return by[r.scope] || "";
-  if (kind === "tariff") return "state";
+  if (kind === "tariff") return isFederalTariff(r) ? "federal" : "state";
   if (kind === "rate_case") return by[r.jurisdiction_level] || "";
   return "";
 }
@@ -882,6 +882,9 @@ function govLevelMatch(kind, r) {
 }
 function setGovLevel(level) {
   state.govLevel = GOV_LEVELS[level] ? level : "";
+  // Areas already rendered at the old level re-render when next opened:
+  // their payloads are cached, so loading them again draws nothing.
+  state.govStale = new Set(GOV_VIEWS.filter((v) => v !== state.activeView));
   for (const btn of document.querySelectorAll("#gov-level button")) {
     btn.setAttribute("aria-pressed", String((btn.dataset.level || "") === state.govLevel));
   }
@@ -1361,6 +1364,7 @@ function activateView(name) {
   state.activeView = target.name;
   const inGov = GOV_VIEWS.includes(target.name);
   if (inGov) state.lastGovView = target.name;
+  if (inGov && state.govStale?.delete(target.name)) rerenderGovView();
   const govTab = document.getElementById("tab-government");
   if (inGov) govTab.setAttribute("aria-current", "page");
   else govTab.removeAttribute("aria-current");
@@ -5371,8 +5375,8 @@ function loadPolicyPane(key) {
   // the policies (v7). Topics and Agreements never need the payload.
   loadMoratoriumsData().then(() => {
     policyErrors.delete("pauses");
-    if (state.policies.length) renderPolicyStats(state.policies);
-    renderPolicyActions(state.policies);
+    if (state.policies.length) renderPolicyStats(governmentPolicies());
+    renderPolicyActions(governmentPolicies());
     if (state.policies.length) refreshDirectoryWithMoratoriums();
     showPolicyLoadError();
   }).catch((err) => {
