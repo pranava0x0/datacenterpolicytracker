@@ -2695,6 +2695,28 @@
       "source_url": "https://www.alreporter.com/2026/06/16/google-plans-1-5-billion-jackson-county-data-center-expansion/",
       "source_title": "Alabama Reporter — Google plans $1.5 billion Jackson County data center expansion (June 16, 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-google-sand-springs-planning-commission-2026-01",
+      "project_id": "google-sand-springs-ok",
+      "date": "2026-01-27",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "The Sand Springs Planning Commission voted 6-1 to recommend rezoning more than 800 acres in Osage County for Project Spring; commissioner Harold Neal voted against, saying the land should remain agricultural.",
+      "source_url": "https://www.publicradiotulsa.org/local-regional/2026-01-29/sand-springs-advances-proposed-google-data-center-rezoning",
+      "source_title": "Public Radio Tulsa — Sand Springs advances proposed Google data center rezoning (Jan. 29, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-sand-springs-school-board-incentive-2026-05",
+      "project_id": "google-sand-springs-ok",
+      "date": "2026-05-18",
+      "stance": "positive",
+      "constituency": "local_government",
+      "summary": "The Sand Springs school board unanimously approved a resolution committing the district to a tax-incentive agreement with the city, Tulsa Tech and the two companies developing the Google data center; a related pledge agreement provides a $500,000 Google payment to the district.",
+      "source_url": "https://sandspringsline.substack.com/p/school-board-inks-google-payment",
+      "source_title": "The Sand Springs Line — School board inks Google payment (May 21, 2026)",
+      "single_source": true
     }
   ]
 }
