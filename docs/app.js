@@ -10894,7 +10894,8 @@ function intlRecordsFor(code) {
     ? d.policies.filter((p) => p.scope === "supranational" && (!p.applies_to || p.applies_to.includes(code)))
     : [];
   return {
-    policies: d.policies.filter(inCountry),
+    // Newest first, undated last: the same order as the Rules pane.
+    policies: d.policies.filter(inCountry).sort((a, b) => (b.date || "").localeCompare(a.date || "")),
     moratoriums: d.moratoriums.filter(inCountry),
     projects: d.projects.filter(inCountry),
     rateCases: (d.rate_cases || []).filter(inCountry),
@@ -10934,7 +10935,7 @@ function intlPolicyCard(p, hTag = "h3") {
     el("span", `badge ${POLICY_STATUS_BADGE_CLASS[p.status] || ""}`, POLICY_STATUS_LABELS[p.status] || p.status),
     el("span", "cba-kind", POLICY_INSTRUMENT_LABELS[p.instrument] || p.instrument),
     el(hTag, "cba-title", p.title),
-    el("p", "cba-facts", [intlPlace(p), p.date ? formatAsOf(p.date) : null, p.identifier].filter(Boolean).join(" · "))
+    el("p", "cba-facts", [intlPlace(p), p.date ? formatAsOf(p.date) : "Date not stated", p.identifier].filter(Boolean).join(" · "))
   );
   li.append(head);
   if (p.value) li.append(el("p", "cba-value", formatMoney(p.value)));
@@ -10963,7 +10964,7 @@ function intlPauseCard(m, hTag = "h3") {
     el("span", `badge badge-moratorium-status-${effectiveStatus(m)}`, status),
     el("span", `cba-kind world-formality world-formality-${m.formality || "formal"}`, MORATORIUM_FORMALITY_LABELS[m.formality || "formal"]),
     el(hTag, "cba-title", `${m.jurisdiction}: data center pause`),
-    el("p", "cba-facts", [intlPlace(m), m.enacted_date ? formatAsOf(m.enacted_date) : null, m.duration_description].filter(Boolean).join(" · "))
+    el("p", "cba-facts", [intlPlace(m), m.enacted_date ? formatAsOf(m.enacted_date) : "Date not stated", m.duration_description].filter(Boolean).join(" · "))
   );
   li.append(head, el("p", "cba-summary", m.summary), sourceLine(m));
   return foldWorldRecord(li);
@@ -11088,7 +11089,6 @@ function renderWorld() {
   if (!d) return;
   state.worldReady = true;
   const countries = d.countries.slice().sort((a, b) => countryName(a.code).localeCompare(countryName(b.code)));
-  const nPause = d.moratoriums.length;
   // Tile and sub-tab pill agree: countries only; the EU is a layer on top.
   const nCountries = countries.filter((c) => c.code in COUNTRY_NAMES).length;
   const stats = document.getElementById("world-stats");
@@ -11096,11 +11096,11 @@ function renderWorld() {
     // A zero tile would assert a finding ("no pauses abroad") the curation
     // hasn't made; only populated counts get a tile.
     stats.innerHTML = [
-      // Countries only; the EU is a layer on top, not a 12th country.
-      [nCountries, "Countries, plus EU rules"],
-      [d.policies.length, "Rules and programmes"],
-      [nPause, "Pauses"],
-      [(d.rate_cases || []).length, "Rate cases"],
+      // One tile per subtab, with the subtab's own count, so a figure never
+      // disagrees with the pill beside it. Countries only; the EU is a layer
+      // on top. Rules include the pauses and rate cases the Rules pane lists.
+      [nCountries, "Countries"],
+      [worldInstruments().length, "Rules"],
       [d.projects.length, "Sites"],
     ]
       .filter(([v]) => v > 0)

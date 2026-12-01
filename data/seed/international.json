@@ -3195,26 +3195,26 @@
         "incentive_terms"
       ],
       "key_terms": [
-        "Datakeskuksissa käytetty sähkö siirretään I-veroluokkaan 1.7.2026."
+        "Datakeskuksissa käytetty sähkö siirrettiin I-veroluokkaan 1.7.2026."
       ],
-      "summary": "The Finnish Tax Administration states that electricity used in data centres is moved to electricity tax class I on 1 July 2026. The page does not give the law number, the rates or the replacement relief scheme, so none are recorded. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "The Finnish Tax Administration states that electricity used in data centres was moved to electricity tax class I on 1 July 2026. The page does not give the law number, the rates or the replacement relief scheme, so none are recorded.",
       "source_url": "https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/valmisteverotus/sahkovero/",
       "source_title": "Verohallinto (Finnish Tax Administration) — Sähkövero",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-11-30",
       "country": "FI",
       "source_lang": "fi",
       "community_benefits_framework": false,
       "date": "2026-07-01",
       "key_terms_translation": {
         "items": [
-          "Electricity used in data centres is moved to tax class I on 1.7.2026."
+          "Electricity used in data centres was moved to tax class I on 1.7.2026."
         ],
         "by": "machine",
-        "reviewed_at": "2026-10-19"
+        "reviewed_at": "2026-11-30"
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Datakeskuksissa käytetty sähkö siirretään I-veroluokkaan 1.7.2026.",
+          "value": "Datakeskuksissa käytetty sähkö siirrettiin I-veroluokkaan 1.7.2026.",
           "status": "unverified",
           "basis": "unmatched",
           "scope": null,
@@ -3224,7 +3224,7 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-11-30",
           "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
           "sources": [
             {
@@ -4701,7 +4701,7 @@
     },
     {
       "id": "kr-ai-datacenter-special-act-2026",
-      "title": "AI Data Center Special Act (passed National Assembly 7 May 2026; not yet in force)",
+      "title": "AI Data Center Special Act (promulgated 9 June 2026; in force 10 March 2027)",
       "instrument": "legislation",
       "status": "proposed",
       "scope": "national",
@@ -4729,7 +4729,7 @@
         "by": "machine",
         "reviewed_at": "2026-10-19"
       },
-      "summary": "The Ministry of Science and ICT announced that the enactment bill passed the National Assembly plenary session on 7 May 2026. The ministry's stated schedule puts it in force around February 2027. The policy vocabulary has no 'enacted, not yet in force' status, so it is filed as proposed; it is not yet operative law. Clause-level terms are from a press report, not the enacted text.",
+      "summary": "The Ministry of Science and ICT announced that the enactment bill passed the National Assembly plenary session on 7 May 2026. Money Today reports the Act was promulgated on 9 June 2026 and takes effect on 10 March 2027. The policy vocabulary has no 'enacted, not yet in force' status, so it is filed as proposed; it is not yet operative law. Clause-level terms are from a press report, not the enacted text.",
       "source_url": "https://v.daum.net/v/20260508173552820",
       "source_title": "Daum (news report) — 'AI 데이터센터 특별법' passes National Assembly (8 May 2026)",
       "captured_at": "2026-10-19",
@@ -4737,6 +4737,10 @@
         {
           "url": "https://peoplepower21.org/solidarity/2022267",
           "title": "Joint statement of Green Transition Institute, People's Solidarity and Korean Federation for Environmental Justice on the Act (posted 8 May 2026; repost)"
+        },
+        {
+          "url": "https://www.mt.co.kr/en/tech/2026/09/09/2026090910103788638",
+          "title": "Money Today (English) — \"The AIDC Special Act, promulgated on June 9, will take effect on March 10, 2027.\" (9 Sep 2026)"
         }
       ],
       "field_evidence": {
@@ -5177,7 +5181,7 @@
       "id": "in-niti-dc-evaluation-framework-2026",
       "title": "NITI Aayog framework for evaluating data-centre proposals",
       "instrument": "government_framework",
-      "status": "in_effect",
+      "status": "proposed",
       "scope": "national",
       "jurisdiction": "India",
       "date": "2026-10-14",
@@ -5195,7 +5199,7 @@
       "key_terms": [
         "The framework proposes that States link data centre approvals to verified electricity, water and infrastructure availability"
       ],
-      "summary": "GKToday reports that the NITI Aayog Frontier Tech Hub framework, released on 14 October 2026, proposes that States link data-centre approvals to verified electricity, water and infrastructure availability. Other outlets describe it as guidance for States, not a new national approval rule. The NITI Aayog document itself was not read.",
+      "summary": "GKToday reports that the NITI Aayog Frontier Tech Hub framework, released on 14 October 2026, proposes that States link data-centre approvals to verified electricity, water and infrastructure availability. Other outlets describe it as guidance for States, not a new national approval rule. The NITI Aayog document itself was not read. Filed as proposed: it is a proposal to States, not an adopted rule.",
       "source_url": "https://www.gktoday.in/niti-aayog-links-data-centre-approvals-to-power-and-water/",
       "source_title": "GKToday — NITI Aayog links data centre approvals to power and water",
       "captured_at": "2026-10-19",
@@ -5286,7 +5290,7 @@
       "country": "KR",
       "subdivision": "KR-49",
       "locality": "Wolpyeong-dong, Jeju City",
-      "source_lang": "ko",
+      "source_lang": "en",
       "date": "2026-08-28",
       "benefit_themes": [
         "engagement"
@@ -5296,25 +5300,18 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "주민 우려가 제기되면 사업 필요성을 설명하고 협의할 방침이다."
+        "If residents raise concerns, the agency plans to explain the need for the project and seek consultation."
       ],
-      "key_terms_translation": {
-        "items": [
-          "If residents raise concerns, JDC plans to explain the project's necessity and consult with them."
-        ],
-        "by": "machine",
-        "reviewed_at": "2026-10-19"
-      },
       "summary": "Fnnews reports that the Jeju Free International City Development Center (JDC) briefed on 28 August 2026 a public AI data centre of 30 MW and 392.1 billion won, targeted for the second half of 2028. The project is under consideration, with SK and KT in talks. The article gives no jobs figure for this centre.",
-      "source_url": "https://www.fnnews.com/news/202608310632465621",
-      "source_title": "Fnnews — JDC Jeju public AI data centre briefing (31 Aug 2026)",
-      "captured_at": "2026-10-19",
+      "source_url": "https://en.fnnews.com/news/202608310632465621",
+      "source_title": "The Financial News (English) — JDC Jeju public AI data centre briefing (31 Aug 2026)",
+      "captured_at": "2026-11-30",
       "counterparties": [
         "Jeju Free International City Development Center (JDC)"
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "주민 우려가 제기되면 사업 필요성을 설명하고 협의할 방침이다.",
+          "value": "If residents raise concerns, the agency plans to explain the need for the project and seek consultation.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -5324,13 +5321,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-11-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.fnnews.com/news/202608310632465621",
-              "title": "Fnnews — JDC Jeju public AI data centre briefing (31 Aug 2026)",
-              "quote": "주민 우려가 제기되면 사업 필요성을 설명하고 협의할 방침이다.",
+              "url": "https://en.fnnews.com/news/202608310632465621",
+              "title": "The Financial News (English) — JDC Jeju public AI data centre briefing (31 Aug 2026)",
+              "quote": "If residents raise concerns, the agency plans to explain the need for the project and seek consultation.",
               "published_at": null
             }
           ]
@@ -6363,7 +6360,7 @@
       "source_title": "Newstalk — Google refused permission to build huge Dublin data centre",
       "captured_at": "2026-10-19",
       "source_lang": "en",
-      "notes": "Newstalk reports Google wants to build a 72,000 square metre facility at Grange Castle Business Park near Clondalkin, and that South Dublin County Council refused planning permission in August 2024. announced_year is the year of that refusal, the earliest dated source captured. An appeal was reported by secondary sources only and is not recorded. On appeal (case PL06S.320852, planning authority reference SD24A/0164W), An Coimisiún Pleanála decided on 23 September 2026 to grant a ten-year permission with conditions for the expansion of Google Ireland Limited's operations at Grange Castle Business Park South and Profile Park; the Irish Times (28 September 2026) reports the permission is conditional and may be subject to judicial review. No construction start is recorded, so the status stays announced.",
+      "notes": "Newstalk reports Google wants to build a 72,000 square metre facility at Grange Castle Business Park near Clondalkin, and that South Dublin County Council refused planning permission in August 2024. The listed year is the year of that refusal, the earliest dated source captured. An appeal was reported by secondary sources only and is not recorded. On appeal (case PL06S.320852, planning authority reference SD24A/0164W), An Coimisiún Pleanála decided on 23 September 2026 to grant a ten-year permission with conditions for the expansion of Google Ireland Limited's operations at Grange Castle Business Park South and Profile Park; the Irish Times (28 September 2026) reports the permission is conditional and may be subject to judicial review. No construction start is recorded, so the status stays announced.",
       "subdivision": "IE-D",
       "locality": "Grange Castle Business Park, Clondalkin",
       "updates": [
@@ -6390,7 +6387,7 @@
       "source_title": "Data Centre Review — Nscale latest to face public backlash over proposed data centre",
       "captured_at": "2026-11-18",
       "source_lang": "en",
-      "notes": "Data Centre Review reports the Essex scheme received outline approval in 2024 (announced_year is that year) and that the revised scheme is 50% higher than originally proposed and includes 50% more internal capacity. The final decision lies with Epping Forest District Council. An Nscale spokesperson told The Telegraph it expects construction to begin in Q2 2026 and the site to be operational in Q2 2027.",
+      "notes": "Data Centre Review reports the Essex scheme received outline approval in 2024 (the listed year is that year) and that the revised scheme is 50% higher than originally proposed and includes 50% more internal capacity. The final decision lies with Epping Forest District Council. An Nscale spokesperson told The Telegraph it expects construction to begin in Q2 2026 and the site to be operational in Q2 2027.",
       "subdivision": "GB-ENG",
       "locality": "Loughton, Essex",
       "updates": [
@@ -6428,7 +6425,7 @@
       "source_title": "BeBeez — Mayor could block data center planned at former H&M warehouse in Le Bourget, France",
       "captured_at": "2026-10-19",
       "source_lang": "en",
-      "notes": "A 75 MW data centre planned by property firm Segro at a former H&M warehouse. The newly elected mayor is demanding its cancellation. Segro says it will recover heat from 12 MW of the 75 MW used. announced_year is the year of the source article (30 June 2026), the earliest dated source captured.",
+      "notes": "A 75 MW data centre planned by property firm Segro at a former H&M warehouse. The newly elected mayor is demanding its cancellation. Segro says it will recover heat from 12 MW of the 75 MW used. The listed year is the year of the source article (30 June 2026), the earliest dated source captured.",
       "subdivision": "FR-IDF",
       "locality": "Le Bourget",
       "power_mw": 75,
@@ -6552,7 +6549,7 @@
       "source_title": "BioBioChile — Alcaldesa de Cerrillos rechaza nuevo plan de data center de Google",
       "captured_at": "2026-10-19",
       "source_lang": "es",
-      "notes": "BioBioChile reported on 17 September 2024 that Google decided not to continue its permit request for a data centre in Cerrillos and would redesign the project with air cooling at an investment of 200 million dollars; the figure refers to the redesigned plan. The mayor rejected the new plan, saying it lacked the necessary legal studies. Status rests on that article alone. announced_year is the year of the earliest dated source captured. Coordinates are the Cerrillos commune centroid from es.wikipedia, approximate. Status updated 19 October 2026: BioBioChile reports Google refiled a redesigned, air-cooled project and that the SEA Región Metropolitana ruled it need not enter the SEIA; the ruling is not a construction permit.",
+      "notes": "BioBioChile reported on 17 September 2024 that Google decided not to continue its permit request for a data centre in Cerrillos and would redesign the project with air cooling at an investment of 200 million dollars; the figure refers to the redesigned plan. The mayor rejected the new plan, saying it lacked the necessary legal studies. Status rests on that article alone. The listed year is the year of the earliest dated source captured. Coordinates are the Cerrillos commune centroid from es.wikipedia, approximate. Status updated 19 October 2026: BioBioChile reports Google refiled a redesigned, air-cooled project and that the SEA Región Metropolitana ruled it need not enter the SEIA; the ruling is not a construction permit.",
       "subdivision": "CL-RM",
       "locality": "Cerrillos",
       "claimed_investment": {
@@ -6638,7 +6635,7 @@
       "source_title": "Google (Blog, Latinoamérica) — 10 datos sobre el centro de datos de Google en Quilicura, Chile",
       "captured_at": "2026-10-19",
       "source_lang": "es",
-      "notes": "Google's blog describes the site as its first data centre in Latin America. es.wikipedia records that Google announced construction there on 6 September 2012, so announced_year is 2012. Coordinates are the Quilicura commune centroid from es.wikipedia, approximate.",
+      "notes": "Google's blog describes the site as its first data centre in Latin America. es.wikipedia records that Google announced construction there on 6 September 2012, so the listed year is 2012. Coordinates are the Quilicura commune centroid from es.wikipedia, approximate.",
       "subdivision": "CL-RM",
       "locality": "Quilicura",
       "lat": -33.366666666667,
@@ -6656,7 +6653,7 @@
       "source_title": "Microsoft News Center Latinoamérica — Microsoft inaugura su primera Región de Datacenters en Chile",
       "captured_at": "2026-10-19",
       "source_lang": "es",
-      "notes": "Microsoft's release says its first cloud region in Chile, in the Santiago Metropolitan Region, is operational. About 3.3 billion dollars is to be invested directly in Chile, and Microsoft cites an estimated 81,041 jobs in 2025 to 2029; the jobs figure is a national estimate, not a count for this site. announced_year is the year of the opening release. Coordinates are the Santiago city centroid from es.wikipedia, approximate. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Microsoft's release says its first cloud region in Chile, in the Santiago Metropolitan Region, is operational. About 3.3 billion dollars is to be invested directly in Chile, and Microsoft cites an estimated 81,041 jobs in 2025 to 2029; the jobs figure is a national estimate, not a count for this site. The listed year is the year of the opening release. Coordinates are the Santiago city centroid from es.wikipedia, approximate. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "subdivision": "CL-RM",
       "locality": "Santiago",
       "claimed_investment": {
@@ -6799,7 +6796,7 @@
       "source_title": "Microsoft Local — Growing together: How Microsoft's datacenters are empowering communities in Sandviken and Gävle",
       "captured_at": "2026-10-19",
       "source_lang": "en",
-      "notes": "Microsoft's blog says the three planned facilities will create an estimated 300 permanent skilled technician jobs in Sandviken. The blog is undated; announced_year 2021 is the Sweden region announcement year from a search summary that was not probed. Construction status was not verified.",
+      "notes": "Microsoft's blog says the three planned facilities will create an estimated 300 permanent skilled technician jobs in Sandviken. The blog is undated; The listed year 2021 is the Sweden region announcement year from a search summary that was not probed. Construction status was not verified.",
       "subdivision": "SE-X",
       "locality": "Sandviken",
       "claimed_jobs": 300,
@@ -6856,7 +6853,7 @@
       "source_title": "Business Finland — Google announced an expansion of its Hamina data center and a new heat recovery project",
       "captured_at": "2026-10-19",
       "source_lang": "en",
-      "notes": "Business Finland reports Google's 20 May 2024 announcement of a new €1 billion investment in expanding its Hamina campus (announced_year is the expansion year; the page also dates the campus to 2009), with heat recovery for the district-heating network. The expansion's construction status was not verified. Update 2026-10-19: a CapMan Infra release reprinted by IREI (article dated 18 May 2026) reports that the Haminan Energia heat-recovery facility was delivered within a year with first heat supplied in the fourth quarter of 2025, and that once fully operational it is expected to cover around 70-75 percent of Hamina's district heating energy. The 2024 announcement had put the figure at about 80%; both are stored as their sources state.",
+      "notes": "Business Finland reports Google's 20 May 2024 announcement of a new €1 billion investment in expanding its Hamina campus (the listed year is the expansion year; the page also dates the campus to 2009), with heat recovery for the district-heating network. The expansion's construction status was not verified. Update 2026-10-19: a CapMan Infra release reprinted by IREI (article dated 18 May 2026) reports that the Haminan Energia heat-recovery facility was delivered within a year with first heat supplied in the fourth quarter of 2025, and that once fully operational it is expected to cover around 70-75 percent of Hamina's district heating energy. The 2024 announcement had put the figure at about 80%; both are stored as their sources state.",
       "subdivision": "FI-09",
       "locality": "Hamina",
       "claimed_investment": {
@@ -6965,7 +6962,7 @@
       "announced_year": 2024,
       "source_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/waltham-cross-data-centre/",
       "source_title": "Google — Our new Waltham Cross data center is part of our two-year, £5 billion investment to help power the UK's AI economy (16 Sep 2025)",
-      "notes": "Google's 16 September 2025 post announces the opening of the Waltham Cross data centre as part of a two-year £5 billion UK investment; that figure is company-wide, so no site investment is stored. announced_year is 2024, the year given in the earlier wave-1 lead; the cited post itself dates the opening. A Broxbourne Council item describes the site as Cheshunt (Theobalds Business Park). Coordinates were not probed.",
+      "notes": "Google's 16 September 2025 post announces the opening of the Waltham Cross data centre as part of a two-year £5 billion UK investment; that figure is company-wide, so no site investment is stored. The listed year is 2024, the year given in the earlier wave-1 lead; the cited post itself dates the opening. A Broxbourne Council item describes the site as Cheshunt (Theobalds Business Park). Coordinates were not probed.",
       "subdivision": "GB-ENG",
       "locality": "Waltham Cross, Hertfordshire"
     },
@@ -7197,7 +7194,7 @@
       "lon": 72.97222,
       "source_url": "https://www.freepressjournal.in/amp/mumbai/we-are-genuinely-working-to-raise-issues-wake-up-thanekar-representative-opposes-proposed-amazon-data-centre-project",
       "source_title": "Free Press Journal — Wake Up Thanekar representative opposes proposed Amazon data centre project",
-      "notes": "Proposed hyperscale data centre in Balkum, Thane, attributed to Amazon by the newspaper headline; no Amazon-issued record was probed. announced_year is the year of the earliest dated source captured (18 July 2026 protest report), not a confirmed announcement year. No capacity or investment is stated in the source. Coordinates are the Thane city centroid, not the site.",
+      "notes": "Proposed hyperscale data centre in Balkum, Thane, attributed to Amazon by the newspaper headline; no Amazon-issued record was probed. The listed year is the year of the earliest dated source captured (18 July 2026 protest report), not a confirmed announcement year. No capacity or investment is stated in the source. Coordinates are the Thane city centroid, not the site.",
       "subdivision": "IN-MH",
       "locality": "Thane"
     },
@@ -7216,7 +7213,7 @@
       "lon": 129.317,
       "source_url": "https://news.sktelecom.com/en/1948",
       "source_title": "SK Telecom press release — SK Group and AWS team up to build cloud computing infrastructure (22 Jun 2025)",
-      "notes": "The release says SK Group will lead construction of the Ulsan data center while AWS establishes the AI Zone, scheduled to begin operations by 2027, and that it is expected to generate up to 78,000 direct and indirect jobs over time. claimed_jobs is that combined figure. No site-level investment is stated; AWS's US $5.88 billion Korea plan is country-wide. Coordinates are the Ulsan city centroid, not the site.",
+      "notes": "The release says SK Group will lead construction of the Ulsan data center while AWS establishes the AI Zone, scheduled to begin operations by 2027, and that it is expected to generate up to 78,000 direct and indirect jobs over time. The jobs figure is that combined figure. No site-level investment is stated; AWS's US $5.88 billion Korea plan is country-wide. Coordinates are the Ulsan city centroid, not the site.",
       "subdivision": "KR-31",
       "locality": "Ulsan",
       "field_evidence": {
@@ -7397,7 +7394,7 @@
       "lon": 26.0,
       "source_url": "https://datacenters.google/locations/muhos/",
       "source_title": "Google Data Centers — Muhos, Finland",
-      "notes": "Google's own site page (dated September 2026) says work is proceeding in full compliance with obtained permits; the page describes site activity as preliminary infrastructure development. announced_year is the year of the earliest dated source captured (the September 2026 page); the original announcement year was not verified. No capacity or investment figure was found. Coordinates are the Muhos town centre, not the site.",
+      "notes": "Google's own site page (dated September 2026) says work is proceeding in full compliance with obtained permits; the page describes site activity as preliminary infrastructure development. The listed year is the year of the earliest dated source captured (the September 2026 page); the original announcement year was not verified. No capacity or investment figure was found. Coordinates are the Muhos town centre, not the site.",
       "subdivision": "FI-14",
       "locality": "Muhos",
       "updates": [
@@ -7429,7 +7426,7 @@
       },
       "source_url": "https://forbes.cl/ia/2026-04-06/justicia-ambiental-da-luz-verde-al-proyecto-de-data-center-de-amazon-en-huechuraba/",
       "source_title": "Forbes Chile — Justicia ambiental da luz verde al proyecto de data center de Amazon en Huechuraba (6 Apr 2026)",
-      "notes": "Forbes Chile (6 April 2026) reports a US$205 million investment; the figure is press-reported, not from an AWS release. The environmental approval was reported by press as 12 July 2024 (announced_year); the SEA record was not fetched. Phase 1 construction was reported to begin in December 2025 but no 2026 confirmation was found, so the status stays announced. Coordinates were not probed.",
+      "notes": "Forbes Chile (6 April 2026) reports a US$205 million investment; the figure is press-reported, not from an AWS release. The environmental approval was reported by press as 12 July 2024 (the listed year); the SEA record was not fetched. Phase 1 construction was reported to begin in December 2025 but no 2026 confirmation was found, so the status stays announced. Coordinates were not probed.",
       "subdivision": "CL-RM",
       "locality": "Huechuraba, Santiago",
       "field_evidence": {
@@ -7559,7 +7556,7 @@
       "source_title": "QTS — Cambois data centre campus",
       "captured_at": "2026-10-19",
       "source_lang": "en",
-      "notes": "QTS page: outline planning permission approved; QTS has begun submitting detailed approvals to Northumberland County Council and says it will update as it moves towards starting works on site. announced_year is the earliest dated item on the page (2025). Coordinates: Wikipedia Cambois village (55°08′42″N 1°31′16″W), village-level, not the campus boundary.",
+      "notes": "QTS page: outline planning permission approved; QTS has begun submitting detailed approvals to Northumberland County Council and says it will update as it moves towards starting works on site. The listed year is the earliest dated item on the page (2025). Coordinates: Wikipedia Cambois village (55°08′42″N 1°31′16″W), village-level, not the campus boundary.",
       "subdivision": "GB-ENG",
       "locality": "Cambois (near Blyth)"
     },
@@ -7700,7 +7697,7 @@
         "as_stated": "€1.4B"
       },
       "project_page_url": "https://datacenters.atmeta.com/all-locations/",
-      "notes": "Meta's two-page English fact sheet states the investment as €1.4B, 300+ operational jobs supported and 1,500 skilled trade workers on site at peak construction (company-reported). The fact sheet is undated; announced_year 2016 comes from Meta's newsroom post of 24 January 2016 (about.fb.com/news/2016/01/county-meath/), which announces Clonee as the site of its first Irish data centre. Subdivision: Clonee is in Co. Meath.",
+      "notes": "Meta's two-page English fact sheet states the investment as €1.4B, 300+ operational jobs supported and 1,500 skilled trade workers on site at peak construction (company-reported). The fact sheet is undated; The listed year 2016 comes from Meta's newsroom post of 24 January 2016 (about.fb.com/news/2016/01/county-meath/), which announces Clonee as the site of its first Irish data centre. Subdivision: Clonee is in Co. Meath.",
       "field_evidence": {
         "claimed_investment": {
           "value": {
@@ -7756,7 +7753,7 @@
         "as_stated": "8.7B+ SEK"
       },
       "project_page_url": "https://datacenters.atmeta.com/europe/",
-      "notes": "Meta's English fact sheet states 8.7B+ SEK of investment and 300+ operational jobs supported (company-reported); the Europe fleet page repeats both. The sheet's second table row is garbled in the PDF and is not used. The fact sheet is undated; announced_year 2011 comes from Meta's Europe data-centre page (datacenters.atmeta.com/europe/), which lists Luleå with a 2011 groundbreaking year, and from Data Center Knowledge (29 February 2012), which says the project was announced in October 2011. No Meta announcement post was located.",
+      "notes": "Meta's English fact sheet states 8.7B+ SEK of investment and 300+ operational jobs supported (company-reported); the Europe fleet page repeats both. The sheet's second table row is garbled in the PDF and is not used. The fact sheet is undated; The listed year 2011 comes from Meta's Europe data-centre page (datacenters.atmeta.com/europe/), which lists Luleå with a 2011 groundbreaking year, and from Data Center Knowledge (29 February 2012), which says the project was announced in October 2011. No Meta announcement post was located.",
       "field_evidence": {
         "claimed_investment": {
           "value": {
@@ -7822,7 +7819,7 @@
       "locality": "Cruiserath Road, Fingal",
       "announced_year": 2023,
       "source_title": "An Coimisiún Pleanála — Commission Order ABP-318180-23",
-      "notes": "Permission for data centres E, F and G was granted on 19 December 2025 on appeal (case ABP-318180-23, planning ref. FW22A/0308), subject to conditions. Condition 5 requires a Corporate Purchase Power Agreement with a renewable energy provider before commencement, covering new renewable projects in Ireland with generation at least equal to the data centres' requirements in operation. The campus is permitted, not built. announced_year is the year of Fingal County Council's decision that was appealed. Build size and capacity in trade press are not used."
+      "notes": "Permission for data centres E, F and G was granted on 19 December 2025 on appeal (case ABP-318180-23, planning ref. FW22A/0308), subject to conditions. Condition 5 requires a Corporate Purchase Power Agreement with a renewable energy provider before commencement, covering new renewable projects in Ireland with generation at least equal to the data centres' requirements in operation. The campus is permitted, not built. The listed year is the year of Fingal County Council's decision that was appealed. Build size and capacity in trade press are not used."
     },
     {
       "id": "in-reliance-jamnagar-meta",
@@ -7958,7 +7955,7 @@
       "offtaker": "AWS",
       "source_url": "https://www.aboutamazon.in/news/aws/aws-data-centre-hyderabad",
       "source_title": "Amazon India (AWS) — AWS data centre Hyderabad",
-      "notes": "Ground-breaking on a new data centre per AWS. Other outlets state different Telangana totals (Verdict Rs 600bn/$7.2bn, DCD $6.95bn, AIM Rs 60,000 crore); no official total reconciled, so the first-party figure is used. Workforce: AWS says it hired 110 of 250 students into its Data Centre Operations team. announced_year is a placeholder for the page's undated ground-breaking; curator to pin.",
+      "notes": "Ground-breaking on a new data centre per AWS. Other outlets state different Telangana totals (Verdict Rs 600bn/$7.2bn, DCD $6.95bn, AIM Rs 60,000 crore); no official total reconciled, so the first-party figure is used. Workforce: AWS says it hired 110 of 250 students into its Data Centre Operations team. The listed year is a placeholder for the page's undated ground-breaking; curator to pin.",
       "captured_at": "2026-10-19",
       "source_lang": "en",
       "field_evidence": {
@@ -8007,7 +8004,7 @@
       "offtaker": "AWS",
       "source_url": "https://www.aboutamazon.in/news/aws/aws-invests-8-billion-in-maharashtra",
       "source_title": "Amazon India (AWS) — AWS invests $8 billion in Maharashtra",
-      "notes": "Headline verified on AWS's own page; body not read. Other outlets date the MoU to 22 Jan 2025 (WEF); not verified on AWS's page. Not a single campus. announced_year 2025 is from the secondary MoU date, not AWS's page.",
+      "notes": "Headline verified on AWS's own page; body not read. Other outlets date the MoU to 22 Jan 2025 (WEF); not verified on AWS's page. Not a single campus. The listed year 2025 is from the secondary MoU date, not AWS's page.",
       "captured_at": "2026-10-19",
       "source_lang": "en",
       "field_evidence": {
@@ -8182,7 +8179,7 @@
       "source_lang": "es",
       "source_url": "https://www.merca2.es/2026/07/16/centro-datos-amazon-aragon-permiso-ambiental-2418205/",
       "source_title": "Merca2 — Centro de datos de Amazon en Aragón: permiso ambiental (16 Jul 2026)",
-      "notes": "Secondary reporting (Merca2, 16 Jul 2026) on an Inaga environmental resolution for AWS's campus near Zaragoza; announced_year is the article year and the resolution's own date is unverified against the BOA. The 3,280 GWh per year electricity estimate and the 204,697 m3 per year industrial-water cap are the article's figures, the cap attributed to Zaragoza City Council.",
+      "notes": "Secondary reporting (Merca2, 16 Jul 2026) on an Inaga environmental resolution for AWS's campus near Zaragoza; The listed year is the article year and the resolution's own date is unverified against the BOA. The 3,280 GWh per year electricity estimate and the 204,697 m3 per year industrial-water cap are the article's figures, the cap attributed to Zaragoza City Council.",
       "updates": [
         {
           "date": "2026-07-16",
@@ -8210,7 +8207,7 @@
       "captured_at": "2026-10-19",
       "source_url": "https://local.microsoft.com/wp-content/uploads/2025/10/Microsoft-datacenters-in-Mexico-LOCALIZATION.pdf",
       "source_title": "Microsoft — Centros de datos de Microsoft en México (first-party fact sheet, October 2025)",
-      "notes": "Microsoft's fact sheet says it operates one data center and is building two new facilities in Querétaro. claimed_jobs is its estimate of more than 2,200 construction jobs at peak activity, not permanent jobs; about 64 people worked at its facilities in 2025. announced_year is the fact sheet's publication year.",
+      "notes": "Microsoft's fact sheet says it operates one data center and is building two new facilities in Querétaro. The jobs figure is its estimate of more than 2,200 construction jobs at peak activity, not permanent jobs; about 64 people worked at its facilities in 2025. The listed year is the fact sheet's publication year.",
       "updates": [
         {
           "date": "2024-05-07",
@@ -8310,7 +8307,7 @@
         "currency": "INR",
         "as_stated": "Rs 1.08 trillion"
       },
-      "notes": "Indian Infrastructure (21 May 2026) reports that the Andhra Pradesh government approved the allotment of over 800 acres in Vizianagaram district to Reliance Industries at a 25 per cent discount, for an AI data centre with a stated investment of Rs 1.08 trillion. The acreage is a lower bound, so acreage is left empty. The government order number and date were not found; announced_year is the report year. No site coordinates are published.",
+      "notes": "Indian Infrastructure (21 May 2026) reports that the Andhra Pradesh government approved the allotment of over 800 acres in Vizianagaram district to Reliance Industries at a 25 per cent discount, for an AI data centre with a stated investment of Rs 1.08 trillion. The acreage is a lower bound, so acreage is left empty. The government order number and date were not found; The listed year is the report year. No site coordinates are published.",
       "source_url": "https://indianinfrastructure.com/2026/05/21/andhra-pradesh-government-allots-800-acres-to-reliance-for-rs-1-08-trillion-ai-data-centre-in-vizianagaram/",
       "source_title": "Indian Infrastructure — Andhra Pradesh government allots 800 acres to Reliance for Rs 1.08 trillion AI data centre in Vizianagaram (21 May 2026)",
       "captured_at": "2026-10-19",
@@ -8366,7 +8363,7 @@
       "status": "construction",
       "announced_year": 2025,
       "power_mw": 64,
-      "notes": "W.Media, reporting a Colt DCS press release, says construction of Mumbai 3 is underway, ground preparation began in December 2025, and the facility will deliver 64 MW of secured contracted power on completion. It is part of the Colt DCS and RMZ joint venture announced in 2024 to invest US$1.7 billion in Indian data centres; that figure covers the venture, not this site, so no site investment is recorded. The customer is unnamed. The article carries no date in its text; announced_year is the year ground preparation began. No site coordinates are published.",
+      "notes": "W.Media, reporting a Colt DCS press release, says construction of Mumbai 3 is underway, ground preparation began in December 2025, and the facility will deliver 64 MW of secured contracted power on completion. It is part of the Colt DCS and RMZ joint venture announced in 2024 to invest US$1.7 billion in Indian data centres; that figure covers the venture, not this site, so no site investment is recorded. The customer is unnamed. The article carries no date in its text; The listed year is the year ground preparation began. No site coordinates are published.",
       "source_url": "https://www.coltdatacentres.net/en-GB/press-releases/data-centres/2026/10/coltdcs-and-rmz-begins-construction-third-dc-in-mumbai",
       "source_title": "Colt DCS — Construction begins on Mumbai 3, October 15, 2026",
       "captured_at": "2026-11-07",
@@ -8532,7 +8529,7 @@
       "subdivision": "KR-41",
       "locality": "Sadong, Sangnok-gu",
       "source_lang": "ko",
-      "status": "announced",
+      "status": "operational",
       "announced_year": 2020,
       "announced_date": "2020-09-07",
       "claimed_investment": {
@@ -8540,7 +8537,7 @@
         "currency": "KRW",
         "as_stated": "4,000억원 (400 billion won)"
       },
-      "notes": "Kakao's 7 Sep 2020 release announces a data centre and industry-academia facility on an 18,383 square metre site in Hanyang University's Campus Innovation Park, with 2023 as the stated completion target. Secondary press reports it completed; that was not checked, so status stays announced. No site coordinates are recorded. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Kakao's 7 Sep 2020 release announces a data centre and industry-academia facility on an 18,383 square metre site in Hanyang University's Campus Innovation Park, with 2023 as the stated completion target. Kakao's 26 Sep 2023 release reports a completion ceremony that day and says the centre \"has completed construction and is ready for full-scale operation\". No site coordinates are recorded. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.kakaocorp.com/page/detail/8818?lang=ENG",
       "source_title": "Kakao newsroom — 카카오, 안산시·한양대와 손잡고 데이터센터 건립 추진 (7 Sep 2020)",
       "captured_at": "2026-10-19",
@@ -8571,7 +8568,18 @@
             }
           ]
         }
-      }
+      },
+      "updates": [
+        {
+          "date": "2023-09-26",
+          "kind": "construction",
+          "title": "Kakao holds completion ceremony; centre ready for full-scale operation",
+          "summary": "Kakao's release says its first in-house data centre in Ansan \"has completed construction and is ready for full-scale operation\", with a completion ceremony held on 26 September 2023 at Hanyang University's ERICA campus.",
+          "authority": "Kakao",
+          "source_url": "https://www.kakaocorp.com/page/detail/10755?lang=ENG",
+          "source_title": "Kakao newsroom — Kakao Data Center Ansan completion (26 Sep 2023)"
+        }
+      ]
     },
     {
       "id": "kr-lguplus-paju-aidc",
@@ -8584,7 +8592,7 @@
       "status": "construction",
       "announced_year": 2026,
       "power_mw": 200,
-      "notes": "Newsis (dated 7 Jun 2026; URL id 5 Jun) reports a 200 MW power supply confirmed for the Paju AIDC on former LG Display factory land, with the first building scheduled for June 2027. announced_year is the year of the earliest dated source captured, not a confirmed announcement year. The article's account of a resolved electromagnetic-field dispute with residents is unquoted paraphrase and is not recorded. No site coordinates are recorded.",
+      "notes": "Newsis (dated 7 Jun 2026; URL id 5 Jun) reports a 200 MW power supply confirmed for the Paju AIDC on former LG Display factory land, with the first building scheduled for June 2027. The listed year is the year of the earliest dated source captured, not a confirmed announcement year. The article's account of a resolved electromagnetic-field dispute with residents is unquoted paraphrase and is not recorded. No site coordinates are recorded.",
       "source_url": "https://mobile.newsis.com/view/NISX20260605_0003658312",
       "source_title": "Newsis — LG유플러스 파주 AIDC 200MW (7 Jun 2026)",
       "captured_at": "2026-10-19",
@@ -8627,7 +8635,7 @@
       "announced_date": "2026-06-02",
       "claimed_jobs": 100,
       "project_page_url": "https://datacenters.google/locations/horndal/",
-      "notes": "Google broke ground on 2 June 2026; announced_year is the groundbreaking year, not the year the land was acquired. The release says the facility is designed for off-site heat recovery; no heat off-taker is named and no delivery agreement was verified. claimed_jobs is the release's 100 direct full-time jobs. No site coordinates are recorded. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Google broke ground on 2 June 2026; The listed year is the groundbreaking year, not the year the land was acquired. The release says the facility is designed for off-site heat recovery; no heat off-taker is named and no delivery agreement was verified. The jobs figure is the release's 100 direct full-time jobs. No site coordinates are recorded. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.googlecloudpresscorner.com/2026-06-02-Google-Breaks-Ground-on-Data-Center-in-Horndal,-Sweden",
       "source_title": "Google Cloud Press Corner — Google Breaks Ground on Data Center in Horndal, Sweden (2 Jun 2026)",
       "captured_at": "2026-10-19",
@@ -8686,7 +8694,7 @@
       "announced_year": 2026,
       "announced_date": "2026-08-25",
       "power_mw": 150,
-      "notes": "A land purchase agreement with Smedjebacken Municipality for 52 hectares, ending a 2019 letter of intent. The release says the campus 'has green light of an immediate 150MW' and expects 125-150 permanent jobs (claimed_jobs left empty because the figure is a range). Construction depends on final permits, anticipated early 2027. No site coordinates are recorded.",
+      "notes": "A land purchase agreement with Smedjebacken Municipality for 52 hectares, ending a 2019 letter of intent. The release says the campus 'has green light of an immediate 150MW' and expects 125-150 permanent jobs (the jobs figure left empty because the figure is a range). Construction depends on final permits, anticipated early 2027. No site coordinates are recorded.",
       "source_url": "https://ecodatacenter.tech/press/ecodatacenter-to-establish-third-datacenter-campus-in-sweden-3462219",
       "source_title": "EcoDataCenter press — EcoDataCenter to Establish Third Datacenter Campus in Sweden (25 Aug 2026)",
       "captured_at": "2026-10-19",
@@ -8819,7 +8827,7 @@
         "as_stated": "4 mil 800 mdd"
       },
       "claimed_jobs": 900,
-      "notes": "Mexico's presidency announced on 25 September 2025 an investment of 4,800 million dollars by CloudHQ for six data centres in Querétaro. claimed_jobs is the 900 permanent jobs in the federal release, not a CloudHQ figure; the same release gives more than 7,200 construction jobs. The release was read in a browser because gob.mx blocks the automated probe. CloudHQ's own release was not found.",
+      "notes": "Mexico's presidency announced on 25 September 2025 an investment of 4,800 million dollars by CloudHQ for six data centres in Querétaro. The jobs figure is the 900 permanent jobs in the federal release, not a CloudHQ figure; the same release gives more than 7,200 construction jobs. The release was read in a browser because gob.mx blocks the automated probe. CloudHQ's own release was not found.",
       "source_url": "https://www.gob.mx/presidencia/prensa/plan-mexico-avanza-se-anuncia-inversion-de-4-mil-800-mdd-de-cloudhq-para-la-construccion-de-6-centros-de-datos-en-queretaro?idiom=es",
       "source_title": "Presidencia de la República — Plan México avanza: CloudHQ, 4,800 mdd para 6 centros de datos en Querétaro (comunicado, 25 Sep 2025)",
       "captured_at": "2026-10-19",
@@ -8897,7 +8905,7 @@
       "source_lang": "es",
       "source_url": "https://docm.jccm.es/portaldocm/descargarArchivo.do?ruta=2024/03/22/pdf/2024_2337.pdf&tipo=rutaDocm",
       "source_title": "DOCM nº 59, 22 Mar 2024 — declaración de impacto ambiental, Meta Data Center Campus",
-      "notes": "The environmental impact declaration names the promoter as Zarza Networks, S.L.; the project is attached to Meta by its name, 'Meta Data Center Campus'. announced_year is the year of the declaration, not of the first announcement. The source is the official DOCM issue; the earlier cmmedia.es mirror returned 404 on November 4, 2026.",
+      "notes": "The environmental impact declaration names the promoter as Zarza Networks, S.L.; the project is attached to Meta by its name, 'Meta Data Center Campus'. The listed year is the year of the declaration, not of the first announcement. The source is the official DOCM issue; the earlier cmmedia.es mirror returned 404 on November 4, 2026.",
       "updates": [
         {
           "date": "2024-03-20",
@@ -8924,7 +8932,7 @@
       "source_lang": "fr",
       "source_url": "https://www.rtbf.be/article/zoning-de-feluy-ecaussinnes-feu-vert-pour-le-data-center-google-11356788",
       "source_title": "RTBF — Zoning de Feluy-Écaussinnes: feu vert pour le data center Google (10 Apr 2024)",
-      "notes": "A different site from the St. Ghislain campus. RTBF (Belga) reports a 36-hectare site hosting three data centres. This is secondary press for a regional decision; the Walloon decision itself was not fetched. announced_year is the permit year.",
+      "notes": "A different site from the St. Ghislain campus. RTBF (Belga) reports a 36-hectare site hosting three data centres. This is secondary press for a regional decision; the Walloon decision itself was not fetched. The listed year is the permit year.",
       "updates": [
         {
           "date": "2024-04-10",
@@ -9476,7 +9484,7 @@
       "date": "2024-08-27",
       "stance": "negative",
       "constituency": "local_government",
-      "summary": "South Dublin County Council refused planning permission, citing concerns about the electricity network.",
+      "summary": "South Dublin County Council refused planning permission, citing concerns about the electricity network. An Coimisiún Pleanála granted permission on appeal on 23 September 2026.",
       "source_url": "https://newstalk.com/news/google-data-centre-refused-planning-permission-1758956",
       "source_title": "Newstalk — Google refused permission to build huge Dublin data centre",
       "source_lang": "en"
@@ -9588,7 +9596,7 @@
       "id": "cl-resp-quilicura-quili-ai",
       "project_id": "cl-google-quilicura",
       "date": "2026-01-31",
-      "stance": "negative",
+      "stance": "mixed",
       "constituency": "ngo",
       "summary": "Corporación Ngen ran the 'Quili.AI' action in Quilicura on 31 January 2026, with residents answering questions in place of a chatbot to raise awareness of AI's water use. Its coordinator said the aim was to build awareness of the water impact of AI, not to oppose AI. The report counts six approved data centres in the commune, Google's among them, and an activist quoted in it singles out Google's site over its water rights; the action was not aimed at one operator.",
       "source_url": "https://radio.uchile.cl/2026/03/04/el-agua-que-usa-la-ia-es-chilena-vecinos-de-quilicura-alegan-falta-de-responsabilidad-de-data-centers/",
@@ -9706,7 +9714,7 @@
       "id": "in-resp-vizag-reel-takedown-restored-2026-09",
       "project_id": "in-google-visakhapatnam",
       "date": "2026-09-10",
-      "stance": "negative",
+      "stance": "mixed",
       "constituency": "journalist",
       "summary": "An Instagram reel by independent journalists with Tarluvada residents on the Google data centre was withheld in India from 22 May 2026 under a government blocking order. It was accessible again on 10 September 2026, with no reasons given for the block or its reversal.",
       "source_url": "https://internetfreedom.in/dirty-data-reel-on-googles-vizag-data-centre-back-online-in-india-after-111-day-takedown/",
@@ -9766,7 +9774,7 @@
       "id": "in-resp-vizag-wall-collapse-2026-09",
       "project_id": "in-google-visakhapatnam",
       "date": "2026-09-23",
-      "stance": "negative",
+      "stance": "mixed",
       "constituency": "journalist",
       "summary": "A protective wall at the under-construction Google-Adani site in Simhachalam-Mudasarlova collapsed on 22 September 2026 after heavy rain. Residents suspect construction has blocked natural drainage, which the report links to questions about the site's environmental clearances.",
       "source_url": "https://thesouthfirst.com/andhrapradesh/data-center-boundary-wall-collapses-in-simhachalam-doubts-raised-over-environmental-clearances/",
@@ -11639,16 +11647,16 @@
       "id": "in-claim-amazon-thane-water",
       "company_slug": "amazon",
       "theme": "water",
-      "statement": "The total water use at our Thane facility will be 125 kilolitres per day (KLD). 115 KLD is treated sewage water for landscaping and irrigation, supplied by the Thane Municipal Council (TMC). We will use closed-loop cooling technology to cool our Thane data center.",
+      "statement": "The total water use at our Thane facility will be 125 kilolitres per day (KLD). Of that, 10 KLD is for basic human needs, including restrooms and drinking water for employees, and 115 KLD is treated sewage water for landscaping and irrigation, supplied by the Thane Municipal Council (TMC).",
       "source_url": "https://www.aboutamazon.in/news/aws/thane-data-centre-amazon",
       "source_title": "Amazon India — Amazon's data centre in Thane: Facts",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-11-30",
       "country": "IN",
       "statement_lang": "en",
       "project_id": "in-amazon-thane-balkum",
       "field_evidence": {
         "statement": {
-          "value": "The total water use at our Thane facility will be 125 kilolitres per day (KLD). 115 KLD is treated sewage water for landscaping and irrigation, supplied by the Thane Municipal Council (TMC). We will use closed-loop cooling technology to cool our Thane data center.",
+          "value": "The total water use at our Thane facility will be 125 kilolitres per day (KLD). Of that, 10 KLD is for basic human needs, including restrooms and drinking water for employees, and 115 KLD is treated sewage water for landscaping and irrigation, supplied by the Thane Municipal Council (TMC).",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -11658,13 +11666,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-11-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.in/news/aws/thane-data-centre-amazon",
               "title": "Amazon India — Amazon's data centre in Thane: Facts",
-              "quote": "The total water use at our Thane facility will be 125 kilolitres per day (KLD). 115 KLD is treated sewage water for landscaping and irrigation, supplied by the Thane Municipal Council (TMC). We will use closed-loop cooling technology to cool our Thane data center.",
+              "quote": "The total water use at our Thane facility will be 125 kilolitres per day (KLD). Of that, 10 KLD is for basic human needs, including restrooms and drinking water for employees, and 115 KLD is treated sewage water for landscaping and irrigation, supplied by the Thane Municipal Council (TMC).",
               "published_at": null
             }
           ]
@@ -11711,15 +11719,15 @@
       "id": "in-claim-amazon-india-cooling",
       "company_slug": "amazon",
       "theme": "water",
-      "statement": "None of Amazon's operational data centres in India use any water for cooling as it uses air-cooled chillers. We take utmost care to ensure that our data centres do not draw or divert power from the local distribution grid that serves residents.",
+      "statement": "None of Amazon's operational data centres in India use any water for cooling as it uses air-cooled chillers.",
       "source_url": "https://www.aboutamazon.in/news/aws/amazon-data-centre-water-energy-india",
       "source_title": "Amazon India — How Amazon uses water and energy responsibly in its data centres in India",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-11-30",
       "country": "IN",
       "statement_lang": "en",
       "field_evidence": {
         "statement": {
-          "value": "None of Amazon's operational data centres in India use any water for cooling as it uses air-cooled chillers. We take utmost care to ensure that our data centres do not draw or divert power from the local distribution grid that serves residents.",
+          "value": "None of Amazon's operational data centres in India use any water for cooling as it uses air-cooled chillers.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -11729,13 +11737,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-11-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.in/news/aws/amazon-data-centre-water-energy-india",
               "title": "Amazon India — How Amazon uses water and energy responsibly in its data centres in India",
-              "quote": "None of Amazon's operational data centres in India use any water for cooling as it uses air-cooled chillers. We take utmost care to ensure that our data centres do not draw or divert power from the local distribution grid that serves residents.",
+              "quote": "None of Amazon's operational data centres in India use any water for cooling as it uses air-cooled chillers.",
               "published_at": null
             }
           ]
@@ -11746,15 +11754,15 @@
       "id": "in-claim-amazon-mumbai-education",
       "company_slug": "amazon",
       "theme": "education",
-      "statement": "Amazon operates 55 Think Big Spaces reaching 12,000+ public school students annually. Amazon has helped upskill over 230 youth for jobs in the data centre and IT/ITeS sector, with over 70% being offered jobs at Amazon and other companies.",
+      "statement": "Amazon operates 55 Think Big Spaces reaching 12,000+ public school students annually through partnerships with Learning Links Foundation and PiJam Foundation.",
       "source_url": "https://www.aboutamazon.in/news/aws/amazon-data-centre-community-mumbai",
       "source_title": "Amazon India — How Amazon contributes to communities near its data centres in Mumbai",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-11-30",
       "country": "IN",
       "statement_lang": "en",
       "field_evidence": {
         "statement": {
-          "value": "Amazon operates 55 Think Big Spaces reaching 12,000+ public school students annually. Amazon has helped upskill over 230 youth for jobs in the data centre and IT/ITeS sector, with over 70% being offered jobs at Amazon and other companies.",
+          "value": "Amazon operates 55 Think Big Spaces reaching 12,000+ public school students annually through partnerships with Learning Links Foundation and PiJam Foundation.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -11764,13 +11772,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-11-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.aboutamazon.in/news/aws/amazon-data-centre-community-mumbai",
               "title": "Amazon India — How Amazon contributes to communities near its data centres in Mumbai",
-              "quote": "Amazon operates 55 Think Big Spaces reaching 12,000+ public school students annually. Amazon has helped upskill over 230 youth for jobs in the data centre and IT/ITeS sector, with over 70% being offered jobs at Amazon and other companies.",
+              "quote": "Amazon operates 55 Think Big Spaces reaching 12,000+ public school students annually through partnerships with Learning Links Foundation and PiJam Foundation.",
               "published_at": null
             }
           ]
@@ -12359,22 +12367,22 @@
       "id": "mx-claim-aws-queretaro-aquestia-water",
       "company_slug": "amazon",
       "theme": "water",
-      "statement": "Querétaro: In partnership with Aquestia, we installed valves, controllers, and communication equipment in 11 measured districts, benefiting 12,500 people and projecting savings of 130 million liters per year.",
+      "statement": "Querétaro: In partnership with Aquestia, we installed valves, controllers, and communication equipment in 11 measured districts, expected to save approximately 1 billion liters of water annually.",
       "source_url": "https://sustainability.aboutamazon.com/aws-sustainability-fact-sheets/aws-fact-sheet-mexico.pdf",
       "source_title": "AWS Mexico sustainability fact sheet (2026)",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-11-30",
       "published_at": null,
       "country": "MX",
       "statement_lang": "en",
       "project_id": "mx-aws-queretaro",
       "metric": {
-        "value": 130000000,
+        "value": 1000000000,
         "unit": "litres per year",
         "kind": "projected network savings, not data-centre use"
       },
       "field_evidence": {
         "statement": {
-          "value": "Querétaro: In partnership with Aquestia, we installed valves, controllers, and communication equipment in 11 measured districts, benefiting 12,500 people and projecting savings of 130 million liters per year.",
+          "value": "Querétaro: In partnership with Aquestia, we installed valves, controllers, and communication equipment in 11 measured districts, expected to save approximately 1 billion liters of water annually.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -12384,13 +12392,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-11-30",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sustainability.aboutamazon.com/aws-sustainability-fact-sheets/aws-fact-sheet-mexico.pdf",
               "title": "AWS Mexico sustainability fact sheet (2026)",
-              "quote": "Querétaro: In partnership with Aquestia, we installed valves, controllers, and communication equipment in 11 measured districts, benefiting 12,500 people and projecting savings of 130 million liters per year.",
+              "quote": "Querétaro: In partnership with Aquestia, we installed valves, controllers, and communication equipment in 11 measured districts, expected to save approximately 1 billion liters of water annually.",
               "published_at": null
             }
           ]
