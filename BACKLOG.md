@@ -1024,6 +1024,9 @@ come first, then locations, companies and sites.
   2026-04-03 covers a recall demand. Status stays `announced` (developer says
   construction begins in 2027). Read these and add CommunityResponses with
   their filing dates.
+- (2026-12-01) Osage Mineral Council review outcome (OK Energy Today, Feb 2026, not fetched); the Feb 3 council rezoning vote and the city's PILOT / incentive agreement text are not yet on a fetched page.
+- (2026-10-19 validation) Rezoning is in Osage County per Public Radio Tulsa; notes say Tulsa/Creek
+  border. → Fix location text.
 
 #### site:google-new-florence-mo
 - (2026-11-17) `serving_utility` still null. Ameren's own page
@@ -1279,9 +1282,6 @@ come first, then locations, companies and sites.
 - (2026-10-19 validation) source_url 404; none of 600 jobs/270 ac/$4B supported by fetched project
   page. → Find Quincy-specific source.
 
-#### site:google-sand-springs-ok
-- (2026-12-01) Osage Mineral Council review outcome (OK Energy Today, Feb 2026, not fetched); the Feb 3 council rezoning vote and the city's PILOT / incentive agreement text are not yet on a fetched page.
-
 #### site:google-wilbarger-tx
 - (2026-12-01) TDLR TABS2026025297 'Rise 2A' at FM 2897 S, Vernon (owner Platon Investments LLC, $500,000,000, 3/31/2026-3/31/2028). DCD (403) links Google to two $500M Vernon filings; confirm the entity link before citing. The 50-jobs figure is not on Google's post.
 
@@ -1420,10 +1420,6 @@ come first, then locations, companies and sites.
 
 #### site:microsoft-douglasville-ga
 - (2026-11-20) announced_year corrected to 2021: the cited Azure blog is dated February 11, 2021 and quotes Douglasville's welcome. The notes' "announced 2023, $1.8B", 160 acres and 216 MW / 144 MW are not on that page; find the source for each (county DRI or Douglas County development authority) or trim.
-
-#### site:google-sand-springs-ok
-- (2026-10-19 validation) Rezoning is in Osage County per Public Radio Tulsa; notes say Tulsa/Creek
-  border. → Fix location text.
 
 #### site:crusoe-springfield-oh
 - (2026-11-29) Notes fixed to "did not return a request for comment"; investment

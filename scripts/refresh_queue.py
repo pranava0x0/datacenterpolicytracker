@@ -344,13 +344,19 @@ def run_plan(units: dict[str, Unit], today: date, n: int) -> list[tuple[Unit, st
 
 
 def backlog_leads(unit_key: str) -> str:
-    """The hand-curated lead section for this unit in BACKLOG.md §2, if any.
-    Headings there start with the unit key (e.g. `#### state:GA — Georgia`)."""
+    """The hand-curated lead sections for this unit in BACKLOG.md, if any.
+    Headings there start with the unit key (e.g. `#### state:GA — Georgia`).
+    A unit can have more than one section (dated batches, separate refresh
+    passes); every one is returned, in file order, so no lead is skipped."""
     if not BACKLOG.exists():
         return ""
-    text = BACKLOG.read_text()
-    m = re.search(rf"^(#{{3,4}}) {re.escape(unit_key)}\b.*?$(.*?)(?=^#{{2,4}} |\Z)", text, re.S | re.M)
-    return m.group(2).strip() if m else ""
+    return _leads_in(BACKLOG.read_text(), unit_key)
+
+
+def _leads_in(text: str, unit_key: str) -> str:
+    pattern = rf"^(#{{3,4}}) {re.escape(unit_key)}\b.*?$(.*?)(?=^#{{2,4}} |\Z)"
+    parts = [m.group(2).strip() for m in re.finditer(pattern, text, re.S | re.M)]
+    return "\n".join(p for p in parts if p)
 
 
 def unit_json(u: Unit, why: str, today: date) -> dict:
