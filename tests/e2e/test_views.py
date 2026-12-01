@@ -434,7 +434,7 @@ class TestCrossCutting:
         # describing the view. Source links remain attached to records.
         page.goto(base_url + "/#comparison/commitments")
         page.wait_for_selector("#matrix-body tr", timeout=E2E_WAIT)
-        expect(page.locator("#view-comparison .hero-title")).to_have_text("Companies")
+        expect(page.locator("#view-comparison .hero-title")).to_have_text("Company actions")
         expect(page.locator("#view-comparison .hero-dek, .hero-kicker")).to_have_count(0)
 
     def test_theme_toggle_swaps_data_theme(self, page: Page, base_url: str):
@@ -1265,8 +1265,9 @@ class TestPoliciesView:
 
     def test_directory_renders_every_record(self, page: Page, base_url: str):
         self._open(page, base_url)
-        n = page.evaluate("() => state.policies.length")
-        assert n > 0
+        # Laws and orders: company-wide plans are Company actions (2026-11-30).
+        n = page.evaluate("() => governmentPolicies().length")
+        assert 0 < n < page.evaluate("() => state.policies.length")
         assert page.locator("#policies-tbody tr[role=button]:not(.is-moratorium-row)").count() == n
         us_moratoriums = page.evaluate("() => state.moratoriums.filter(m => (m.country || 'US') === 'US').length")
         assert us_moratoriums > 0
@@ -1337,7 +1338,7 @@ class TestPoliciesView:
         expect(page.locator("#subpane-pol-rules")).to_be_visible()
         assert page.input_value("#policy-principle-filter") == key
         expected = page.evaluate(
-            f"() => state.policies.filter(p => p.principles.includes('{key}')).length"
+            f"() => governmentPolicies().filter(p => p.principles.includes('{key}')).length"
         )
         assert page.locator("#policies-tbody tr[role=button]:not(.is-moratorium-row)").count() == expected
 
@@ -1353,7 +1354,7 @@ class TestPoliciesView:
         assert page.input_value("#policy-status-filter") == ""
         assert not page.locator("#policy-cbf-filter").is_checked()
         expected = page.evaluate(
-            f"() => state.policies.filter(p => p.principles.includes('{key}')).length"
+            f"() => governmentPolicies().filter(p => p.principles.includes('{key}')).length"
         )
         assert page.locator("#policies-tbody tr[role=button]:not(.is-moratorium-row)").count() == expected
 
@@ -1501,7 +1502,7 @@ class TestPoliciesView:
         self._open(page, base_url)
         page.check("#policy-cbf-filter")
         expected = page.evaluate(
-            "() => state.policies.filter(p => p.community_benefits_framework).length"
+            "() => governmentPolicies().filter(p => p.community_benefits_framework).length"
         )
         assert page.locator("#policies-tbody tr[role=button]:not(.is-moratorium-row)").count() == expected
         assert page.locator("#policies-tbody .badge-cbf").count() == expected
@@ -1813,7 +1814,10 @@ class TestSubtabDeepLinks:
         page.goto(base_url + "/")
         page.wait_for_selector("#home-latest-list .feed-item", timeout=E2E_WAIT)
         groups = page.evaluate("() => Object.entries(VIEW_SUBTAB_GROUP)")
+        gov = page.evaluate("() => GOV_VIEWS")
         for view, group in groups:
+            if view in gov:
+                page.locator("#tab-government").click()
             page.locator(f"#tab-{view}").click()
             keys = page.evaluate(f"() => SUBTAB_GROUPS['{group}']")
             for key in reversed(keys):
@@ -2148,7 +2152,7 @@ class TestMoratoriumCharts:
 
     def _open(self, page: Page, base_url: str):
         page.goto(base_url + "/")
-        page.click("#tab-moratoriums")
+        page.click("#tab-government"); page.click("#tab-moratoriums")
         select_section(page, "#subtab-mor-trends")
         page.wait_for_selector("#moratorium-charts .mor-chart", timeout=E2E_WAIT)
 
@@ -2263,7 +2267,7 @@ class TestMoratoriumTable:
 
     def _open(self, page: Page, base_url: str):
         page.goto(base_url + "/")
-        page.click("#tab-moratoriums")
+        page.click("#tab-government"); page.click("#tab-moratoriums")
         page.wait_for_selector("#moratoriums-tbody tr", timeout=E2E_WAIT)
 
     def test_no_sponsor_in_jurisdiction_column(self, page: Page, base_url: str):
@@ -2351,12 +2355,11 @@ class TestPledgeLanding:
         expect(page.locator("#tab-comparison")).to_have_attribute("aria-current", "page")
 
     def test_the_briefing_lands_above_the_fold(self, page: Page, base_url: str):
-        # The owner: "less time to get to explore". Search and all five top
-        # lines (each with its newest or next item) sit above a 900px
-        # desktop fold (2026-11-23 ledger).
+        # The owner: "less time to get to explore". Search and one top line
+        # per tab sit above a 900px desktop fold (2026-11-30 six-tab ledger).
         page.goto(base_url + "/")
-        page.wait_for_selector('[data-latest-for="policies"] .ledger-ref', timeout=E2E_WAIT)
-        sels = ["#civic-search", '[data-count-for="pledge"]'] + [f'[data-line-for="{t}"]' for t in ("moratoriums", "policies", "agreements", "tariffs")]
+        page.wait_for_selector('[data-latest-for="government"] .ledger-ref', timeout=E2E_WAIT)
+        sels = ["#civic-search", '[data-count-for="pledge"]'] + [f'[data-line-for="{t}"]' for t in ("government", "companies", "sites", "world")]
         for sel in sels:
             box = page.locator(sel).bounding_box()
             assert box is not None, f"{sel} did not render"
@@ -2369,8 +2372,12 @@ class TestPledgeLanding:
         covered = set(page.evaluate(
             "() => [...document.querySelectorAll('#home-cards .home-card')].map(c => PLEDGE_TARGETS[c.dataset.pathTarget].view)"
         ))
-        views = set(page.evaluate("() => VIEWS.filter(v => !['overview', 'compare', 'updates'].includes(v.name)).map(v => v.name)"))
+        # One row per primary tab; Government actions opens its first area
+        # and links to the rest (2026-11-30).
+        views = set(page.evaluate("() => VIEWS.filter(v => !['overview', 'compare', 'updates'].includes(v.name) && (!GOV_VIEWS.includes(v.name) || v.name === GOV_VIEWS[0])).map(v => v.name)"))
         assert covered == views, f"Home rows cover {sorted(covered)}, tabs are {sorted(views)}"
+        areas = set(page.evaluate("() => [...document.querySelectorAll('[data-topic=\"government\"] .ledger-links [data-path-target]')].map(b => PLEDGE_TARGETS[b.dataset.pathTarget].view)"))
+        assert areas == set(page.evaluate("() => GOV_VIEWS")), areas
         for i in range(cards.count()):
             target = cards.nth(i).get_attribute("data-path-target")
             assert page.evaluate(f"() => Boolean(PLEDGE_TARGETS['{target}'])"), target
@@ -3341,7 +3348,7 @@ class TestPathwayCohort:
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
         select_section(page, "#subtab-rp-sites-pre-pledge")
 
-        page.click("#tab-moratoriums")
+        page.click("#tab-government"); page.click("#tab-moratoriums")
         page.wait_for_timeout(300)
         page.locator("#tab-ratepayer").click()
         page.wait_for_timeout(400)
@@ -3489,7 +3496,10 @@ class TestMobileV5Panes:
         try:
             page = ctx.new_page()
             page.goto(base_url + "/")
+            gov = page.evaluate("() => GOV_VIEWS")
             for view in page.evaluate("() => Object.keys(VIEW_SUBTAB_GROUP)"):
+                if view in gov:
+                    page.locator("#tab-government").click()
                 page.locator(f"#tab-{view}").click()
                 menu = page.locator(f"#sections-{view}")
                 expect(menu).to_be_visible()
@@ -3594,7 +3604,7 @@ class TestHomeV6:
             "() => [...document.querySelectorAll('#home-cards .home-card')].map(c => PLEDGE_TARGETS[c.dataset.pathTarget].view)"
             ".filter((v, i, a) => v !== a[i - 1])"
         )
-        views = page.evaluate("() => VIEWS.filter(v => !['overview', 'compare', 'updates'].includes(v.name)).map(v => v.name)")
+        views = page.evaluate("() => VIEWS.filter(v => !['overview', 'compare', 'updates'].includes(v.name) && (!GOV_VIEWS.includes(v.name) || v.name === GOV_VIEWS[0])).map(v => v.name)")
         assert seen == views
 
     def test_open_agreement_lands_on_an_open_card_even_if_it_is_strongest(self, page: Page, base_url: str):
@@ -3736,7 +3746,8 @@ class TestIssue72Navigation:
     def test_back_after_a_tab_click_returns_to_the_previous_view(self, page: Page, base_url: str):
         page.goto(base_url + "/")
         page.wait_for_selector("#home-latest-list .feed-item", timeout=E2E_WAIT)
-        page.click("#tab-benefits")
+        # Home's Government actions row links straight to each area.
+        page.click('[data-topic="government"] .ledger-links [data-path-target="benefits"]')
         expect(page.locator("#subpane-ben-agreements")).to_be_visible()
         page.go_back()
         expect(page.locator("#view-overview")).to_be_visible()
@@ -3787,7 +3798,7 @@ class TestIssue72Navigation:
         # entry Back had just restored, trapping the reader on Frameworks.
         page.goto(base_url + "/")
         page.wait_for_selector("#home-latest-list .feed-item", timeout=E2E_WAIT)
-        page.click("#tab-policies")
+        page.click('[data-topic="government"] .ledger-links [data-path-target="policies"]')
         select_section(page, "#subtab-pol-rules")
         page.wait_for_selector("#policies-tbody tr[role='button']:not(.is-moratorium-row)", timeout=E2E_WAIT)
         page.locator("#policies-tbody tr[role='button']:not(.is-moratorium-row)").first.click()
@@ -3800,7 +3811,7 @@ class TestIssue72Navigation:
     def test_back_closes_a_moratorium_detail(self, page: Page, base_url: str):
         page.goto(base_url + "/")
         page.wait_for_selector("#home-latest-list .feed-item", timeout=E2E_WAIT)
-        page.click("#tab-moratoriums")
+        page.click("#tab-government"); page.click("#tab-moratoriums")
         page.wait_for_selector("#moratoriums-tbody tr[data-id]", timeout=E2E_WAIT)
         page.locator("#moratoriums-tbody tr[data-id]").first.click()
         expect(page.locator("#moratorium-modal")).to_be_visible()
@@ -3823,19 +3834,20 @@ class TestIssue72Navigation:
         code = page.evaluate("() => state.policies.find(p => p.state_code).state_code")
         page.select_option("#policy-state-filter", code)
         assert "p-state=" in page.url
-        page.click("#tab-tariffs")
+        page.click("#tab-government"); page.click("#tab-tariffs")
         assert "?" not in page.url and page.url.endswith("#tariffs")
 
     def test_sites_filters_restore_on_back(self, page: Page, base_url: str):
         page.goto(base_url + "/?q=memphis#explorer")
         page.wait_for_function("() => state.explorerLoaded", timeout=E2E_WAIT)
-        page.click("#tab-tariffs")
+        page.click("#tab-government"); page.click("#tab-tariffs")
         page.click("#tab-explorer")
         page.fill("#f-q", "texas")
-        page.click("#tab-tariffs")
+        page.click("#tab-government"); page.click("#tab-tariffs")
         page.go_back()  # the Sites entry saved with q=texas
         expect(page.locator("#f-q")).to_have_value("texas")
         page.go_back()  # Tariffs
+        page.go_back()  # Moratoriums, where Government actions first opened
         page.go_back()  # the first Sites entry, q=memphis
         expect(page.locator("#f-q")).to_have_value("memphis")
         assert page.evaluate("() => state.explorerFilters.q") == "memphis"
@@ -3861,10 +3873,10 @@ class TestIssue72Navigation:
         page.wait_for_selector("#policies-tbody tr[role='button']:not(.is-moratorium-row)", state="attached", timeout=E2E_WAIT)
         a, b = page.evaluate("() => [...new Set(state.policies.map(p => p.state_code).filter(Boolean))].slice(0, 2)")
         page.select_option("#policy-state-filter", a)
-        page.click("#tab-tariffs")
-        page.click("#tab-policies")
+        page.click("#tab-government"); page.click("#tab-tariffs")
+        page.click("#tab-government"); page.click("#tab-policies")
         page.select_option("#policy-state-filter", b)
-        page.click("#tab-tariffs")
+        page.click("#tab-government"); page.click("#tab-tariffs")
         page.go_back()
         expect(page.locator("#policy-state-filter")).to_have_value(b)
         page.go_back()
@@ -3878,13 +3890,14 @@ class TestIssue72Navigation:
         page.goto(base_url + "/#explorer")
         page.wait_for_function("() => state.explorerLoaded", timeout=E2E_WAIT)
         pid = page.evaluate("() => state.projects[0].id")
-        page.click("#tab-tariffs")
+        page.click("#tab-government"); page.click("#tab-tariffs")
         page.click("#tab-explorer")
         page.evaluate("(id) => selectProject(id)", pid)
-        page.click("#tab-tariffs")
+        page.click("#tab-government"); page.click("#tab-tariffs")
         page.go_back()  # Sites with the project open
         page.wait_for_function("(id) => state.selectedProjectId === id", arg=pid, timeout=E2E_WAIT)
         page.go_back()  # Tariffs
+        page.go_back()  # Moratoriums, where Government actions first opened
         page.go_back()  # the first Sites entry, no project
         expect(page.locator("#view-explorer")).to_be_visible()
         assert page.evaluate("() => state.selectedProjectId") is None
@@ -3970,7 +3983,7 @@ class TestIssues78And79:
             page.click("#project-list .project-list-more button")
             assert cards.count() == min(total, 2 * page.evaluate("() => SITES_PAGE"))
             # Benefits: the first few full cards, then the rest on request.
-            page.click("#tab-benefits")
+            page.click("#tab-government"); page.click("#tab-benefits")
             page.wait_for_selector("#cba-strongest .cba-card", timeout=E2E_WAIT)
             n = page.evaluate("() => strongestAgreements().length")
             strongest = page.locator("#cba-strongest .cba-card")
@@ -3979,7 +3992,7 @@ class TestIssues78And79:
                 page.click("#cba-strongest .project-list-more button")
                 assert strongest.count() == n
             # Moratoriums: paged, and a search starts from the first page.
-            page.click("#tab-moratoriums")
+            page.click("#tab-government"); page.click("#tab-moratoriums")
             page.wait_for_selector("#moratoriums-tbody tr[data-id]", timeout=E2E_WAIT)
             rows = page.locator("#moratoriums-tbody tr[data-id]")
             per = page.evaluate("() => MOR_PHONE_PAGE")
@@ -3999,7 +4012,7 @@ class TestIssues78And79:
             assert page.locator("#project-list .project-card").count() == page.evaluate(
                 "() => Math.min(state.sitesShown, filteredProjects().length - 1) + 1"
             )
-            page.click("#tab-moratoriums")
+            page.click("#tab-government"); page.click("#tab-moratoriums")
             page.fill("#moratorium-q", "")
             more = page.locator("#moratoriums-tbody .project-list-more button")
             # Codex review of #82: the only way to the hidden rows needs a full touch target.

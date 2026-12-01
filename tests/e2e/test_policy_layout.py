@@ -30,7 +30,7 @@ def test_summary_strips_stay_visible_and_headings_keep_ink(page: Page, base_url:
             expect(strip.locator('.rp-stat').first).to_have_css('border-top-width', '0px')
             assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
     expect(page.locator('#subtab-pol-influence')).to_have_count(0)
-    page.click('#tab-elections')
+    page.click("#tab-government"); page.click("#tab-elections")
     expect(page.locator('.election-row')).to_have_count(election_counts['total'])
     expect(page.locator('#elections-stats')).to_have_count(0)
     ink = page.evaluate('getComputedStyle(document.documentElement).getPropertyValue("--text").trim()')
@@ -89,7 +89,7 @@ def test_labeled_filters_keep_primary_controls_visible(page: Page, base_url: str
     assert page.locator('.primary-nav').evaluate('e=>e.scrollWidth<=innerWidth')
     assert page.locator('.tabbar .tab').evaluate_all('nodes=>nodes.every(n=>n.innerText.trim().length > 0)')
     # One name per tab at every width (UX audit 2026-11-09): no short variants.
-    expect(page.locator('#tab-world')).to_have_text('International', use_inner_text=True)
+    expect(page.locator('#tab-world')).to_have_text('International actions', use_inner_text=True)
     if width <= 640:
         # The nav grid lives on .primary-nav; .tabbar is display:contents.
         assert page.locator('.primary-nav .nav-tabs').evaluate('e=>getComputedStyle(e).flexWrap') == 'nowrap'
@@ -104,11 +104,11 @@ def test_latest_keeps_available_actions_when_one_feed_fails(page: Page, base_url
     expect(page.locator("#policy-error-message")).to_have_text(f"Could not load {missing}.")
     expect(page.locator("#policy-actions li").first).to_be_visible()
     if unaffected == "pauses":
-        page.click("#tab-moratoriums")
+        page.click("#tab-government"); page.click("#tab-moratoriums")
     else:
         select_section(page, f"#subtab-pol-{unaffected}")
     expect(page.locator("#policy-pane-error")).to_be_hidden()
-    page.click("#tab-policies")
+    page.click("#tab-government"); page.click("#tab-policies")
     select_section(page, "#subtab-pol-latest")
     expect(page.locator("#policy-retry")).to_be_visible()
     page.unroute(route)

@@ -851,14 +851,54 @@ const VIEWS = [
   { name: "overview", tab: "tab-overview", section: "view-overview", hash: "#overview" },
   { name: "ratepayer", tab: "tab-ratepayer", section: "view-ratepayer", hash: "#ratepayer" },
   { name: "moratoriums", tab: "tab-moratoriums", section: "view-moratoriums", hash: "#moratoriums" },
-  { name: "benefits", tab: "tab-benefits", section: "view-benefits", hash: "#benefits" },
   { name: "policies", tab: "tab-policies", section: "view-policies", hash: "#policies" },
+  { name: "benefits", tab: "tab-benefits", section: "view-benefits", hash: "#benefits" },
   { name: "tariffs", tab: "tab-tariffs", section: "view-tariffs", hash: "#tariffs" },
   { name: "elections", tab: "tab-elections", section: "view-elections", hash: "#elections" },
   { name: "comparison", tab: "tab-comparison", section: "view-comparison", hash: "#comparison" },
   { name: "explorer", tab: "tab-explorer", section: "view-explorer", hash: "#explorer" },
   { name: "world", tab: "tab-world", section: "view-world", hash: "#world" },
 ];
+
+// Government actions (2026-11-30): one primary destination for the five
+// views that record what governments did. Its areas ride in the section
+// navigation of whichever of them is open.
+const GOV_VIEWS = ["moratoriums", "policies", "benefits", "tariffs", "elections"];
+
+// Which government acted. A record's own field decides: a moratorium's
+// jurisdiction_type, a policy's scope, a rate case's jurisdiction_level.
+// Tariffs are state utility-commission schedules. Company plans have no level.
+const GOV_LEVELS = { federal: "Federal", state: "State", local: "Local" };
+function govLevel(kind, r) {
+  const by = { federal: "federal", state: "state", county: "local", city: "local" };
+  if (kind === "moratorium") return by[r.jurisdiction_type] || "";
+  if (kind === "policy") return by[r.scope] || "";
+  if (kind === "tariff") return "state";
+  if (kind === "rate_case") return by[r.jurisdiction_level] || "";
+  return "";
+}
+function govLevelMatch(kind, r) {
+  return !state.govLevel || govLevel(kind, r) === state.govLevel;
+}
+function setGovLevel(level) {
+  state.govLevel = GOV_LEVELS[level] ? level : "";
+  for (const btn of document.querySelectorAll("#gov-level button")) {
+    btn.setAttribute("aria-pressed", String((btn.dataset.level || "") === state.govLevel));
+  }
+  rerenderGovView();
+}
+function rerenderGovView() {
+  const v = state.activeView;
+  try {
+    if (v === "moratoriums" && state.moratoriums) renderMoratoriumsView();
+    else if (v === "policies" && state.policies) renderPoliciesTable();
+    else if (v === "benefits" && state.policies) renderAgreementsView();
+    else if (v === "tariffs") { if (state.tariffs) renderTariffsTable(); if (state.rateCases) renderRateCases(); }
+    else if (v === "elections") _electionsView?.setLevel?.(state.govLevel);
+  } catch (err) {
+    console.error("Could not apply the level filter:", err);
+  }
+}
 
 const DEFAULT_VIEW =
   VIEWS.find((v) => v.name === DEFAULT_VIEW_NAME) || VIEWS[0];
@@ -882,6 +922,11 @@ function scrollTabIntoView(tabEl) {
 }
 
 function wireTabs() {
+  document.getElementById("tab-government").addEventListener("click", (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+    event.preventDefault();
+    if (!GOV_VIEWS.includes(state.activeView)) activateView(state.lastGovView || GOV_VIEWS[0]);
+  });
   for (const v of VIEWS) {
     document
       .getElementById(v.tab)
@@ -1135,6 +1180,8 @@ async function openRecordRoute(prefix, rawId) {
 }
 
 function _routeFromLocation(boot) {
+  // A link names a record or a pane, never a level: show every level.
+  if (state.govLevel) setGovLevel("");
   const legacy = LEGACY_HASHES[window.location.hash];
   if (legacy) history.replaceState(null, "", window.location.pathname + window.location.search + legacy);
   const params = new URLSearchParams(window.location.search);
@@ -1312,6 +1359,12 @@ function activateView(name) {
   // (or re-entering by its tab) shows the list again.
   if (!state._routing && (target.name !== state.activeView || state.openCountry)) closeCountry({ restoreFocus: target.name === "world" });
   state.activeView = target.name;
+  const inGov = GOV_VIEWS.includes(target.name);
+  if (inGov) state.lastGovView = target.name;
+  const govTab = document.getElementById("tab-government");
+  if (inGov) govTab.setAttribute("aria-current", "page");
+  else govTab.removeAttribute("aria-current");
+  govTab.href = `#${state.lastGovView || GOV_VIEWS[0]}`;
   syncSectionNavigation();
   state.navGen = (state.navGen || 0) + 1;
 
@@ -1327,16 +1380,24 @@ function activateView(name) {
     // Use a helper so it can be called both immediately (tab click) and
     // deferred (page-load, when layout isn't ready yet during DOMContentLoaded).
     if (isActive) {
-      scrollTabIntoView(tabEl);
+      const navTab = GOV_VIEWS.includes(v.name) ? govTab : tabEl;
+      scrollTabIntoView(navTab);
+      setTimeout(() => scrollTabIntoView(navTab), 0);
       // Deferred pass covers page-load: offsetLeft is often 0 during the
       // first synchronous DOMContentLoaded run; a macrotask fires after paint.
       setTimeout(() => scrollTabIntoView(tabEl), 0);
     }
   }
 
+  // Again now the area carries aria-current, so its row can scroll to it.
+  syncSectionNavigation();
+
   // The totals tables (formerly the "By State & Company" tab) live in the
   // views that own their question: per company on Companies, per state on
   // Sites, per signatory category and per utility on The Pledge.
+  if (target.name === "comparison" && _activeSubtab.co === "plans") {
+    loadPoliciesData().then(renderCompanyPlans).catch((err) => console.error("Could not load company plans:", err));
+  }
   if (target.name === "comparison") {
     ensureComparisonData().catch((err) => console.error("Failed to load claims:", err));
     // Small and lazy: only so company cards can count sites abroad.
@@ -1973,7 +2034,7 @@ let _pendingElectionId = null;
 function loadElectionsData() {
   if (!_electionsPromise) {
     const root = document.getElementById("elections-content");
-    const modulePath = `./elections.js?v=20261128c1${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
+    const modulePath = `./elections.js?v=20261130g${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
     _electionsPromise = Promise.all([fetchRecordPayload("elections"), loadViewModule(() => import(modulePath), modulePath, "__ELECTION_VIEW__")])
       .then(([payload, view]) => {
         _electionsView = view.mount(root, payload, {
@@ -2011,6 +2072,7 @@ function loadElectionsData() {
       });
   }
   return _electionsPromise.then(() => {
+    _electionsView?.setLevel?.(state.govLevel || "");
     if (state.activeView === "elections" && _pendingElectionId) {
       const id = _pendingElectionId;
       _pendingElectionId = null;
@@ -2048,6 +2110,7 @@ function filteredMoratoriums() {
   return (state.moratoriums || [])
     .filter((m) => !statusFilter || effectiveStatus(m) === statusFilter)
     .filter((m) => !typeFilter || m.jurisdiction_type === typeFilter)
+    .filter((m) => govLevelMatch("moratorium", m))
     .filter(
       (m) =>
         !q ||
@@ -2816,7 +2879,7 @@ function renderRateCases() {
     rcSel.addEventListener("change", renderRateCases);
   }
   const statusF = rcSel ? rcSel.value : "";
-  const cases = all.filter((rc) => !statusF || rc.status === statusF);
+  const cases = all.filter((rc) => (!statusF || rc.status === statusF) && govLevelMatch("rate_case", rc));
   const rcMeta = document.getElementById("rc-meta");
   if (rcMeta) rcMeta.textContent = `${cases.length} of ${all.length} proceedings`;
   for (const rc of cases) {
@@ -3161,6 +3224,7 @@ function filteredTariffs() {
     .filter((t) => (statusF ? t.status === statusF : true))
     .filter((t) => (stateF ? t.state === stateF : true))
     .filter((t) => (elemF ? Boolean((t.parameters || {})[elemF]) : true))
+    .filter((t) => govLevelMatch("tariff", t))
     .sort(tariffSort);
 }
 
@@ -3720,11 +3784,12 @@ function applyPolicyUrl() {
 
 function filteredPolicies({ withMoratoriums = true } = {}) {
   const f = policyFilters();
-  const rows = withMoratoriums ? [...(state.policies || []), ...directoryMoratoriumRows()] : state.policies || [];
+  const rows = withMoratoriums ? [...governmentPolicies(), ...directoryMoratoriumRows()] : governmentPolicies();
   return rows
     .filter((p) => !f.instrument || p.instrument === f.instrument)
     .filter((p) => !f.status || p.status === f.status)
     .filter((p) => !f.scope || p.scope === f.scope)
+    .filter((p) => govLevelMatch("policy", p))
     .filter((p) => !f.state || p.state_code === f.state)
     .filter((p) => !f.principle || (p.principles || []).includes(f.principle))
     .filter((p) => !f.cbfOnly || p.community_benefits_framework)
@@ -3735,7 +3800,7 @@ function filteredPolicies({ withMoratoriums = true } = {}) {
 // theme) or from the data (state), counting records per option so an empty
 // option is visibly empty rather than a dead end.
 function populatePolicyFilters() {
-  const all = [...(state.policies || []), ...directoryMoratoriumRows()];
+  const all = [...governmentPolicies(), ...directoryMoratoriumRows()];
   const fill = (id, keys, labelOf, countOf) => {
     const sel = document.getElementById(id);
     if (!sel || sel.dataset.populated) return;
@@ -3858,7 +3923,7 @@ function renderMoratoriumCallout() {
 function renderPoliciesView() {
   wirePolicyControls();
   populatePolicyFilters();
-  const all = state.policies || [];
+  const all = governmentPolicies();
   renderPolicyStats(all);
   renderMoratoriumCallout();
   if (state.activeView === "benefits" && benefitsPane() === "agreements") renderAgreementsView();
@@ -3906,6 +3971,31 @@ function renderPolicyStats(all) {
 // --------------------------------------------------------------------------
 const CBA_STRONGEST_MAX = 10;
 const CBA_PHONE_FIRST = 5;
+
+// Laws and orders hold what governments did. A company-wide plan is the
+// company's own document; it lives under Company actions.
+function governmentPolicies() {
+  return (state.policies || []).filter((p) => p.scope !== "company");
+}
+function companyPlans() {
+  return (state.policies || []).filter((p) => p.scope === "company").sort(policySort);
+}
+function renderCompanyPlans() {
+  const list = document.getElementById("co-plans");
+  if (!list) return;
+  const plans = companyPlans();
+  setSubtabCount("co-plans-count", plans.length);
+  list.replaceChildren(...plans.map((p) => {
+    const li = el("li", "co-plan");
+    const btn = el("button", "co-plan-title btn-link", p.title);
+    btn.type = "button";
+    btn.addEventListener("click", () => showPolicyDetail(p));
+    const meta = [p.jurisdiction, p.date ? formatAsOf(p.date) : "Date not stated", POLICY_STATUS_LABELS[p.status] || p.status];
+    li.append(btn, el("p", "co-plan-meta", meta.filter(Boolean).join(" · ")));
+    return li;
+  }));
+  if (!plans.length) list.replaceChildren(el("li", "muted", "No company plans recorded."));
+}
 
 function isAgreementRecord(p) {
   if (!p.community_benefits_framework) return false;
@@ -4083,7 +4173,8 @@ function renderAgreementsView() {
       (p) =>
         (!fStatus || p.status === fStatus) &&
         (!fState || p.state_code === fState) &&
-        (!fKind || p.instrument === fKind)
+        (!fKind || p.instrument === fKind) &&
+        govLevelMatch("policy", p)
     )
     .sort(policySort);
   setSubtabCount("cba-all-count", all.length);
@@ -4887,17 +4978,14 @@ function renderHome() {
   const pl = tl.pledge || {}, mo = tl.moratoriums || {}, ag = tl.agreements || {};
   const pw = tl.power || {}, po = tl.policy || {};
   // Each lead number is the number its tab leads with, under the same rule
-  // (test_home_card_numbers_match_their_tab).
+  // (test_home_card_numbers_match_their_tab). Government actions leads with
+  // its first area, Moratoriums.
   const cards = {
     pledge: [pl.signers, "signers"],
-    moratoriums: [mo.in_force, "in force"],
-    agreements: [ag.signed, "signed agreements"],
-    tariffs: [pw.tariffs, "tariff records"],
-    policies: [po.in_effect, "in effect"],
+    government: [mo.in_force, "moratoriums in force"],
     sites: [t.sites, "sites recorded"],
     companies: [t.companies, "operators"],
     world: [t.international_countries, "countries plus EU rules"],
-    elections: [t.election_winners, `officeholders · ${t.election_measures} measures`],
   };
   for (const [key, [num, sub]] of Object.entries(cards)) {
     const n = document.querySelector(`.home-card-num[data-count-for="${key}"]`);
@@ -4905,15 +4993,28 @@ function renderHome() {
     if (n) n.textContent = fmt(num);
     if (sEl) sEl.textContent = sub;
   }
-  const bs = pl.by_status || {};
+  const join = (parts) => parts.filter(Boolean).join(" · ");
   const lines = {
     pledge: "",
-    moratoriums: mo.states != null
-      ? `In ${fmt(mo.states)} states. ${fmt(mo.last_90_days)} enacted in the last 90 days; ${fmt(mo.total)} recorded in all.`
-      : "",
-    agreements: ag.total != null ? `${fmt(ag.total)} agreements and site pledges recorded.` : "",
-    tariffs: pw.rate_cases != null ? `${fmt(pw.rate_cases)} rate cases and ${fmt(pw.tariffs)} large-load tariffs recorded.` : "",
-    policies: po.total != null ? `${fmt(po.total)} laws, orders, rules and agreements. State action in ${fmt(po.states)} states.` : "",
+    government: join([
+      po.in_effect != null && `${fmt(po.in_effect)} laws and orders in effect`,
+      ag.signed != null && `${fmt(ag.signed)} signed community agreements`,
+      pw.pending != null && `${fmt(pw.pending)} rate cases pending`,
+      mo.last_90_days != null && `${fmt(mo.last_90_days)} moratoriums in the last 90 days`,
+    ]),
+    companies: join([
+      t.claims != null && `${fmt(t.claims)} published commitments`,
+      t.company_plans != null && `${fmt(t.company_plans)} company plans`,
+    ]),
+    sites: join([
+      t.sites_construction != null && `${fmt(t.sites_construction)} under construction`,
+      t.sites_operational != null && `${fmt(t.sites_operational)} operational`,
+      t.sites_announced != null && `${fmt(t.sites_announced)} announced`,
+    ]),
+    world: join([
+      t.international_policies != null && `${fmt(t.international_policies)} policies`,
+      t.international_sites != null && `${fmt(t.international_sites)} sites`,
+    ]),
   };
   for (const [key, text] of Object.entries(lines)) {
     const p = document.querySelector(`[data-line-for="${key}"]`);
@@ -4929,12 +5030,14 @@ function renderHome() {
           const u = (h.upcoming || []).find((x) => x.type === "Rate case" && x.date >= today);
           return u ? { kind: "ratecase", id: u.target.id, title: u.title, date: u.date, place: u.place } : null;
         })();
+  // Government actions: the newest dated action of any kind, then the next
+  // step a regulator has announced.
+  const newestGov = [mo.newest, ag.newest, po.newest].filter((r) => r && r.date)
+    .sort((a, b) => b.date.localeCompare(a.date))[0];
   const latest = {
     pledge: pl.as_of ? [`Roster as of ${formatAsOf(pl.as_of)}`, null] : null,
-    moratoriums: mo.newest ? ["Newest", mo.newest] : null,
-    agreements: ag.newest ? ["Newest signed", ag.newest] : null,
+    government: newestGov ? ["Newest", newestGov] : null,
     tariffs: nextStep ? ["Next step", nextStep] : null,
-    policies: po.newest ? ["Newest", po.newest] : null,
   };
   for (const [key, v] of Object.entries(latest)) {
     const p = document.querySelector(`[data-latest-for="${key}"]`);
@@ -5061,8 +5164,9 @@ function openRateCase(id) {
   goToPledgeTarget("ratecases");
   const sel = document.getElementById("rc-status-filter");
   loadTariffsData().then(() => {
-    if (sel && sel.value) {
-      sel.value = "";
+    if ((sel && sel.value) || state.govLevel) {
+      if (sel) sel.value = "";
+      if (state.govLevel) setGovLevel("");
       renderRateCases();
     }
     state.rcTarget = id;
@@ -5179,7 +5283,7 @@ function openAccordionsFor(node) {
 
 const SUBTAB_GROUPS = {
   "rp-sites": ["assessed", "unassessed", "pre-pledge", "non-signatory"],
-  co: ["profiles", "commitments", "footprint"],
+  co: ["profiles", "commitments", "plans", "footprint"],
   sites: ["map", "contested", "states"],
   tar: ["tariffs", "ratecases", "elements"],
   // Community agreements share the Policy view; pauses have their own directory.
@@ -5230,6 +5334,9 @@ function setActiveSubtab(group, key) {
   }
   syncSubtabHash(group);
   if (group === "world" && state.activeView === "world") renderWorldPane(key);
+  if (group === "co" && key === "plans" && state.activeView === "comparison") {
+    loadPoliciesData().then(renderCompanyPlans).catch((err) => console.error("Could not load company plans:", err));
+  }
   if (group === "mor" && state.activeView === "moratoriums") loadMoratoriumPane(key);
   if (group === "pol" && state.activeView === "policies") loadPolicyPane(key);
   if (group === "ben" && state.activeView === "benefits") loadBenefitsPane(key);
@@ -5543,8 +5650,21 @@ function selectUserSubtab(group, key) {
 }
 
 function syncSectionNavigation() {
+  const areas = document.getElementById("gov-areas");
+  if (areas) areas.hidden = !GOV_VIEWS.includes(state.activeView);
   for (const nav of document.querySelectorAll('.section-navigation')) {
     nav.hidden = nav.dataset.view !== state.activeView;
+    if (!nav.hidden && areas && GOV_VIEWS.includes(nav.dataset.view)) {
+      if (areas.parentElement !== nav) nav.prepend(areas);
+      const row = nav.querySelector(".section-navigation-row");
+      if (row) row.hidden = !row.children.length;
+      // Keep the open area in sight when the row scrolls on a phone.
+      const current = areas.querySelector('[aria-current="page"]');
+      if (current) {
+        const left = current.offsetLeft - areas.offsetLeft;
+        if (left < areas.scrollLeft || left + current.offsetWidth > areas.scrollLeft + areas.clientWidth) areas.scrollLeft = Math.max(0, left - 16);
+      }
+    }
     const nested = nav.querySelector('[data-group="cba"]');
     if (nested) nested.hidden = benefitsPane() !== "agreements";
   }
@@ -5555,13 +5675,16 @@ function wireSectionNavigation() {
     const groups = Object.entries(SUBTAB_GROUPS).filter(([group]) =>
       VIEW_SUBTAB_GROUP[view.name] === group || (view.name === "benefits" && group === "cba")
       || (view.name === "ratepayer" && group === "rp-sites"));
-    if (!groups.length) continue;
+    if (!groups.length && !GOV_VIEWS.includes(view.name)) continue;
     const nav = el("div", "section-navigation");
     nav.id = `sections-${view.name}`;
     nav.dataset.view = view.name;
     nav.hidden = true;
     nav.setAttribute("role", "region");
     nav.setAttribute("aria-label", `${document.getElementById(view.tab).textContent.trim()} sections`);
+    // Government actions: its areas take the first row, so the open area's
+    // own strips share one scrolling row beneath them.
+    const host = GOV_VIEWS.includes(view.name) ? nav.appendChild(el("div", "section-navigation-row")) : nav;
     for (const [group, keys] of groups) {
       const strip = document.getElementById(`subtab-${group}-${keys[0]}`)?.closest('[role="tablist"]');
       if (!strip) continue;
@@ -5569,7 +5692,7 @@ function wireSectionNavigation() {
       strip.dataset.group = group;
       for (const key of keys) strip.append(document.getElementById(`subtab-${group}-${key}`));
       strip.setAttribute("aria-orientation", "horizontal");
-      nav.append(strip);
+      host.append(strip);
     }
     document.querySelector('.primary-nav').append(nav);
     const section = document.getElementById(view.section);
@@ -5578,10 +5701,15 @@ function wireSectionNavigation() {
       if (source) {
         const line = el("p", "hero-status");
         line.dataset.countSource = source.id;
-        line.dataset.countLabel = document.getElementById(view.tab).textContent.trim().toLowerCase();
+        // The count is of records, not of the tab's name ("17 companies").
+        line.dataset.countLabel = { comparison: "companies", world: "countries", explorer: "sites" }[view.name]
+          || document.getElementById(view.tab).textContent.trim().toLowerCase();
         section.querySelector(".hero")?.after(line);
       }
     }
+  }
+  for (const btn of document.querySelectorAll("#gov-level button")) {
+    btn.addEventListener("click", () => setGovLevel(btn.dataset.level || ""));
   }
   document.addEventListener("dcb:subtab", syncSectionNavigation);
   syncSectionNavigation();

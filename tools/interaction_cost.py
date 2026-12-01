@@ -121,16 +121,16 @@ TASKS: list[Task] = [
     # Home's top lines: each should be readable without leaving Home.
     Task("topline_pledge", "How many organizations signed the pledge?",
          [("see", '[data-count-for="pledge"]')], "pledge"),
-    Task("topline_moratoriums", "How many moratoriums are in force, and which is newest?",
-         [("see", '[data-latest-for="moratoriums"] .ledger-ref')], "moratoriums"),
-    Task("topline_benefits", "What is the newest signed benefit agreement?",
-         [("see", '[data-latest-for="agreements"] .ledger-ref')], "benefits"),
+    # Government actions (2026-11-30) leads with moratoriums in force and the
+    # newest dated government action of any kind.
+    Task("topline_government", "How many moratoriums are in force, and what did a government do most recently?",
+         [("see", '[data-latest-for="government"] .ledger-ref')], "moratoriums"),
     Task("topline_power", "What is the next regulator decision on large-load costs?",
          [("see", '[data-latest-for="tariffs"] .ledger-ref')], "power"),
-    Task("topline_policy", "How much policy is in effect, and what is newest?",
-         [("see", '[data-latest-for="policies"] .ledger-ref')], "policy"),
+    Task("topline_policy", "How many laws and orders are in effect?",
+         [("see", '[data-line-for="government"]')], "policy"),
     Task("plans_rural", "Read the draft plan for a rural county.",
-         [("tap", "#tab-benefits"),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="benefits"]'),
           ("tap", "#subtab-ben-plans"),
           ("tap", '#ben-plans a[data-plan-anchor="bp-rural"]'),
           ("see", "#bp-rural h2")], "benefits"),
@@ -138,24 +138,24 @@ TASKS: list[Task] = [
          [("type", "#civic-query", "Loudoun"),
           ("see", "#civic-results > li")], "place"),
     Task("map_overview", "View jurisdiction boundaries and DOE references.",
-         [("tap", '#tab-moratoriums'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="moratoriums"]'),
           ("tap", "#subtab-mor-map"),
           ("see", "#jurisdiction-map-svg")], "place"),
     Task("map_doe_announcement", "Read the Savannah River lease-negotiation announcement.",
-         [("tap", '#tab-moratoriums'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="moratoriums"]'),
           ("tap", "#subtab-mor-map"),
           ("type", "#jurisdiction-map-q", "Amentum"),
           ("tap", '[data-location-id="doe-savannah-river"]'),
           ("see", '#jurisdiction-map-detail [data-announcement-id="doe-srs-amentum-negotiations-2026"] .muted')], "place"),
     Task("map_framework", "Open Texas SB6 from its jurisdiction.",
-         [("tap", '#tab-moratoriums'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="moratoriums"]'),
           ("tap", "#subtab-mor-map"),
           ("select", "#jurisdiction-map-state", "TX"),
           ("tap", '[data-jurisdiction-id="states-48"]'),
           ("tap", '.map-record-link[data-record-id="tx-sb6-2025"]'),
           ("see", "#policy-detail #pd-title")], "policy"),
     Task("map_moratorium", "Open Hernando County’s moratorium from its jurisdiction.",
-         [("tap", '#tab-moratoriums'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="moratoriums"]'),
           ("tap", "#subtab-mor-map"),
           ("type", "#jurisdiction-map-q", "Hernando"),
           ("tap", '[data-location-id="counties-12053"]'),
@@ -205,24 +205,24 @@ TASKS: list[Task] = [
     # below). Pinning one record (Raleigh) went stale as soon as newer
     # moratoriums landed above it.
     Task("moratorium_recent", "What did the newest enacted moratorium do, and when?",
-         [("tap", '#tab-moratoriums'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="moratoriums"]'),
           ("tap", "#moratoriums-tbody tr:first-child"),
           ("see", "#md-status")], "moratoriums"),
     Task("moratorium_older", "Did Hernando County, FL pass its moratorium?",
-         [("tap", '#tab-moratoriums'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="moratoriums"]'),
           ("type", "#moratorium-q", "hernando"),
           ("tap", '#moratoriums-tbody tr[data-id="hernando-county-fl-2026-06"]'),
           ("see", "#md-status")], "moratoriums"),
     Task("election_result", "Who won the first priority governor race?",
-         [("tap", '#tab-elections'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="elections"]'),
           ("see", "#elections-directory .election-row:first-child .election-result strong")], "elections"),
     Task("election_policy", "Compare the incoming and prior Texas governors’ permit pauses and sources.",
-         [("tap", '#tab-elections'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="elections"]'),
           ("see", '#election-tx-governor-2026 .election-transition'),
           ("see", '#election-tx-governor-2026 .election-summary .election-topic:first-child'),
           ("see", '#election-tx-governor-2026 .election-summary .election-topic:first-child a:first-of-type')], "elections"),
     Task("election_legal_record", "What legal moratorium record follows the Sabattus ballot vote?",
-         [("tap", '#tab-elections'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="elections"]'),
           ("type", "#elections-q", "Sabattus"),
           ("tap", '#elections-directory .election-row .election-related button[data-related-record]'),
           ("see", "#moratorium-modal:not([hidden]) #md-status")], "elections"),
@@ -231,7 +231,7 @@ TASKS: list[Task] = [
           ("tap", '#world-country-list [data-country="IE"]'),
           ("see", "#world-country-body .world-record")], "international"),
     Task("ratecase_milestone", "When is the next step in a pending rate case?",
-         [("tap", '#tab-tariffs'),
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="tariffs"]'),
           ("see", "#rate-cases-list .rc-item .rc-next")], "power"),
     Task("company_water", "What has Google said about water?",
          [("tap", '#tab-comparison'),
@@ -352,6 +352,13 @@ def _settle(page) -> None:
 def _reveal(page, sel: str, cost: Cost, expanded: bool) -> None:
     """Bring `sel` into view the way a reader would, counting the effort."""
     for _ in range(6):  # nested accordions: at most a few levels
+        # Government actions' areas show only inside that section.
+        if page.locator(sel).first.evaluate("node => Boolean(node.closest('#gov-areas'))") \
+                and not page.locator("#gov-areas").is_visible():
+            page.locator("#tab-government").click()
+            cost.taps += 1
+            cost.path.append("tap: #tab-government")
+            _settle(page)
         owner = page.locator(sel).first.evaluate("node => node.closest('.section-navigation')?.dataset.view")
         if owner and not page.locator(f"#sections-{owner}").is_visible():
             trigger = f"#tab-{owner}"

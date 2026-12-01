@@ -16,7 +16,9 @@ def test_plans_and_evidence(page, base_url, width, tmp_path):
     page.goto(base_url)
     expect(page.locator('#home-latest-list .feed-item').first).to_be_visible()
     assert not any('community-plans.js' in url for url in requests)
-    page.get_by_role('button', name='Agreement templates', exact=True).click()
+    # 2026-11-30: templates sit under Government actions > Community agreements.
+    page.click('#tab-government'); page.click('#tab-benefits')
+    select_section(page, '#subtab-cba-drafts')
     expect(page.locator('#draft-plan-decision')).to_be_visible()
     assert page.url.endswith('#benefits/drafts')
     expect(page.locator('#cba-stats')).to_be_visible()
@@ -75,7 +77,9 @@ def test_guide_deep_link_and_keyboard(page, base_url):
 def test_guide_import_failure_can_retry(page, base_url):
     page.route('**/community-plans.js*', lambda route: route.abort(), times=1)
     page.goto(base_url)
-    page.get_by_role('button', name='Agreement templates', exact=True).click()
+    # 2026-11-30: templates sit under Government actions > Community agreements.
+    page.click('#tab-government'); page.click('#tab-benefits')
+    select_section(page, '#subtab-cba-drafts')
     expect(page.locator('#subpane-cba-drafts')).to_contain_text("Couldn't load")
     select_section(page, '#subtab-cba-features')
     select_section(page, '#subtab-cba-drafts')
@@ -87,7 +91,7 @@ def test_blueprint_share_links_and_complete_downloads(page, base_url, width, tmp
     page.set_viewport_size({"width": width, "height": 812})
     page.goto(base_url)
     # Plans live under Community benefits; the standalone page opens from there.
-    page.get_by_role("link", name="Community benefits", exact=True).click()
+    page.click("#tab-government"); page.click("#tab-benefits")
     select_section(page, "#subtab-ben-plans")
     expect(page.locator("#ben-plans .bp-picker")).to_be_visible()
     entry = page.get_by_role("link", name="Open as a page", exact=True)
@@ -134,10 +138,10 @@ def test_blueprint_back_restores_tracker_route(page, base_url, file_preview):
     page.get_by_role("link", name="Open as a page", exact=True).click()
     page.locator('#choose a[href="#urban"]').click()
     page.reload()
-    back = page.get_by_role("link", name="← Back to Community benefits", exact=True)
+    back = page.get_by_role("link", name="← Back to Community agreements", exact=True)
     expect(back).to_have_attribute("href", origin)
     back.click()
-    expect(page.get_by_role("link", name="Community benefits", exact=True)).to_have_attribute("aria-current", "page")
+    expect(page.locator("#tab-benefits")).to_have_attribute("aria-current", "page")
     expect(page.locator("#subpane-ben-plans")).to_be_visible()
     # An independently opened shared link must not borrow an old return route.
     page.goto(base_url + "/community-benefits.html#corridor")
@@ -149,8 +153,8 @@ def test_blueprint_back_restores_tracker_route(page, base_url, file_preview):
 def test_blueprint_main_navigation_from_shared_draft(page, base_url, width):
     page.set_viewport_size({"width": width, "height": 812})
     page.goto(base_url)
-    dashboard = [["Overview", "#overview"], ["The Pledge", "#ratepayer"], ["Moratoriums", "#moratoriums"],
-                 ["Community benefits", "#benefits"], ["Policy", "#policies"]]
+    dashboard = [["Overview", "#overview"], ["Ratepayer Pledge", "#ratepayer"], ["Government actions", "#benefits"],
+                 ["Company actions", "#comparison"], ["Sites", "#explorer"], ["International actions", "#world"]]
     page.goto(base_url + "/community-benefits.html#rural")
     nav = page.get_by_role("navigation", name="Main navigation")
     expect(nav).to_be_in_viewport(ratio=1)
@@ -159,8 +163,9 @@ def test_blueprint_main_navigation_from_shared_draft(page, base_url, width):
     heading = page.locator("#rural h2")
     expect(heading).to_be_in_viewport(ratio=1)
     assert heading.bounding_box()["y"] >= nav.bounding_box()["y"] + nav.bounding_box()["height"] - 1
-    nav.get_by_role("link", name="Community benefits", exact=True).click()
-    expect(page.get_by_role("link", name="Community benefits", exact=True)).to_have_attribute("aria-current", "page")
+    nav.get_by_role("link", name="Government actions", exact=True).click()
+    expect(page.locator("#tab-government")).to_have_attribute("aria-current", "page")
+    expect(page.locator("#tab-benefits")).to_have_attribute("aria-current", "page")
 
 
 def test_published_plan_pdfs_match_current_drafts():

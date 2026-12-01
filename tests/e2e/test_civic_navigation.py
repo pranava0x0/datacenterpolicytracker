@@ -14,13 +14,13 @@ def test_one_top_navigation_with_section_menus(page, base_url, width):
     expect(page.locator('main .subtabs')).to_have_count(0)
     expect(page.locator('.nav-menu-toggle')).to_have_count(0)
     expect(page.locator('.section-navigation:visible')).to_have_count(0)
-    page.click('#tab-benefits')
+    page.click("#tab-government"); page.click("#tab-benefits")
     expect(page.locator('#sections-benefits')).to_be_visible()
     expect(page.locator('#subtab-cba-drafts')).to_have_text('Agreement templates')
     select_section(page, '#subtab-cba-drafts')
     expect(page.locator('#draft-plan-decision')).to_be_visible()
     expect(page).to_have_url(re.compile('#benefits/drafts$'))
-    page.click('#tab-moratoriums')
+    page.click("#tab-government"); page.click("#tab-moratoriums")
     expect(page.locator('#sections-benefits')).to_be_hidden()
     expect(page.locator('.section-navigation:visible')).to_have_count(1)
     expect(page.locator('#sections-moratoriums')).to_be_visible()
@@ -36,7 +36,9 @@ def test_benefits_reaches_first_agreement_without_stacked_navigation(page, base_
     page.goto(base_url + '/#benefits')
     first = page.locator('.cba-title').first
     expect(first).to_be_visible()
-    assert first.bounding_box()['y'] < 450
+    # Government actions adds its area row above the area's own subtabs
+    # (2026-11-30); one 44px row more than the 450 the five-tab nav allowed.
+    assert first.bounding_box()['y'] < 500
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
 
 
@@ -98,7 +100,7 @@ def test_phone_primary_navigation_and_updates(page, base_url):
     # The first top line is readable on the first phone screen.
     expect(page.locator('[data-count-for="pledge"]')).not_to_be_empty()
     assert page.locator('[data-count-for="pledge"]').bounding_box()['y'] < 600
-    for name in ['Overview', 'The Pledge']:
+    for name in ['Overview', 'Ratepayer Pledge', 'Government actions']:
         expect(page.get_by_role('link', name=name, exact=True)).to_be_in_viewport()
     # Updates has no tab (2026-11-23); Home's Latest links to it.
     page.locator('.home-all-updates').click()
