@@ -403,3 +403,15 @@ coverage read raw seed dictionaries; both now iterate every explicit site
 membership with the legacy fallback. Their contract tests use schema-derived
 memberships and synthetic shared/legacy/company-only records to avoid
 certifying the same outdated lookup in both code and tests.
+
+## 2026-11-22 — salvaged from closed PR #146
+
+**A 200 does not identify a preview server.** A reused preview port returned
+HTTP 200 for another project's directory listing. Before reusing a server,
+check the expected page title or markup; when starting one, bind a free port
+and pass an absolute `--directory` path.
+
+**When a transition hides the focused control, assert where focus lands.**
+Opening a sub-area hid the row that held keyboard focus, leaving focus on an
+invisible button. An e2e test for any view switch that hides its own trigger
+should assert `document.activeElement` is visible afterwards.
