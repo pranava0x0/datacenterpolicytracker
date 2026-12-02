@@ -247,6 +247,10 @@
       "last_reviewed": "2026-11-27",
       "summary": "Re-fetched Meta project page (5 GW, $50B+, 7,500+ peak construction, 1,000 ops jobs, $215M to Entergy programs) — matches record; searched local/LPSC news since Jul 14: nothing new citable; LPSC decision on 7 added gas plants still set for Dec 16 (tracked on la-lpsc-entergy-meta-2025). No changes."
     },
+    "site:meta-sarpy-ne": {
+      "last_reviewed": "2026-12-02",
+      "summary": "Dec 2: re-fetched Meta's Sarpy info sheet (PDF): status operational, $2.5B+, 300+ jobs unchanged; added two site claims (OPPD full energy costs; MUD full water/wastewater cost). Not ratepayer-eligible (announced 2017). No 2026 local news found beyond third-party trackers."
+    },
     "site:meta-tulsa-ok": {
       "last_reviewed": "2026-11-12",
       "summary": "Re-fetched Meta Hello Tulsa page (live, figures match); no news after April 2026 groundbreaking found; added OK Commerce PSO / Light a Life note; ratepayer affirmed unchanged."
@@ -278,6 +282,10 @@
     "site:microsoft-new-albany-oh": {
       "last_reviewed": "2026-11-14",
       "summary": "Checked One Columbus source and Microsoft's construction-update page; status stays construction (early works complete Oct 2026); $1B was three-campus so site investment set null; added project_page_url."
+    },
+    "site:microsoft-pecos-tx": {
+      "last_reviewed": "2026-12-02",
+      "summary": "Dec 2: source_url live (2 GW, Pecos, Chevron 20-yr PPA, first power 2028); status announced unchanged; appended Oct 1 TNW/Semafor note that Project Kilby FID may slip to 2027. TCEQ air-permit status left as lead."
     },
     "site:microsoft-person-county-nc": {
       "last_reviewed": "2026-11-14",
@@ -460,13 +468,13 @@
     "state:CO": {
       "follow_ups": [
         {
-          "due": "2026-12-02",
-          "what": "Moffat County: any moratorium decision or data-center regulations after the Nov 4 Planning Commission meeting? (Craig Daily Press / BOCC minutes)"
+          "due": "2026-12-16",
+          "what": "Moffat County: any BOCC moratorium decision or data-center regulations? (Craig Daily Press / BOCC minutes)"
         }
       ],
       "last_check": {
-        "date": "2026-11-18",
-        "summary": "Moffat County: Craig Daily Press (Oct 14) says 'The county has yet to decide whether to pursue a temporary moratorium while drafting regulations'; no later decision found."
+        "date": "2026-12-02",
+        "summary": "Dec 2: Boulder County commissioners unanimously adopted a 50 kW data-center cap on Tue Nov 10, ending the moratorium (KUNC); lifted_date 2026-11-10 set. Moffat County: no news found after the Nov 4 Planning Commission meeting."
       }
     },
     "state:DE": {
@@ -494,6 +502,10 @@
           "what": "Forest Park Nov 16 council minutes: was TA-2026-04 (data center zoning regulations) adopted, and did the moratorium lapse or get extended? (forest-park-ga-2026-08)"
         },
         {
+          "due": "2026-12-09",
+          "what": "Forest Park (forest-park-ga-2026-08): read the Nov 16 council minutes (approved Dec 7) for TA-2026-04 adoption and whether the moratorium lapsed Nov 29 or was replaced."
+        },
+        {
           "due": "2027-01-01",
           "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
         }
@@ -501,8 +513,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-01",
-        "summary": "Dec 1: Forest Park (forest-park-ga-2026-08) 90-day term ended Nov 29-30; two searches found no report of TA-2026-04 adoption, an extension or a lapse; Nov 16 minutes not yet located (search surfaced only July 2025 minutes). No record change; Dec 7 minutes follow-up stands."
+        "date": "2026-12-02",
+        "summary": "Dec 2: Forest Park: CivicClerk agendas Oct 19-Dec 7 show no moratorium extension; Nov 16 agenda carried TA-2026-04 data-center zoning amendment; outcome awaits Nov 16 minutes (on Dec 7 agenda). No record change."
       }
     },
     "state:IA": {
@@ -543,8 +555,8 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-01",
-        "summary": "Dec 1: Eliot Question 5 commencement: one search, no clerk notice, minutes or press stating commencement; no record added. Brunswick (brunswick-city-me-2026-06) 180-day term ends ~Nov 28-Dec 1; search found no extension or permanent ordinance reported. No record change."
+        "date": "2026-12-02",
+        "summary": "Dec 2: Brunswick: town memo dated Nov 9 recommends a first 180-day extension from the Nov 28 expiry; no adoption vote found. No record change; Dec 15 follow-up stands."
       },
       "follow_ups": [
         {
@@ -708,21 +720,21 @@
     "state:TX": {
       "follow_ups": [
         {
-          "due": "2026-12-02",
-          "what": "Denton council vote on 90-day data center moratorium (as early as Dec 1): adopted, failed, or delayed?"
-        },
-        {
           "due": "2026-12-07",
           "what": "Re-check for a published TWDB enforcement update or referrals to county/district attorneys."
         },
         {
           "due": "2027-01-13",
           "what": "Fort Worth: Jan 12 second public hearing/first reading of moratorium ordinance (fort-worth-tx-2026-08); also record Nov 10 hearing outcome if published"
+        },
+        {
+          "due": "2027-03-02",
+          "what": "Denton (denton-tx-2026-08): did the council grant the single 90-day extension before the March 1 expiry, or let it lapse?"
         }
       ],
       "last_check": {
-        "date": "2026-11-11",
-        "summary": "2026-11-11: Fort Worth city page now lists 2nd hearing/1st reading Jan 12 2027 and adoption vote tentatively Feb 23 2027 (FAQ says Feb 16); no coverage of the Nov 10 hearing outcome found."
+        "date": "2026-12-02",
+        "summary": "Dec 2: Denton council voted 6-0 on Dec 1 to adopt the 90-day data center moratorium (Community Impact); denton-tx-2026-08 set to enacted. Expires March 1 unless one 90-day extension (to May 31)."
       },
       "last_reviewed": "2026-11-15",
       "summary": "Denton moratorium: first reading Oct 27, 90-day hold proposed, vote as early as Dec 1 (Community Impact Oct 28); record updated. Fort Worth already current (Nov 11). Other TX records captured Oct-Nov, not re-checked."
@@ -733,13 +745,13 @@
         "reason": "EL25-49 Nov 16 compliance deadline passed; no PJM Nov 2026 filing document found (pjm.com filings index is JS-rendered, guessed PDF paths 404, search shows only PJM's stated plan to file on or about Nov 16). Unblock with the filed PDF from pjm.com or FERC eLibrary, then update next_milestone."
       },
       "last_check": {
-        "date": "2026-11-19",
-        "summary": "EL25-49: PJM filed Nov 16, 2026 (ER27-522-000, partly on compliance with the Co-Located Load Order; proposed effective Jan 16, 2027; concurrent filing proposes Mar 16, 2027 for new Large Load transmission products). FERC action next, no date announced."
+        "date": "2026-12-02",
+        "summary": "Dec 2: EL25-49 record already carries PJM's Nov 16 filings (ER27-522-000, Jan 16 2027 proposed effective date; Mar 16 2027 for Large Load products). No FERC action on them found."
       },
       "follow_ups": [
         {
-          "due": "2026-12-02",
-          "what": "ferc-pjm-colocated-el25-49: find PJM's November compliance filing (FERC eLibrary EL25-49) and update next_milestone"
+          "due": "2027-01-18",
+          "what": "ferc-pjm-colocated-el25-49: has FERC acted on PJM's Nov 16 ER27-522-000 filing (proposed effective Jan 16, 2027)?"
         }
       ]
     },

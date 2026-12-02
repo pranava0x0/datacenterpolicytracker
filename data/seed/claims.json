@@ -14788,6 +14788,76 @@
           ]
         }
       }
+    },
+    {
+      "id": "meta-sarpy-energy-pay-full-costs",
+      "company_slug": "meta",
+      "theme": "energy",
+      "statement": "Meta worked with Omaha Public Power District to plan for our energy needs and to ensure we are paying the full costs for the energy used by our data center, so consumers are not negatively impacted.",
+      "source_url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+      "source_title": "Meta — Sarpy Data Center info sheet",
+      "captured_at": "2026-12-02",
+      "project_id": "meta-sarpy-ne",
+      "country": "US",
+      "field_evidence": {
+        "statement": {
+          "value": "Meta worked with Omaha Public Power District to plan for our energy needs and to ensure we are paying the full costs for the energy used by our data center, so consumers are not negatively impacted.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-02",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+              "title": "Meta — Sarpy Data Center info sheet",
+              "quote": "Meta worked with Omaha Public Power District to plan for our energy needs and to ensure we are paying the full costs for the energy used by our data center, so consumers are not negatively impacted.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meta-sarpy-water-pay-full-cost",
+      "company_slug": "meta",
+      "theme": "water",
+      "statement": "Meta has also worked with Metropolitan Utilities District (MUD) to pay the full cost of water and wastewater service for our data center.",
+      "source_url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+      "source_title": "Meta — Sarpy Data Center info sheet",
+      "captured_at": "2026-12-02",
+      "project_id": "meta-sarpy-ne",
+      "country": "US",
+      "field_evidence": {
+        "statement": {
+          "value": "Meta has also worked with Metropolitan Utilities District (MUD) to pay the full cost of water and wastewater service for our data center.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-02",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+              "title": "Meta — Sarpy Data Center info sheet",
+              "quote": "Meta has also worked with Metropolitan Utilities District (MUD) to pay the full cost of water and wastewater service for our data center.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }
