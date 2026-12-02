@@ -3320,16 +3320,23 @@
       "enacted_date": "2026-06-02",
       "effective_date": "2026-06-02",
       "duration_months": 6,
-      "duration_description": "Up to 6 months",
+      "duration_description": "Up to 6 months. Ended Nov 10, 2026, when commissioners unanimously adopted Land Use Code rules limiting data centers to 50 kilowatts.",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "energy"
       ],
-      "summary": "Boulder County commissioners unanimously declared a moratorium of up to 6 months at their June 2, 2026 business meeting, pausing new land-use applications for both data centers and detention facilities in unincorporated Boulder County while staff draft Land Use Code amendments specific to each.",
+      "summary": "Boulder County commissioners unanimously declared a moratorium of up to 6 months at their June 2, 2026 business meeting, pausing new land-use applications for both data centers and detention facilities in unincorporated Boulder County while staff draft Land Use Code amendments specific to each. On Tuesday, Nov. 10, 2026, commissioners unanimously voted to restrict data centers to 50 kilowatts, ending the moratorium (KUNC).",
       "source_url": "https://bouldercounty.gov/news/data-centers-and-detention-centers-commissioners-declare-moratorium/",
       "source_title": "Boulder County, CO — Data Centers and Detention Centers: Commissioners Declare Moratorium",
-      "captured_at": "2026-07-27"
+      "captured_at": "2026-12-02",
+      "lifted_date": "2026-11-10",
+      "resources": [
+        {
+          "url": "https://www.kunc.org/news/2026-11-12/boulder-county-commissioners-ban-large-scale-data-centers-only-allowing-50-kilowatts-or-less",
+          "title": "KUNC — Boulder County Commissioners ban large-scale data centers, only allowing 50 kilowatts or less (Nov. 12, 2026)"
+        }
+      ]
     },
     {
       "id": "broomfield-city-2026-07",
@@ -5946,22 +5953,32 @@
       "jurisdiction": "Denton",
       "jurisdiction_type": "city",
       "state_code": "TX",
-      "status": "proposed",
-      "enacted_date": null,
-      "duration_description": "Proposed: 90-day hold on new commercial data center applications (not yet adopted as of the Oct. 28, 2026 coverage)",
+      "status": "enacted",
+      "enacted_date": "2026-12-01",
+      "duration_description": "90 days; expires March 1, 2027 unless the council votes a single 90-day extension, which could run it through May 31, 2027.",
       "key_reasons": [],
-      "summary": "The Denton City Council is considering a moratorium on new data center development within city limits. The council adopted data center development code amendments on Oct. 13, 2026, and heard the first reading of the moratorium ordinance on Oct. 27. As proposed, the ordinance would place a temporary 90-day hold on accepting new development applications for commercial data centers; adoption needs a 75% supermajority, and the vote could take place as early as Dec. 1, 2026. Extending it to 180 days would need a separate vote.",
-      "source_url": "https://communityimpact.com/denton/government/denton-holds-final-hearing-first-reading-of-proposed-data-center-moratorium/",
-      "source_title": "Community Impact — Denton holds final hearing, first reading of proposed data center moratorium (Oct. 28, 2026)",
-      "captured_at": "2026-11-15",
+      "summary": "The Denton City Council voted 6-0 at its Dec. 1, 2026 meeting to approve an ordinance enacting a 90-day moratorium on new commercial data center developments. It halts the acceptance and processing of new data center development applications, building permits and utility service agreements across Denton. Unless the council votes to grant a 90-day extension, the moratorium will expire March 1; Texas law allows a single extension, to a maximum of 180 days through May 31. The council had adopted data center development code amendments on Oct. 13, 2026.",
+      "source_url": "https://communityimpact.com/denton/government/denton-city-council-approves-90-day-moratorium-on-data-centers/",
+      "source_title": "Community Impact — Denton City Council approves 90-day moratorium on data centers (Dec. 1, 2026)",
+      "captured_at": "2026-12-02",
       "session": "2026",
       "duration_months": 3,
       "resources": [
         {
+          "url": "https://communityimpact.com/denton/government/denton-holds-final-hearing-first-reading-of-proposed-data-center-moratorium/",
+          "title": "Community Impact — Denton holds final hearing, first reading of proposed data center moratorium (Oct. 28, 2026)"
+        },
+        {
           "url": "https://communityimpact.com/denton/government/denton-officials-to-vote-on-public-hearings-for-data-center-moratorium-development-code-updates/",
           "title": "Community Impact — Denton officials to vote on public hearings for data center moratorium, development code updates"
+        },
+        {
+          "url": "https://dentonrc.com/news/denton-city-council-approves-temporary-moratorium-on-data-centers-in-unanimous-vote/article_e3de6f4f-57d7-4423-98ea-19b9f901e64c.html",
+          "title": "Denton Record-Chronicle — Denton City Council approves temporary moratorium on data centers in unanimous vote"
         }
-      ]
+      ],
+      "enacted_by": "City Council",
+      "city_council_vote": "6-0"
     },
     {
       "id": "desert-hot-springs-ca-2026-07",

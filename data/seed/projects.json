@@ -1577,10 +1577,10 @@
       "claimed_investment_usd": null,
       "power_mw": 2000.0,
       "offtaker": "Microsoft",
-      "notes": "2 GW AI campus powered by a co-located, behind-the-meter natural gas plant (Chevron's Project Kilby, first power expected 2028, scaling to ~2.67 GW), with Microsoft funding the generation and supporting infrastructure itself. Additional detail (Microsoft's own June 22, 2026 blog post): 6,000+ construction jobs at peak, hundreds of permanent operational jobs; Selective Catalytic Reduction emissions controls; closed-loop cooling to minimize water use; workforce development modeled on the existing San Antonio Datacenter Academy. Microsoft's Noelle Walsh (President, Cloud Operations and Innovation): 'we build where our customers need us, and we build for the long term.' Microsoft's broader Texas giving: $11M cash + $103.3M software/cloud donations to Texas nonprofits (FY2024). Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "2 GW AI campus powered by a co-located, behind-the-meter natural gas plant (Chevron's Project Kilby, first power expected 2028, scaling to ~2.67 GW), with Microsoft funding the generation and supporting infrastructure itself. Additional detail (Microsoft's own June 22, 2026 blog post): 6,000+ construction jobs at peak, hundreds of permanent operational jobs; Selective Catalytic Reduction emissions controls; closed-loop cooling to minimize water use; workforce development modeled on the existing San Antonio Datacenter Academy. Microsoft's Noelle Walsh (President, Cloud Operations and Innovation): 'we build where our customers need us, and we build for the long term.' Microsoft's broader Texas giving: $11M cash + $103.3M software/cloud donations to Texas nonprofits (FY2024). Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Oct 1 2026: The Next Web, citing Semafor, reported that a final investment decision on Project Kilby \"could slip from the end of this year to 2027 because of state politics\", after Gov. Abbott's order to stop new environmental permits for data centres; first power is still planned for 2028 (https://thenextweb.com/news/texas-politics-delay-chevron-microsoft-data-centre).",
       "source_url": "https://www.theenergymag.com/news/2026-06-22/microsoft-2-gigawatt-ai-data-center-west-texas-onsite-gas",
       "source_title": "TheEnergyMag — Microsoft to build 2GW AI data center in West Texas with onsite gas",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-12-02",
       "ratepayer": {
         "status": "affirmed",
         "summary": "Microsoft says it is funding the new generation and supporting infrastructure for the 2 GW Pecos campus itself — a co-located, behind-the-meter natural gas plant (Chevron's Project Kilby) — so power costs are not shifted onto ERCOT ratepayers.",
@@ -10121,7 +10121,7 @@
       "notes": "First announced 2017 as the Papillion Data Center; expanded to a nine-building, ~4M sq ft campus, online since 2019. Total investment $1.5B+; ~300 permanent jobs at full build-out. Powered with 100% clean energy under a new OPPD rate structure (wind from Enel's Rattlesnake Creek Wind Project, Dixon County). 2022 expansion added ~1M sq ft / ~$400M and acquired 500+ acres in Springfield. Investment figure updated 2026-07-15 to $2.5B+ per Meta's own info sheet (\"A Meta-supported project is adding 320 megawatts of new renewable energy in Nebraska\" / $2.5B+ Data center investment in Nebraska\"), superseding the 2022 news article's $1.5B figure.",
       "source_url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
       "source_title": "Meta — Sarpy Data Center info sheet",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-12-02",
       "project_page_url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
       "offtaker": "Meta",
       "at_a_glance": {
