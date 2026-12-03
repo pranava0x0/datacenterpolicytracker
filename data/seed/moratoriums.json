@@ -92,21 +92,25 @@
       "status": "enacted",
       "enacted_date": "2026-03-03",
       "effective_date": null,
-      "duration_months": 9,
-      "duration_description": "Proposed as a 270-day (about nine-month) pause on accepting and approving new data-center applications (announced Dec 16, 2025; public hearing Jan 13, 2026). Adopted by the City Council in early 2026 and subsequently superseded by permanent data-center zoning rules the city adopted (birminghamal.gov/datacenters).",
+      "duration_months": 6,
+      "duration_description": "Six months from March 2026, per WBHM's June 10, 2026 report (it was first proposed in December 2025 as a 270-day pause). The City Council passed the city's first data-center zoning regulations on Tuesday, June 9, 2026, with three months of the moratorium still remaining.",
       "power_threshold_mw": null,
       "key_reasons": [
         "energy",
         "water",
         "noise"
       ],
-      "summary": "The City of Birmingham enacted a temporary pause on accepting and approving new/expanding data-center applications (proposed as a 270-day moratorium in December 2025), giving the city time to develop zoning and land-use guardrails. It was later superseded by permanent data-center zoning regulations the city adopted (its 'datacenters' page confirms updated zoning rules are in place). Status: enacted (since superseded by permanent regulation).",
+      "summary": "The City of Birmingham enacted a six-month moratorium on data centers in March 2026 (first proposed as a 270-day pause in December 2025) to give the city time to draft zoning and land-use rules. On June 9, 2026, with three months of the pause remaining, the City Council approved Birmingham's first data-center regulations, including a 5-acre minimum lot size, 1,000-foot setbacks from transit stations, and stricter water, power-generation and noise requirements.",
       "source_url": "https://www.birminghamal.gov/news/city-birmingham-proposes-temporary-pause-new-data-center-applications",
       "source_title": "The City of Birmingham proposes temporary pause on new data center applications (birminghamal.gov)",
       "resources": [
         {
           "url": "https://www.birminghamal.gov/datacenters",
           "title": "Data Centers In Birmingham (City of Birmingham, AL)"
+        },
+        {
+          "url": "https://www.wbhm.org/local-news/2026-06-10/crowds-throng-birmingham-city-hall-as-council-passes-data-center-rules",
+          "title": "WBHM — Crowds throng Birmingham City Hall as council passes data center rules"
         }
       ],
       "bill_number": null,
@@ -116,7 +120,7 @@
       "city_council_vote": null,
       "failure_reason": null,
       "session": "2026",
-      "captured_at": "2026-07-14",
+      "captured_at": "2026-12-03",
       "state_code": "AL"
     },
     {
