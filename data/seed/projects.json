@@ -3007,10 +3007,10 @@
       "announced_year": 2024,
       "claimed_investment_usd": 40000000000,
       "claimed_jobs": null,
-      "notes": "Oracle Cloud Infrastructure capacity tenancy at the Stargate Abilene campus, contracted to OpenAI as the primary workload. Investment figure is Oracle's reported ~$40B spend on ~400,000 Nvidia GB200 GPUs for this site, leased to OpenAI under a 15-year agreement — chip procurement, not a separate construction-capex figure (Network World / PYMNTS, 2026). Numeric source check, November 28, 2026: GPU count, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Oracle Cloud Infrastructure capacity tenancy at the Stargate Abilene campus, contracted to OpenAI as the primary workload. Investment figure is Oracle's reported ~$40B spend on ~400,000 Nvidia GB200 GPUs for this site, leased to OpenAI under a 15-year agreement — chip procurement, not a separate construction-capex figure (Network World / PYMNTS, 2026). Numeric source check, November 28, 2026: GPU count, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Sept 10 2026: on Oracle's Q1 FY27 earnings call, CEO Clay Magouyrk said \"6 of the 8 campus buildings, representing 618 megawatts and 75% of total capacity have now been delivered to the customer\" (Motley Fool transcript, https://www.fool.com/earnings/call-transcripts/2026/09/11/oracle-orcl-q1-2027-earnings-call-transcript/). Network World, the cited source, gives \"approximately 400,000\" GB200 GPUs, not 450,000.",
       "source_url": "https://www.networkworld.com/article/3995015/oracle-to-spend-40b-on-nvidia-chips-for-openai-data-center-in-texas.html",
       "source_title": "Network World — Oracle to spend $40B on Nvidia chips for OpenAI data center in Texas",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-12-03",
       "project_page_url": "https://www.oracle.com/news/announcement/openai-selects-oracle-cloud-infrastructure-to-extend-microsoft-azure-ai-platform-2024-06-11/",
       "acreage": 1100,
       "power_mw": 1200,
@@ -3636,14 +3636,14 @@
       "country": "US",
       "lat": 43.245,
       "lon": -89.345,
-      "status": "announced",
+      "status": "withdrawn",
       "announced_year": 2024,
       "claimed_investment_usd": 12000000000,
       "claimed_jobs": null,
-      "notes": "Spans DeForest and Vienna in Dane County, Wisconsin. QTS announced a $50 million community commitment alongside the project — scholarships and workforce partnerships with Madison Area Technical College, research partnerships with the University of Wisconsin, contribution to the Wisconsin Frontier Technology Platform, nonprofit and first-responder support. 750 MW renewable-energy procurement agreement with Alliant Energy and 40 acres of wetland habitat preservation. Water-free cooling design. $12B figure confirmed via dailyreporter.com (2025-11-18): \"QTS Data Centers ... will partner with the Building Trades Council of South Central Wisconsin to build a $12 billion data center campus in Dane County ... up to 5,000 trade jobs.\" An earlier, likely-superseded filing-stage article cited a $3B/450-permanent-jobs figure — not used here as it predates the formal $12B announcement. Numeric source check, November 28, 2026: investment, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Spans DeForest and Vienna in Dane County, Wisconsin. QTS announced a $50 million community commitment alongside the project — scholarships and workforce partnerships with Madison Area Technical College, research partnerships with the University of Wisconsin, contribution to the Wisconsin Frontier Technology Platform, nonprofit and first-responder support. 750 MW renewable-energy procurement agreement with Alliant Energy and 40 acres of wetland habitat preservation. Water-free cooling design. $12B figure confirmed via dailyreporter.com (2025-11-18): \"QTS Data Centers ... will partner with the Building Trades Council of South Central Wisconsin to build a $12 billion data center campus in Dane County ... up to 5,000 trade jobs.\" An earlier, likely-superseded filing-stage article cited a $3B/450-permanent-jobs figure — not used here as it predates the formal $12B announcement. Numeric source check, November 28, 2026: investment, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Jan 28 2026: WKOW reported \"QTS has decided not to move forward with the zoning plan to develop a data center in the DeForest area\"; QTS said \"now is not the right time for our proposed project to move forward in DeForest.\" The Town of Vienna's QTS page links that report as its news release on the withdrawal.",
       "source_url": "https://dailyreporter.com/2025/11/18/qts-12b-union-data-center-dane-county/",
       "source_title": "Daily Reporter — QTS $12B union data center, Dane County",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-12-03",
       "project_page_url": null,
       "acreage": null,
       "power_mw": 750,
@@ -3674,6 +3674,16 @@
           "upcoming": false,
           "source_url": "https://www.channel3000.com/news/doa-opposes-qts-deforest-data-center-proposal/article_2b107732-43ab-42dd-9865-be2f5785417c.html",
           "source_title": "Channel 3000 — DOA opposes QTS DeForest data center proposal"
+        },
+        {
+          "date": "2026-01-28",
+          "kind": "filing",
+          "title": "QTS withdraws its DeForest data center plan",
+          "summary": "QTS decided not to move forward with the zoning plan for the DeForest-area campus, saying now is not the right time for the project.",
+          "authority": "QTS",
+          "upcoming": false,
+          "source_url": "https://www.wkow.com/news/top-stories/qts-decides-to-withdraw-plan-for-deforest-data-center-development/article_0f645bb4-7a6a-4db6-9724-5901ef609c2b.html",
+          "source_title": "WKOW — QTS decides to withdraw plan for DeForest data center development"
         },
         {
           "date": "2026-02-03",
@@ -15156,6 +15166,25 @@
           ]
         }
       }
+    },
+    {
+      "id": "crusoe-abilene-microsoft-tx",
+      "company_slug": "crusoe",
+      "name": "Crusoe Abilene AI Factory Campus (Microsoft)",
+      "city": "Abilene",
+      "state": "TX",
+      "country": "US",
+      "lat": 32.4487,
+      "lon": -99.7331,
+      "status": "construction",
+      "announced_year": 2026,
+      "announced_date": "2026-03-27",
+      "power_mw": 900,
+      "offtaker": "Microsoft",
+      "notes": "Crusoe's release: \"The new campus is located adjacent to Crusoe's existing Abilene AI factory infrastructure\" (see crusoe-abilene-tx), \"bringing the total projected capacity across the full Abilene site to 2.1 gigawatts (GW).\" \"Supporting large scale AI workloads for Microsoft\", \"the 900 MW site includes two new buildings and an onsite power plant to support grid resilience.\" \"Land clearing and site preparation for the new campus are already underway\", \"with the first building expected to be energized in mid-2027\". No investment, acreage or job count stated. Announced before Crusoe signed the Ratepayer Protection Pledge (July 23, 2026). Map pin is the city center, not the parcel.",
+      "source_url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+      "source_title": "Crusoe — Crusoe Announces New 900 MW AI Factory Campus in Abilene, Texas to Support Microsoft AI Infrastructure",
+      "captured_at": "2026-12-03"
     },
     {
       "id": "prologis-yorkville-il",

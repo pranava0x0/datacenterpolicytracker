@@ -3,7 +3,7 @@ Generated: 2026-12-03
 Total projects needing attention: 174
 
 ## Critical Missing Commitment Details
-(76 projects)
+(77 projects)
 
 Projects missing required fields based on status:
 - **amazon-bossier-parish-la** (construction): claimed_investment_usd
@@ -15,6 +15,7 @@ Projects missing required fields based on status:
 - **aws-umatilla-or** (operational): capacity
 - **coreweave-ellendale-nd** (construction): claimed_investment_usd
 - **coreweave-muskogee-ok** (construction): claimed_investment_usd
+- **crusoe-abilene-microsoft-tx** (construction): claimed_investment_usd
 - **crusoe-goodnight-tx** (construction): claimed_investment_usd
 - **goodman-lax01-vernon-ca** (construction): claimed_investment_usd
 - **google-armstrong-tx** (construction): claimed_investment_usd
@@ -84,7 +85,7 @@ Projects missing required fields based on status:
 - **xai-memphis-tn** (operational): claimed_investment_usd
 
 ## Medium Priority Missing Details
-(98 projects)
+(97 projects)
 
 Projects with important gaps:
 - **amazon-boardman-or** (announced): claimed_investment_usd, claimed_jobs, capacity
@@ -174,7 +175,6 @@ Projects with important gaps:
 - **prologis-yorkville-il** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **qts-blakely-ga** (announced): claimed_jobs
 - **qts-clinton-ia** (announced): claimed_jobs, capacity
-- **qts-dane-county-wi** (announced): claimed_jobs
 - **qts-eagle-mountain-ut** (construction): capacity
 - **qts-fayetteville-ga** (announced): claimed_investment_usd, capacity
 - **qts-hall-county-tx** (announced): claimed_jobs, capacity, at_a_glance
