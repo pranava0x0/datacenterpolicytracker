@@ -22,8 +22,8 @@
       "summary": "Newsroom (dates unrendered) and AI data center development page checked; no new US site (Denmark, Indonesia, India capacity is non-US). Added two verbatim company-level claims from the development page: grid-upgrade costs 'not passed on to ratepayers' (energy) and closed-loop cooling standard (water). Bumped last_reviewed. Cedar Creek and Elk Grove Village leads unchanged."
     },
     "company:crusoe": {
-      "last_reviewed": "2026-09-29",
-      "summary": "Checked the Abilene community page (jobs/tax/water figures unchanged) and newsroom. Confirmed crusoe-cheyenne-wy's operator handoff to Google (Project Tembo, Jupiter Star Holdings LLC, 2.7GW/716ac) and updated power_mw + notes; company_slug migration to google deferred as a lead. Added one new site, crusoe-warrenton-mo (announced, tax-abatement sourced)."
+      "last_reviewed": "2026-12-03",
+      "summary": "Newsroom search: Microsoft 900 MW Abilene campus (Mar 27 2026) added as crusoe-abilene-microsoft-tx; Childress lead resolved (already cites Crusoe release); Sept 28 Armstrong County item matches tracked crusoe-goodnight-tx. last_reviewed bumped. Warrenton page and Jayton leads still open."
     },
     "company:google": {
       "last_reviewed": "2026-11-23",
@@ -331,6 +331,10 @@
       "last_reviewed": "2026-11-15",
       "summary": "Vantage release (Aug 19 2025) re-read: $25B, 1,200 ac, 1.4 GW, 10 bldgs/3.7M sq ft, 5,000+ jobs, first building H2 2026 all confirmed. No source yet confirms first building live; trackers (Cleanview) suggest late 2026-Q2 2027. Pre-pledge, no ratepayer assessment."
     },
+    "site:oracle-abilene-tx": {
+      "last_reviewed": "2026-12-03",
+      "summary": "Re-fetched Network World source (says ~400,000 GB200, not 450,000; 1.2 GW by mid-2026) and project page (200). Added Sept 10 2026 Oracle earnings-call delivery status (6 of 8 buildings, 618 MW) to notes; status kept construction. gpu_count left pending a fetchable source for 450,000 (DCD 403). KTTZ Sept 4 Chamber panel is regional, filed as lead."
+    },
     "site:oracle-dona-ana-nm": {
       "last_reviewed": "2026-11-15",
       "summary": "Added Sep 1 (NM Supreme Court keeps air-permit hearing paused, KRWG) and Sep 17 (stays lifted, ABQ Journal) updates. Source NM 403. NMED Law Center county suit and AG support not added (unread). Air permit decision expected by Nov 23.",
@@ -363,9 +367,17 @@
       "last_reviewed": "2026-11-19",
       "summary": "Checked QTS Clinton page, WVIK, IPR. Investment 1.5B→10B; added June 9 council 5-2 vote rejecting moratorium (response); no site plan filed as of June; Aug 11 ordinance outcome is a lead."
     },
+    "site:qts-dane-county-wi": {
+      "last_reviewed": "2026-12-03",
+      "summary": "Found QTS withdrew the DeForest plan Jan 28 2026 (WKOW, linked from Town of Vienna QTS page); status announced -> withdrawn, update + note added. No later Vienna/Dane County revival found."
+    },
     "site:qts-eagle-mountain-ut": {
       "last_reviewed": "2026-11-16",
       "summary": "Checked QTS project page + Utah Business source and news since May. Corrected notes: five buildings planned (was 'three-building'), Buildings 1-3 under construction. Verified QTS Jul 23 2026 road/traffic cost claim; held in BACKLOG (claims payload budget). Not ratepayer-eligible (announced 2025)."
+    },
+    "site:qts-east-windsor-nj": {
+      "last_reviewed": "2026-12-03",
+      "summary": "Searched planning board outcome for the second building: only aggregator (Baxtel) claims May 2026 approval; NJ101.5 May 1 confirms a third hearing pending. Township news has only the 2024 topping-out. No change; lead added."
     },
     "site:qts-richmond-va": {
       "blocked": {
