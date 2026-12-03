@@ -405,6 +405,12 @@
         "summary": "Nov 30: Division of Elections certified the 2026 general on Nov 23 (ADN); official summary PDF shows Kreiss-Tomkins/Johnson 145,546 of 284,905. ak-governor-2026 set to certified."
       }
     },
+    "state:AL": {
+      "last_check": {
+        "date": "2026-12-03",
+        "summary": "Dec 3: Birmingham: WBHM (Jun 10) says six-month moratorium from March, not 270 days; council passed data-center regulations Jun 9 with three months left. Fixed duration_months 9->6, summary, added source. lifted_date unknown (lead)."
+      }
+    },
     "state:AR": {
       "last_check": {
         "date": "2026-10-21",
@@ -513,8 +519,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-02",
-        "summary": "Dec 2: Forest Park: CivicClerk agendas Oct 19-Dec 7 show no moratorium extension; Nov 16 agenda carried TA-2026-04 data-center zoning amendment; outcome awaits Nov 16 minutes (on Dec 7 agenda). No record change."
+        "date": "2026-12-03",
+        "summary": "Dec 3: Forest Park: no news or posted minutes on TA-2026-04 or the moratorium since Dec 2 check; awaiting Nov 16 minutes (Dec 7 agenda). No change."
       }
     },
     "state:IA": {
@@ -555,10 +561,14 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-02",
-        "summary": "Dec 2: Brunswick: town memo dated Nov 9 recommends a first 180-day extension from the Nov 28 expiry; no adoption vote found. No record change; Dec 15 follow-up stands."
+        "date": "2026-12-03",
+        "summary": "Dec 3: Brunswick: Nov 16 council agenda held public hearing on moratorium extension (item 131); minutes not posted. Scarborough: Sept 22 Press Herald, zoning ban to Oct 21 hearing + planning board; outcome not found. No record change."
       },
       "follow_ups": [
+        {
+          "due": "2026-12-10",
+          "what": "Brunswick Nov 16 minutes: extension adopted? Scarborough: Oct 21 hearing outcome on data-center zoning ban; did the June 3 moratorium lapse?"
+        },
         {
           "due": "2026-12-15",
           "what": "Brunswick: did the council extend the June 1 180-day moratorium or adopt data center rules? (town council minutes)"
@@ -619,7 +629,11 @@
         "summary": "Duke DEC/DEP orders approved Nov 16 per Duke Nov 17 release and Carolina Journal (links order ViewFile c9a8c860-...); order PDF 403 to WebFetch/curl, so rate case held pending; next_milestone updated"
       },
       "last_reviewed": "2026-11-19",
-      "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added."
+      "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
+      "blocked": {
+        "date": "2026-12-03",
+        "reason": "Duke DEC/DEP NCUC order (ViewFile c9a8c860) 403s to curl, no Wayback snapshot, Chrome shows image-only PDF. Unblock: manual download of the order or a docket page with its text."
+      }
     },
     "state:NM": {
       "follow_ups": [
