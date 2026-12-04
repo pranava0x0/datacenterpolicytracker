@@ -6815,15 +6815,22 @@
       "state_code": "ME",
       "status": "enacted",
       "duration_months": 6,
-      "duration_description": "180 days",
+      "duration_description": "180 days. Ended Nov 4, 2026, when the Town Council unanimously voted to repeal it after approving zoning changes that prohibit data centers in all zoning districts.",
       "key_reasons": [],
-      "summary": "The Scarborough Town Council passed a 180-day moratorium on data centers on Wednesday, June 3, 2026, pausing data center construction in the town. The vote count was not stated in the source.",
+      "summary": "The Scarborough Town Council passed a 180-day moratorium on data centers on Wednesday, June 3, 2026, pausing data center construction in the town. The vote count was not stated in the source. On Wednesday, Nov. 4, 2026, the council unanimously approved zoning changes that prohibit data centers in all zoning districts and voted to repeal the temporary moratorium, which town officials said would no longer be necessary (WMTW).",
       "source_url": "https://wgme.com/newsletter-daily/scarborough-town-council-to-vote-on-proposed-data-center-moratorium",
       "source_title": "WGME — Scarborough Town Council passes data center moratorium",
       "enacted_by": "Town Council",
       "session": "2026",
-      "captured_at": "2026-10-19",
-      "enacted_date": "2026-06-03"
+      "captured_at": "2026-12-04",
+      "enacted_date": "2026-06-03",
+      "lifted_date": "2026-11-04",
+      "resources": [
+        {
+          "url": "https://www.wmtw.com/article/scarborough-town-council-bans-data-centers/74339290",
+          "title": "WMTW — Scarborough Town Council unanimously approves ban on data centers (Nov. 4, 2026)"
+        }
+      ]
     },
     {
       "id": "agawam-city-ma-2026-08",

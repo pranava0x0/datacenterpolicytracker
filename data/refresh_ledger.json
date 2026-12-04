@@ -379,6 +379,12 @@
       "last_reviewed": "2026-12-03",
       "summary": "Searched planning board outcome for the second building: only aggregator (Baxtel) claims May 2026 approval; NJ101.5 May 1 confirms a third hearing pending. Township news has only the 2024 topping-out. No change; lead added."
     },
+    "site:qts-fayetteville-ga": {
+      "blocked": {
+        "date": "2026-12-04",
+        "reason": "2026-12-04: q.com project page returns 403 to the cloud fetcher; DCD source blocks scripts; newer items found only on Baxtel (aggregator: claims an Oct 1, 2026 council development-agreement vote with a ~9-acre fire-station dedication). Unblock with The Citizen or City of Fayetteville GA agenda/minutes for Oct 2026."
+      }
+    },
     "site:qts-richmond-va": {
       "blocked": {
         "date": "2026-10-18",
@@ -448,8 +454,8 @@
     "state:CA": {
       "follow_ups": [
         {
-          "due": "2026-12-04",
-          "what": "Hayward: check extensions before initial 45-day term ends."
+          "due": "2026-12-09",
+          "what": "Hayward: confirm the Dec 1, 2026 extension vote outcome (city data-center page or Legistar) and update duration"
         },
         {
           "due": "2026-12-09",
@@ -477,8 +483,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-11-21",
-        "summary": "Oakland extended Nov 10 (unanimous) through Oct 5 2027; SF extended Nov 17 (unanimous) 10 mo 15 days"
+        "date": "2026-12-04",
+        "summary": "2026-12-04: Hayward's data-center page (fetched) says the council met Dec 1, 2026 to consider extending the 45-day Ordinance 26-09 moratorium and that a 10-Day Report was published by Nov 20; no outcome posted or reported yet."
       },
       "last_reviewed": "2026-11-23",
       "summary": "Checked new CA local moratoriums since Nov 9: added San Jose (Nov 17 unanimous, lapses when standards take effect; San José Spotlight). Pittsburg (no meeting date), Moreno Valley and Dixon (blocked/aggregator) filed as leads. CA bills already recorded in_effect; resolved stale Oakland/Escondido and SB lead."
@@ -533,6 +539,10 @@
       "last_check": {
         "date": "2026-12-03",
         "summary": "Dec 3: Forest Park: no news or posted minutes on TA-2026-04 or the moratorium since Dec 2 check; awaiting Nov 16 minutes (Dec 7 agenda). No change."
+      },
+      "blocked": {
+        "date": "2026-12-04",
+        "reason": "2026-12-04: Forest Park 90-day moratorium (enacted 2026-08-31) reached its computed end; searches found no report of extension, lapse or zoning adoption and the city's minutes found were 2025. Unblock with a Forest Park council agenda/minutes or News-Daily story from Nov-Dec 2026."
       }
     },
     "state:IA": {
@@ -573,8 +583,8 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-03",
-        "summary": "Dec 3: Brunswick: Nov 16 council agenda held public hearing on moratorium extension (item 131); minutes not posted. Scarborough: Sept 22 Press Herald, zoning ban to Oct 21 hearing + planning board; outcome not found. No record change."
+        "date": "2026-12-04",
+        "summary": "2026-12-04: Scarborough repealed its moratorium Nov 4, 2026 after a unanimous zoning ban in all districts (WMTW); lifted_date set. Brunswick: town memo dated Nov 9, 2026 (brunswickme.gov AgendaCenter Item 4394) proposes a 180-day extension from the Nov 28, 2026 expiry; adoption vote not confirmed on a fetchable source (Press Herald 403)."
       },
       "follow_ups": [
         {
@@ -624,8 +634,8 @@
     "state:NC": {
       "follow_ups": [
         {
-          "due": "2026-12-03",
-          "what": "nc-ncuc-duke-settlement-2026: read NCUC order (starw1 ViewFile c9a8c860-6e37-4eac-8b88-5ad8440335cb) and flip to approved with decided_date"
+          "due": "2026-12-11",
+          "what": "nc-ncuc-duke-settlement-2026: read NCUC E-7 Sub 1329 order (starw1 ViewFile c9a8c860-6e37-4eac-8b88-5ad8440335cb, 403 from cloud) or a mirror; flip to approved with decided_date"
         },
         {
           "due": "2026-12-14",
@@ -637,8 +647,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-11-26",
-        "summary": "Duke DEC/DEP orders approved Nov 16 per Duke Nov 17 release and Carolina Journal (links order ViewFile c9a8c860-...); order PDF 403 to WebFetch/curl, so rate case held pending; next_milestone updated"
+        "date": "2026-12-04",
+        "summary": "2026-12-04: NCUC order (starw1 ViewFile c9a8c860-…) still returns 403 to curl and WebFetch; no alternate host found. Status stays pending."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
@@ -729,12 +739,12 @@
     },
     "state:TN": {
       "last_check": {
-        "date": "2026-12-01",
-        "summary": "Dec 1: Crossville moratorium: UCNow (Jul 28) confirms second reading of a 24-month moratorium on new data centers, third reading set for the August council meeting. Final-reading report (1025wowcountry, Aug 12 per search) now 404s; no ordinance number or final date on a fetched page. No record added."
+        "date": "2026-12-04",
+        "summary": "2026-12-04: no report or minutes found of a Shelby County Commission second/third reading on the unincorporated data center moratorium (searches return Memphis City Council coverage only)."
       },
       "follow_ups": [
         {
-          "due": "2026-12-04",
+          "due": "2026-12-14",
           "what": "Shelby County Commission unincorporated data center moratorium: second/third reading outcome (commission minutes)"
         },
         {
