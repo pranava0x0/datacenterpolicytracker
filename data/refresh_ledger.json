@@ -119,6 +119,10 @@
       "last_reviewed": "2026-10-31",
       "summary": "Searched and fetched Bisnow (Aug 25 2025); no construction start or local approval found newer than record. Unchanged."
     },
+    "site:crusoe-inl-id": {
+      "last_reviewed": "2026-12-05",
+      "summary": "Re-fetched DCD source and Crusoe's July 30 2026 release (2027 proof-of-concept Spark at INL, Pods across portfolio by end of 2029); no newer first-party milestone found; status stays announced; captured_at bumped."
+    },
     "site:crusoe-springfield-oh": {
       "last_reviewed": "2026-11-29",
       "summary": "Re-fetched News-Sun source and the state's Exhibit I scope of work (Gongwer PDF). Set claimed_investment_usd 444500000 (fixed asset investment by 12/31/2028) and supported field evidence for investment and jobs; fixed notes ('did not return a request for comment', not 'declined'). Status left 'announced' (no first-party status source). Leads: Springfield OH Ordinance 26-189 moratorium (legal notice 403); Springfield MO extension to Feb 24 2027."
@@ -214,6 +218,10 @@
     "site:meta-beaver-dam-wi": {
       "last_reviewed": "2026-11-11",
       "summary": "Re-fetched Meta page (live); checked news since May 2026 — no new local permits/coverage found; added operational-jobs and grants-timing to notes from Meta's page."
+    },
+    "site:meta-el-paso-tx": {
+      "last_reviewed": "2026-12-05",
+      "summary": "Re-fetched Meta project page (1 GW, >$10B, 300+ jobs, 4,000+ peak construction; unchanged) and JV source. No PUCT final order on El Paso Electric's McCloud 366 MW CCN found after the Sept 23 ALJ proposal; no record changes beyond captured_at."
     },
     "site:meta-huntsville-al": {
       "last_reviewed": "2026-11-22",
@@ -355,6 +363,10 @@
         "summary": "Rezoning vote date corrected to 2026-04-07"
       }
     },
+    "site:prologis-san-jose-ca": {
+      "last_reviewed": "2026-12-05",
+      "summary": "Swapped source from The San Jose Blog (rewrite) to SF YIMBY original; added CEC SPPE docket 26-SPPE-02 (Under Review): 44 diesel generators up to 99 MW backup, 15.13-acre site, PG&E via new Hellyer Switching Station; set acreage and serving_utility. City SP26-016 page 403s; no hearing date found."
+    },
     "site:qts-aurora-co": {
       "last_reviewed": "2026-11-28",
       "summary": "Re-fetched Sentinel source and Colorado Sun 2023; re-cited acreage/4 buildings/177 MW/160 MW peak/$28M lines/tax breaks to Colorado Sun; dropped unsourced construction-progress and 4x-DIA lines; noted Aug 10 moratorium rejection. CPR/Axios 403; generator permit unverified."
@@ -384,6 +396,10 @@
         "date": "2026-12-04",
         "reason": "2026-12-04: q.com project page returns 403 to the cloud fetcher; DCD source blocks scripts; newer items found only on Baxtel (aggregator: claims an Oct 1, 2026 council development-agreement vote with a ~9-acre fire-station dedication). Unblock with The Citizen or City of Fayetteville GA agenda/minutes for Oct 2026."
       }
+    },
+    "site:qts-manassas-va": {
+      "last_reviewed": "2026-12-05",
+      "summary": "Checked QTS page (190+ MW, 100+/105 acres; unchanged), PWDG history: corrected approval to Dec 13 2023 (WTOP), replaced stale '11th-hour appeal' with July 2 2026 withdrawal and voided approvals (FOX 5 DC). captured_at bumped."
     },
     "site:qts-richmond-va": {
       "blocked": {
@@ -518,10 +534,6 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2026-12-05",
-          "what": "Retry OpenAI Camellia primary quote via archive or other route"
-        },
-        {
           "due": "2026-12-07",
           "what": "Forest Park Nov 16 council minutes: was TA-2026-04 (data center zoning regulations) adopted, and did the moratorium lapse or get extended? (forest-park-ga-2026-08)"
         },
@@ -537,8 +549,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-03",
-        "summary": "Dec 3: Forest Park: no news or posted minutes on TA-2026-04 or the moratorium since Dec 2 check; awaiting Nov 16 minutes (Dec 7 agenda). No change."
+        "date": "2026-12-05",
+        "summary": "Dec 5: OpenAI Camellia page now fetches directly (openai.com, HTTP 200); key_terms replaced with 7 verbatim sentences (probe HIT), the unverified-quote note dropped. Forest Park: no news or posted Nov 16 minutes; no change."
       },
       "blocked": {
         "date": "2026-12-04",
@@ -583,8 +595,8 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-04",
-        "summary": "2026-12-04: Scarborough repealed its moratorium Nov 4, 2026 after a unanimous zoning ban in all districts (WMTW); lifted_date set. Brunswick: town memo dated Nov 9, 2026 (brunswickme.gov AgendaCenter Item 4394) proposes a 180-day extension from the Nov 28, 2026 expiry; adoption vote not confirmed on a fetchable source (Press Herald 403)."
+        "date": "2026-12-05",
+        "summary": "Dec 5: Brunswick: Nov 16 minutes still not posted (AgendaCenter lists no Minutes for Nov 16); Dec 7 agenda and consent agenda carry no data-center item; no press report of the extension vote. No change."
       },
       "follow_ups": [
         {
@@ -627,8 +639,8 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-09-25",
-        "summary": "St. Charles (st-charles-city-2025-08): council converted the one-year moratorium into a permanent zoning ban May 19, 2026, 7-1 (St. Louis Public Radio)."
+        "date": "2026-12-05",
+        "summary": "Dec 5: Ameren GRC ER-2026-0291: Staff, OPC, IBEW and Warrenton DC Owner filed revenue-requirement direct testimony Dec 4 (EFIS); Nov 20 order set in-person local public hearings Jan 19-25, 2027; next milestone rate-design direct Dec 18."
       }
     },
     "state:NC": {

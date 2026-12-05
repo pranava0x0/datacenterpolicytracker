@@ -3755,10 +3755,10 @@
       "announced_year": 2018,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "100+ acre campus at 10680 University Blvd, Prince William County, adjacent to existing QTS Manassas data centers. QTS is also the named developer behind the controversial Prince William Digital Gateway (PWDG) — a ~2,139-acre rezoning approved by Prince William supervisors November 2022 after a 27-hour debate. PWDG faces ongoing litigation; the Virginia Court of Appeals ruled in favor of plaintiffs (Oak Valley HOA, American Battlefield Trust); QTS filed an 11th-hour appeal.",
+      "notes": "100+ acre campus at 10680 University Blvd, Prince William County, adjacent to existing QTS Manassas data centers. QTS was also a developer of the separate Prince William Digital Gateway (PWDG), roughly 2,100 acres along Pageland Lane, which Prince William supervisors approved on Dec. 13, 2023 after a more than 27-hour meeting (WTOP/InsideNoVa). After a March 2026 court ruling found the rezoning flawed, QTS withdrew its final appeals on July 2, 2026; FOX 5 DC reports all legal approvals for the project have been voided.",
       "source_url": "https://q.com/data-centers/manassas/",
       "source_title": "Manassas - QTS Data Centers",
-      "captured_at": "2026-07-15",
+      "captured_at": "2026-12-05",
       "project_page_url": "https://q.com/data-centers/manassas/",
       "acreage": 100,
       "power_mw": 190,
@@ -6538,7 +6538,7 @@
       "notes": "Originally announced 2024 at $1.5B; expanded March 26 2026 to a $10B / 1 GW AI-optimized campus. Liquid-cooled closed-loop; Meta to restore 200% of water consumed. ~366 MW backup via 813 small gas-fired generators (controversial — emits CO/NOx). Online 2028. On July 28, 2026 Meta announced a ~$14B joint-venture FINANCING structure with BlackRock for this same site (BlackRock funds hold 80%, contributing ~$4.9B cash; Meta holds 20%, contributing ~$2.3B in land/construction-in-progress assets and receiving a ~$1B one-time distribution; $12.5B in debt financing funded by BlackRock's investment) — kept out of claimed_investment_usd since it describes deal/financing structure, not a revised campus capex figure; the $10B campus estimate stands until a source revises the build cost itself. 4,000+ construction jobs at peak, 300 operational jobs, 2,300+ workers already onsite as of the JV announcement. Numeric source check, November 28, 2026: jobs, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
       "source_title": "Meta Newsroom — Meta Announces New Venture With BlackRock To Develop Data Center in El Paso (Jul 28 2026)",
-      "captured_at": "2026-07-30",
+      "captured_at": "2026-12-05",
       "project_page_url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
       "power_mw": 1000,
       "offtaker": "Meta",
@@ -11384,10 +11384,10 @@
       "announced_year": 2026,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "Proposed multi-level (3-story), 500,000+ sq ft data center (incl. 30,000+ sq ft office space) at 5977 Silver Creek Valley Road, South San Jose. Up to 99 MW power demand. Plans include an on-site substation near an existing PG&E substation ~3 miles away, plus backup generation. Estimated water usage comparable to ~40 households. Early design/proposal phase; construction could conclude within roughly 2 years pending approvals. Distinct from a separate, unrelated data center proposal at a Nvidia-leased site (300 Holger Way, San Jose) facing a permit appeal -- see BACKLOG.md.",
-      "source_url": "https://www.thesanjoseblog.com/2026/07/prologis-advances-major-data-center.html",
-      "source_title": "The San Jose Blog -- Prologis Advances Major Data Center Plans in South San Jose",
-      "captured_at": "2026-07-27",
+      "notes": "Proposed multi-level (3-story), 500,000+ sq ft data center (incl. 30,000+ sq ft office space) at 5977 Silver Creek Valley Road, South San Jose. Up to 99 MW power demand. Plans include an on-site substation near an existing PG&E substation ~3 miles away, plus backup generation. Estimated water usage comparable to ~40 households. Early design/proposal phase; construction could conclude within roughly 2 years pending approvals. Distinct from a separate, unrelated data center proposal at a Nvidia-leased site (300 Holger Way, San Jose) facing a permit appeal -- see BACKLOG.md. California Energy Commission docket 26-SPPE-02 (status Under Review as of Dec. 5, 2026): Prologis, L.P. seeks a Small Power Plant Exemption for the Silver Creek Backup Generating Facility, forty-four diesel-fired generators providing up to 99 MW of backup generation on the 15.13-acre site, with a new 115-34.5 kV substation; PG&E would serve the site from a new Hellyer Switching Station about 1,400 feet east at 455 Piercey Road.",
+      "source_url": "https://sfyimby.com/2026/07/large-data-center-proposed-to-fill-vacant-site-at-5977-silver-creek-valley-road-in-san-jose.html",
+      "source_title": "SF YIMBY — Large Data Center Proposed to Fill Vacant Site at 5977 Silver Creek Valley Road in San Jose (July 9, 2026)",
+      "captured_at": "2026-12-05",
       "power_mw": 99,
       "offtaker": "Prologis",
       "field_evidence": {
@@ -11402,18 +11402,20 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-05",
           "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
           "sources": [
             {
-              "url": "https://www.thesanjoseblog.com/2026/07/prologis-advances-major-data-center.html",
-              "title": "The San Jose Blog -- Prologis Advances Major Data Center Plans in South San Jose",
-              "quote": null,
+              "url": "https://sfyimby.com/2026/07/large-data-center-proposed-to-fill-vacant-site-at-5977-silver-creek-valley-road-in-san-jose.html",
+              "title": "SF YIMBY — Large Data Center Proposed to Fill Vacant Site at 5977 Silver Creek Valley Road in San Jose (July 9, 2026)",
+              "quote": "The total expected energy requirements of the building is 99 megawatts.",
               "published_at": null
             }
           ]
         }
-      }
+      },
+      "acreage": 15.13,
+      "serving_utility": "Pacific Gas and Electric Company (PG&E)"
     },
     {
       "id": "sb-energy-piketon-oh",
@@ -11954,7 +11956,7 @@
       "notes": "Announced July 30, 2026: Crusoe will deploy a Crusoe Spark modular data center (just under 1 MW per unit) at Idaho National Laboratory in 2027, powered directly by Aalo Atomics' 50 MWe Pod reactor — billed as the world's first nuclear-powered AI data center. Aalo's test reactor reached criticality at INL on July 4, 2026 under the DOE Reactor Pilot Program; the companies intend to deploy Aalo Pods across Crusoe's portfolio by the end of 2029. The Pod is sodium- and air-cooled, requiring no external water source.",
       "source_url": "https://www.datacenterdynamics.com/en/news/crusoe-partners-with-aalo-on-nuclear-powered-ai-data-center-deployment-at-idaho-national-lab/",
       "source_title": "DCD — Crusoe partners with Aalo on nuclear-powered AI data center deployment at Idaho National Lab",
-      "captured_at": "2026-08-03",
+      "captured_at": "2026-12-05",
       "ratepayer": {
         "status": "pledge_only",
         "summary": "Crusoe is a pledge signatory; the INL site brings its own dedicated generation (an on-site Aalo small modular reactor) rather than drawing utility supply, which supports the new_generation principle. But the backing claim is about SMR partnership and energy-innovation values, not a site-specific pay-our-own-way ratepayer commitment, so this is recorded as covered by the national signature rather than affirmed on its own evidence.",
