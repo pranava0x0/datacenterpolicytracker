@@ -2070,14 +2070,15 @@
       "community_benefits_framework": true,
       "value_usd": 80000000,
       "key_terms": [
-        "$80 million in community benefits over the project's life, directed toward schools, public safety, health care, utilities, workforce training, housing, veterans' services, and small business/working-family support",
-        "Up to $71 million in Codex AI-coding-tool credits for eligible Georgia college, community college, and technical school students",
-        "\"Electricity rates will not go up for residents because of this project\"; OpenAI pays the full cost of required infrastructure and electric-service costs",
-        "3.2 gigawatts of power from Georgia Power, delivered in phases 2028-2032",
-        "A future 'Georgia Community Compact' will translate community priorities into specific commitments with an annual independent public audit",
-        "$20 billion, four-building campus at the Savannah Gateway Industrial Hub near Rincon"
+        "OpenAI will provide $80 million in community benefits over the life of the project, informed by the community and directed toward local priorities such as schools, public safety, health care, utilities, workforce training, housing, veterans’ services, and support for small businesses and working families.",
+        "In addition to the $80 million in community benefits, we will make up to $71 million in credits for Codex available to eligible Georgia college, community college, and technical school students.",
+        "Electricity rates will not go up for residents because of this project.",
+        "OpenAI will pay the full cost of the infrastructure and electric-service costs required to serve it.",
+        "To support the data center, we are contracting with Georgia Power Company for 3.2 gigawatts of power which will be delivered in phases between 2028 and 2032.",
+        "To help ensure the project meets these commitments, an annual publicly available audit by an independent firm will be conducted and released.",
+        "The Compact will translate community priorities into specific commitments and clear accountability measures as the project develops."
       ],
-      "summary": "OpenAI announced $80 million in community benefits (schools, public safety, healthcare, workforce training, housing, veterans services, small business support) plus up to $71 million in Codex credits for Georgia students, tied to its $20 billion 'Project Camellia' data center campus near Rincon in Effingham County. OpenAI commits to paying the full cost of the 3.2 GW Georgia Power infrastructure so residential rates don't rise, and plans a forthcoming 'Georgia Community Compact' with an annual independent audit to formalize specific commitments, so the framework is announced but not yet a finalized, itemized agreement. Later developments: WSB-TV reported on August 27, 2026 that the Georgia Public Service Commission approved the Georgia Power-OpenAI contract, which includes up to 1,000 MW of flexible demand response; on September 21, 2026 the Southern Environmental Law Center sued the Effingham County Industrial Development Authority on behalf of One Hundred Miles and residents, alleging Open Meetings Act and Open Records Act violations. On November 6, 2026 residents filed a separate suit in Effingham County State Court against OpenAI, the development authority and county officials, alleging the project and its land deal were kept secret; the allegations are unproven. Source check, November 28, 2026: 6 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "OpenAI announced $80 million in community benefits (schools, public safety, healthcare, workforce training, housing, veterans services, small business support) plus up to $71 million in Codex credits for Georgia students, tied to its $20 billion 'Project Camellia' data center campus near Rincon in Effingham County. OpenAI commits to paying the full cost of the 3.2 GW Georgia Power infrastructure so residential rates don't rise, and plans a forthcoming 'Georgia Community Compact' with an annual independent audit to formalize specific commitments, so the framework is announced but not yet a finalized, itemized agreement. Later developments: WSB-TV reported on August 27, 2026 that the Georgia Public Service Commission approved the Georgia Power-OpenAI contract, which includes up to 1,000 MW of flexible demand response; on September 21, 2026 the Southern Environmental Law Center sued the Effingham County Industrial Development Authority on behalf of One Hundred Miles and residents, alleging Open Meetings Act and Open Records Act violations. On November 6, 2026 residents filed a separate suit in Effingham County State Court against OpenAI, the development authority and county officials, alleging the project and its land deal were kept secret; the allegations are unproven.",
       "source_url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
       "source_title": "OpenAI — Building AI infrastructure with the Effingham County community",
       "resources": [
@@ -2101,7 +2102,7 @@
       "related_project_ids": [
         "openai-effingham-county-ga"
       ],
-      "captured_at": "2026-11-16",
+      "captured_at": "2026-12-05",
       "principles": [
         "community_benefits"
       ],
@@ -2111,9 +2112,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "$80 million in community benefits over the project's life, directed toward schools, public safety, health care, utilities, workforce training, housing, veterans' services, and small business/working-family support",
+          "value": "OpenAI will provide $80 million in community benefits over the life of the project, informed by the community and directed toward local priorities such as schools, public safety, health care, utilities, workforce training, housing, veterans’ services, and support for small businesses and working families.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2121,21 +2122,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-05",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
               "title": "OpenAI — Building AI infrastructure with the Effingham County community",
-              "quote": "OpenAI will provide $80 million in community benefits over the life of the project, informed by the community and directed toward local priorities such as schools, public safety, health care, utilities, workforce training, housing, veterans' services, and supp",
+              "quote": "OpenAI will provide $80 million in community benefits over the life of the project, informed by the community and directed toward local priorities such as schools, public safety, health care, utilities, workforce training, housing, veterans’ services, and support for small businesses and working families.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Up to $71 million in Codex AI-coding-tool credits for eligible Georgia college, community college, and technical school students",
+          "value": "In addition to the $80 million in community benefits, we will make up to $71 million in credits for Codex available to eligible Georgia college, community college, and technical school students.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2143,8 +2144,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-05",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
@@ -2155,9 +2156,9 @@
           ]
         },
         "key_terms[2]": {
-          "value": "\"Electricity rates will not go up for residents because of this project\"; OpenAI pays the full cost of required infrastructure and electric-service costs",
+          "value": "Electricity rates will not go up for residents because of this project.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2165,8 +2166,30 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-05",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+              "title": "OpenAI — Building AI infrastructure with the Effingham County community",
+              "quote": "Electricity rates will not go up for residents because of this project.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "OpenAI will pay the full cost of the infrastructure and electric-service costs required to serve it.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-05",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
@@ -2176,10 +2199,10 @@
             }
           ]
         },
-        "key_terms[3]": {
-          "value": "3.2 gigawatts of power from Georgia Power, delivered in phases 2028-2032",
+        "key_terms[4]": {
+          "value": "To support the data center, we are contracting with Georgia Power Company for 3.2 gigawatts of power which will be delivered in phases between 2028 and 2032.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2187,8 +2210,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-05",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
@@ -2198,10 +2221,10 @@
             }
           ]
         },
-        "key_terms[4]": {
-          "value": "A future 'Georgia Community Compact' will translate community priorities into specific commitments with an annual independent public audit",
+        "key_terms[5]": {
+          "value": "To help ensure the project meets these commitments, an annual publicly available audit by an independent firm will be conducted and released.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2209,35 +2232,35 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-05",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
+              "title": "OpenAI — Building AI infrastructure with the Effingham County community",
+              "quote": "To help ensure the project meets these commitments, an annual publicly available audit by an independent firm will be conducted and released.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[6]": {
+          "value": "The Compact will translate community priorities into specific commitments and clear accountability measures as the project develops.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-05",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
               "title": "OpenAI — Building AI infrastructure with the Effingham County community",
               "quote": "The Compact will translate community priorities into specific commitments and clear accountability measures as the project develops.",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[5]": {
-          "value": "$20 billion, four-building campus at the Savannah Gateway Industrial Hub near Rincon",
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
-          "sources": [
-            {
-              "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/",
-              "title": "OpenAI — Building AI infrastructure with the Effingham County community",
-              "quote": "The proposed site is located within the Savannah Gateway Industrial Hub, a pre-existing industrially-zoned warehouse project.",
               "published_at": null
             }
           ]
