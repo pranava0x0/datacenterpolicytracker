@@ -1944,20 +1944,20 @@
       "lon": -83.7185,
       "status": "operational",
       "announced_year": 2018,
-      "claimed_investment_usd": 1500000000,
+      "claimed_investment_usd": 2000000000,
       "claimed_jobs": 400,
-      "notes": "Meta says it does not utilize groundwater in its operations. Neighbors' well-water complaints, the congressional call for an EPA investigation and Meta's response are recorded in the site timeline. Numeric source check, November 28, 2026: investment, power capacity, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
-      "source_url": "https://datacenters.atmeta.com/2026/04/operating-responsibly-at-the-stanton-springs-data-center/",
-      "source_title": "Meta Data Centers — Operating responsibly at the Stanton Springs Data Center (Apr 2026)",
-      "captured_at": "2026-05-14",
+      "notes": "Meta says it does not utilize groundwater in its operations. Neighbors' well-water complaints, the congressional call for an EPA investigation and Meta's response are recorded in the site timeline. Numeric source check, November 28, 2026: investment, power capacity, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Dec 6 2026: Meta's Sept 2026 info sheet states \"$2B+\" data center investment in Georgia and 400 operational jobs; its 1,120 megawatts are 11 renewable energy projects in Georgia, not the campus's power demand, so power_mw was cleared. Acreage is not stated there.",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+      "source_title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
+      "captured_at": "2026-12-06",
       "project_page_url": "https://datacenters.atmeta.com/2021/03/hello-georgia/",
       "acreage": 416,
-      "power_mw": 1120,
+      "power_mw": null,
       "offtaker": "Meta",
       "at_a_glance": {
-        "jobs": "$1.5B / 400 ops jobs",
+        "jobs": "$2B+ in Georgia / 400 ops jobs",
         "water": "Groundwater concerns — NYT documented neighbor well failures Jul 2025",
-        "energy": "1,120 MW campus, 416 ac"
+        "energy": "Campus power not stated; Meta cites 1,120 MW of new renewable projects in Georgia"
       },
       "updates": [
         {
@@ -1981,23 +1981,24 @@
       ],
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 1500000000,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "value": 2000000000,
+          "value_as_stated": "$2B+",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta data center investment in Georgia, per the Stanton Springs info sheet",
           "unit": "USD",
           "source_unit": null,
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-09",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-06",
+          "limitation": "Stated as a floor (\"$2B+\") for Georgia; not broken out by building.",
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2026/04/operating-responsibly-at-the-stanton-springs-data-center/",
-              "title": "Meta Data Centers — Operating responsibly at the Stanton Springs Data Center (Apr 2026)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+              "title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
+              "quote": "$2B+ Data center investment in Georgia",
               "published_at": null
             }
           ]
@@ -2025,23 +2026,23 @@
           ]
         },
         "power_mw": {
-          "value": 1120,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Previously recorded 1,120 MW is Meta's 11 new renewable energy projects in Georgia, not the campus's electricity demand",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "megawatts",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-09",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-06",
+          "limitation": "The former 1,120 figure is generation from renewable projects, which does not verify campus power; campus capacity is not stated in the source.",
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2026/04/operating-responsibly-at-the-stanton-springs-data-center/",
-              "title": "Meta Data Centers — Operating responsibly at the Stanton Springs Data Center (Apr 2026)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+              "title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
+              "quote": "includes 11 projects in Georgia that are adding 1,120 megawatts of new clean and renewable energy",
               "published_at": null
             }
           ]
@@ -7358,10 +7359,10 @@
       "announced_year": 2026,
       "claimed_investment_usd": 20000000000,
       "claimed_jobs": null,
-      "notes": "DeSoto County MS facility codenamed MACROHARD / Colossus 3, third xAI building across the TN-MS border (complementing the Memphis Colossus 1 + 2 sites). Powered by 41 natural-gas turbines at a former Duke Energy site — permit issued April 29 2026 by Mississippi regulators amid the NAACP Clean Air Act lawsuit. Elon Musk pledged $20B in state investment. July 2026: xAI (now SpaceXAI after being rolled into SpaceX) confirmed a fourth building, 'Minihard' (220,000 GB300 GPUs, 400+ MW, $659M permit), and entered an agreed order with the Mississippi DEQ setting a fixed timeline to remove all 69 temporary mobile turbines within a year, ahead of a permanent 1.2 GW plant (41 turbines) permitted in March. Nov 6 2026 (Action News 5/WSMV): Musk said two more data centers are under construction nearby on Tulane Road — 'Gun Range' at the city's former training facility (expected online in November) and 'Spam' at the old Hormel building (expected operational in December); the mayor said SpaceXAI is offering to buy more than 400 nearby homes and businesses if owners are bothered by noise or pollution. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/xai-confirms-new-data-center-in-mississippi-elon-musk-pledges-20bn-investment-in-state/",
-      "source_title": "Data Center Dynamics — xAI confirms new Mississippi data center, Musk pledges $20bn",
-      "captured_at": "2026-08-03",
+      "notes": "DeSoto County MS facility codenamed MACROHARD / Colossus 3, third xAI building across the TN-MS border (complementing the Memphis Colossus 1 + 2 sites). Powered by 41 natural-gas turbines at a former Duke Energy site — permit issued April 29 2026 by Mississippi regulators amid the NAACP Clean Air Act lawsuit. Elon Musk pledged $20B in state investment. July 2026: xAI (now SpaceXAI after being rolled into SpaceX) confirmed a fourth building, 'Minihard' (220,000 GB300 GPUs, 400+ MW, $659M permit), and entered an agreed order with the Mississippi DEQ setting a fixed timeline to remove all 69 temporary mobile turbines within a year, ahead of a permanent 1.2 GW plant (41 turbines) permitted in March. Nov 6 2026 (Action News 5/WSMV): Musk said two more data centers are under construction nearby on Tulane Road — 'Gun Range' at the city's former training facility (expected online in November) and 'Spam' at the old Hormel building (expected operational in December); the mayor said SpaceXAI is offering to buy more than 400 nearby homes and businesses if owners are bothered by noise or pollution. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Dec 6 2026: investment re-sourced to the governor's Jan 8 2026 release (\"a corporate investment exceeding $20 billion\"; operations expected February 2026; computing power to \"nearly 2 gigawatts\" company-wide); DCD 403s to scripts.",
+      "source_url": "https://governorreeves.ms.gov/tech-leader-xai-investing-more-than-20-billion-in-southaven/",
+      "source_title": "Office of Gov. Tate Reeves — Tech leader xAI investing more than $20 billion in Southaven (Jan 8, 2026)",
+      "captured_at": "2026-12-06",
       "offtaker": "xAI",
       "ratepayer": {
         "status": "pledge_only",
@@ -7436,23 +7437,24 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 20000000000,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "value_as_stated": "exceeding $20 billion",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "xAI corporate investment in the Southaven project, per the Governor's announcement",
           "unit": "USD",
           "source_unit": null,
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-01-08",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-06",
+          "limitation": "Stated as a floor (\"exceeding $20 billion\"); announced, not spent.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/xai-confirms-new-data-center-in-mississippi-elon-musk-pledges-20bn-investment-in-state/",
-              "title": "Data Center Dynamics — xAI confirms new Mississippi data center, Musk pledges $20bn",
-              "quote": null,
-              "published_at": null
+              "url": "https://governorreeves.ms.gov/tech-leader-xai-investing-more-than-20-billion-in-southaven/",
+              "title": "Office of Gov. Tate Reeves — Tech leader xAI investing more than $20 billion in Southaven (Jan 8, 2026)",
+              "quote": "The project will represent a corporate investment exceeding $20 billion",
+              "published_at": "2026-01-08"
             }
           ]
         }
@@ -12419,7 +12421,7 @@
       "notes": "Microsoft's second 'Fairwater' AI-datacenter site (after Mount Pleasant, WI — ms-mt-pleasant-wi), unveiled publicly November 12, 2025 and directly networked to the Wisconsin site via a dedicated fiber 'AI WAN' to function as what Microsoft calls its first AI 'superfactory'. Sits on the original 615-acre QTS (Blackstone subsidiary) 'Main Campus' at 1435 Highway 54 West, Fayetteville, Fayette County, GA — QTS acquired this parcel in August 2022 for $153.8M and owns/leases the site to Microsoft; this is distinct from QTS's adjacent, separately-tracked 313-acre East Campus expansion (qts-fayetteville-ga), which combined with this Main Campus forms QTS's ~928-acre Fayetteville campus footprint. Operations began October 2025 (certificate of occupancy issued May 2025); over 1M sq ft, two-story building design. Third-party estimates (epoch.ai, cleanview.co) put this site at ~636 MW IT power, ~$24.1B capital cost, and ~743K H100-equivalent chips — NOT confirmed by Microsoft's own disclosures and not used for this record's power_mw/claimed_investment_usd/gpu_count fields, per this dataset's first-party-only rule for structured figures. Numeric source check, November 28, 2026: acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://news.microsoft.com/source/features/ai/from-wisconsin-to-atlanta-microsoft-connects-datacenters-to-build-its-first-ai-superfactory/",
       "source_title": "Microsoft Source — From Wisconsin to Atlanta: Microsoft connects datacenters to build its first AI superfactory",
-      "captured_at": "2026-09-08",
+      "captured_at": "2026-12-06",
       "project_page_url": null,
       "acreage": 615,
       "power_mw": null,
