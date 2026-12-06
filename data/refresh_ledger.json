@@ -2,8 +2,8 @@
   "about": "Review log for the daily refresh routine. Written only by scripts/refresh_queue.py --mark; read by the queue. Units (sites, companies, states) are derived from the payloads, so this file records only when each was last reviewed, what the review found, and dated follow-ups.",
   "units": {
     "company:amazon": {
-      "last_reviewed": "2026-10-02",
-      "summary": "Added Built Together (Oct 2, 2026): new $1B/5yr company_plan policy + 5 company-level claims (community_grants, education, energy x2, engagement) covering free community college, Modular Training Centers, energy-pricing/grid-cost commitment, Tier 4 backup generators, and ending government NDAs. Bumped companies.json summary + last_reviewed. No named community reaction yet (too fresh) — filed as a BACKLOG lead to re-check."
+      "last_reviewed": "2026-12-06",
+      "summary": "Checked Built Together page (aboutamazon.com/impact/built-together: no named communities or rollout dates yet), reaction coverage (AP via Inquirer names no outside critic; Tom's Hardware body unreadable; GeekWire 403), and new-campus news (nothing beyond tracked LA/MS/IN sites). No data changes; last_reviewed bumped."
     },
     "company:anthropic": {
       "last_check": {
@@ -240,10 +240,8 @@
       "summary": "Sourced the Sept 2025 expansion (AL Reporter: >$1.5B, ~1.3M sq ft, 1,500+ peak construction, 100+ jobs) in notes. claimed_jobs mixing construction/operating left as a lead. No newer status found this run."
     },
     "site:meta-newton-ga": {
-      "blocked": {
-        "date": "2026-11-22",
-        "reason": "Figures ($1.5B, 400 jobs, 1120 MW, 416 ac) still have no fetchable primary source. Added WSB-TV Oct 21 well-water lawsuit response this run. Unblock with Meta's current Newton page or a county/development-authority document stating the figures."
-      }
+      "last_reviewed": "2026-12-06",
+      "summary": "Found Meta's current Stanton Springs info sheet (Sept 2026 PDF via datacenters.atmeta.com/asset/stanton-springs-data-center-info-sheet/): investment $1.5B -> $2B+ (Georgia), 400 ops jobs confirmed; the 1,120 MW was Meta's 11 Georgia renewable projects, not campus power, so power_mw cleared; added energy full-cost claim and $2B+ investment claim; source_url now the info sheet. Acreage (416) still unsourced. No new news found since Oct well lawsuit."
     },
     "site:meta-prineville-or": {
       "last_check": {
@@ -278,6 +276,10 @@
     "site:microsoft-el-mirage-az": {
       "last_reviewed": "2026-11-25",
       "summary": "Re-fetched Greater Phoenix page (still lists El Mirage and Goodyear as operating) and Oct 2025 AZ fact sheet; appended ~430 employed / ~2,050 construction jobs; 763 jobs figure is AZ-wide 2024 projection, filed as lead"
+    },
+    "site:microsoft-fayetteville-ga": {
+      "last_reviewed": "2026-12-06",
+      "summary": "Re-fetched Microsoft Source feature: confirms operating since October (2025); added a verbatim water claim (initial fill = 20 homes' annual use). No Microsoft figure for MW, investment or jobs; no new local news found. Acreage 615 still unverified."
     },
     "site:microsoft-heath-oh": {
       "last_reviewed": "2026-11-13",
@@ -433,6 +435,10 @@
       "last_reviewed": "2026-10-27",
       "summary": "2026-10-27: checked news since capture; added 2026-10-19 ruling denying DOJ dismissal of NAACP CAA claim (IBTimes); Shelby permit status unchanged; injunction motion pending."
     },
+    "site:xai-southaven-ms": {
+      "last_reviewed": "2026-12-06",
+      "summary": "Status kept construction (no fetched source says Macrohard is online; WSMV Nov 5 gives no status). $20B investment re-sourced to the Governor's Jan 8 2026 release (probe HIT); source_url moved there since DCD 403s. No December news found; ratepayer pledge_only unchanged."
+    },
     "state:AK": {
       "last_check": {
         "date": "2026-11-30",
@@ -549,8 +555,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-05",
-        "summary": "Dec 5: OpenAI Camellia page now fetches directly (openai.com, HTTP 200); key_terms replaced with 7 verbatim sentences (probe HIT), the unverified-quote note dropped. Forest Park: no news or posted Nov 16 minutes; no change."
+        "date": "2026-12-06",
+        "summary": "Dec 6: Forest Park: no news; Nov 16 minutes go to the Dec 7 meeting for approval. No change."
       },
       "blocked": {
         "date": "2026-12-04",
@@ -595,8 +601,8 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-05",
-        "summary": "Dec 5: Brunswick: Nov 16 minutes still not posted (AgendaCenter lists no Minutes for Nov 16); Dec 7 agenda and consent agenda carry no data-center item; no press report of the extension vote. No change."
+        "date": "2026-12-06",
+        "summary": "Dec 6: Brunswick Nov 16 minutes still not posted (ViewFile/Minutes/_11162026-4012 404). mainescanner.com reports the council unanimously extended the moratorium six months on Nov 16, but that page is a software-generated summary of the meeting video, so not citable. No change."
       },
       "follow_ups": [
         {

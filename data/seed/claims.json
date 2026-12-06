@@ -14858,6 +14858,113 @@
           ]
         }
       }
+    },
+    {
+      "id": "meta-newton-ga-investment-2b",
+      "company_slug": "meta",
+      "theme": "infrastructure",
+      "statement": "$2B+ Data center investment in Georgia",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+      "source_title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
+      "captured_at": "2026-12-06",
+      "project_id": "meta-newton-ga",
+      "metric": {
+        "value": 2000000000.0,
+        "unit": "usd",
+        "kind": "announced_investment"
+      },
+      "field_evidence": {
+        "statement": {
+          "value": "$2B+ Data center investment in Georgia",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-06",
+          "limitation": "The words match the source text (checked with pdftotext; the probe cannot read this PDF here). Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+              "title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
+              "quote": "$2B+ Data center investment in Georgia",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "meta-newton-ga-energy-full-cost-2026",
+      "company_slug": "meta",
+      "theme": "energy",
+      "statement": "Meta worked with Walton Electric Membership Corporation to plan for our energy needs and to ensure we are paying the full costs for the energy used by our data center, so consumers are not negatively impacted.",
+      "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+      "source_title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
+      "captured_at": "2026-12-06",
+      "project_id": "meta-newton-ga",
+      "field_evidence": {
+        "statement": {
+          "value": "Meta worked with Walton Electric Membership Corporation to plan for our energy needs and to ensure we are paying the full costs for the energy used by our data center, so consumers are not negatively impacted.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-06",
+          "limitation": "The words match the source text (checked with pdftotext; the probe cannot read this PDF here). Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+              "title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
+              "quote": "Meta worked with Walton Electric Membership Corporation to plan for our energy needs and to ensure we are paying the full costs for the energy used by our data center, so consumers are not negatively impacted.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "microsoft-fayetteville-ga-water-initial-fill",
+      "company_slug": "microsoft",
+      "theme": "water",
+      "statement": "The water used in Fairwater Atlanta's initial fill is equivalent to what 20 homes consume in a year and is replaced only if water chemistry indicates it is needed.",
+      "source_url": "https://news.microsoft.com/source/features/ai/from-wisconsin-to-atlanta-microsoft-connects-datacenters-to-build-its-first-ai-superfactory/",
+      "source_title": "Microsoft Source — From Wisconsin to Atlanta: Microsoft connects datacenters to build its first AI superfactory",
+      "captured_at": "2026-12-06",
+      "project_id": "microsoft-fayetteville-ga",
+      "field_evidence": {
+        "statement": {
+          "value": "The water used in Fairwater Atlanta's initial fill is equivalent to what 20 homes consume in a year and is replaced only if water chemistry indicates it is needed.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-06",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://news.microsoft.com/source/features/ai/from-wisconsin-to-atlanta-microsoft-connects-datacenters-to-build-its-first-ai-superfactory/",
+              "title": "Microsoft Source — From Wisconsin to Atlanta: Microsoft connects datacenters to build its first AI superfactory",
+              "quote": "The water used in Fairwater Atlanta's initial fill is equivalent to what 20 homes consume in a year and is replaced only if water chemistry indicates it is needed.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }
