@@ -2654,7 +2654,7 @@
       "office": "Governor",
       "level": "governor",
       "election_date": "2026-11-03",
-      "captured_at": "2026-11-16",
+      "captured_at": "2026-12-07",
       "candidates": [
         {
           "name": "Cindy Holscher",
@@ -2686,12 +2686,43 @@
         }
       ],
       "result": {
-        "status": "unverified"
+        "status": "reported",
+        "winner": "Cindy Holscher",
+        "evidence": {
+          "statement": "The Kansas State Board of Canvassers agreed final tallies, based on voting by 1.119 million people, showed Holscher won by 11,100 votes, Mann by 6,900 votes and Proctor by 5,600 votes.",
+          "source_url": "https://www.hppr.org/hppr-news/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals",
+          "source_title": "HPPR (Kansas Reflector) — Kansas officials certify November election outcomes after close-race audits tweak totals",
+          "captured_at": "2026-12-07",
+          "published_at": "2026-12-02"
+        },
+        "source_type": "news"
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "No winner verified; a preliminary vote lead is not treated as a race call. On Nov. 10 KCTV5 reported that a winner had not been officially declared while counties audited close races.",
+      "notes": "On Nov. 10 KCTV5 reported that a winner had not been officially declared while counties audited close races. The Secretary of State's Dec. 1, 2026 release says \"Today, the State Board of Canvassers certified the results of the November 3, 2026, general election\" (https://kssos.org/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html) but names no winner; the winner here is from the Kansas Reflector's report of the canvass.",
       "field_evidence": {
+        "result.evidence.statement": {
+          "value": "The Kansas State Board of Canvassers agreed final tallies, based on voting by 1.119 million people, showed Holscher won by 11,100 votes, Mann by 6,900 votes and Proctor by 5,600 votes.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-07",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.hppr.org/hppr-news/2026-12-02/kansas-officials-certify-november-election-outcomes-after-close-race-audits-tweak-totals",
+              "title": null,
+              "quote": "The Kansas State Board of Canvassers agreed final tallies, based on voting by 1.119 million people, showed Holscher won by 11,100 votes, Mann by 6,900 votes and Proctor by 5,600 votes.",
+              "published_at": "2026-12-02"
+            }
+          ]
+        },
         "candidates[0].statements[0].statement": {
           "value": "Cindy has called for a pause on new giant corporate data centers",
           "status": "unverified",

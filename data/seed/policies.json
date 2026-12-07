@@ -13548,13 +13548,14 @@
     },
     {
       "id": "west-vincent-twp-pa-ordinance-227-2026",
-      "title": "West Vincent Township Ordinance 227-2026 to define and add data centers and accessory uses (hearing notice)",
+      "title": "West Vincent Township Ordinance 227-2026 to define and add data centers and accessory uses",
       "instrument": "local_ordinance",
-      "status": "proposed",
+      "status": "in_effect",
       "scope": "city",
       "jurisdiction": "West Vincent Township",
       "state_code": "PA",
       "identifier": "Ordinance 227-2026",
+      "date": "2026-06-15",
       "benefit_themes": [
         "engagement"
       ],
@@ -13565,10 +13566,16 @@
       "key_terms": [
         "ORDINANCE NO. 227-2026 AN ORDINANCE TO AMEND THE WEST VINCENT TOWNSHIP CODE OF ORDINANCES TO DEFINE AND ADD SPECIFIC REQUIREMENTS FOR DATA CENTERS AND DATA CENTER ACCESSORY USES"
       ],
-      "summary": "West Vincent Township's Board of Supervisors gave public notice of a hearing on June 15, 2026 to consider, and possibly vote to adopt, Ordinance 227-2026, which amends the township code to define data centers and data center accessory uses. The outcome of the hearing was not found, so the ordinance is recorded as proposed.",
+      "summary": "West Vincent Township's Board of Supervisors gave public notice of a hearing on June 15, 2026 to consider, and possibly vote to adopt, Ordinance 227-2026, which amends the township code to define data centers and data center accessory uses. The Board's approved June 15, 2026 business meeting minutes record that Mr. Couris moved \"to approve Ordinance 227-2026, to define and establish regulations and controls for data center uses and accessory structures\" and that \"By unanimous vote the motion was approved.\" The date is the adoption vote; the minutes state no separate effective date.",
+      "resources": [
+        {
+          "url": "https://westvincenttwp.org/wp-content/uploads/2026/07/BoS-6-15-26-BM-minutes.pdf",
+          "title": "West Vincent Township Board of Supervisors — Business meeting minutes, June 15, 2026"
+        }
+      ],
       "source_url": "https://westvincenttwp.org/wp-content/uploads/2026/05/data-centers-public-notice-1.pdf",
       "source_title": "West Vincent Township — Public notice: data centers ordinance hearing",
-      "captured_at": "2026-11-07",
+      "captured_at": "2026-12-07",
       "field_evidence": {
         "key_terms[0]": {
           "value": "ORDINANCE NO. 227-2026 AN ORDINANCE TO AMEND THE WEST VINCENT TOWNSHIP CODE OF ORDINANCES TO DEFINE AND ADD SPECIFIC REQUIREMENTS FOR DATA CENTERS AND DATA CENTER ACCESSORY USES",

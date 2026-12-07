@@ -83,6 +83,10 @@
       "last_reviewed": "2026-10-31",
       "summary": "Status announced->construction per Fox29 Jul 14 2026; DEP meeting and supervisors updates already present"
     },
+    "site:amazon-floydada-tx": {
+      "last_reviewed": "2026-12-07",
+      "summary": "Read TDLR TABS filings (Horizon Junction B/C/D at $300M each, Review Complete; plus M water building, N, L) and RFD-TV (Aug 6: 7 buildings/485 acres possible, Chapter 312 abatement under consideration). Notes updated; no abatement vote found; status left announced; captured_at bumped."
+    },
     "site:amazon-vicksburg-ms": {
       "last_reviewed": "2026-11-28",
       "summary": "Confirmed claimed_jobs 200 on Amazon's Nov 20 2025 Warren County release; no new news found; announced_date/source_url mismatch filed as a curated lead."
@@ -540,12 +544,12 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2026-12-07",
-          "what": "Forest Park Nov 16 council minutes: was TA-2026-04 (data center zoning regulations) adopted, and did the moratorium lapse or get extended? (forest-park-ga-2026-08)"
-        },
-        {
           "due": "2026-12-09",
           "what": "Forest Park (forest-park-ga-2026-08): read the Nov 16 council minutes (approved Dec 7) for TA-2026-04 adoption and whether the moratorium lapsed Nov 29 or was replaced."
+        },
+        {
+          "due": "2026-12-14",
+          "what": "Forest Park (forest-park-ga-2026-08): read the Nov 16 council minutes approved Dec 7 for TA-2026-04 adoption and whether the moratorium lapsed or was replaced."
         },
         {
           "due": "2027-01-01",
@@ -555,12 +559,12 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-06",
-        "summary": "Dec 6: Forest Park: no news; Nov 16 minutes go to the Dec 7 meeting for approval. No change."
+        "date": "2026-12-07",
+        "summary": "Dec 7: Forest Park: no press report; Nov 16 minutes go to tonight's (Dec 7) meeting for approval and are not posted. No change."
       },
       "blocked": {
-        "date": "2026-12-04",
-        "reason": "2026-12-04: Forest Park 90-day moratorium (enacted 2026-08-31) reached its computed end; searches found no report of extension, lapse or zoning adoption and the city's minutes found were 2025. Unblock with a Forest Park council agenda/minutes or News-Daily story from Nov-Dec 2026."
+        "date": "2026-12-07",
+        "reason": "Forest Park moratorium outcome waits on the Nov 16 council minutes (approved Dec 7, not yet posted). Unblocks when minutes post on CivicClerk."
       }
     },
     "state:IA": {
@@ -583,13 +587,13 @@
     },
     "state:KS": {
       "last_check": {
-        "date": "2026-11-16",
-        "summary": "Governor: KCTV5 Nov 10 says no winner officially declared, county audits ongoing. Emporia Q2: Newsweek reports the Aug 20 court order stays the ordinance's legal effect pending the city's declaratory case; no ruling lifting it found."
+        "date": "2026-12-07",
+        "summary": "Dec 7: Governor: SOS release says the State Board of Canvassers certified the Nov 3 results on Dec 1; Kansas Reflector/HPPR says the canvass showed Holscher won by 11,100 votes. ks-governor-2026 set to reported (winner Holscher). Emporia: no ruling in the Lyon County declaratory case found."
       },
       "follow_ups": [
         {
-          "due": "2026-12-07",
-          "what": "Re-check Kansas governor certification and the Emporia declaratory-judgment case (Lyon County District Court)."
+          "due": "2027-01-07",
+          "what": "Emporia: Lyon County District Court ruling in the city's declaratory-judgment case on the data center ordinance (stay of legal effect)."
         }
       ]
     },
@@ -601,8 +605,8 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-06",
-        "summary": "Dec 6: Brunswick Nov 16 minutes still not posted (ViewFile/Minutes/_11162026-4012 404). mainescanner.com reports the council unanimously extended the moratorium six months on Nov 16, but that page is a software-generated summary of the meeting video, so not citable. No change."
+        "date": "2026-12-07",
+        "summary": "Dec 7: Brunswick Nov 16 minutes still 404; no press report of the extension vote found. No change."
       },
       "follow_ups": [
         {
@@ -621,7 +625,11 @@
           "due": "2027-03-20",
           "what": "Bangor extended pause nears end (~180 days after April expiry); check for LDC amendment or further extension"
         }
-      ]
+      ],
+      "blocked": {
+        "date": "2026-12-07",
+        "reason": "Brunswick extension outcome waits on the Nov 16 council minutes (404 as of Dec 7) or local press; only a software-generated summary reports the extension. Unblocks when the minutes post."
+      }
     },
     "state:MI": {
       "last_check": {
@@ -774,8 +782,8 @@
     "state:TX": {
       "follow_ups": [
         {
-          "due": "2026-12-07",
-          "what": "Re-check for a published TWDB enforcement update or referrals to county/district attorneys."
+          "due": "2026-12-21",
+          "what": "TWDB enforcement update / ERCOT data center audit published?"
         },
         {
           "due": "2027-01-13",
@@ -787,8 +795,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-02",
-        "summary": "Dec 2: Denton council voted 6-0 on Dec 1 to adopt the 90-day data center moratorium (Community Impact); denton-tx-2026-08 set to enacted. Expires March 1 unless one 90-day extension (to May 31)."
+        "date": "2026-12-07",
+        "summary": "Dec 7: no published TWDB enforcement update or prosecutor referrals found since the Sept 14 directive; ERCOT audit expected mid-December."
       },
       "last_reviewed": "2026-11-15",
       "summary": "Denton moratorium: first reading Oct 27, 90-day hold proposed, vote as early as Dec 1 (Community Impact Oct 28); record updated. Fort Worth already current (Nov 11). Other TX records captured Oct-Nov, not re-checked."
