@@ -123,6 +123,10 @@
       "last_reviewed": "2026-12-08",
       "summary": "Checked TDLR filings, news, DCD source (403). Notes now list TDLR Buildings A-D (start 8/1/2026) and five later filings E/F/G/J/K (start 9/1/2026, completion 9/1/2027), all $300M/189,060 sq ft by Amazon Data Services; resolved the start-date lead. Status kept announced pending a fetched construction report; no new news since Sept."
     },
+    "site:aws-caroline-va": {
+      "last_reviewed": "2026-12-08",
+      "summary": "Checked Virginia Business (Feb 2025) and news; acreage (1,143) and power (770 MW min by 2027) field evidence now supported. No 2026 news or county decision found beyond the Sept 2026 water-reuse groundbreaking already in notes; Oct 2025 construction start not re-verified (DCD source 403-prone)."
+    },
     "site:aws-cumberland-pa": {
       "last_reviewed": "2026-09-25",
       "summary": "Status/figures re-verified (construction, $20B/1,250 jobs/1,920MW unchanged). Dead source_url (404) fixed to the live AWS PA investment page. Notes updated: Talen/AWS restructured the Susquehanna arrangement from behind-the-meter co-location to a front-of-the-meter PPA (no FERC approval needed), targeted spring 2026 -- resolves the FERC ISA dispute chronicled in the 4 existing CommunityResponses. No new local permits or community responses found. Pre-pledge (2024), so ratepayer stays unassessed."

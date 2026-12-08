@@ -9453,10 +9453,10 @@
       "announced_year": 2023,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "1,143-acre campus straddling Caroline and Spotsylvania counties at I-95 / Mudd Tavern Rd (Ruther Glen, VA). Army Corps of Engineers permit filed 2023; construction started October 2025. Eleven two-story data center buildings targeting 770 MW total capacity by 2027. Part of AWS's $35B Virginia commitment by 2040, extending the Northern Virginia data center corridor south toward Richmond. Proximate to a proposed Duke Energy 2.24 GW gas generation complex. Sept 10 2026: Amazon and Spotsylvania County celebrated the start of construction on a $480M water-reuse system — upgrading the county's Massaponax Wastewater Treatment Plant and adding 20+ miles of purple pipe — that will recycle treated wastewater to cool Amazon's Spotsylvania data centers (the county owns the system and can sell reclaimed water to other users; Amazon says residents are not paying for it); Amazon says it cools with outside air ~96% of the year in Spotsylvania. Amazon's post does not name the campus; local reporting (Free Lance-Star, Oct 2024) tied the county's reuse agreement to this Mattameade campus, the AWS campus straddling Spotsylvania and Caroline counties. Numeric source check, November 28, 2026: power capacity, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "1,143-acre campus straddling Caroline and Spotsylvania counties at I-95 / Mudd Tavern Rd (Ruther Glen, VA). Army Corps of Engineers permit filed 2023; construction started October 2025. Eleven two-story data center buildings targeting 770 MW total capacity by 2027. Part of AWS's $35B Virginia commitment by 2040, extending the Northern Virginia data center corridor south toward Richmond. Proximate to a proposed Duke Energy 2.24 GW gas generation complex. Sept 10 2026: Amazon and Spotsylvania County celebrated the start of construction on a $480M water-reuse system — upgrading the county's Massaponax Wastewater Treatment Plant and adding 20+ miles of purple pipe — that will recycle treated wastewater to cool Amazon's Spotsylvania data centers (the county owns the system and can sell reclaimed water to other users; Amazon says residents are not paying for it); Amazon says it cools with outside air ~96% of the year in Spotsylvania. Amazon's post does not name the campus; local reporting (Free Lance-Star, Oct 2024) tied the county's reuse agreement to this Mattameade campus, the AWS campus straddling Spotsylvania and Caroline counties. Dec 8 2026: Virginia Business (Feb 20 2025) confirms the ~1,143-acre, 13-parcel site, 11 two-story buildings and a minimum of roughly 770 MW by 2027; the October 2025 construction start is not on that page.",
       "source_url": "https://www.datacenterdynamics.com/en/news/amazon-requests-permit-for-11-building-data-center-campus-in-caroline-county-virginia/",
       "source_title": "Data Center Dynamics — Amazon requests permit for 11-building data center campus in Caroline County, Virginia",
-      "captured_at": "2026-09-22",
+      "captured_at": "2026-12-08",
       "project_page_url": null,
       "acreage": 1143,
       "power_mw": 770,
@@ -9469,47 +9469,49 @@
       "field_evidence": {
         "power_mw": {
           "value": 770,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Mattameade campus; planned minimum capacity by 2027",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2025-02-20",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-08",
+          "limitation": "Planned minimum data center capacity, not delivered or grid-connected load.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/amazon-requests-permit-for-11-building-data-center-campus-in-caroline-county-virginia/",
-              "title": "Data Center Dynamics — Amazon requests permit for 11-building data center campus in Caroline County, Virginia",
-              "quote": null,
-              "published_at": null
+              "url": "https://virginiabusiness.com/amazon-eyes-caroline-spotsylvania-for-11-building-data-center-campus/",
+              "title": "Virginia Business — Amazon eyes Caroline, Spotsylvania for 11-building data center campus (Feb 20, 2025)",
+              "quote": "allows for the development of a minimum of roughly 770 megawatts of data center capacity by 2027",
+              "published_at": "2025-02-20"
             }
-          ]
+          ],
+          "value_as_stated": "a minimum of roughly 770 megawatts"
         },
         "acreage": {
           "value": 1143,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Mattameade campus, 13 parcels in Caroline and Spotsylvania counties",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
-          "as_of": null,
+          "as_of": "2025-02-20",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-08",
+          "limitation": "Approximate area from the permit-application stage.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/amazon-requests-permit-for-11-building-data-center-campus-in-caroline-county-virginia/",
-              "title": "Data Center Dynamics — Amazon requests permit for 11-building data center campus in Caroline County, Virginia",
-              "quote": null,
-              "published_at": null
+              "url": "https://virginiabusiness.com/amazon-eyes-caroline-spotsylvania-for-11-building-data-center-campus/",
+              "title": "Virginia Business — Amazon eyes Caroline, Spotsylvania for 11-building data center campus (Feb 20, 2025)",
+              "quote": "a 13-parcel area totaling approximately 1,143 acres",
+              "published_at": "2025-02-20"
             }
-          ]
+          ],
+          "value_as_stated": "approximately 1,143 acres"
         }
       }
     },
