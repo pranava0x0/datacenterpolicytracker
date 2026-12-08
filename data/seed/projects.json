@@ -10641,7 +10641,7 @@
       "notes": "AWS's Eastern Oregon cluster in Umatilla County (Hermiston/Umatilla), part of a $15.6B Oregon investment (2012-2021); 1,800+ FTE across Morrow and Umatilla counties, $1.1B+ local GDP. Top taxpayer in both counties (~$41M property taxes/fees in 2021). BMCC Data Center Technician Training program (scholarship doubled to $100K/yr); four AWS Think Big Spaces; $2M AWS InCommunities education donations (2022). Sept 20 2026: Amazon announced it is investing $400M to improve public water systems in Eastern Oregon (City of Umatilla, City of Hermiston, Port of Morrow), including a Columbia River intake initially providing up to 23 cfs / 14.8M gal/day for the whole community and Port of Morrow plants adding 10B gal/yr of net-new capacity of which Amazon says it will use ~5% (455M gal); Amazon says its Eastern Oregon data centers use water for only ~7% of the year (outside-air cooling ~93%), used ~284M gal across all Oregon operations in 2024 and 242M gal in 2025, and that its replenishment projects will return or improve 957M gal/yr — nearly four times its 2025 cooling water use.",
       "source_url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon",
       "source_title": "About Amazon — Economic impact of AWS's $15.6B investment in Oregon",
-      "captured_at": "2026-09-22",
+      "captured_at": "2026-12-08",
       "project_page_url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon",
       "offtaker": "AWS",
       "at_a_glance": {
@@ -10653,47 +10653,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 15600000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "AWS eastern Oregon (Morrow and Umatilla counties), cumulative 2012-2021; not Umatilla County alone",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2021",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-08",
+          "limitation": "Cumulative capital investment across two counties; stated as a lower bound.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon",
-              "title": "About Amazon — Economic impact of AWS's $15.6B investment in Oregon",
-              "quote": null,
-              "published_at": null
+              "title": "About Amazon — Economic impact of AWS's $15.6B investment in Oregon (May 8, 2023)",
+              "quote": "we have devoted more than $15.6 billion in capital investment from 2012 through 2021",
+              "published_at": "2023-05-08"
             }
-          ]
+          ],
+          "value_as_stated": "more than $15.6 billion"
         },
         "claimed_jobs": {
           "value": 1800,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "AWS data centers in Morrow and Umatilla counties combined",
           "unit": "jobs",
           "source_unit": null,
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "direct full-time employees",
+          "as_of": "2023-05-08",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-08",
+          "limitation": "Two-county total stated as a lower bound, not Umatilla County alone.",
           "sources": [
             {
               "url": "https://www.aboutamazon.com/news/aws/committed-to-our-communities-the-economic-impact-of-awss-15-6-billion-investment-in-oregon",
-              "title": "About Amazon — Economic impact of AWS's $15.6B investment in Oregon",
-              "quote": null,
-              "published_at": null
+              "title": "About Amazon — Economic impact of AWS's $15.6B investment in Oregon (May 8, 2023)",
+              "quote": "our data centers directly employ more than 1,800 full-time employees across both counties",
+              "published_at": "2023-05-08"
             }
-          ]
+          ],
+          "value_as_stated": "more than 1,800 full-time employees"
         }
       }
     },
