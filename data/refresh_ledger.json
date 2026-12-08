@@ -25,6 +25,16 @@
       "last_reviewed": "2026-12-03",
       "summary": "Newsroom search: Microsoft 900 MW Abilene campus (Mar 27 2026) added as crusoe-abilene-microsoft-tx; Childress lead resolved (already cites Crusoe release); Sept 28 Armstrong County item matches tracked crusoe-goodnight-tx. last_reviewed bumped. Warrenton page and Jayton leads still open."
     },
+    "company:goodman": {
+      "last_reviewed": "2026-12-08",
+      "summary": "Checked Goodman LAX01 Vernon (only tracked site): Motley Fool source live; added Sept 2025 topping-out note (CommercialSearch, 'on track to bring the facility online in 2026'). No fetched page confirms opening; DataBank partnership/phased-opening reports (ConnectCRE, The Real Deal) unreachable. No dedicated community page; last_reviewed bumped.",
+      "follow_ups": [
+        {
+          "due": "2027-01-15",
+          "what": "Goodman LAX01 Vernon: confirm whether it opened (reports cite Dec 2026 first 6 MW); move status to operational only on a fetched page."
+        }
+      ]
+    },
     "company:google": {
       "last_reviewed": "2026-11-23",
       "summary": "Fetched datacenters.google hub (location list vs 55 tracked sites; no new US site untracked except Prince William VA, lead) and searched Nov 2026 news: Wyoming $17B and Van Buren override already recorded. Malaysia $15B filed as lead. last_reviewed bumped."
@@ -61,6 +71,12 @@
       "last_reviewed": "2026-11-20",
       "summary": "Checked claims (Mayo quote present but transcribed 'xAl'; Chalkbeat HIT; x.ai 403) and news since May: two more Southaven buildings under construction (notes), added Southaven mayor's positive response. last_reviewed bumped."
     },
+    "country:CA": {
+      "blocked": {
+        "date": "2026-12-08",
+        "reason": "Dec 8: Régie R-4333-2026 docket (French only) shows the second hearing block under way (Dec 7 transcript A-0059; calendar Dec 7-18, maintained Dec 4); no decision. Held under the English-only rule; unblocks with an English source or a curated session, or once a decision issues after Dec 18."
+      }
+    },
     "country:GB": {
       "last_check": {
         "date": "2026-11-18",
@@ -91,6 +107,10 @@
       "last_reviewed": "2026-12-07",
       "summary": "Amazon statement page live (200). Read TDLR TABS: Buildings A/B/C ($300M each, Review Complete) and new Building L ($16M CAB, Jan-Sept 2027, Project Registered); DCK Aug 17 on grid-connection exploration (no ERCOT request disclosed). Notes updated; status left announced (no construction source); captured_at bumped."
     },
+    "site:amazon-shreveport-la": {
+      "last_reviewed": "2026-12-08",
+      "summary": "Checked Amazon post, LED Aug 18 release, local approvals and news. Field evidence for $6B and 709 jobs (210 direct + 499 LED-estimated indirect) now supported from LED; notes record Apr 21 2026 Caddo judge dismissal of the challenge to the council's approval. Status stays announced (no groundbreaking found); ratepayer held pledge_only."
+    },
     "site:amazon-vicksburg-ms": {
       "last_reviewed": "2026-11-28",
       "summary": "Confirmed claimed_jobs 200 on Amazon's Nov 20 2025 Warren County release; no new news found; announced_date/source_url mismatch filed as a curated lead."
@@ -98,6 +118,10 @@
     "site:anthropic-xai-infrastructure-partnership": {
       "last_reviewed": "2026-11-29",
       "summary": "Re-fetched TechCrunch source (terms confirmed: $1.25B/month through May 2029, Colossus 1 near Memphis). Fetched SpaceXSI/xAI first-party announcement (May 6, 2026); set gpu_count 220000 ('over 220,000 NVIDIA GPUs') with supported field evidence. No Nov 2026 update found; Colossus 2 booking (June) reported only by secondary outlets — not recorded."
+    },
+    "site:aws-boling-tx": {
+      "last_reviewed": "2026-12-08",
+      "summary": "Checked TDLR filings, news, DCD source (403). Notes now list TDLR Buildings A-D (start 8/1/2026) and five later filings E/F/G/J/K (start 9/1/2026, completion 9/1/2027), all $300M/189,060 sq ft by Amazon Data Services; resolved the start-date lead. Status kept announced pending a fetched construction report; no new news since Sept."
     },
     "site:aws-cumberland-pa": {
       "last_reviewed": "2026-09-25",
@@ -552,6 +576,10 @@
           "what": "Forest Park (forest-park-ga-2026-08): read the Nov 16 council minutes (approved Dec 7) for TA-2026-04 adoption and whether the moratorium lapsed Nov 29 or was replaced."
         },
         {
+          "due": "2026-12-11",
+          "what": "Forest Park (forest-park-ga-2026-08): check CivicClerk event 1200 (forestparkga.api.civicclerk.com/v1/Events) for the Nov 16 minutes approved Dec 7; record TA-2026-04 and whether the moratorium lapsed."
+        },
+        {
           "due": "2026-12-14",
           "what": "Forest Park (forest-park-ga-2026-08): read the Nov 16 council minutes approved Dec 7 for TA-2026-04 adoption and whether the moratorium lapsed or was replaced."
         },
@@ -563,8 +591,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-07",
-        "summary": "Dec 7: Forest Park: no press report; Nov 16 minutes go to tonight's (Dec 7) meeting for approval and are not posted. No change."
+        "date": "2026-12-08",
+        "summary": "Dec 8: Forest Park CivicClerk API shows the Nov 16 regular session (event 1200) with agenda and packet only, no minutes yet; no press report of TA-2026-04 or the moratorium's end. No change."
       },
       "blocked": {
         "date": "2026-12-07",
@@ -573,7 +601,17 @@
     },
     "state:IA": {
       "last_reviewed": "2026-11-21",
-      "summary": "No pending/proposed IA records; searched new county moratoriums; added Plymouth County (Jun 16 2026, KLEM); Iowa/Sioux/Shelby/Ida counties left as leads; legislature/IUB not checked"
+      "summary": "No pending/proposed IA records; searched new county moratoriums; added Plymouth County (Jun 16 2026, KLEM); Iowa/Sioux/Shelby/Ida counties left as leads; legislature/IUB not checked",
+      "last_check": {
+        "date": "2026-12-08",
+        "summary": "Dec 8: Waterloo city page still states the 3-month moratorium approved Sept 8 2026, no end date or extension; draft zoning amendment timeline runs to a Dec 7 council work session, then P&Z Jan 12 or Feb 9. No press report of an extension found. No change."
+      },
+      "follow_ups": [
+        {
+          "due": "2026-12-22",
+          "what": "Waterloo (waterloo-ia-2026-09): did the council extend the Sept 8 three-month moratorium or let it lapse? Check Dec council agendas/minutes and the city data-centers page."
+        }
+      ]
     },
     "state:IL": {
       "last_check": {
@@ -631,8 +669,8 @@
         }
       ],
       "blocked": {
-        "date": "2026-12-07",
-        "reason": "Brunswick extension outcome waits on the Nov 16 council minutes (404 as of Dec 7) or local press; only a software-generated summary reports the extension. Unblocks when the minutes post."
+        "date": "2026-12-08",
+        "reason": "Dec 8: Brunswick AgendaCenter shows no minutes posted for any council meeting Nov 2-Dec 7 2026 (Nov 16 minutes 404); Press Herald 403; no fetchable report of the Nov 16 extension vote. Unblocks when the Nov 16 minutes post or a local outlet reports the vote."
       }
     },
     "state:MI": {

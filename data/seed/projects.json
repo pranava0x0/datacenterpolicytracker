@@ -10922,10 +10922,10 @@
       "announced_year": 2026,
       "claimed_investment_usd": 1200000000,
       "claimed_jobs": 300,
-      "notes": "Four-building, ~2,700-acre campus in Wharton County (near FM 1301/FM 442, southwest of Houston), filed with the Texas Department of Licensing and Regulation. ~756,240 sq ft total (189,060 sq ft / ~$300M per building). Construction on all four buildings set to start Aug 1, 2026; first three targeted for completion around January 2027, the fourth around August 2027. Wharton County sits near Houston, described by the source as Texas' third-largest data center market. Sept 10 2026 Amazon post ('How we're building responsibly in Wharton County'): Amazon 'today only [has] plans for 13 buildings' (the four TDLR-filed buildings behind the $1.2B figure are the first of these; press reports cite ~$10B for the full campus, a figure not in Amazon's own post, so claimed_investment_usd keeps the filed $1.2B); at least 300 full-time jobs (150 by mid-2027) at wages 'well above the county average'; site preparation already underway; no water for cooling and no groundwater use, potable use ~16,000 gal/day; a Wharton County Alternate Wetting and Drying irrigation replenishment project expected to return 225M+ gal/yr for 10 years; no gas plant planned at the site — power via ERCOT over existing transmission plus on-site substations Amazon funds; Tier 4 backup generators; commits to SB 6 grid-reliability rules and load curtailment in grid emergencies. Same day, Amazon's Keith Klein fielded resident questions at a community meeting in Boling. Numeric source check, November 28, 2026: investment, jobs, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Four-building, ~2,700-acre campus in Wharton County (near FM 1301/FM 442, southwest of Houston), filed with the Texas Department of Licensing and Regulation. ~756,240 sq ft total (189,060 sq ft / ~$300M per building). Construction on all four buildings set to start Aug 1, 2026; first three targeted for completion around January 2027, the fourth around August 2027. Wharton County sits near Houston, described by the source as Texas' third-largest data center market. Sept 10 2026 Amazon post ('How we're building responsibly in Wharton County'): Amazon 'today only [has] plans for 13 buildings' (the four TDLR-filed buildings behind the $1.2B figure are the first of these; press reports cite ~$10B for the full campus, a figure not in Amazon's own post, so claimed_investment_usd keeps the filed $1.2B); at least 300 full-time jobs (150 by mid-2027) at wages 'well above the county average'; site preparation already underway; no water for cooling and no groundwater use, potable use ~16,000 gal/day; a Wharton County Alternate Wetting and Drying irrigation replenishment project expected to return 225M+ gal/yr for 10 years; no gas plant planned at the site — power via ERCOT over existing transmission plus on-site substations Amazon funds; Tier 4 backup generators; commits to SB 6 grid-reliability rules and load curtailment in grid emergencies. Same day, Amazon's Keith Klein fielded resident questions at a community meeting in Boling. Numeric source check, November 28, 2026: investment, jobs, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Dec 8 2026: TDLR TABS lists Project Eagle Buildings A-D (Eaglewood Rd, Wharton County; registered 6/25/2026; TABS2026023825, -23826, -23832, -23834) by owner AMAZON DATA SERVICES, INC, each 189,060 sq ft at an estimated $300,000,000, start 8/1/2026, completion 1/1/2027 (A, C, D) and 8/1/2027 (B). Five later filings registered 8/5/2026 (Buildings E, F, G, J, K; TABS2026027111, -27113 to -27116) list the same size and cost with start 9/1/2026 and completion 9/1/2027 (https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026027111). claimed_investment_usd keeps the original four-building $1.2B; the nine filings' estimated costs are not summed here.",
       "source_url": "https://www.datacenterdynamics.com/en/news/aws-files-for-12bn-data-center-campus-outside-houston-texas/",
       "source_title": "Data Center Dynamics — AWS files for $1.2bn data center campus outside Houston, Texas",
-      "captured_at": "2026-09-22",
+      "captured_at": "2026-12-08",
       "acreage": 2700,
       "offtaker": "Amazon",
       "at_a_glance": {
@@ -12168,10 +12168,10 @@
       "announced_date": "2026-08-18",
       "claimed_investment_usd": 6000000000,
       "claimed_jobs": 709,
-      "notes": "Third AWS data center campus in the Caddo-Bossier area, at Resilient Technology Park in west Shreveport (Caddo Parish, but a distinct site from the existing amazon-caddo-parish-la campus in Blanchard). Announced Aug 18 2026, raising Amazon's total northwest Louisiana commitment from $12B (Feb 2026, two campuses) to $18B (three campuses). Site-specific figures per Amazon/KTBS: $6B investment, 210 direct + 499 indirect jobs (709 total) for this campus specifically. The combined $400M Louisiana water-infrastructure commitment and up to 200 MW of solar are state-wide commitments across all three LA campuses, not specific to this site alone (already captured on amazon-caddo-parish-la). Served by SWEPCO, same as the other two LA campuses. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "Third AWS data center campus in the Caddo-Bossier area, at Resilient Technology Park in west Shreveport (Caddo Parish, but a distinct site from the existing amazon-caddo-parish-la campus in Blanchard). Announced Aug 18 2026, raising Amazon's total northwest Louisiana commitment from $12B (Feb 2026, two campuses) to $18B (three campuses). Site-specific figures per Amazon/KTBS: $6B investment, 210 direct + 499 indirect jobs (709 total) for this campus specifically. The combined $400M Louisiana water-infrastructure commitment and up to 200 MW of solar are state-wide commitments across all three LA campuses, not specific to this site alone (already captured on amazon-caddo-parish-la). Served by SWEPCO, same as the other two LA campuses. Dec 8 2026: Louisiana Economic Development's Aug 18 2026 release confirms the $6B addition, 210 direct new jobs and an LED estimate of 499 indirect new jobs; the 709 figure is their sum, not a single stated number. Apr 21 2026 (Business Report): a Caddo Parish judge dismissed legal challenges to the City Council's approval, which had overridden the Planning Commission's initial rejection, clearing the way for a special use permit at Resilient Technology Park; the ruling and council vote dates are not stated there.",
       "source_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
       "source_title": "Amazon — Amazon to invest $18 billion in Louisiana for new data centers (Aug 18 2026)",
-      "captured_at": "2026-09-22",
+      "captured_at": "2026-12-08",
       "project_page_url": null,
       "acreage": null,
       "power_mw": null,
@@ -12201,44 +12201,51 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 6000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Shreveport (Resilient Technology Park) campus; additional investment over the earlier $12B two-campus plan",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
-          "as_of": null,
+          "as_of": "2026-08-18",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-08",
+          "limitation": "Announced planned investment, not completed spending.",
           "sources": [
             {
-              "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
-              "title": "Amazon — Amazon to invest $18 billion in Louisiana for new data centers (Aug 18 2026)",
-              "quote": null,
+              "url": "https://www.opportunitylouisiana.gov/news/amazon-grows-northwest-louisiana-planned-investment-to-18-billion-with-new-shreveport-campus",
+              "title": "Louisiana Economic Development — Amazon Grows Northwest Louisiana Planned Investment to $18 Billion With New Shreveport Campus (Aug 18, 2026)",
+              "quote": "Amazon announced its plans to invest an additional $6 billion in its northwest Louisiana data center development project",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "an additional $6 billion"
         },
         "claimed_jobs": {
           "value": 709,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Shreveport campus expansion; sum of 210 direct and 499 estimated indirect jobs",
           "unit": "jobs",
           "source_unit": null,
           "currency": null,
-          "job_category": null,
-          "as_of": null,
+          "job_category": "210 direct + 499 indirect (LED estimate)",
+          "as_of": "2026-08-18",
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-08",
+          "limitation": "709 is the sum of two stated figures; the indirect jobs are a state estimate, not Amazon positions.",
           "sources": [
             {
-              "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
-              "title": "Amazon — Amazon to invest $18 billion in Louisiana for new data centers (Aug 18 2026)",
-              "quote": null,
+              "url": "https://www.opportunitylouisiana.gov/news/amazon-grows-northwest-louisiana-planned-investment-to-18-billion-with-new-shreveport-campus",
+              "title": "Louisiana Economic Development — Amazon Grows Northwest Louisiana Planned Investment to $18 Billion With New Shreveport Campus (Aug 18, 2026)",
+              "quote": "The additional investment is expected to create 210 direct new jobs.",
+              "published_at": null
+            },
+            {
+              "url": "https://www.opportunitylouisiana.gov/news/amazon-grows-northwest-louisiana-planned-investment-to-18-billion-with-new-shreveport-campus",
+              "title": "Louisiana Economic Development — Amazon Grows Northwest Louisiana Planned Investment to $18 Billion With New Shreveport Campus (Aug 18, 2026)",
+              "quote": "Louisiana Economic Development estimates the expanded project will result in an additional 499 indirect new jobs",
               "published_at": null
             }
           ]
@@ -13175,10 +13182,10 @@
       "status": "construction",
       "announced_year": 2025,
       "power_mw": 49.5,
-      "notes": "The Motley Fool Australia (24 March 2025), reporting Goodman's release, describes a 49.5 MW data centre in Vernon, California that is Goodman's first US data centre, with construction begun and the three-level facility 'set to provide an estimated 32MW of critical IT capacity'. power_mw is the 49.5 MW facility figure; 32 MW is IT capacity. The article's date is the reporting date, so the event date is approximate. Goodman's own ASX announcement was not reached. A November 2025 update (about 150 MW among FY26 projects) is secondary and not used. No Chicago or Atlanta site was found. Coordinates are Vernon's city centroid.",
+      "notes": "The Motley Fool Australia (24 March 2025), reporting Goodman's release, describes a 49.5 MW data centre in Vernon, California that is Goodman's first US data centre, with construction begun and the three-level facility 'set to provide an estimated 32MW of critical IT capacity'. power_mw is the 49.5 MW facility figure; 32 MW is IT capacity. The article's date is the reporting date, so the event date is approximate. Goodman's own ASX announcement was not reached. A November 2025 update (about 150 MW among FY26 projects) is secondary and not used. No Chicago or Atlanta site was found. Coordinates are Vernon's city centroid. Sept 15 2025 (CommercialSearch, https://www.commercialsearch.com/news/construction-milestone-goodman-tops-out-la-data-center): Goodman topped out LAX01 at 3094 E. Vernon Avenue, and its regional director said the company is \"firmly on track to bring the facility online in 2026.\" No fetched page confirms it has opened as of Dec 8 2026; later reports of a DataBank partnership and phased opening were not reachable (403).",
       "source_url": "https://www.fool.com.au/2025/03/24/goodman-begins-building-its-first-u-s-data-centre/",
       "source_title": "The Motley Fool Australia — Goodman begins building its first U.S data centre (24 Mar 2025, reporting Goodman's release)",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-08",
       "lat": 34.00111,
       "lon": -118.21111,
       "field_evidence": {
