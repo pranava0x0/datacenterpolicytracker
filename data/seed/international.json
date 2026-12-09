@@ -13276,8 +13276,8 @@
       "case_type": "large_load_tariff",
       "status": "pending",
       "filed_date": "2026-02-19",
-      "next_milestone": "Hearings scheduled 7–11 December and 15–18 December 2026 (after sessions held 1–9 October), per the docket.",
-      "next_milestone_date": "2026-12-07",
+      "next_milestone": "Hearing continues through 18 December 2026 as industry and environmental groups present their evidence (The Canadian Press, 7 December 2026); decision date not announced.",
+      "next_milestone_date": "2026-12-18",
       "summary": "Hydro-Québec Distribution asked the Régie de l'énergie to set a new rate for data centres (tarif CD), together with an adjustment to the rate for cryptographic blockchain use. Hydro-Québec says the rate is equivalent to an average of 13¢/kWh, approximately double what current large-power customers pay, and is subject to the Régie's approval. The Régie lists the docket as ongoing (\"En cours\"). Hydro-Québec's release states the rate applies to data centres requiring a capacity greater than 5 MW and is expected to take effect in the second half of 2026, subject to approval by the Régie.",
       "source_url": "https://www.regie-energie.qc.ca/fr/participants/dossiers/R-4333-2026",
       "source_title": "Régie de l'énergie — Dossier R-4333-2026 (HQD, tarifs centres de données)",
@@ -13285,9 +13285,13 @@
         {
           "url": "https://news.hydroquebec.com/news/press-releases/all-quebec/hydro-quebec-proposing-regie-energie-new-rate-large-data-centres-adjustment-rate-cryptographic-use-applied-blockchains.html",
           "title": "Hydro-Québec — Proposing a new rate for large data centres (press release, in English)"
+        },
+        {
+          "url": "https://cp24.com/news/canada/2026/12/07/google-other-industry-actors-prepare-to-face-hydro-quebec-in-data-centres-hearing",
+          "title": "The Canadian Press (CP24) — Google, other industry actors prepare to face Hydro-Québec in data centres hearing, 7 December 2026"
         }
       ],
-      "captured_at": "2026-10-19"
+      "captured_at": "2026-12-09"
     }
   ]
 }
