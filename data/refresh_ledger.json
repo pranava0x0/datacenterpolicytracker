@@ -75,7 +75,17 @@
       "blocked": {
         "date": "2026-12-08",
         "reason": "Dec 8: Régie R-4333-2026 docket (French only) shows the second hearing block under way (Dec 7 transcript A-0059; calendar Dec 7-18, maintained Dec 4); no decision. Held under the English-only rule; unblocks with an English source or a curated session, or once a decision issues after Dec 18."
-      }
+      },
+      "last_check": {
+        "date": "2026-12-09",
+        "summary": "Dec 9: CP24/Canadian Press (Dec 7) says the hearing continues through Dec. 18; next_milestone moved to 2026-12-18 with that English source. No decision date announced."
+      },
+      "follow_ups": [
+        {
+          "due": "2026-12-21",
+          "what": "Québec R-4333-2026: hearing ended Dec 18? Record any announced decision date (English Hydro-Québec or press page)"
+        }
+      ]
     },
     "country:GB": {
       "last_check": {
@@ -516,16 +526,12 @@
     "state:CA": {
       "follow_ups": [
         {
-          "due": "2026-12-09",
-          "what": "Hayward: confirm the Dec 1, 2026 extension vote outcome (city data-center page or Legistar) and update duration"
-        },
-        {
-          "due": "2026-12-09",
-          "what": "San Jose: did the council adopt data center standards Dec 8, ending the moratorium (san-jose-ca-2026-11)?"
-        },
-        {
           "due": "2026-12-11",
           "what": "San Diego 45-day data center moratorium (san-diego-ca-2026-10, adopted Oct 27) ends about now; check for extension"
+        },
+        {
+          "due": "2026-12-14",
+          "what": "Hayward (hayward-ca-2026-10): Dec 1 extension vote outcome from city page or minutes; Dublin moratorium vote date from city agenda"
         },
         {
           "due": "2027-08-23",
@@ -545,8 +551,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-04",
-        "summary": "2026-12-04: Hayward's data-center page (fetched) says the council met Dec 1, 2026 to consider extending the 45-day Ordinance 26-09 moratorium and that a 10-Day Report was published by Nov 20; no outcome posted or reported yet."
+        "date": "2026-12-09",
+        "summary": "Dec 9: Hayward data-center page still lists the Dec 1 extension hearing with no outcome; Legistar API 403; no press report. No change. Dublin 45-day moratorium (LNM Dec 3) filed as a lead."
       },
       "last_reviewed": "2026-11-23",
       "summary": "Checked new CA local moratoriums since Nov 9: added San Jose (Nov 17 unanimous, lapses when standards take effect; San José Spotlight). Pittsburg (no meeting date), Moreno Valley and Dixon (blocked/aggregator) filed as leads. CA bills already recorded in_effect; resolved stale Oakland/Escondido and SB lead."
@@ -580,10 +586,6 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2026-12-09",
-          "what": "Forest Park (forest-park-ga-2026-08): read the Nov 16 council minutes (approved Dec 7) for TA-2026-04 adoption and whether the moratorium lapsed Nov 29 or was replaced."
-        },
-        {
           "due": "2026-12-11",
           "what": "Forest Park (forest-park-ga-2026-08): check CivicClerk event 1200 (forestparkga.api.civicclerk.com/v1/Events) for the Nov 16 minutes approved Dec 7; record TA-2026-04 and whether the moratorium lapsed."
         },
@@ -599,8 +601,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-08",
-        "summary": "Dec 8: Forest Park CivicClerk API shows the Nov 16 regular session (event 1200) with agenda and packet only, no minutes yet; no press report of TA-2026-04 or the moratorium's end. No change."
+        "date": "2026-12-09",
+        "summary": "Dec 9: Forest Park CivicClerk event 1200 still lists only the Nov 16 agenda and packet (no minutes); no press report of TA-2026-04 or the moratorium's end. No change."
       },
       "blocked": {
         "date": "2026-12-07",
@@ -611,10 +613,14 @@
       "last_reviewed": "2026-11-21",
       "summary": "No pending/proposed IA records; searched new county moratoriums; added Plymouth County (Jun 16 2026, KLEM); Iowa/Sioux/Shelby/Ida counties left as leads; legislature/IUB not checked",
       "last_check": {
-        "date": "2026-12-08",
-        "summary": "Dec 8: Waterloo city page still states the 3-month moratorium approved Sept 8 2026, no end date or extension; draft zoning amendment timeline runs to a Dec 7 council work session, then P&Z Jan 12 or Feb 9. No press report of an extension found. No change."
+        "date": "2026-12-09",
+        "summary": "Dec 9: Waterloo data-centers page unchanged: three-month moratorium approved Sept 8 2026, no end date or extension; ordinance timeline runs P&Z Jan 12 or Feb 9, readings to Mar/Apr 2027. No press report of an extension. No change."
       },
       "follow_ups": [
+        {
+          "due": "2026-12-22",
+          "what": "Waterloo (waterloo-ia-2026-09): Dec 7 work session outcome and any extension vote (council minutes)"
+        },
         {
           "due": "2026-12-22",
           "what": "Waterloo (waterloo-ia-2026-09): did the council extend the Sept 8 three-month moratorium or let it lapse? Check Dec council agendas/minutes and the city data-centers page."
@@ -655,8 +661,8 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-07",
-        "summary": "Dec 7: Brunswick Nov 16 minutes still 404; no press report of the extension vote found. No change."
+        "date": "2026-12-09",
+        "summary": "Dec 9: Brunswick Nov 16 minutes (ViewFile/Minutes/_11162026-4012) still 404; no press report of the extension vote. No change."
       },
       "follow_ups": [
         {
