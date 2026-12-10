@@ -9223,6 +9223,24 @@
         "noise"
       ],
       "summary": "San Jose's City Council unanimously approved a temporary moratorium on Tuesday, November 17, 2026, pausing all land use approvals for data centers and other large energy-use projects while it finalizes data center standards setting minimum benchmarks for energy and water use, air pollution and noise. The moratorium lapses once those standards take effect."
+    },
+    {
+      "id": "lea-county-nm-2026-11",
+      "jurisdiction": "Lea County",
+      "jurisdiction_type": "county",
+      "state_code": "NM",
+      "status": "failed",
+      "duration_months": null,
+      "duration_description": "Proposed six-month moratorium (voted down)",
+      "key_reasons": [],
+      "summary": "At their November 19, 2026 meeting in Lovington, Lea County commissioners unanimously voted down a proposed six-month moratorium on data center development, at the same meeting where they approved a $130 billion industrial revenue bond for Google's Project Rancho near Hobbs.",
+      "source_url": "https://www.abqjournal.com/news/lea-county-approves-130-billion-google-data-center-deal/3166583",
+      "source_title": "Albuquerque Journal — Lea County approves $130B Google data center deal (Nov 20 2026)",
+      "enacted_by": "County Commission",
+      "session": "2026",
+      "captured_at": "2026-12-10",
+      "city_council_vote": "unanimous against",
+      "failure_reason": "The county commission unanimously voted down the proposed six-month moratorium on November 19, 2026."
     }
   ]
 }

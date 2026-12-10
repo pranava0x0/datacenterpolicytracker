@@ -213,6 +213,10 @@
       "last_reviewed": "2026-11-26",
       "summary": "Re-read Google blog (investment, 100% cost funding confirmed); corrected power_mw 300 -> null: AL Reporter says 300+ MW is new generation contracted across the Tennessee Valley, not campus draw; added Ledbetter/Livingston response; no local opposition or permits found"
     },
+    "site:google-lea-county-nm": {
+      "last_reviewed": "2026-12-10",
+      "summary": "Checked Google blog and project site (both 200, no new figures), news since Sept 22: Lea County commissioners approved a $130B IRB for Project Rancho 4-1 on Nov 19 (subject to a CBA under negotiation) and unanimously rejected a six-month county moratorium. Appended Nov 19 note, added 2 responses (commission mixed, residents negative) and failed moratorium lea-county-nm-2026-11. Leads: AG inquiry, State Board of Finance review, CBA."
+    },
     "site:google-lenoir-nc": {
       "last_reviewed": "2026-11-23",
       "summary": "Re-fetched Google NC page ($4B+ since 2007 confirmed; no tax/400-jobs text). Added Mar 2026 $1B two-year expansion + $2M Energy Impact Fund + grants to notes (NSJ); added Lenoir mayor positive response. Existing note's '2024 $1B' framing unverified, left as lead."
@@ -605,16 +609,16 @@
         "summary": "Dec 9: Forest Park CivicClerk event 1200 still lists only the Nov 16 agenda and packet (no minutes); no press report of TA-2026-04 or the moratorium's end. No change."
       },
       "blocked": {
-        "date": "2026-12-07",
-        "reason": "Forest Park moratorium outcome waits on the Nov 16 council minutes (approved Dec 7, not yet posted). Unblocks when minutes post on CivicClerk."
+        "date": "2026-12-10",
+        "reason": "Forest Park: one search (2026-12-10) found no report of TA-2026-04 adoption or of the 90-day moratorium's extension or lapse; the only minutes PDF surfaced is a July 2025 file. Unblocks when the Nov 16 2026 council minutes post on CivicClerk or local press reports the vote."
       }
     },
     "state:IA": {
       "last_reviewed": "2026-11-21",
       "summary": "No pending/proposed IA records; searched new county moratoriums; added Plymouth County (Jun 16 2026, KLEM); Iowa/Sioux/Shelby/Ida counties left as leads; legislature/IUB not checked",
       "last_check": {
-        "date": "2026-12-09",
-        "summary": "Dec 9: Waterloo data-centers page unchanged: three-month moratorium approved Sept 8 2026, no end date or extension; ordinance timeline runs P&Z Jan 12 or Feb 9, readings to Mar/Apr 2027. No press report of an extension. No change."
+        "date": "2026-12-10",
+        "summary": "Waterloo: city data-centers page (fetched 2026-12-10) still describes only the Sept 8 three-month moratorium, no extension or lapse wording; it lists Nov 23/Dec 3 info meetings, a Dec 7 council work session, and a draft zoning ordinance schedule with P&Z on Jan 12 or Feb 9 and council readings Feb-Apr. No press report of an extension found."
       },
       "follow_ups": [
         {
@@ -624,6 +628,10 @@
         {
           "due": "2026-12-22",
           "what": "Waterloo (waterloo-ia-2026-09): did the council extend the Sept 8 three-month moratorium or let it lapse? Check Dec council agendas/minutes and the city data-centers page."
+        },
+        {
+          "due": "2027-01-13",
+          "what": "Waterloo: did the moratorium lapse or get extended? Check Dec council minutes and the Jan 12 P&Z agenda for the data center zoning amendment."
         }
       ]
     },
@@ -683,17 +691,23 @@
         }
       ],
       "blocked": {
-        "date": "2026-12-08",
-        "reason": "Dec 8: Brunswick AgendaCenter shows no minutes posted for any council meeting Nov 2-Dec 7 2026 (Nov 16 minutes 404); Press Herald 403; no fetchable report of the Nov 16 extension vote. Unblocks when the Nov 16 minutes post or a local outlet reports the vote."
+        "date": "2026-12-10",
+        "reason": "Brunswick: AgendaCenter (2026-12-10) still posts no minutes for Nov 16 (minutes URL 404) or Dec 7; Dec 7 agenda lists no data center item; one search found no press report of the extension vote. Unblocks when the Nov 16 minutes post or local press (Times Record/Press Herald) reports the vote."
       }
     },
     "state:MI": {
       "last_check": {
-        "date": "2026-10-21",
-        "summary": "SB 1018 unchanged; Schoolcraft Twp lead"
+        "date": "2026-12-10",
+        "summary": "Allen Park: Emergency Ordinance 04-2026E PDF is a scanned image with no extractable text; the clerk's ordinances page 404s; two searches (WXYZ, Planet Detroit results) found no report of an extension, lapse or a replacement zoning ordinance after the 6-month term."
       },
       "last_reviewed": "2026-11-19",
-      "summary": "Checked Marshall lead (no source found), Michigan Public Nov 10. Added Romulus 180-day moratorium (Nov 9). Leads: Saginaw Township ordinance (Policy candidate), Benson statewide moratorium call. michigan-state-2026-06 recently captured, left."
+      "summary": "Checked Marshall lead (no source found), Michigan Public Nov 10. Added Romulus 180-day moratorium (Nov 9). Leads: Saginaw Township ordinance (Policy candidate), Benson statewide moratorium call. michigan-state-2026-06 recently captured, left.",
+      "follow_ups": [
+        {
+          "due": "2027-01-12",
+          "what": "Allen Park: did the June 9 six-month moratorium lapse on/around Dec 9 or get extended? Check council minutes (Dec 2026) and Planet Detroit/WXYZ."
+        }
+      ]
     },
     "state:MN": {
       "last_check": {
@@ -762,6 +776,10 @@
           "what": "Official canvasses for Trenton Issue 17 (Butler), Pataskala/Granville (Licking), Conneaut Issue 10 (Ashtabula); BOE pages 403 to curl on Dec 1"
         },
         {
+          "due": "2027-01-08",
+          "what": "Howland Township: was Resolution 2026-078 renewed for six months at a Dec trustees meeting? Check howlandoh.gov minutes and the Tribune Chronicle."
+        },
+        {
           "due": "2027-01-29",
           "what": "Cleveland pause end"
         },
@@ -771,8 +789,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-01",
-        "summary": "Dec 1: Grove City Issue 28 updated to Franklin County BOE official results (report dated 11/19/2026: Yes 11,146 / 54.64%, No 9,254 / 45.36%); certification date not stated, so status stays reported. Butler (Trenton), Licking (Pataskala, Granville) and Ashtabula (Conneaut) BOE pages 403 to curl; still on unofficial canvasses."
+        "date": "2026-12-10",
+        "summary": "Howland Township: one search (2026-12-10) found only the June 2026 Tribune Chronicle adoption story (renewable for six more months); no report of renewal or zoning amendment; howlandoh.gov returned 429."
       },
       "last_reviewed": "2026-11-15",
       "summary": "Wilmington: added Jul 14 federal order + Sep 4 Brooks suit as lawsuit updates (WYSO, FOX19); abatement final vote still unread. Ashville referendum: only unofficial tracker counts, BOE 403; waits on Nov 30 follow-up. Tax-exemption pause: no change found since May. Amendment record already current (2027 target). Moratoriums captured Nov 7, not re-checked."

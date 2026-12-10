@@ -2717,6 +2717,28 @@
       "source_url": "https://sandspringsline.substack.com/p/school-board-inks-google-payment",
       "source_title": "The Sand Springs Line — School board inks Google payment (May 21, 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-google-lea-county-irb-approval-2026",
+      "project_id": "google-lea-county-nm",
+      "date": "2026-11-19",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Lea County commissioners voted 4-1 to approve a $130 billion industrial revenue bond for Google's Project Rancho, subject to a community benefits agreement still under negotiation; Commissioner Peter Sims voted no after asking to postpone a month for more time to review the terms.",
+      "source_url": "https://www.abqjournal.com/news/lea-county-approves-130-billion-google-data-center-deal/3166583",
+      "source_title": "Albuquerque Journal — Lea County approves $130B Google data center deal (Nov 20 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-google-lea-county-residents-moratorium-petition-2026",
+      "project_id": "google-lea-county-nm",
+      "date": "2026-11-19",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "At the Nov 19 commission meeting, resident Clayburn Griffin cited widespread concern about the data center industry's environmental costs and presented a petition seeking a moratorium, and Crystal Coombs said the community wanted a chance to review the full preliminary agreement before a vote.",
+      "source_url": "https://www.abqjournal.com/news/lea-county-approves-130-billion-google-data-center-deal/3166583",
+      "source_title": "Albuquerque Journal — Lea County approves $130B Google data center deal (Nov 20 2026)",
+      "single_source": true
     }
   ]
 }
