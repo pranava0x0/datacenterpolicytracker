@@ -12087,10 +12087,10 @@
       "announced_date": "2026-08-19",
       "claimed_investment_usd": 1000000000,
       "claimed_jobs": null,
-      "notes": "506-acre campus in unincorporated Tulsa County, west of Owasso, adjacent to Cherokee Industrial Park. Developed by Beale Infrastructure; Google confirmed publicly as the end user Aug 19 2026 (site itself broke ground Oct 2025 under the 'Project Clydesdale' name before Google's identity was disclosed). Planned $1B initial-phase investment; up to four ~200,000 sq ft buildings over a 5-7 year build-out. Press reports cite ~100-200 direct operating jobs (range, not a single confirmed figure, so left out of claimed_jobs) plus 160+ electrical apprenticeships by 2030 via the electrical training ALLIANCE. Google funding ~1.5 miles of new water lines and infrastructure upgrades for Washington County Rural Water District No. 3. Distinct from Google's other Oklahoma sites: Sand Springs (Project Spring), Stillwater, and Mayes County/Pryor. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "506-acre campus in unincorporated Tulsa County, west of Owasso, adjacent to Cherokee Industrial Park. Developed by Beale Infrastructure; Google confirmed publicly as the end user Aug 19 2026 (site itself broke ground Oct 2025 under the 'Project Clydesdale' name before Google's identity was disclosed). Planned $1B initial-phase investment; up to four ~200,000 sq ft buildings over a 5-7 year build-out. Press reports cite ~100-200 direct operating jobs (range, not a single confirmed figure, so left out of claimed_jobs) plus 160+ electrical apprenticeships by 2030 via the electrical training ALLIANCE. Google funding ~1.5 miles of new water lines and infrastructure upgrades for Washington County Rural Water District No. 3. Distinct from Google's other Oklahoma sites: Sand Springs (Project Spring), Stillwater, and Mayes County/Pryor. Numeric source check, November 28, 2026: investment not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Dec 11 2026: the Tulsa Regional Chamber's Aug 19 2026 release says the campus is powered by Public Service Company of Oklahoma (PSO), with a new on-site substation funded by Beale.",
       "source_url": "https://ktul.com/news/local/google-confirmed-as-end-user-of-tulsa-countys-project-clydesdale-data-center-campus",
       "source_title": "KTUL — Google confirmed as end user of Tulsa County's Project Clydesdale data center campus (Aug 19 2026)",
-      "captured_at": "2026-09-22",
+      "captured_at": "2026-12-11",
       "project_page_url": null,
       "acreage": 506,
       "power_mw": null,
@@ -12156,7 +12156,9 @@
             }
           ]
         }
-      }
+      },
+      "serving_utility": "Public Service Company of Oklahoma",
+      "serving_utility_signatory_id": "public-service-company-of-oklahoma"
     },
     {
       "id": "amazon-shreveport-la",
