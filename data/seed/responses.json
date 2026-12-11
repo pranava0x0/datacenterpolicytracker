@@ -2739,6 +2739,17 @@
       "source_url": "https://www.abqjournal.com/news/lea-county-approves-130-billion-google-data-center-deal/3166583",
       "source_title": "Albuquerque Journal — Lea County approves $130B Google data center deal (Nov 20 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-google-owasso-stop-data-colonialism-2026",
+      "project_id": "google-owasso-ok",
+      "date": "2026-08-19",
+      "stance": "negative",
+      "constituency": "ngo",
+      "summary": "Cheyenne Morgan, coalition coordinator for Stop Data Colonialism, who became involved during the Project Clydesdale rezoning, said the project was pushed forward despite community pushback without residents knowing the end user, and that she did not believe there was true community consent or engagement around it.",
+      "source_url": "https://ktul.com/news/local/google-confirmed-as-end-user-of-tulsa-countys-project-clydesdale-data-center-campus",
+      "source_title": "KTUL — Google confirmed as end user of Tulsa County's Project Clydesdale data center campus (Aug 19 2026)",
+      "single_source": true
     }
   ]
 }
