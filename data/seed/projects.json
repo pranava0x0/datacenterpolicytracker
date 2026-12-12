@@ -9925,9 +9925,9 @@
       "claimed_investment_usd": 1200000000,
       "claimed_jobs": 1700,
       "notes": "Meta's 15th US data center (19th globally). 960,000 sq ft; ~100 operational + 1,200 peak construction jobs. Powered via a new Idaho Power green tariff for 100% renewable energy; designed to be 80%+ more water efficient with outside-air cooling ~50% of the year. Meta also funded a ~$50M city-owned water and sewer system for Kuna. Broke ground Sept 2022. Sept 3 2026: Meta announced the Kuna Data Center is 'online and operational'; investment now 'more than $1.2 billion' with 1,600 skilled-trade workers at peak construction (operational headcount not restated, so claimed_jobs = 1,600 construction + the ~100 ops figure from the 2022 announcement). Meta now says it invested more than $100M (earlier reporting: ~$50M) in the new Kuna water and wastewater system, built with capacity for future growth; the campus uses closed-loop liquid cooling with zero water for the majority of the year; three Meta-supported projects are adding 645 MW of new renewable energy in Ada County (supply, not site load); a new $200K grant to the Kuna School District, $1.5M+ to date to Ada County schools and nonprofits, and the Alta Harris Creek Boise River side-channel project expected to return ~149M gal/yr to the watershed. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
-      "source_url": "https://datacenters.atmeta.com/2022/02/hello-kuna/",
-      "source_title": "Meta Data Centers — Hello Kuna! (Feb 16 2022)",
-      "captured_at": "2026-09-22",
+      "source_url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
+      "source_title": "Meta Data Centers — Kuna, we are online (Sept 2026)",
+      "captured_at": "2026-12-12",
       "project_page_url": "https://datacenters.atmeta.com/2022/02/hello-kuna/",
       "offtaker": "Meta",
       "at_a_glance": {
