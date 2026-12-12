@@ -285,6 +285,10 @@
       "last_reviewed": "2026-11-22",
       "summary": "Re-verified $1.5B/1,200/300+ on Meta's US locations page. Sept 2026 info sheet has newer grant ($4.5M+) and AL clean-energy (487 MW) figures plus a TVA full-cost line; filed as a lead because probe can't read PDFs here. News and permits not searched this run."
     },
+    "site:meta-kuna-id": {
+      "last_reviewed": "2026-12-12",
+      "summary": "Re-fetched Meta's 2022 and Sept 2026 posts; source_url moved to the 2026 'online' post (>$1.2B, 1,600 peak construction workers); no Nov-Dec news found; captured_at bumped."
+    },
     "site:meta-lebanon-in": {
       "last_reviewed": "2026-11-11",
       "summary": "Re-fetched Meta release (live); no Oct-Nov 2026 news found; added Boone REMC $1M/yr x20 fund to notes; filed lead on unsourced $45M roads figure and 'first solo IN campus' wording."
@@ -669,14 +673,10 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-09",
-        "summary": "Dec 9: Brunswick Nov 16 minutes (ViewFile/Minutes/_11162026-4012) still 404; no press report of the extension vote. No change."
+        "date": "2026-12-12",
+        "summary": "Dec 12: Brunswick AgendaCenter lists no Nov 16 council minutes (latest council minutes posted: Nov 2); Dec 14 item is a CIP workshop; search found no press report of the extension vote. No change."
       },
       "follow_ups": [
-        {
-          "due": "2026-12-10",
-          "what": "Brunswick Nov 16 minutes: extension adopted? Scarborough: Oct 21 hearing outcome on data-center zoning ban; did the June 3 moratorium lapse?"
-        },
         {
           "due": "2026-12-15",
           "what": "Brunswick: did the council extend the June 1 180-day moratorium or adopt data center rules? (town council minutes)"
@@ -734,12 +734,12 @@
     "state:NC": {
       "follow_ups": [
         {
-          "due": "2026-12-11",
-          "what": "nc-ncuc-duke-settlement-2026: read NCUC E-7 Sub 1329 order (starw1 ViewFile c9a8c860-6e37-4eac-8b88-5ad8440335cb, 403 from cloud) or a mirror; flip to approved with decided_date"
-        },
-        {
           "due": "2026-12-14",
           "what": "vance-county-nc-2026-09: extended moratorium expired Dec 13 — extended again, lapsed, or replaced by the UDO data-center amendment?"
+        },
+        {
+          "due": "2026-12-19",
+          "what": "nc-ncuc-duke-settlement-2026: fetch NCUC E-7 Sub 1329 order (manual download) and flip to approved"
         },
         {
           "due": "2027-10-19",
@@ -747,8 +747,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-04",
-        "summary": "2026-12-04: NCUC order (starw1 ViewFile c9a8c860-…) still returns 403 to curl and WebFetch; no alternate host found. Status stays pending."
+        "date": "2026-12-12",
+        "summary": "Dec 12: NCUC starw1 ViewFile for the E-7 Sub 1329 order still 403 to curl; search finds only press/S&P coverage of the Nov 16 orders, no hosted order document. Status stays pending."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
