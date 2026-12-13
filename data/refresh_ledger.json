@@ -343,6 +343,12 @@
       "last_reviewed": "2026-12-06",
       "summary": "Re-fetched Microsoft Source feature: confirms operating since October (2025); added a verbatim water claim (initial fill = 20 homes' annual use). No Microsoft figure for MW, investment or jobs; no new local news found. Acreage 615 still unverified."
     },
+    "site:microsoft-gainesville-va": {
+      "blocked": {
+        "date": "2026-12-13",
+        "reason": "Dec 13: InsideNoVa source_url and VA DEQ notice (Calendar/Event/5119/59) both 403 to scripts and WebFetch; search found no USACE permit decision or county action since Sept 22, only aggregators. Unblock: a readable USACE Norfolk notice/decision or Prince William County page."
+      }
+    },
     "site:microsoft-heath-oh": {
       "last_reviewed": "2026-11-13",
       "summary": "Re-read Microsoft's Heath page (Oct 2026 update): vertical-construction timeline undetermined, substation work starting; corrected notes that implied early-2028 completion. Status construction unchanged. Page 403s scripts."
@@ -350,6 +356,10 @@
     "site:microsoft-hebron-oh": {
       "last_reviewed": "2026-11-13",
       "summary": "Microsoft Hebron page (Oct 2026): AMES GC, grading Feb–Nov 2026, substation underway; added project_page_url and notes. Status construction unchanged. 10TV source 403s scripts."
+    },
+    "site:microsoft-la-porte-in": {
+      "last_reviewed": "2026-12-13",
+      "summary": "Dec 13: searched news since Sept 22 (none newer than July in results); Microsoft Local construction-updates page has a Nov 2026 entry (grading nearing completion, Walsh Construction to take over building construction), appended to notes; status stays construction; DCD source_url not re-verified (403). captured_at bumped."
     },
     "site:microsoft-new-albany-oh": {
       "last_reviewed": "2026-11-14",
@@ -673,8 +683,8 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-12",
-        "summary": "Dec 12: Brunswick AgendaCenter lists no Nov 16 council minutes (latest council minutes posted: Nov 2); Dec 14 item is a CIP workshop; search found no press report of the extension vote. No change."
+        "date": "2026-12-13",
+        "summary": "Dec 13: Brunswick Nov 16 council minutes still 404 on AgendaCenter; search found no press report of the extension vote. No change."
       },
       "follow_ups": [
         {
