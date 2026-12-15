@@ -422,13 +422,14 @@
       "summary": "Added Sep 1 (NM Supreme Court keeps air-permit hearing paused, KRWG) and Sep 17 (stays lifted, ABQ Journal) updates. Source NM 403. NMED Law Center county suit and AG support not added (unread). Air permit decision expected by Nov 23.",
       "follow_ups": [
         {
-          "due": "2026-12-15",
-          "what": "Project Jupiter air permit: has the NMED hearing officer rescheduled the public hearing after the Air Quality Bureau recommendation?"
+          "due": "2026-12-29",
+          "what": "Project Jupiter air permit (AQB 26-57): has the hearing officer set a new hearing date after the Air Quality Bureau recommendation?",
+          "hint": "https://www.env.nm.gov/opf/docketed-matters/"
         }
       ],
       "last_check": {
-        "date": "2026-11-24",
-        "summary": "No NMED air-permit decision: NMED and YGI waived the Nov 23 deadline and the Dec 7 hearing was vacated with no new date (ABQ Journal, Nov 6). Added a site update."
+        "date": "2026-12-15",
+        "summary": "2026-12-15: no new NMED hearing date found for AQB 26-57 (docket page entry is JS-rendered, showed no filings); searches return only the earlier vacatur of the Dec 7 hearing."
       }
     },
     "site:prologis-coweta-ga": {
@@ -502,6 +503,16 @@
     "site:qts-york-county-sc": {
       "last_reviewed": "2026-11-16",
       "summary": "Fixed May 12 venue (Oakridge Elementary per Post and Courier). QTS York page: 9 buildings, 2 under construction, none operational; ~1,000 construction + ~100 permanent jobs (claimed_jobs 1200->1100). No Oct-Nov 2026 news found. Pre-pledge site (2023), no ratepayer assessment."
+    },
+    "site:sb-energy-piketon-oh": {
+      "last_reviewed": "2026-12-15",
+      "summary": "Full review 2026-12-15: re-fetched portscampus.com (name now PORTS-Pike Technology Campus; 26,000 construction / 2,500 operating jobs; $5.1B transmission via AEP Ohio; first 800 MW phase starts construction 2026) and FOX19 Dec 10 (Thursday public hearing on first gas plant; OPSB hearing in January). Updated name and notes, captured_at. Not ratepayer-eligible (no SB Energy signed date). Pike County development agreement status not verified (county news page did not render).",
+      "follow_ups": [
+        {
+          "due": "2027-01-20",
+          "what": "PORTS-Pike Energy Center I: OPSB January evidentiary hearing date/outcome (find case number); Pike County development agreement ($3.3B over 15 years) vote status."
+        }
+      ]
     },
     "site:xai-memphis-tn": {
       "last_reviewed": "2026-10-27",
@@ -657,11 +668,18 @@
     },
     "state:IN": {
       "last_check": {
-        "date": "2026-10-21",
-        "summary": "Oct 21: Fort Wayne council rejected both Booker ordinances (3-5, 4-4); policy marked failed."
+        "date": "2026-12-15",
+        "summary": "2026-12-15: Starke County: no extension, lapse notice or replacement found for the Dec 15 2025 one-year data center moratorium. Ordinance 03-2026 (Feb 17 2026, notice on starke.in.gov) extends a BESS moratorium, not this one. A March 2026 plan-commission DRAFT findings resolution on restricting data centers exists; no adoption found. Dec 2026 commissioners agenda not posted."
       },
       "last_reviewed": "2026-11-25",
-      "summary": "Checked pending/proposed IN records (one rate case, milestone June 2027), searched new local moratoriums and IURC orders since Nov 7; added Starke County (Dec 15 2025, 12 months); Fulton County duration set to one year; Madison County still lacks a vote date; White and Putnam counties filed as leads. Projects not re-checked this run."
+      "summary": "Checked pending/proposed IN records (one rate case, milestone June 2027), searched new local moratoriums and IURC orders since Nov 7; added Starke County (Dec 15 2025, 12 months); Fulton County duration set to one year; Madison County still lacks a vote date; White and Putnam counties filed as leads. Projects not re-checked this run.",
+      "follow_ups": [
+        {
+          "due": "2026-12-29",
+          "what": "Starke County (starke-county-in-2025-12): commissioners' December minutes for an extension, lapse or data center zoning amendment.",
+          "hint": "https://starke.in.gov/wp-content/uploads/2026/03/DRAFT-RESOLUTION-NO-XX-Regulation-and-Restriction-of-Data-Centers-1.pdf"
+        }
+      ]
     },
     "state:KS": {
       "last_check": {
@@ -758,7 +776,7 @@
       ],
       "last_check": {
         "date": "2026-12-15",
-        "summary": "Added fayetteville-nc-2026-12 (council 7-3 on Dec 7, 180 days; CityView Dec 9). Vance County: no report found of Dec action after the Dec 13 expiry (WIZS behind Cloudflare). Cumberland County: Dec 14 extension vote outcome not yet reported; county page unchanged."
+        "summary": "2026-12-15 (second pass): Cumberland County Dec 14 extension vote still not reported; CityView data-centers tag newest story is Dec 9 (Fayetteville)."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
@@ -857,17 +875,13 @@
     },
     "state:TN": {
       "last_check": {
-        "date": "2026-12-04",
-        "summary": "2026-12-04: no report or minutes found of a Shelby County Commission second/third reading on the unincorporated data center moratorium (searches return Memphis City Council coverage only)."
+        "date": "2026-12-15",
+        "summary": "2026-12-15: Shelby County Commission passed the unincorporated-area moratorium 9-3 on Mon Dec 14 and sent it to third reading (WREG via Yahoo, Dec 15); added shelby-county-tn-2026-12 as proposed."
       },
       "follow_ups": [
         {
-          "due": "2026-12-14",
-          "what": "Shelby County Commission unincorporated data center moratorium: second/third reading outcome (commission minutes)"
-        },
-        {
-          "due": "2026-12-15",
-          "what": "Crossville: final (August) reading date and ordinance number from city minutes; add moratorium record once a fetched page states the date"
+          "due": "2027-01-12",
+          "what": "Shelby County (shelby-county-tn-2026-12): third and final reading outcome; flip to enacted with date and vote if passed."
         }
       ]
     },

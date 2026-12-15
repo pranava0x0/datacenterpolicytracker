@@ -7615,6 +7615,23 @@
       "key_reasons": []
     },
     {
+      "id": "shelby-county-tn-2026-12",
+      "jurisdiction": "Shelby County",
+      "jurisdiction_type": "county",
+      "state_code": "TN",
+      "status": "proposed",
+      "duration_months": 12,
+      "duration_description": "Up to one year; WREG says the proposal has no set end date at this point.",
+      "key_reasons": [],
+      "summary": "On Monday, December 14, 2026 the Shelby County Commission voted 9-3 on an ordinance to temporarily stop new data center developments in unincorporated Shelby County, sending it to a third and final reading (WREG). WREG says the proposed moratorium could last up to a year and has no set end date at this point. The third-reading date was not stated. The City of Memphis's own moratorium is a separate record (memphis-city-2026-10).",
+      "source_url": "https://www.yahoo.com/news/articles/data-center-moratorium-moves-toward-113944289.html",
+      "source_title": "WREG (via Yahoo News) — New data center moratorium moves toward third reading",
+      "enacted_by": "County Commission",
+      "session": "2026",
+      "city_council_vote": "9-3 (second reading)",
+      "captured_at": "2026-12-15"
+    },
+    {
       "id": "morgan-county-al-2026-06",
       "jurisdiction": "Morgan County",
       "jurisdiction_type": "county",
