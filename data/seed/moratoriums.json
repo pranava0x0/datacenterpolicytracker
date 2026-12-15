@@ -3791,18 +3791,24 @@
       "enacted_date": "2026-06-15",
       "effective_date": "2026-06-15",
       "duration_months": 6,
-      "duration_description": "Six months",
+      "duration_description": "Six months. The moratorium is set to expire December 15, 2026, according to the council agenda packet (WTOC, Dec 8, 2026).",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency"
       ],
-      "summary": "The Garden City Council (Chatham County) unanimously voted on June 15, 2026 to impose a six-month moratorium on 'the acceptance, processing, review, or issuance of any new applications for zoning permits, building permits, business licenses, conditional use permits, or variances related to the establishment, construction, or expansion of Data Centers' within any city zoning district. The pause gives city staff, the planning commission and council time to review data centers' impacts and consider amendments to the zoning ordinance.",
+      "summary": "The Garden City Council (Chatham County) unanimously voted on June 15, 2026 to impose a six-month moratorium on 'the acceptance, processing, review, or issuance of any new applications for zoning permits, building permits, business licenses, conditional use permits, or variances related to the establishment, construction, or expansion of Data Centers' within any city zoning district. The pause gives city staff, the planning commission and council time to review data centers' impacts and consider amendments to the zoning ordinance. On Monday, December 7, 2026, the council held a public hearing on data center regulations as the moratorium neared its end; the proposed ordinance would allow major and minor data centers in heavy industrial districts with Zoning Board of Appeals approval and subject to conditions. No one from the audience spoke. Mayor Bruce Campbell said no data center is currently planned for Garden City (WTOC). The source does not report a vote on the ordinance.",
       "source_url": "https://thecurrentga.org/2026/06/16/garden-city-puts-brakes-on-data-centers/",
       "source_title": "The Current — Garden City puts brakes on data centers",
       "enacted_by": "City Council",
       "city_council_vote": "Unanimous (mayor and four council members present)",
       "session": "2026",
-      "captured_at": "2026-08-24"
+      "captured_at": "2026-12-15",
+      "resources": [
+        {
+          "url": "https://www.wtoc.com/2026/12/08/garden-city-moves-forward-with-data-center-rules/",
+          "title": "WTOC — Garden City moves forward with data center rules (Dec 8, 2026)"
+        }
+      ]
     },
     {
       "id": "louisville-ky-2026-08",
@@ -5529,13 +5535,13 @@
       "enacted_date": "2026-02-17",
       "effective_date": "2026-02-17",
       "duration_months": null,
-      "duration_description": "Originally 90 days from Feb. 17, 2026; extended May 5, 2026 through December 31, 2026 (or an earlier board vote to end it, approve an extension, or adopt an impact-fee ordinance). A separate proposed zoning text amendment that would have banned data centers outright failed 4-3 on Sept. 1, 2026, but that vote did not affect the moratorium itself, which remains in force.",
+      "duration_description": "Originally 90 days from Feb. 17, 2026; extended May 5, 2026 through December 31, 2026 (or an earlier board vote to end it, approve an extension, or adopt an impact-fee ordinance). A separate proposed zoning text amendment that would have banned data centers outright failed 4-3 on Sept. 1, 2026, but that vote did not affect the moratorium itself, which remains in force. On Tuesday, December 1, 2026, commissioners voted unanimously to extend the moratorium through June 2027 (WTOC); the source gives no exact end day.",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "equity"
       ],
-      "summary": "The Bulloch County Board of Commissioners approved a 90-day moratorium on data center permitting on February 17, 2026 to research whether data centers should be prohibited or allowed (and under what standards) in unincorporated Bulloch County; commissioners extended it May 5, 2026 through the end of 2026. A follow-on proposal to ban data centers outright via zoning text amendment failed 4-3 on September 1, 2026, leaving the moratorium itself -- and the underlying by-right question -- unresolved.",
+      "summary": "The Bulloch County Board of Commissioners approved a 90-day moratorium on data center permitting on February 17, 2026 to research whether data centers should be prohibited or allowed (and under what standards) in unincorporated Bulloch County; commissioners extended it May 5, 2026 through the end of 2026. A follow-on proposal to ban data centers outright via zoning text amendment failed 4-3 on September 1, 2026, leaving the moratorium itself -- and the underlying by-right question -- unresolved. On Tuesday, December 1, 2026, commissioners voted unanimously to extend the moratorium on data center permits through June 2027, giving a citizens committee appointed in October more time to recommend zoning rules; Chairman David Bennett said an outright ban could invite lawsuits the county cannot afford (WTOC, Dec 2).",
       "source_url": "https://www.statesboroherald.com/local/commissioners-extend-both-moratoriums-step-toward-outright-ban-on-data-centers/",
       "source_title": "Statesboro Herald — Commissioners extend both moratoriums, step toward outright ban on data centers",
       "resources": [
@@ -5546,10 +5552,14 @@
         {
           "url": "https://www.griceconnect.com/local-government/bulloch-county-implements-moratoriums-on-data-centers-and-residential-rezonings-receives-six-figure-pilot-check-11884716",
           "title": "Grice Connect — Bulloch County implements moratoriums on data centers and residential rezonings (Feb 17, 2026 meeting)"
+        },
+        {
+          "url": "https://www.wtoc.com/2026/12/02/bulloch-county-extends-data-center-permit-pause-through-june-2027/",
+          "title": "WTOC — Bulloch County extends data center permit pause through June 2027 (Dec 2, 2026)"
         }
       ],
       "session": "2026",
-      "captured_at": "2026-09-25"
+      "captured_at": "2026-12-15"
     },
     {
       "id": "indiantown-fl-2026-09",
@@ -9271,6 +9281,38 @@
       "captured_at": "2026-12-10",
       "city_council_vote": "unanimous against",
       "failure_reason": "The county commission unanimously voted down the proposed six-month moratorium on November 19, 2026."
+    },
+    {
+      "enacted_date": "2026-12-07",
+      "effective_date": null,
+      "duration_months": 6,
+      "power_threshold_mw": null,
+      "key_reasons": [],
+      "resources": [
+        {
+          "url": "https://www.cityviewnc.com/stories/more-data-center-moratoriums-fayetteville-cumberland-county-leaders-to-decide/",
+          "title": "CityView — More Data Center Moratoriums? Fayetteville, Cumberland County Leaders to Decide"
+        }
+      ],
+      "bill_number": null,
+      "sponsors": [],
+      "key_stakeholders": null,
+      "policy_type": "traditional moratorium",
+      "enacted_by": "Fayetteville City Council",
+      "legislative_votes": null,
+      "city_council_vote": "7-3",
+      "failure_reason": null,
+      "session": "2026",
+      "captured_at": "2026-12-15",
+      "id": "fayetteville-nc-2026-12",
+      "jurisdiction": "Fayetteville",
+      "jurisdiction_type": "city",
+      "state_code": "NC",
+      "status": "enacted",
+      "duration_description": "180 days from the Monday, December 7, 2026 vote. The source does not state an effective date or an exact end date.",
+      "summary": "After resisting public demands for a moratorium for most of 2026 (in April the council voted 6-3 to postpone considering one until August), the Fayetteville City Council voted 7-3 on Monday, December 7, 2026 to ban new data centers for 180 days. The moratorium prohibits new data centers and expansion of existing ones. The vote followed a public hearing in which 14 people spoke in favor of a moratorium and none spoke against. The council will appoint a nine-person Data Center Community and Environmental Impact Task Force. Voting in favor: Brenda McNair, Deno Hondros, Lynne Greene, Malik Davis, Stephon Ferguson, Shaun McMillan and Antonio Jones.",
+      "source_url": "https://www.cityviewnc.com/stories/fayetteville-reverses-course-enacts-180-day-data-center-moratorium/",
+      "source_title": "CityView — Fayetteville Reverses Course, Enacts 180-Day Data Center Moratorium (Dec 9, 2026)"
     }
   ]
 }

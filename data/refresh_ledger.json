@@ -548,8 +548,8 @@
     "state:CA": {
       "follow_ups": [
         {
-          "due": "2026-12-14",
-          "what": "Hayward (hayward-ca-2026-10): Dec 1 extension vote outcome from city page or minutes; Dublin moratorium vote date from city agenda"
+          "due": "2026-12-18",
+          "what": "Hayward (hayward-ca-2026-10): Dec 1 extension vote outcome; Dublin moratorium vote date."
         },
         {
           "due": "2027-08-23",
@@ -569,8 +569,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-11",
-        "summary": "San Diego: Times of San Diego (Dec 8 2026) reports the council on Tue Dec 8 extended the 45-day moratorium by 10 months and 15 days; record updated (duration_months 12). Staff have 180 days for preliminary recommendations."
+        "date": "2026-12-15",
+        "summary": "Hayward: city data-center page still lists the Dec 1 extension meeting as upcoming; outcome not posted. Dublin not checked."
       },
       "last_reviewed": "2026-11-23",
       "summary": "Checked new CA local moratoriums since Nov 9: added San Jose (Nov 17 unanimous, lapses when standards take effect; San José Spotlight). Pittsburg (no meeting date), Moreno Valley and Dixon (blocked/aggregator) filed as leads. CA bills already recorded in_effect; resolved stale Oakland/Escondido and SB lead."
@@ -604,8 +604,8 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2026-12-14",
-          "what": "Forest Park (forest-park-ga-2026-08): read the Nov 16 council minutes approved Dec 7 for TA-2026-04 adoption and whether the moratorium lapsed or was replaced."
+          "due": "2026-12-18",
+          "what": "Forest Park (forest-park-ga-2026-08): Nov 16 minutes for TA-2026-04; Garden City (garden-city-ga-2026-06): ordinance adopted or moratorium lapsed Dec 15?; Savannah (savannah-ga-2026-08): Dec 10 extension vote outcome."
         },
         {
           "due": "2027-01-01",
@@ -615,8 +615,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-11",
-        "summary": "Forest Park: Nov 16 2026 regular-session summary minutes (in Dec 7 packet, fileId=2505) show Case #TA-2026-04 data center zoning text amendment approved 4-0-1; moratorium record updated. Minutes don't state when the moratorium ended; no extension on any agenda. TA-2026-04 is a candidate local_ordinance Policy once the ordinance text is fetched."
+        "date": "2026-12-15",
+        "summary": "Garden City: WTOC Dec 8 confirms the moratorium expires Dec 15 and a Dec 7 public hearing on an ordinance allowing data centers in heavy industrial districts; no adoption vote reported. Bulloch County: extended Dec 1 through June 2027 (WTOC). Savannah: council voted Dec 10 on an extension; outcome not found. Forest Park minutes not checked this run."
       },
       "blocked": {
         "date": "2026-12-10",
@@ -683,13 +683,13 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-13",
-        "summary": "Dec 13: Brunswick Nov 16 council minutes still 404 on AgendaCenter; search found no press report of the extension vote. No change."
+        "date": "2026-12-15",
+        "summary": "Brunswick: no report found of an extension or adopted rules after the 180-day moratorium (searched Press Herald coverage)."
       },
       "follow_ups": [
         {
-          "due": "2026-12-15",
-          "what": "Brunswick: did the council extend the June 1 180-day moratorium or adopt data center rules? (town council minutes)"
+          "due": "2026-12-22",
+          "what": "Brunswick (brunswick-city-me-2026-06): town council minutes for an extension or data center ordinance after Dec 1."
         },
         {
           "due": "2027-01-05",
@@ -744,8 +744,8 @@
     "state:NC": {
       "follow_ups": [
         {
-          "due": "2026-12-14",
-          "what": "vance-county-nc-2026-09: extended moratorium expired Dec 13 — extended again, lapsed, or replaced by the UDO data-center amendment?"
+          "due": "2026-12-17",
+          "what": "Vance County (vance-county-nc-2026-09): extended again, lapsed or replaced by the UDO amendment after Dec 13? Cumberland County (cumberland-county-nc-2026-06): outcome of the Dec 14 extension vote (CityView)."
         },
         {
           "due": "2026-12-19",
@@ -757,8 +757,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-12",
-        "summary": "Dec 12: NCUC starw1 ViewFile for the E-7 Sub 1329 order still 403 to curl; search finds only press/S&P coverage of the Nov 16 orders, no hosted order document. Status stays pending."
+        "date": "2026-12-15",
+        "summary": "Added fayetteville-nc-2026-12 (council 7-3 on Dec 7, 180 days; CityView Dec 9). Vance County: no report found of Dec action after the Dec 13 expiry (WIZS behind Cloudflare). Cumberland County: Dec 14 extension vote outcome not yet reported; county page unchanged."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
