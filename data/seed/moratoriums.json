@@ -5662,7 +5662,7 @@
       "session": "2026"
     },
     {
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-16",
       "id": "pima-county-az-2026-09",
       "jurisdiction": "Pima County",
       "jurisdiction_type": "county",
@@ -5672,7 +5672,7 @@
       "duration_months": 4,
       "duration_description": "120 days; returns to the board before it ends for a possible extension hearing.",
       "key_reasons": [],
-      "summary": "The Pima County Board of Supervisors voted 3-2 on Sept. 22, 2026 to impose a 120-day moratorium on new data center development in unincorporated Pima County, applying to data centers whose site-improvement permits had not yet been submitted, while a zoning code text amendment on data centers is prepared. On Sept. 29, 2026 the Goldwater Institute said the pause is illegal under Title 11 and Prop. 207 because the county cannot prove data centers are an imminent threat; the supervisor who sponsored it says it is based on Title 11. No lawsuit had been filed as of the report.",
+      "summary": "The Pima County Board of Supervisors voted 3-2 on Sept. 22, 2026 to impose a 120-day moratorium on new data center development in unincorporated Pima County, applying to data centers whose site-improvement permits had not yet been submitted, while a zoning code text amendment on data centers is prepared. On Sept. 29, 2026 the Goldwater Institute said the pause is illegal under Title 11 and Prop. 207 because the county cannot prove data centers are an imminent threat; the supervisor who sponsored it says it is based on Title 11. No lawsuit had been filed as of the report. On Tuesday, December 15, 2026, supervisors voted 4-1 to approve Ordinance No. 2026-11, a zoning code amendment adding definitions and development standards for data centers; county officials said it does not automatically approve any project (KVOA). No source found says the moratorium was lifted or extended.",
       "source_url": "https://tucsondailybrief.com/news-reports/pima-county-2026-09-22.html",
       "source_title": "Tucson Daily Brief — Pima County Board of Supervisors, Sept. 22, 2026",
       "enacted_by": "Board of Supervisors",
@@ -5682,6 +5682,10 @@
         {
           "url": "https://www.kjzz.org/fronteras-desk/2026-09-29/goldwater-institute-says-pima-county-data-center-moratorium-is-illegal-facilities-arent-a-threat",
           "title": "KJZZ — Goldwater Institute says Pima County data center moratorium is illegal"
+        },
+        {
+          "url": "https://www.kvoa.com/news/local/pima-county-approves-new-zoning-rules-for-data-centers-in-4-1-vote/article_d6073e69-db25-4b3e-a594-2b82e8acba83.html",
+          "title": "KVOA — Pima County approves new zoning rules for data centers in 4-1 vote (Dec 15, 2026)"
         }
       ]
     },
@@ -6812,17 +6816,27 @@
       "jurisdiction_type": "city",
       "state_code": "ME",
       "status": "enacted",
-      "duration_months": 6,
-      "duration_description": "180 days",
+      "duration_months": 12,
+      "duration_description": "180 days from June 1, 2026, to November 28, 2026; extended at the Monday, November 16, 2026 Town Council meeting (8 yeas). The extension ordinance in the agenda packet takes effect on the original moratorium's expiration on November 28, 2026 and remains in effect for 180 days from that date unless extended, repealed or modified.",
       "key_reasons": [],
-      "summary": "The Brunswick Town Council approved a 180-day pause on large-scale data centers on the night of Monday, June 1, 2026. During the pause the town will not process applications or permitting requests for new or expanded data centers of 1 megawatt or greater. The vote count was not stated in the source.",
+      "summary": "The Brunswick Town Council approved a 180-day pause on large-scale data centers on the night of Monday, June 1, 2026. During the pause the town will not process applications or permitting requests for new or expanded data centers of 1 megawatt or greater. The vote count was not stated in the source. On Monday, November 16, 2026, after a public hearing, the Council voted 8-0 (Councilor Hicks moved, Councilor Wilson seconded) to extend the Data Center Moratorium; the staff-proposed 'First Extension of an Emergency Moratorium' adds 180 days from November 28, 2026.",
       "source_url": "https://www.pressherald.com/2026/06/01/brunswick-passes-data-center-moratorium/",
       "source_title": "Press Herald — Brunswick passes data center moratorium",
       "enacted_by": "Town Council",
       "session": "2026",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-16",
       "enacted_date": "2026-06-01",
-      "power_threshold_mw": 1
+      "power_threshold_mw": 1,
+      "resources": [
+        {
+          "url": "https://www.brunswickme.gov/AgendaCenter/ViewFile/Minutes/_11162026-4012",
+          "title": "Town of Brunswick — Town Council minutes, November 16, 2026 (item 131)"
+        },
+        {
+          "url": "https://www.brunswickme.gov/AgendaCenter/ViewFile/Item/4394?fileID=37339",
+          "title": "Town of Brunswick — Staff memo and First Extension of an Emergency Moratorium Regarding Data Centers (Nov 9, 2026)"
+        }
+      ]
     },
     {
       "id": "scarborough-city-me-2026-06",
@@ -7815,15 +7829,15 @@
       "enacted_date": "2025-12-15",
       "effective_date": null,
       "duration_months": 12,
-      "duration_description": "One year; covers improvement location permits and related applications for hyperscale data center projects in all zoning districts within unincorporated Starke County.",
+      "duration_description": "One year; covers improvement location permits and related applications for hyperscale data center projects in all zoning districts within unincorporated Starke County. On Monday, October 19, 2026, before the term ran out, the Commissioners approved an ordinance banning commercial data centers in unincorporated Starke County, effective after required legal publication (WKVI); no source found says the moratorium itself was repealed or extended.",
       "power_threshold_mw": null,
       "key_reasons": [],
-      "summary": "The Starke County Board of Commissioners unanimously adopted an ordinance on December 15, 2025 imposing a one-year moratorium on improvement location permits for hyperscale data center projects in all zoning districts within unincorporated Starke County.",
+      "summary": "The Starke County Board of Commissioners unanimously adopted an ordinance on December 15, 2025 imposing a one-year moratorium on improvement location permits for hyperscale data center projects in all zoning districts within unincorporated Starke County. On Monday, October 19, 2026, after a 6-0 Plan Commission recommendation on October 14 (two members absent), the Commissioners approved an ordinance prohibiting commercial data centers, cryptocurrency mining facilities and server farms in all areas governed by the Starke County Plan Commission; it does not apply within the town limits of Knox, North Judson or Hamlet, and takes effect following the required legal publication (WKVI, Oct 19, 2026).",
       "source_url": "https://wkvi.com/2026/01/starke-county-commissioners-adopt-data-center-moratorium",
       "source_title": "WKVI — Starke County Commissioners adopt data center moratorium",
       "enacted_by": "Starke County Commissioners",
       "city_council_vote": "Unanimous",
-      "captured_at": "2026-11-25",
+      "captured_at": "2026-12-16",
       "resources": [
         {
           "url": "https://wkvi.com/2026/01/starke-county-commissioners-adopt-data-center-moratorium",
@@ -7836,6 +7850,10 @@
         {
           "url": "https://www.insideindianabusiness.com/articles/starke-county-commissioners-approve-data-center-moratorium",
           "title": "Inside Indiana Business — Starke County Commissioners approve data center moratorium"
+        },
+        {
+          "url": "https://wkvi.com/2026/10/starke-county-commissioners-approve-ban-on-commercial-data-centers/",
+          "title": "WKVI — Starke County Commissioners approve ban on commercial data centers (Oct 19, 2026)"
         }
       ],
       "state_code": "IN"
@@ -8373,14 +8391,20 @@
       "status": "enacted",
       "enacted_date": "2026-06-15",
       "effective_date": null,
-      "duration_months": 6,
+      "duration_months": 12,
       "bill_number": null,
       "source_url": "https://www.cumberlandcountync.gov/departments/planning-group/planning-and-inspections/datacenter",
       "source_title": "Cumberland County — Data-center moratorium adoption record, 2026-06-15",
-      "captured_at": "2026-11-07",
-      "summary": "Cumberland County adopted a data-center moratorium on June 15, 2026. The county approved the pause while developing a data-center ordinance and gathering public input.",
-      "duration_description": "6 months",
-      "key_reasons": []
+      "captured_at": "2026-12-16",
+      "summary": "Cumberland County adopted a data-center moratorium on June 15, 2026. The county approved the pause while developing a data-center ordinance and gathering public input. On Monday, December 14, 2026, the Board of County Commissioners voted 7-0 to extend the moratorium through June 15, 2027, bringing it to a full year, so the county can continue work on a proposed data-center ordinance (CityView, Dec 15).",
+      "duration_description": "6 months, initially ending Tuesday, December 15, 2026; extended on Monday, December 14, 2026 (7-0) through June 15, 2027. The board may cancel it before June 15 if regulations are enacted sooner.",
+      "key_reasons": [],
+      "resources": [
+        {
+          "url": "https://www.cityviewnc.com/stories/cumberland-county-extends-data-center-moratorium/",
+          "title": "CityView — Cumberland County Extends Data Center Moratorium (Dec 15, 2026)"
+        }
+      ]
     },
     {
       "id": "davie-county-nc-2026-07",
@@ -8945,14 +8969,20 @@
       "status": "enacted",
       "enacted_date": "2026-03-16",
       "effective_date": null,
-      "duration_months": 9,
-      "duration_description": "Nine months, or earlier completion and adoption of relevant county zoning and comprehensive-plan provisions",
-      "summary": "Butler County paused construction of data-processing centers, commercial wind and solar projects, battery storage and landfills while it develops county zoning and a comprehensive plan.",
+      "duration_months": 15,
+      "duration_description": "Nine months, or earlier completion and adoption of relevant county zoning and comprehensive-plan provisions. Extended on Wednesday, December 2, 2026 (6-0, one abstention) for an additional six months or until the County's Comprehensive Plan and zoning regulations are completed and adopted, whichever occurs first, keeping the previously adopted exclusion for Butler County Solar; the revised written resolution was to be presented for execution on December 7, 2026.",
+      "summary": "Butler County paused construction of data-processing centers, commercial wind and solar projects, battery storage and landfills while it develops county zoning and a comprehensive plan. After a public hearing on December 2, 2026, the Board of Supervisors voted 6-0 (Supervisor Krafka abstaining) to extend the land development moratorium for an additional six months or until the Comprehensive Plan and zoning regulations are adopted, whichever occurs first.",
       "key_reasons": [],
       "bill_number": "Resolution2026-07",
       "source_url": "https://butlercountyne.gov/wp-content/uploads/sites/29/2026/03/Resolution-2026-07-Development-Moratorium-BOS.pdf",
       "source_title": "Butler County — Resolution2026-07, 2026-03-16",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-12-16",
+      "resources": [
+        {
+          "url": "https://butlercountyne.gov/wp-content/uploads/sites/29/2026/11/BOS-Minutes-12.2.2026-w-attachment.pdf",
+          "title": "Butler County Board of Supervisors — Public hearing and special meeting minutes, December 2, 2026"
+        }
+      ]
     },
     {
       "id": "gregg-township-pa-2026-08",
