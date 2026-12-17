@@ -2257,14 +2257,14 @@
       "status": "enacted",
       "enacted_date": "2026-06-17",
       "effective_date": null,
-      "duration_months": 6,
-      "duration_description": "Six months, with option to extend by resolution; not a ban. Applications submitted before the moratorium are grandfathered under the existing ordinance.",
+      "duration_months": 12,
+      "duration_description": "Six months, with option to extend by resolution; not a ban. Applications submitted before the moratorium are grandfathered under the existing ordinance. Before the Dec. 17, 2026 expiry the Board of Trustees approved a resolution extending it six months, \"until at least June 15, 2027\" unless ended earlier by the board or by the effective date of zoning amendments regulating data centers (Lake Orion Review, Dec. 9, 2026).",
       "power_threshold_mw": null,
       "key_reasons": [
         "water",
         "energy"
       ],
-      "summary": "The Orion Township (Oakland County, Michigan) Board of Trustees voted 7-0 on June 17, 2026 to enact a six-month moratorium on new data center development while it drafts zoning amendments, its current ordinance not addressing modern data centers; concerns cited include water and power usage. The board may extend it by resolution; it is not a ban. Enacted. NOTE: township-level jurisdiction typed as 'city' to match the dataset's existing convention for municipal (sub-county) jurisdictions (see meridian-township-mi, washington-township-macomb-mi).",
+      "summary": "The Orion Township (Oakland County, Michigan) Board of Trustees voted 7-0 on June 17, 2026 to enact a six-month moratorium on new data center development while it drafts zoning amendments, its current ordinance not addressing modern data centers; concerns cited include water and power usage. The board may extend it by resolution; it is not a ban. Enacted. NOTE: township-level jurisdiction typed as 'city' to match the dataset's existing convention for municipal (sub-county) jurisdictions (see meridian-township-mi, washington-township-macomb-mi). In December 2026 the board approved a resolution extending the moratorium for an additional six months, to June 15, 2027 (Lake Orion Review, Dec. 9, 2026).",
       "source_url": "https://lakeorionreview.com/articles/news/orion-twp-board-passes-six-month-moratorium-on-data-centers/",
       "source_title": "The Lake Orion Review — Orion Twp. board passes six-month moratorium on data centers",
       "bill_number": null,
@@ -2276,8 +2276,14 @@
       "city_council_vote": "7-0 (unanimous)",
       "failure_reason": null,
       "session": "2026",
-      "captured_at": "2026-07-13",
-      "state_code": "MI"
+      "captured_at": "2026-12-17",
+      "state_code": "MI",
+      "resources": [
+        {
+          "url": "https://lakeorionreview.com/articles/news/orion-twp-board-extends-moratorium-on-data-centers/",
+          "title": "Lake Orion Review — Orion Twp. board extends moratorium on data centers"
+        }
+      ]
     },
     {
       "id": "pasco-county-fl-2026-06",
@@ -6998,16 +7004,21 @@
       "state_code": "OK",
       "status": "enacted",
       "enacted_date": "2026-06-17",
-      "duration_months": 6,
-      "duration_description": "Through Dec. 31, 2026.",
+      "duration_months": 7,
+      "duration_description": "Through Dec. 31, 2026. As of the town's Monday, Nov. 16, 2026 meeting it had not been extended (OKC Fox, Nov. 16, 2026).",
       "key_reasons": [],
       "summary": "Luther's town board approved a temporary moratorium ordinance at its Wednesday, June 17, 2026 meeting. Through Dec. 31, 2026 the town will not accept new rezoning or specific-use permit applications for data centers, and it pauses approvals of existing applications of that kind. About 300 residents had gathered to oppose a proposed Beltline Energy data center; the board took no action on that application at the meeting. The article reports no vote count.",
       "source_url": "https://www.news9.com/data-centers-in-oklahoma/luther-oklahoma-board-approves-data-center-moratorium",
       "source_title": "News 9 — Hundreds gather outside in Luther as town board approves a data center moratorium",
-      "resources": [],
+      "resources": [
+        {
+          "url": "https://okcfox.com/news/local/advisory-committee-says-it-has-reached-no-final-conclusions-on-proposed-luther-data-center",
+          "title": "OKC Fox (KOKH) — Advisory committee says it has reached no final conclusions on proposed Luther data center"
+        }
+      ],
       "enacted_by": "Town board",
       "session": "2026",
-      "captured_at": "2026-10-19"
+      "captured_at": "2026-12-17"
     },
     {
       "id": "kiowa-county-co-2026-04",
@@ -9210,14 +9221,20 @@
       "status": "enacted",
       "enacted_date": "2026-06-08",
       "bill_number": "Ordinance No. 4091",
-      "duration_description": "Until December 31, 2026",
+      "duration_description": "Until December 31, 2026; on Monday, November 9, 2026 the City Council passed an ordinance (5-0) extending the moratorium through June 30, 2027 (OKC Fox, Nov. 10, 2026).",
       "key_reasons": [],
       "city_council_vote": "5-0",
-      "summary": "The Edmond City Council adopted Ordinance No. 4091 on June 8, 2026, declaring a moratorium on data center rezoning requests and building permit applications until December 31, 2026, pending a zoning update. The minutes record a 5-0 vote.",
+      "summary": "The Edmond City Council adopted Ordinance No. 4091 on June 8, 2026, declaring a moratorium on data center rezoning requests and building permit applications until December 31, 2026, pending a zoning update. The minutes record a 5-0 vote. On Monday, November 9, 2026 the council passed an ordinance, 5-0, extending the moratorium through June 30, 2027 (OKC Fox, Nov. 10, 2026).",
       "source_url": "https://public.destinyhosted.com/edmondocs/2026/CC/20260608_31022/31021_CC%20and%20PWA%20Minutes%20-%2006-08-2026.pdf",
       "source_title": "City of Edmond — City Council and PWA minutes, June 8, 2026",
-      "captured_at": "2026-11-11",
-      "duration_months": 7
+      "captured_at": "2026-12-17",
+      "duration_months": 13,
+      "resources": [
+        {
+          "url": "https://okcfox.com/news/local/edmond-city-council-extends-moratorium-on-new-data-centers-through-june",
+          "title": "OKC Fox (KOKH) — Edmond City Council extends moratorium on new data centers through June"
+        }
+      ]
     },
     {
       "id": "grant-county-nm-2026-10",

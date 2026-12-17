@@ -181,6 +181,10 @@
       "last_reviewed": "2026-10-31",
       "summary": "Search found only Apr 2026 abatement/reaction coverage already on record; no construction start found. Unchanged."
     },
+    "site:crusoe-warrenton-mo": {
+      "last_reviewed": "2026-12-17",
+      "summary": "Checked status, Crusoe community page (warrenton URL now redirects to /about/communities, no site page), local news. Status announced→construction per Warren County Record (Oct 15 2026); notes appended. No newer coverage of the promised mid-November end-user announcement found. Ratepayer: announced/approved Jan 2026, before Crusoe's 2026-07-23 signing, so no pledge_only attached. Lead: resident Laura Schaefer's damage complaint at a Board of Aldermen meeting (same article) is a CommunityResponse candidate."
+    },
     "site:google-berkeley-county-sc": {
       "last_reviewed": "2026-11-29",
       "summary": "Re-fetched Google location page ($13B+ statewide since 2007, STAR program confirmed). Governor's Sept 26 2024 release confirms the $1.3B Berkeley expansion: claimed_investment_usd evidence now supported. Added Oct 13 2025 $9B statewide announcement to notes (no Berkeley-only share). Jobs (900) and power (380 MW) still unverified at site scope; no 2026 Santee Cooper news found."
@@ -190,8 +194,8 @@
       "summary": "Checked county Google Data Center page + botetourtcountydatacenter.com. Status announced→construction (grading began Sept 2026); announced_date 2025-06-24; acreage 312; project_page_url set; notes appended (air-cooled bldg 1, performance agreement). Lead: performance agreement as Policy."
     },
     "site:google-council-bluffs-ia": {
-      "last_reviewed": "2026-09-29",
-      "summary": "Checked status/figures, links, ratepayer eligibility (pre-pledge, none due), and news since 2026-05-14. Fixed a dead source_url (datacenters.google/locations/council-bluffs/ now 404s) to the live iowa page. Re-captured 3 claims with updated figures (investment $6.8B->$20B statewide, 2025 economic activity $2.1B->$2.7B, education orgs/Iowans updated); water grade-stabilization claim unchanged. Added a mixed CommunityResponse: the mayor's June 2026 moratorium request was unanimously declined by city council. Filed a lead for an untracked Cedar Rapids Google site."
+      "last_reviewed": "2026-12-17",
+      "summary": "Checked status (operational), datacenters.google/locations/iowa (live; still no Council Bluffs jobs/acreage figure; 0B is Iowa-wide, B is CB+Cedar Rapids, so claimed_investment left unverified), news since Sept 29. No data change; captured_at bumped. Leads: Nonpareil Oct 21 tax-exemption dispute (paywalled), Google Southlands construction site."
     },
     "site:google-ellis-county-tx": {
       "last_reviewed": "2026-11-24",
@@ -234,8 +238,8 @@
       "summary": "Re-fetched Google OK page: $15B and $12M are statewide; notes reworded to say so. claimed_investment_usd (15B) and 800 jobs still unscoped/unsourced — curator lead. No new local news found."
     },
     "site:google-mesa-az": {
-      "last_reviewed": "2026-09-30",
-      "summary": "Checked status/figures (Phase III design-review submittal from Oct 2025/Mar 2026 predates capture; no post-2026-05 news); no community-response or news changes found; captured_at bumped."
+      "last_reviewed": "2026-12-17",
+      "summary": "Checked status (operational), GPEC source (live via browser fetch; Cloudflare blocks scripts), datacenters.google (no Mesa page; /locations/mesa-arizona/ 404s), news since Sept 30: no 2026 report found on Redhawk Phase 2/III. No data change; captured_at bumped."
     },
     "site:google-michigan-city-in": {
       "last_reviewed": "2026-11-09",
@@ -585,6 +589,10 @@
     "state:CO": {
       "follow_ups": [
         {
+          "due": "2026-12-22",
+          "what": "Archuleta County (archuleta-county-co-2026-06): confirm Dec 8 extension (Resolution 26-12-01754?) from county minutes or Pagosa Springs Sun."
+        },
+        {
           "due": "2027-01-06",
           "what": "Archuleta County (archuleta-county-co-2026-06): did Resolution 2026-47 lapse ~Dec 16 2026 or was it extended/replaced? Check BoCC minutes and Pagosa Springs SUN"
         },
@@ -594,8 +602,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-16",
-        "summary": "Archuleta: no report of extension, lapse or replacement of Resolution 2026-47 (6 months from June 16 2026); Dec 8 2026 BoCC special-meeting agenda has no data-center item; pagosasun.com 403 to curl. Record unchanged."
+        "date": "2026-12-17",
+        "summary": "2026-12-17: Archuleta: Resolution 2026-47 ran to Dec 15 2026 per a search snippet of the June 16 proceedings; an extension (reported Resolution 26-12-01754, Dec 8, to June 16 2027) appears only in a newsletter aggregator. archuletacounty.gov PDFs sit behind a bot check; no Pagosa Sun story found. Not recorded."
       }
     },
     "state:DE": {
@@ -619,6 +627,10 @@
           "what": "Forest Park (forest-park-ga-2026-08): Nov 16 minutes for TA-2026-04; Garden City (garden-city-ga-2026-06): ordinance adopted or moratorium lapsed Dec 15?; Savannah (savannah-ga-2026-08): Dec 10 extension vote outcome."
         },
         {
+          "due": "2026-12-22",
+          "what": "Coweta County (coweta-county-ga-2026-06): fetch BOC minutes/resolution for the moratorium extension into 2027 (vote date and new end date; reportedly Feb 2, 2027)."
+        },
+        {
           "due": "2027-01-01",
           "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
         }
@@ -626,8 +638,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-15",
-        "summary": "Garden City: WTOC Dec 8 confirms the moratorium expires Dec 15 and a Dec 7 public hearing on an ordinance allowing data centers in heavy industrial districts; no adoption vote reported. Bulloch County: extended Dec 1 through June 2027 (WTOC). Savannah: council voted Dec 10 on an extension; outcome not found. Forest Park minutes not checked this run."
+        "date": "2026-12-17",
+        "summary": "2026-12-17: Coweta: Times-Herald 'Data center moratorium extended into 2027' (paywalled; meta description: commissioners 'extended the county's data center development moratorium into 2027') gives no vote date or end date on a fetchable page. Not recorded; needs the county's Dec 1 minutes or the adopted resolution."
       },
       "blocked": {
         "date": "2026-12-10",
@@ -725,8 +737,8 @@
     },
     "state:MI": {
       "last_check": {
-        "date": "2026-12-11",
-        "summary": "Allen Park: Nov 10 2026 council minutes (CM111026.docx) adopt resolution 26-1110-227 extending the moratorium six months, through June 9 2027; record updated (duration_months 12)."
+        "date": "2026-12-17",
+        "summary": "2026-12-17: Orion Twp extended its moratorium six months to June 15, 2027 (Lake Orion Review, Dec 9); record updated. That article says the original resolution was adopted June 15, not June 17; enacted_date left unchanged pending the township's minutes."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Marshall lead (no source found), Michigan Public Nov 10. Added Romulus 180-day moratorium (Nov 9). Leads: Saginaw Township ordinance (Policy candidate), Benson statewide moratorium call. michigan-state-2026-06 recently captured, left.",
@@ -738,6 +750,10 @@
         {
           "due": "2027-06-10",
           "what": "Allen Park (allen-park-mi-2026-06): extended moratorium ends June 9 2027 — extended again, lapsed, or replaced by a data center ordinance?"
+        },
+        {
+          "due": "2027-06-16",
+          "what": "Orion Township (orion-township-mi-2026-06): extended again, lapsed, or replaced by zoning amendments after June 15, 2027?"
         }
       ]
     },
@@ -762,12 +778,12 @@
     "state:NC": {
       "follow_ups": [
         {
-          "due": "2026-12-17",
-          "what": "Vance County (vance-county-nc-2026-09): extended again, lapsed or replaced by the UDO amendment after Dec 13? Cumberland County (cumberland-county-nc-2026-06): outcome of the Dec 14 extension vote (CityView)."
-        },
-        {
           "due": "2026-12-19",
           "what": "nc-ncuc-duke-settlement-2026: fetch NCUC E-7 Sub 1329 order (manual download) and flip to approved"
+        },
+        {
+          "due": "2026-12-22",
+          "what": "Vance County (vance-county-nc-2026-09): extended again, lapsed or replaced by the UDO amendment after Dec 13? Check WIZS and the commissioners' Dec agenda/minutes."
         },
         {
           "due": "2026-12-23",
@@ -783,8 +799,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-16",
-        "summary": "Cumberland: CityView Dec 15 says 7-0 vote Mon Dec 14 extended moratorium through June 15 2027; record updated. Vance: Dec 7 2026 agenda (vancecounty.org MASTERFILE-1-reduced-5.pdf) lists NFocus Planning on 'Article 5 - Text Amendment - Data Centers'; no source found on lapse or further extension after Dec 13; record unchanged."
+        "date": "2026-12-17",
+        "summary": "2026-12-17: Vance County: no report after WIZS Nov 16 (30-day extension to Dec 13); WIZS search shows no December story on a further extension, lapse or UDO adoption. Unresolved."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
@@ -847,13 +863,21 @@
     },
     "state:OK": {
       "last_check": {
-        "date": "2026-12-01",
-        "summary": "Dec 1: OG&E large-load tariff OCC cause number still not stated on any fetched page (OCC Data Center Customer Ratepayer Protection Act page lists no PUD numbers; Longbridge/PUBT brief of Jun 18 filing gives none). OCC page lists notices of intent incl. 'Google, LLC - Tulsa County - October 15, 2026' (lead)."
+        "date": "2026-12-17",
+        "summary": "2026-12-17: Luther: OKC Fox (Nov 16) says 'The moratorium will end on December 31st' and it had not been extended; no later report found. Edmond: council extended its moratorium 5-0 on Mon Nov 9, 2026 through June 30, 2027 (OKC Fox, Nov 10); record updated."
       },
       "follow_ups": [
         {
+          "due": "2027-01-01",
+          "what": "Luther (luther-ok-2026-06): extended, lapsed or replaced after Dec 31, 2026?"
+        },
+        {
           "due": "2027-01-15",
           "what": "OG&E large-load tariff: OCC cause number and any hearing/order (search reports a Jan 12 commission meeting; unverified)"
+        },
+        {
+          "due": "2027-07-01",
+          "what": "Edmond (edmond-ok-2026-06): extended again or replaced by zoning update after June 30, 2027?"
         }
       ]
     },
