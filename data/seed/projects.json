@@ -413,6 +413,28 @@
               "published_at": null
             }
           ]
+        },
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Texas state-wide package through 2027, across several new campuses",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/texas/",
+              "title": "Google data centers — Texas",
+              "quote": "Google is investing $40 billion in Texas through 2027 in cloud and AI infrastructure",
+              "published_at": null
+            }
+          ]
         }
       }
     },
@@ -2172,8 +2194,31 @@
               "published_at": null
             }
           ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/oregon/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
         }
-      }
+      },
+      "power_mw": null
     },
     {
       "id": "google-council-bluffs-ia",
@@ -2265,8 +2310,31 @@
               "published_at": null
             }
           ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/iowa/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
         }
-      }
+      },
+      "power_mw": null
     },
     {
       "id": "google-mesa-az",
@@ -2882,6 +2950,28 @@
               "url": "https://www.amazoninnovationinpa.com/salem-township-innovation-campus/",
               "title": null,
               "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Pennsylvania state-wide",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The $20 billion is state-wide across sites; no Cumberland County amount is stated on the cited page.",
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
+              "title": "Amazon — Pennsylvania investment (Jun 9 2025)",
+              "quote": "Amazon plans to invest at least $20 billion in Pennsylvania",
               "published_at": null
             }
           ]
@@ -7195,7 +7285,31 @@
         "infrastructure": "No infrastructure cost pass-through commitment"
       },
       "serving_utility": "Southwestern Electric Power Company (SWEPCO)",
-      "serving_utility_signatory_id": "southwestern-electric-power-company"
+      "serving_utility_signatory_id": "southwestern-electric-power-company",
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Joint Caddo and Bossier parish campuses",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The $12 billion is a joint figure for the Caddo and Bossier campuses and is held on the Caddo Parish record; repeating it here would double count.",
+          "sources": [
+            {
+              "url": "https://www.ksla.com/2026/02/24/campuses-newly-announced-amazon-data-center-spanning-bossier-caddo-parishes-confirmed/",
+              "title": "KSLA — Amazon data center spanning Bossier and Caddo parishes",
+              "quote": "Amazon's $12 billion investment in northwest Louisiana will build next-generation data center campuses to support AI and cloud computing",
+              "published_at": null
+            }
+          ]
+        }
+      }
     },
     {
       "id": "amazon-vicksburg-ms",
@@ -7618,6 +7732,28 @@
               "url": "https://columbusregion.com/press-release/new-data-center-investment-by-microsoft/",
               "title": "One Columbus — Microsoft Data Center Investment in Columbus Region",
               "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Three campuses combined (New Albany, Heath, Hebron)",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The $1 billion initial figure covers three campuses and is not split by site.",
+          "sources": [
+            {
+              "url": "https://columbusregion.com/press-release/new-data-center-investment-by-microsoft/",
+              "title": "One Columbus — new data center investment by Microsoft",
+              "quote": "initial $1 billion investment for facilities in New Albany, Heath, and Hebron",
               "published_at": null
             }
           ]
@@ -8723,7 +8859,31 @@
           "source_url": "https://crusoe.ai/resources/newsroom/crusoe-developing-data-center-campus-in-armstrong-county-texas",
           "source_title": "Crusoe newsroom — Crusoe developing data center campus in Armstrong County, Texas"
         }
-      ]
+      ],
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Texas state-wide package through 2027",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The $40B is a Texas-wide package across several campuses; Crusoe's Armstrong County release, read 2026-12-18, states no investment amount for the campus.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/texas/",
+              "title": "Google data centers — Texas",
+              "quote": "Google is investing $40 billion in Texas through 2027 in cloud and AI infrastructure",
+              "published_at": null
+            }
+          ]
+        }
+      }
     },
     {
       "id": "google-haskell-tx",
@@ -8742,7 +8902,31 @@
       "source_url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-texas/",
       "source_title": "Google — New $40 billion investment in Texas",
       "captured_at": "2026-10-19",
-      "offtaker": "Google"
+      "offtaker": "Google",
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Texas state-wide package through 2027, across several new campuses",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/texas/",
+              "title": "Google data centers — Texas",
+              "quote": "Google is investing $40 billion in Texas through 2027 in cloud and AI infrastructure",
+              "published_at": null
+            }
+          ]
+        }
+      }
     },
     {
       "id": "openai-saline-mi",
@@ -9124,6 +9308,28 @@
               "url": "https://www.botetourtcountydatacenter.com/",
               "title": null,
               "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Land purchase only",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "A $14 million land purchase is not the project investment; no total capex is stated on the county pages read 2026-12-18.",
+          "sources": [
+            {
+              "url": "https://www.botetourtcountydatacenter.com/",
+              "title": "Botetourt County — Google data center",
+              "quote": "Google purchased approximately 312 acres for $14 million",
               "published_at": null
             }
           ]
@@ -10080,7 +10286,7 @@
       "lon": -106.7334,
       "status": "operational",
       "announced_year": 2016,
-      "claimed_investment_usd": null,
+      "claimed_investment_usd": 2000000000,
       "claimed_jobs": 1500,
       "notes": "Broke ground in 2016 and went online in 2018. Meta’s October 2021 expansion announcement described nearly $2B in campus investment, more than 400 operational jobs and 1,100 workers at peak construction. The 1,500 combined job count comprises those different job categories, not 1,500 permanent roles. That announcement also set a goal to restore 200% of site water consumption into New Mexico watersheds, named 190MW and 50MW solar projects, and reported over $2.3M in grants and donations since 2017. The current Los Lunas fact sheet, retrieved November 28, 2026, reports $2.5B+ in data center investment across New Mexico, 400+ operational jobs, 1,100 skilled trade workers at peak construction, 250+ local grants and sponsorships since 2019, and $6.2M+ in funding to Valencia County-area schools and nonprofits. The statewide investment total is not assigned as campus capex. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
@@ -10113,6 +10319,29 @@
               "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
               "title": "Meta — Los Lunas Data Center fact sheet",
               "quote": null,
+              "published_at": null
+            }
+          ]
+        },
+        "claimed_investment_usd": {
+          "value": 2000000000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Los Lunas Data Center once the two-building expansion is completed",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "Stated as \"nearly $2 billion\"; rounded to $2 billion and is a planned total, not spend to date.",
+          "value_as_stated": "nearly $2 billion",
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
+              "title": "Meta — Hello again, Los Lunas",
+              "quote": "the nearly 3.8 million-square-foot data center will represent an investment of nearly $2 billion",
               "published_at": null
             }
           ]
@@ -10259,8 +10488,31 @@
               "published_at": null
             }
           ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/north-carolina/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
         }
-      }
+      },
+      "power_mw": null
     },
     {
       "id": "google-berkeley-county-sc",
@@ -10405,8 +10657,53 @@
               "published_at": null
             }
           ]
+        },
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Oklahoma state-wide",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/oklahoma/",
+              "title": "Google data centers — Oklahoma",
+              "quote": "Google has invested more than $15 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/oklahoma/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
         }
-      }
+      },
+      "power_mw": null
     },
     {
       "id": "microsoft-san-antonio-tx",
@@ -10574,7 +10871,54 @@
         "education": "141K+ Nevadans trained (Grow with Google)",
         "water": "Supports CRIT Colorado River conservation",
         "community_grants": "$4M+ NV philanthropic giving since 2008"
-      }
+      },
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Nevada state-wide, Henderson and Storey County",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/henderson-nevada/",
+              "title": "Google data centers — Henderson, Nevada",
+              "quote": "Google has invested more than $6 billion in the state since the Henderson and Storey County, Nevada, data centers were built in 2019 and 2021, respectively",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/henderson-nevada/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "id": "google-ellis-county-tx",
@@ -10622,8 +10966,53 @@
               "published_at": null
             }
           ]
+        },
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Texas state-wide package through 2027, across several new campuses",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/texas/",
+              "title": "Google data centers — Texas",
+              "quote": "Google is investing $40 billion in Texas through 2027 in cloud and AI infrastructure",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/ellis-county-texas/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
         }
-      }
+      },
+      "power_mw": null
     },
     {
       "id": "aws-umatilla-or",
@@ -14423,7 +14812,55 @@
       "source_title": "Google — Nebraska data center milestones",
       "captured_at": "2026-11-07",
       "project_page_url": "https://datacenters.google/locations/nebraska/",
-      "notes": "Google’s Nebraska timeline dates the Lincoln investment announcement to 2023 and the opening to 2026. The $1.2 billion announcement covers Lincoln, Omaha and Papillion together."
+      "notes": "Google’s Nebraska timeline dates the Lincoln investment announcement to 2023 and the opening to 2026. The $1.2 billion announcement covers Lincoln, Omaha and Papillion together.",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Nebraska state-wide, Papillion, Omaha and Lincoln",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/nebraska/",
+              "title": "Google data centers — Nebraska",
+              "quote": "Google has invested more than $15 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/nebraska/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "company_slug": "google",
@@ -14438,7 +14875,55 @@
       "project_page_url": "https://economicimpact.google/state/ne/",
       "source_title": "Google — Nebraska data centers",
       "notes": "The Nebraska investment total covers several campuses and is not assigned to this site.",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Nebraska state-wide, Papillion, Omaha and Lincoln",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/nebraska/",
+              "title": "Google data centers — Nebraska",
+              "quote": "Google has invested more than $15 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/nebraska/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "company_slug": "google",
@@ -14453,7 +14938,55 @@
       "project_page_url": "https://economicimpact.google/state/ne/",
       "source_title": "Google — Nebraska data centers",
       "notes": "The Nebraska investment total covers several campuses and is not assigned to this site.",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Nebraska state-wide, Papillion, Omaha and Lincoln",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/nebraska/",
+              "title": "Google data centers — Nebraska",
+              "quote": "Google has invested more than $15 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/nebraska/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "company_slug": "google",
@@ -14469,7 +15002,55 @@
       "source_title": "Google — Ohio Economic Impact Report",
       "notes": "The statewide investment total covers several campuses and is not assigned to this site.",
       "announced_date": "2023-05-03",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Ohio state-wide, New Albany, Columbus and Lancaster data centers",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://economicimpact.google/state/oh/",
+              "title": "Google Economic Impact — Ohio",
+              "quote": "Google has invested more than $20 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://economicimpact.google/state/oh/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "company_slug": "google",
@@ -14485,7 +15066,55 @@
       "source_title": "Google — Ohio Economic Impact Report",
       "notes": "The statewide investment total covers several campuses and is not assigned to this site.",
       "announced_date": "2023-05-03",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Ohio state-wide, New Albany, Columbus and Lancaster data centers",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://economicimpact.google/state/oh/",
+              "title": "Google Economic Impact — Ohio",
+              "quote": "Google has invested more than $20 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://economicimpact.google/state/oh/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "company_slug": "google",
@@ -14500,7 +15129,55 @@
       "project_page_url": "https://datacenters.google/locations/ohio/",
       "source_title": "Google — Ohio Economic Impact Report",
       "notes": "The statewide investment total covers several campuses and is not assigned to this site. The official Ohio timeline dates the regional announcement to 2018 and New Albany groundbreaking to 2019.",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Ohio state-wide, New Albany, Columbus and Lancaster data centers",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://economicimpact.google/state/oh/",
+              "title": "Google Economic Impact — Ohio",
+              "quote": "Google has invested more than $20 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://economicimpact.google/state/oh/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "company_slug": "google",
@@ -14516,7 +15193,56 @@
       "project_page_url": "https://www.tn.gov/ecd/news/2015/12/22/governor-haslam-commissioner-boyd-announce-google-to-locate-new-data-center.html",
       "source_title": "Google — Montgomery County, Tennessee",
       "notes": "Located at the former Hemlock Semiconductor site in Clarksville. The original announcement predates the 2018 groundbreaking and 2019 opening. The statewide investment total is not assigned to this campus.",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": 600000000,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": 600000000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Clarksville data center project as announced 2015-12-22",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": "2015-12-22",
+          "checked_at": "2026-12-18",
+          "limitation": "Initial 2015 announcement; later expansion spending is not included.",
+          "value_as_stated": "$600 million",
+          "sources": [
+            {
+              "url": "https://www.tn.gov/ecd/news/2015/12/22/governor-haslam-commissioner-boyd-announce-google-to-locate-new-data-center.html",
+              "title": "State of Tennessee — Google to locate new data center in Clarksville",
+              "quote": "Google plans to invest $600 million in the project",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/tennessee/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "id": "nscale-madison-nc",
@@ -14593,7 +15319,55 @@
       "notes": "Located in the Tahoe-Reno Industrial Center. Nevada’s economic development reports date the formal $600 million project investment announcement to2020 and operation to2021. Later Nevada investment totals cover both Storey and Henderson campuses.",
       "company_slug": "google",
       "country": "US",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Nevada state-wide, Henderson and Storey County",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/henderson-nevada/",
+              "title": "Google data centers — Henderson, Nevada",
+              "quote": "Google has invested more than $6 billion in the state since the Henderson and Storey County, Nevada, data centers were built in 2019 and 2021, respectively",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/storey-county-nevada/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "id": "google-loudoun-county-va",
@@ -14609,7 +15383,55 @@
       "notes": "The county-level location entry encompasses Google campuses at Arcola Center near Dulles and Stonewall Business Park near Leesburg. Google confirmed both land purchases and data centre plans in November2017. Its current company timeline reports the first Northern Virginia opening in2019 and expansion of its second Loudoun centre in2021.",
       "company_slug": "google",
       "country": "US",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Virginia state-wide",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://economicimpact.google/state/va",
+              "title": "Google Economic Impact — Virginia",
+              "quote": "Google has invested more than $15 billion in the state",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/virginia/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "id": "google-douglas-county-ga",
@@ -14623,7 +15445,55 @@
       "notes": "Google dates its Douglas County data centre presence to2003 and the opening of its built campus to2007. Exact original announcement date is unavailable. The current statewide investment total includes multiple sites.",
       "company_slug": "google",
       "country": "US",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Georgia state-wide since 2003",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/georgia/",
+              "title": "Google data centers — Georgia",
+              "quote": "Google has committed more than $3 billion of investment in Georgia since building the Douglas County data center in 2003",
+              "published_at": null
+            }
+          ]
+        },
+        "power_mw": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Site power capacity",
+          "unit": "MW",
+          "source_unit": "MW",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited page, read in full on 2026-12-18, states no megawatt figure for this site.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/georgia/",
+              "title": "Google data centers location page",
+              "quote": null,
+              "published_at": null
+            }
+          ]
+        }
+      },
+      "power_mw": null
     },
     {
       "id": "google-red-oak-tx",
@@ -14647,7 +15517,32 @@
         }
       ],
       "company_slug": "google",
-      "captured_at": "2026-11-07"
+      "captured_at": "2026-11-07",
+      "claimed_investment_usd": null,
+      "field_evidence": {
+        "claimed_investment_usd": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Texas state-wide package through 2027, across several new campuses",
+          "unit": "USD",
+          "source_unit": "USD",
+          "currency": "USD",
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The cited figure is state-wide and covers more than one site; no investment amount is stated for this site alone, so none is recorded.",
+          "sources": [
+            {
+              "url": "https://datacenters.google/locations/texas/",
+              "title": "Google data centers — Texas",
+              "quote": "Google is investing $40 billion in Texas through 2027 in cloud and AI infrastructure",
+              "published_at": null
+            }
+          ]
+        }
+      }
     },
     {
       "id": "aws-wallula-wa",
