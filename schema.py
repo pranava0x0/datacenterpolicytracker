@@ -471,6 +471,8 @@ COUNTRIES: dict[str, str] = {
     "KE": "Kenya",
     "BR": "Brazil",
     "UY": "Uruguay",
+    "CN": "China",
+    "TW": "Taiwan",
 }
 # ISO 3166-1 "exceptionally reserved" code; supranational policies only.
 SUPRANATIONAL: dict[str, str] = {"EU": "European Union"}
@@ -561,7 +563,7 @@ LANGUAGES: dict[str, str] = {
     "en": "English", "fr": "French", "sv": "Swedish", "fi": "Finnish", "el": "Greek",
     "ga": "Irish", "es": "Spanish", "ja": "Japanese", "ko": "Korean", "hi": "Hindi", "nl": "Dutch",
     "nb": "Norwegian Bokmål", "nn": "Norwegian Nynorsk", "ms": "Malay", "da": "Danish",
-    "pt": "Portuguese",
+    "pt": "Portuguese", "zh": "Chinese",
 }
 TRANSLATION_SOURCES: tuple[str, ...] = ("official", "human", "machine")
 TranslationSource = Literal["official", "human", "machine"]

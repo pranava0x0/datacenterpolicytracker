@@ -2351,6 +2351,22 @@
           ]
         }
       }
+    },
+    {
+      "code": "CN",
+      "summary": "China's national plan for green data-centre development was issued jointly by the NDRC, the Ministry of Industry and Information Technology and two central bureaus in July 2024, with efficiency and renewable-energy targets. Only English-language government and wire sources are used here.",
+      "primary_languages": [
+        "zh"
+      ],
+      "last_reviewed": "2026-12-18"
+    },
+    {
+      "code": "TW",
+      "summary": "Taiwan's state utility, Taipower, suspended new data-centre applications above 5 MW north of Taoyuan in September 2023. In July 2026 the Economics Minister said the central government is willing to relax the limit.",
+      "primary_languages": [
+        "zh"
+      ],
+      "last_reviewed": "2026-12-18"
     }
   ],
   "policies": [
@@ -4120,7 +4136,7 @@
       }
     },
     {
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-18",
       "community_benefits_framework": false,
       "source_lang": "en",
       "id": "ca-ab-data-centre-regulation-2026",
@@ -4136,19 +4152,19 @@
         "new_power"
       ],
       "key_terms": [
-        "The Data Centre Regulation (June 2026) directs the AESO to prioritize projects tethered to dedicated new generation or storage."
+        "In the case of a grid emergency, data centres—not Albertans and essential services—will be required to reduce their load first, under the Data Centre Regulation."
       ],
-      "summary": "The Government of Alberta states that its Data Centre Regulation (June 2026) directs the Alberta Electric System Operator to prioritize projects tethered to dedicated new generation or storage. The regulation's own text and citation number were not consulted; this record rests on the government's explainer page. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
-      "source_url": "https://www.alberta.ca/datacentres/grid",
-      "source_title": "Government of Alberta — Is Alberta's grid ready?",
+      "summary": "The Government of Alberta says that in a grid emergency data centres, not Albertans and essential services, must reduce their load first under the Data Centre Regulation. The regulation's own text and citation number were not consulted; this record rests on the government's page. An earlier version of this record described the regulation as directing the AESO to prioritize projects with dedicated new generation; the page no longer says that.",
+      "source_url": "https://www.alberta.ca/datacentres/index",
+      "source_title": "Government of Alberta — AI Data Centres in Alberta",
       "country": "CA",
       "subdivision": "CA-AB",
       "locality": "Alberta",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The Data Centre Regulation (June 2026) directs the AESO to prioritize projects tethered to dedicated new generation or storage.",
+          "value": "In the case of a grid emergency, data centres—not Albertans and essential services—will be required to reduce their load first, under the Data Centre Regulation.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4156,13 +4172,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.alberta.ca/datacentres/grid",
-              "title": "Government of Alberta — Is Alberta's grid ready?",
-              "quote": "Electricity Protections Data centres must show they will not put grid reliability at risk before the Alberta Electric System Operator (AESO) approves a connection.",
+              "url": "https://www.alberta.ca/datacentres/index",
+              "title": "Government of Alberta — AI Data Centres in Alberta",
+              "quote": "In the case of a grid emergency, data centres—not Albertans and essential services—will be required to reduce their load first, under the Data Centre Regulation.",
               "published_at": null
             }
           ]
@@ -4170,7 +4186,7 @@
       }
     },
     {
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-18",
       "community_benefits_framework": false,
       "source_lang": "en",
       "id": "ca-ab-aeso-interim-allocation",
@@ -4186,20 +4202,19 @@
         "new_power"
       ],
       "key_terms": [
-        "set an interim limit of 1,200 megawatts",
-        "now fully allocated"
+        "All 1,200 MW of the interim connection limit was successfully allocated"
       ],
-      "summary": "The Alberta Electric System Operator set a one-time interim limit of 1,200 megawatts for new large data-centre load as the first stage of Alberta's large-load connection rules. The Government of Alberta's page says the amount is now fully allocated and that companies have asked to connect roughly 19,565 MW of new load. This is the government's own messaging page; the AESO publication was not cross-checked. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
-      "source_url": "https://www.alberta.ca/datacentres/grid",
-      "source_title": "Government of Alberta — Is Alberta's grid ready?",
+      "summary": "The Alberta Electric System Operator says it concluded Phase 1 of its Large Load Integration program in June 2025 and that all 1,200 MW of the interim connection limit was allocated. Its page lists two projects with executed load contracts: Greenlight Data Centre Phase 1.1 (970 MW) and Keephills Data Centre Phase I (230 MW). The earlier figure of about 19,565 MW of requested load is not on an AESO page and was removed.",
+      "source_url": "https://www.aeso.ca/grid/connecting-to-the-grid/large-load-projects/",
+      "source_title": "AESO — Large Load Projects (Data Centres)",
       "country": "CA",
       "subdivision": "CA-AB",
       "locality": "Alberta",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "set an interim limit of 1,200 megawatts",
+          "value": "All 1,200 MW of the interim connection limit was successfully allocated",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4207,35 +4222,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.alberta.ca/datacentres/grid",
-              "title": "Government of Alberta — Is Alberta's grid ready?",
-              "quote": null,
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[1]": {
-          "value": "now fully allocated",
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
-          "sources": [
-            {
-              "url": "https://www.alberta.ca/datacentres/grid",
-              "title": "Government of Alberta — Is Alberta's grid ready?",
-              "quote": null,
+              "url": "https://www.aeso.ca/grid/connecting-to-the-grid/large-load-projects/",
+              "title": "AESO — Large Load Projects (Data Centres)",
+              "quote": "All 1,200 MW of the interim connection limit was successfully allocated",
               "published_at": null
             }
           ]
@@ -6308,6 +6301,182 @@
               "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-pedem-adequacoes-em-licenciamento-ambiental-de-data-center-no-ceara-antes-do-inicio-da-operacao",
               "title": "Ministério Público Federal — joint recommendation for Pecém licensing (20 May 2026)",
               "quote": "programa de monitoramento hidrogeológico",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cn-green-dc-action-plan-2024",
+      "title": "Action Plan for Green Development of Data Centers",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "China (national)",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power"
+      ],
+      "country": "CN",
+      "date": "2024-07-23",
+      "key_terms": [
+        "By 2025, the average power usage effectiveness (PUE) of data centers, a metric for energy efficiency, will be lowered to less than 1.5",
+        "tighten the energy and water efficiency requirements for new projects"
+      ],
+      "summary": "Xinhua, published on the Chinese government's English portal, reports that the National Development and Reform Commission, the Ministry of Industry and Information Technology and two central bureaus jointly issued the plan on Tuesday 23 July 2024. Its targets are an average PUE below 1.5 by 2025 and a 10 percent annual rise in the renewable share of data-centre energy. The plan is a set of national targets, not a cap on any site. The English report does not give the plan's own text or document number.",
+      "source_url": "https://english.www.gov.cn/news/202407/24/content_WS66a0b167c6d0868f4e8e96ba.html",
+      "source_title": "Xinhua via english.www.gov.cn — China sets green targets for data centers",
+      "community_benefits_framework": false,
+      "source_lang": "en",
+      "captured_at": "2026-12-18",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "By 2025, the average power usage effectiveness (PUE) of data centers, a metric for energy efficiency, will be lowered to less than 1.5",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://english.www.gov.cn/news/202407/24/content_WS66a0b167c6d0868f4e8e96ba.html",
+              "title": "Xinhua via english.www.gov.cn — China sets green targets for data centers",
+              "quote": "By 2025, the average power usage effectiveness (PUE) of data centers, a metric for energy efficiency, will be lowered to less than 1.5",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "tighten the energy and water efficiency requirements for new projects",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://english.www.gov.cn/news/202407/24/content_WS66a0b167c6d0868f4e8e96ba.html",
+              "title": "Xinhua via english.www.gov.cn — China sets green targets for data centers",
+              "quote": "tighten the energy and water efficiency requirements for new projects",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-data-centres-critical-national-infrastructure-2024",
+      "title": "Data centres designated Critical National Infrastructure",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "United Kingdom (national)",
+      "benefit_themes": [
+        "infrastructure"
+      ],
+      "principles": [
+        "transparency"
+      ],
+      "country": "GB",
+      "date": "2024-09-12",
+      "key_terms": [
+        "Data centres powering the economy will be designated as Critical National Infrastructure"
+      ],
+      "summary": "A Department for Science, Innovation and Technology press release of 12 September 2024 says UK data centres will be classed as Critical National Infrastructure alongside energy and water systems, so the government can support the sector in critical incidents. The release is about security and resilience; it sets no siting, power or community terms.",
+      "source_url": "https://www.gov.uk/government/news/data-centres-to-be-given-massive-boost-and-protections-from-cyber-criminals-and-it-blackouts",
+      "source_title": "GOV.UK — Data centres to be given massive boost and protections from cyber criminals and IT blackouts",
+      "community_benefits_framework": false,
+      "source_lang": "en",
+      "captured_at": "2026-12-18",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Data centres powering the economy will be designated as Critical National Infrastructure",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/government/news/data-centres-to-be-given-massive-boost-and-protections-from-cyber-criminals-and-it-blackouts",
+              "title": "GOV.UK — Data centres to be given massive boost and protections from cyber criminals and IT blackouts",
+              "quote": "Data centres powering the economy will be designated as Critical National Infrastructure",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tw-taipower-5mw-north-suspension-2023",
+      "title": "Taipower suspension of new data-centre applications above 5 MW north of Taoyuan",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Taiwan (national)",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power"
+      ],
+      "country": "TW",
+      "date": "2023-09-01",
+      "key_terms": [
+        "Taipower in September 2023 suspended new applications for data centers with electricity demand exceeding 5 megawatts (MW) north of Taoyuan"
+      ],
+      "summary": "Taipei Times reported on 16 July 2026 that state-run Taiwan Power Co suspended new applications for data centres above 5 MW north of Taoyuan in September 2023, fearing a transmission bottleneck. The paper calls it a ban and reports that the Minister of Economic Affairs said the central government is willing to relax it, with new data centres preferably near power plants. This is a utility measure reported by the press; no Taipower notice was found, and the exact day in September 2023 is not given.",
+      "source_url": "https://www.taipeitimes.com/News/biz/archives/2026/07/16/2003860797",
+      "source_title": "Taipei Times — Taipower backs AI data center plans (16 July 2026)",
+      "resources": [
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2024/08/18/2003822409",
+          "title": "Taipei Times (18 August 2024): Taipower chairman says new northern data centres above 5 MW would not be provided with power"
+        }
+      ],
+      "community_benefits_framework": false,
+      "source_lang": "en",
+      "captured_at": "2026-12-18",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Taipower in September 2023 suspended new applications for data centers with electricity demand exceeding 5 megawatts (MW) north of Taoyuan",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/07/16/2003860797",
+              "title": "Taipei Times — Taipower backs AI data center plans (16 July 2026)",
+              "quote": "Taipower in September 2023 suspended new applications for data centers with electricity demand exceeding 5 megawatts (MW) north of Taoyuan",
               "published_at": null
             }
           ]
