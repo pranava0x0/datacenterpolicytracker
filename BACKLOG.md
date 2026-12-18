@@ -43,10 +43,7 @@ behind it unblocks.
    to leave each run's PR open for review. Auto-merge keeps the site current
    and the review ledger moving. PR-only is safer editorially, but unmerged
    runs repeat each other's units, because the ledger lives on `main`. **high**
-3. **Moratorium lifecycle.** No `expired` / `lapsed` status exists, so a
-   lapsed six-month pause still counts as `enacted` in the stat tiles. The
-   queue now derives end dates from `duration_months`, and 4 have passed
-   (Indio CA, St. Charles MO, Larimer County CO, Athens-Clarke GA). **medium**
+3. **Moratorium lifecycle.** DECIDED 2026-12-18 (owner): add curated `ends_on` plus an `expired` status, each end date taken from the record's own source, so lapsed pauses stop counting as enacted. Thread E implements (schema.py, app.js mirrors, Home toplines, `test_home_card_numbers_match_their_tab`). Four already past: Indio CA, St. Charles MO, Larimer County CO, Athens-Clarke GA. **medium**
 4. **Cancelled projects.** `Project.status` has no `cancelled`. QTS Prince
    William Digital Gateway (appeal withdrawn 2026-07-02) is the precedent
    case, and Microsoft Caledonia WI (pulled Oct 2025) is another. **low**
