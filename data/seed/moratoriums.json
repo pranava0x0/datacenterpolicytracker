@@ -3701,8 +3701,8 @@
       "status": "enacted",
       "enacted_date": "2026-06-17",
       "effective_date": "2026-06-17",
-      "duration_months": 6,
-      "duration_description": "180 days, expiring December 23, 2026 or upon adoption of amended ordinance, whichever comes first. This is the county's SECOND data center moratorium: a first 180-day pause ran May 12, 2025 – Nov. 2025 while the original data center ordinance was drafted and adopted (Dec. 2025); this second pause reopens that ordinance for revision after two large campuses (Project Peach, Project Sail) were approved under it.",
+      "duration_months": 7,
+      "duration_description": "Originally 180 days, expiring December 23, 2026 or upon adoption of an amended ordinance. Extended to Feb. 2, 2027 (Newnan Times-Herald, Dec 3, 2026; the article does not state the vote date). This is the county's SECOND data center moratorium: a first 180-day pause ran May 12, 2025 – Nov. 2025 while the original data center ordinance was drafted and adopted (Dec. 2025); this second pause reopens that ordinance for revision after two large campuses (Project Peach, Project Sail) were approved under it.",
       "power_threshold_mw": null,
       "key_reasons": [
         "energy",
@@ -3710,19 +3710,23 @@
         "noise",
         "equity"
       ],
-      "summary": "The Coweta County Board of Commissioners unanimously approved a second 180-day data center moratorium on June 17, 2026, halting acceptance of new permit, rezoning, conditional-use and variance applications and public hearings related to data centers while the county revisits its 2025 data center ordinance. Commissioners cited a desire to review on-site power generation requirements and consider limits on the number of data centers countywide. Five already-proposed data centers retain vested rights under state law and are exempt from the pause, which expires December 23, 2026 or when amended ordinance language is adopted.",
+      "summary": "The Coweta County Board of Commissioners unanimously approved a second 180-day data center moratorium on June 17, 2026, halting acceptance of new permit, rezoning, conditional-use and variance applications and public hearings related to data centers while the county revisits its 2025 data center ordinance. Commissioners cited a desire to review on-site power generation requirements and consider limits on the number of data centers countywide. Five already-proposed data centers retain vested rights under state law and are exempt from the pause, which expires December 23, 2026 or when amended ordinance language is adopted. The Newnan Times-Herald reported on Dec 3, 2026 that the board voted to extend the moratorium until Feb. 2, 2027; Commissioner Bob Blackburn had proposed March 16, 2027.",
       "source_url": "https://www.times-herald.com/news/commissioners-approve-180-day-data-center-moratorium/article_29dd50b8-88fb-4424-98d9-9d87abfb4588.html",
       "source_title": "Newnan Times-Herald — Commissioners approve 180-day data center moratorium",
       "resources": [
         {
           "url": "https://www.wsbtv.com/news/local/coweta-county/our-doorstep-coweta-county-passes-180-day-moratorium-data-center-proposals-after-2-approved/NEHIXSMQEVEZPFKA4K4IWSEQ24/",
           "title": "WSB-TV — 'On our doorstep': Coweta County passes 180-day moratorium on data center proposals (first moratorium, May 2025)"
+        },
+        {
+          "url": "https://www.times-herald.com/news/data-center-moratorium-extended-into-2027/article_9a091a76-539c-4e32-bf0d-d8cce47375bd.html",
+          "title": "Newnan Times-Herald — Data center moratorium extended into 2027 (Dec 3, 2026)"
         }
       ],
       "enacted_by": "Board of Commissioners",
       "city_council_vote": "Unanimous",
       "session": "2026",
-      "captured_at": "2026-08-24"
+      "captured_at": "2026-12-18"
     },
     {
       "id": "augusta-ga-2026-06",
@@ -7225,9 +7229,9 @@
       "status": "enacted",
       "enacted_date": "2026-10-20",
       "effective_date": "2026-10-20",
-      "captured_at": "2026-11-04",
+      "captured_at": "2026-12-18",
       "enacted_by": "City Council",
-      "duration_description": "45 days initially; extensions require further council action.",
+      "duration_description": "45 days initially; on December 1, 2026 the City Council extended it (the city's page does not state the length or new expiration date).",
       "key_reasons": [
         "energy",
         "water",
@@ -7235,13 +7239,17 @@
         "noise"
       ],
       "session": "2026",
-      "summary": "Hayward City Council voted unanimously on October 20, 2026 to impose an immediate 45-day moratorium on approval of new data centers and expansions of existing data centers while staff studies their impacts and potential regulations. The ordinance allows renewals of valid business licenses and building permits for existing or approved facilities; a two-year pause would require extensions.",
+      "summary": "Hayward City Council voted unanimously on October 20, 2026 to impose an immediate 45-day moratorium on approval of new data centers and expansions of existing data centers while staff studies their impacts and potential regulations. The ordinance allows renewals of valid business licenses and building permits for existing or approved facilities; a two-year pause would require extensions. On December 1, 2026 the City Council extended the moratorium.",
       "source_url": "https://www.hayward-ca.gov/discover/news/oct26/hayward-city-council-enacts-immediate-moratorium-new-data-centers",
       "source_title": "City of Hayward — Council enacts immediate moratorium on new data centers",
       "resources": [
         {
           "url": "https://hayward.legistar.com/View.ashx?M=F&ID=16071529&GUID=8E34E177-EBE9-481E-84FB-7FEEF9061D48",
           "title": "Hayward Council LB 26-015 — Attachment II urgency ordinance, sections 5–6 and 10"
+        },
+        {
+          "url": "https://hayward-ca.gov/business/for-developers/data-center-development-applications",
+          "title": "City of Hayward — Data Center Development Applications (December 1, 2026 extension)"
         }
       ]
     },

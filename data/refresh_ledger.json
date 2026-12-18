@@ -546,21 +546,21 @@
     },
     "state:AZ": {
       "last_check": {
-        "date": "2026-12-16",
-        "summary": "Pima: KVOA Dec 15 2026 says supervisors voted 4-1 to approve Ordinance No. 2026-11 (data center zoning standards); added to moratorium summary. No extension hearing reported; moratorium ends ~Jan 20 2027 (derived follow-up Jan 22). Ordinance filed as Policy lead."
+        "date": "2026-12-18",
+        "summary": "ACC voted 3-2 on Dec 17 2026 to approve an amended APS rate plan (KTAR, AZFamily, Dec 18); effective Jan 1 2027. No written decision on azcc.gov news yet; status kept pending."
       },
       "follow_ups": [
         {
-          "due": "2026-12-18",
-          "what": "ACC vote on the APS rate case ROO at the Dec 17 open meeting (az-acc-aps-rate-case-2025)"
+          "due": "2027-01-05",
+          "what": "APS rate case (az-acc-aps-rate-case-2025): fetch the written decision on docket E-01345A-25-0105 and set status/decided_date/effective_date"
         }
       ]
     },
     "state:CA": {
       "follow_ups": [
         {
-          "due": "2026-12-18",
-          "what": "Hayward (hayward-ca-2026-10): Dec 1 extension vote outcome; Dublin moratorium vote date."
+          "due": "2026-12-28",
+          "what": "Hayward (hayward-ca-2026-10): extension length and new expiration from the Dec 1 extension ordinance (Legistar ID 7400268); Dublin moratorium vote date"
         },
         {
           "due": "2027-08-23",
@@ -580,8 +580,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-15",
-        "summary": "Hayward: city data-center page still lists the Dec 1 extension meeting as upcoming; outcome not posted. Dublin not checked."
+        "date": "2026-12-18",
+        "summary": "Hayward: city page says council extended the moratorium on Dec 1 2026; length/new end not stated (Legistar 403). Record updated. Dublin not reached."
       },
       "last_reviewed": "2026-11-23",
       "summary": "Checked new CA local moratoriums since Nov 9: added San Jose (Nov 17 unanimous, lapses when standards take effect; San José Spotlight). Pittsburg (no meeting date), Moreno Valley and Dixon (blocked/aggregator) filed as leads. CA bills already recorded in_effect; resolved stale Oakland/Escondido and SB lead."
@@ -604,6 +604,10 @@
       "last_check": {
         "date": "2026-12-17",
         "summary": "2026-12-17: Archuleta: Resolution 2026-47 ran to Dec 15 2026 per a search snippet of the June 16 proceedings; an extension (reported Resolution 26-12-01754, Dec 8, to June 16 2027) appears only in a newsletter aggregator. archuletacounty.gov PDFs sit behind a bot check; no Pagosa Sun story found. Not recorded."
+      },
+      "blocked": {
+        "date": "2026-12-18",
+        "reason": "Archuleta County: Pagosa Sun (Jun 17) confirms the term ends Dec. 15 'unless terminated or extended by a resolution from the BoCC'; no fetchable source for the reported Dec 8 extension (Resolution 26-12-01754) and no Pagosa Sun December story. Unblock with the BoCC Dec 8 proceedings or a Pagosa Sun story."
       }
     },
     "state:DE": {
@@ -623,8 +627,8 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2026-12-18",
-          "what": "Forest Park (forest-park-ga-2026-08): Nov 16 minutes for TA-2026-04; Garden City (garden-city-ga-2026-06): ordinance adopted or moratorium lapsed Dec 15?; Savannah (savannah-ga-2026-08): Dec 10 extension vote outcome."
+          "due": "2026-12-21",
+          "what": "Savannah (savannah-ga-2026-08): Dec 10 extension vote outcome; Garden City (garden-city-ga-2026-06): ordinance or lapse Dec 15; Forest Park Nov 16 minutes"
         },
         {
           "due": "2026-12-22",
@@ -633,13 +637,17 @@
         {
           "due": "2027-01-01",
           "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
+        },
+        {
+          "due": "2027-02-03",
+          "what": "Coweta County (coweta-county-ga-2026-06): moratorium extended to Feb 2 2027 — lapsed, extended again, or replaced by amended ordinance? Also the Jan 12 2027 special election on banning data centers."
         }
       ],
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-17",
-        "summary": "2026-12-17: Coweta: Times-Herald 'Data center moratorium extended into 2027' (paywalled; meta description: commissioners 'extended the county's data center development moratorium into 2027') gives no vote date or end date on a fetchable page. Not recorded; needs the county's Dec 1 minutes or the adopted resolution."
+        "date": "2026-12-18",
+        "summary": "Coweta: Times-Herald (Dec 3) says commissioners voted to extend the moratorium until Feb. 2, 2027; record updated (vote date not stated). Savannah: WTOC Dec 8 preview of a Dec 10 extension vote found, no outcome report. Forest Park, Garden City not reached."
       },
       "blocked": {
         "date": "2026-12-10",
@@ -759,13 +767,13 @@
     },
     "state:MN": {
       "last_check": {
-        "date": "2026-11-25",
-        "summary": "Minneapolis: override of Frey's veto failed 7-5 on Nov 20 (KSTP, CBS); moratorium lapsed Nov 21 with no replacement rules; earliest new regulations Dec 17"
+        "date": "2026-12-18",
+        "summary": "Minneapolis: city data-centers page still says council 'is expected to consider it on Dec. 17'; only secondary outlets (MinneapoliMedia, ByteWire) report a 12-0 Dec 17 vote. No change."
       },
       "follow_ups": [
         {
-          "due": "2026-12-18",
-          "what": "Minneapolis: did the council adopt fast-tracked data center regulations at its Dec 17 meeting?"
+          "due": "2026-12-23",
+          "what": "Minneapolis: confirm Dec 17 council vote on the revised data center ordinance and mayoral action from the city's page or MPR/Star Tribune"
         }
       ]
     },
@@ -805,8 +813,8 @@
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
       "blocked": {
-        "date": "2026-12-11",
-        "reason": "nc-ncuc-duke-settlement-2026: NCUC eDockets ViewFile c9a8c860-… still 403 from cloud (curl and WebFetch) on 2026-12-11. Unblock: fetch the E-7 Sub 1329 order from a non-cloud network or a mirror (Duke filing, NCPS/NC AG copy)."
+        "date": "2026-12-18",
+        "reason": "Vance County: 30-day extension expired Dec 13 (WIZS Nov). No December WIZS or Henderson Dispatch story on a further extension or lapse. Unblock with the commissioners' December minutes/agenda."
       }
     },
     "state:NE": {
