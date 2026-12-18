@@ -591,6 +591,12 @@ agreements, and companies' own published community plans.
   from an undated event ("1 year after the proposed rule") gets no entry until
   that event is on the record. Home lists them under Coming up as type
   "Deadline" so they never read as a scheduled meeting.
+- **Federal bill text: take it from govinfo.gov** (`BILLS-<congress>hr<n>enr`
+  HTML), which `scripts/probe.py` reads whole. congress.gov and ferc.gov answer
+  automated fetches with a bot challenge, and law-firm summaries were wrong on
+  BAAJA twice (the vehicle bill; "EIA-861, no deadline" when sec. 2114 sets
+  one). A deadline worded "90 days before the first April 1 after enactment"
+  is still computable from `date`.
 - **The state modal lives inside the Pledge view.** `openStatePanel()` called
   while another view is active opens an invisible modal. e2e tests must
   `activateView('ratepayer')` first. The `#state/XX` deep link already does.
