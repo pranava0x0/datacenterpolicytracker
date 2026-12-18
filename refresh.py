@@ -839,6 +839,15 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
                     "date": u.date.isoformat(), "type": "Site", "subtype": u.kind, "title": u.title,
                     "place": _place(p.city, p.state), "target": {"kind": "site", "id": p.id},
                 })
+    # A law's own deadlines (BAAJA, 2026-12-18): due by, not announced for.
+    for pol in policies:
+        for d in pol.deadlines or []:
+            if d.date >= today:
+                upcoming.append({
+                    "date": d.date.isoformat(), "date_kind": "deadline", "type": "Deadline",
+                    "title": f"{d.authority}: {d.title}",
+                    "place": "", "target": {"kind": "policy", "id": pol.id},
+                })
     # Moratorium end dates are NOT listed: duration_months is often a
     # rounded "45 days" or "through Oct 16", so start + N months invents a
     # deadline (Codex on #63: Cleveland, Vance County). They return when the

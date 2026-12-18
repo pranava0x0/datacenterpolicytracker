@@ -2278,6 +2278,23 @@ PolicyScope = Literal[
 ]
 
 
+class PolicyDeadline(_StrictBase):
+    """A date the instrument itself sets for a later step (2026-12-18, BAAJA).
+
+    It is a deadline in the text, not an announced date: the agency may act
+    earlier, late, or not at all. `date` is computed from the record's own
+    `date` and `quote`; `quote` is verbatim from the policy's `source_url`.
+    A step whose deadline runs from an undated event ("one year after the
+    proposed rule") gets no entry until that event is on the record.
+    """
+
+    date: Date
+    title: str = Field(min_length=1, max_length=120, description="The step that is due, plain English.")
+    authority: str = Field(min_length=1, description="The body the text directs (FERC, DOE).")
+    quote: str = Field(min_length=1, description="The deadline language, verbatim from source_url.")
+    section: Optional[str] = Field(default=None, description="Section of the instrument ('Sec. 2107').")
+
+
 class Policy(_EvidenceRecord):
     """A policy, agreement or plan that sets terms for data-center development.
 
@@ -2368,6 +2385,10 @@ class Policy(_EvidenceRecord):
         "benefits were actually paid / awarded / built. Same rules as "
         "Claim.delivered: absent = not yet assessed, never implied delivery.",
     )
+    deadlines: Optional[list[PolicyDeadline]] = Field(
+        default=None,
+        description="Dates the instrument sets for later steps; shown under Home's Coming up as deadlines.",
+    )
     related: list[RecordRef] = Field(
         default_factory=list,
         description="Typed links to other records (v7). Store one direction only; links.json derives the reverse.",
@@ -2452,6 +2473,9 @@ class Policy(_EvidenceRecord):
         # way it is the company's own words, so it must name the company.
         # Delivery is assessable only for something that promised a benefit
         # and is in force — a failed or proposed deal has nothing to deliver.
+        for d in self.deadlines or []:
+            if self.date is None or d.date <= self.date:
+                raise ValueError(f"policy {self.id!r}: a deadline falls after the policy's own date")
         if self.delivered is not None and self.status != "in_effect":
             raise ValueError(f"policy {self.id!r}: only an in-effect record can carry `delivered`")
         if self.agreement_features is not None:

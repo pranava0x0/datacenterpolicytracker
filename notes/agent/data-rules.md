@@ -584,6 +584,13 @@ agreements, and companies' own published community plans.
   whose *values* are checked against styles.css (the RATE_CASE_BADGE_CLASS
   lesson). The payload is promise-memoized (tab + state panel both load it)
   and never on first paint. The state panel now has **six** sections.
+- **`Policy.deadlines` are dates the text sets, not announced dates**
+  (2026-12-18, for BAAJA). Each carries the verbatim deadline language
+  (`quote`) from `source_url`; the date is computed from the policy's own
+  `date` ("not later than 90 days after the date of enactment"). A step timed
+  from an undated event ("1 year after the proposed rule") gets no entry until
+  that event is on the record. Home lists them under Coming up as type
+  "Deadline" so they never read as a scheduled meeting.
 - **The state modal lives inside the Pledge view.** `openStatePanel()` called
   while another view is active opens an invisible modal. e2e tests must
   `activateView('ratepayer')` first. The `#state/XX` deep link already does.

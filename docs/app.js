@@ -4528,6 +4528,20 @@ function showPolicyDetail(p) {
   terms.replaceChildren(...(p.key_terms || []).map((t) => el("li", null, t)));
 
 
+  // A deadline the text sets, not a date the agency has announced.
+  const dl = document.getElementById("pd-deadlines");
+  if (dl) {
+    const items = (p.deadlines || []).map((d) => {
+      const li = el("li");
+      const t = el("time", null, formatAsOf(d.date));
+      t.setAttribute("datetime", d.date);
+      li.append(t, ` · ${d.authority}: ${d.title}. `, el("q", null, d.quote), d.section ? ` (${d.section})` : "");
+      return li;
+    });
+    document.getElementById("pd-deadlines-list").replaceChildren(...items);
+    dl.hidden = !items.length;
+  }
+
   const res = document.getElementById("pd-resources-list");
   res.replaceChildren(_linkLi(p.source_url, p.source_title));
   for (const r of p.resources || []) res.append(_linkLi(r.url, r.title));
