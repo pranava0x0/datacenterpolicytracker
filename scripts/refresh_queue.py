@@ -73,14 +73,21 @@ APP_JS = ROOT / "docs" / "app.js"
 # country (v6): every international record for one country (or "EU"). The
 # unattended routine adds only from English-language sources there; the rest
 # become BACKLOG leads (owner decision 2026-10-19, SPEC_INTERNATIONAL.md).
-TARGET_DAYS = {"site": 90, "state": 120, "company": 30, "country": 120}
+# federal: the agency and White House watch units in data/federal_watch.json
+# (FERC, DOE, EIA, executive actions). Monthly, because BAAJA put several
+# federal clocks into motion and agencies move between state reviews.
+TARGET_DAYS = {"site": 90, "state": 120, "company": 30, "country": 120, "federal": 30}
 # A unit parked with `--mark KEY --blocked` (dead source, nothing citable) drops out of
 # run_plan for this long, so one stuck unit cannot take the front of every run.
 BLOCKED_COOLDOWN_DAYS = 14
-KIND_ORDER = {"site": 0, "state": 1, "company": 2, "country": 3}
+KIND_ORDER = {"site": 0, "state": 1, "company": 2, "country": 3, "federal": 4}
 START = "<!-- refresh-queue:start -->"
 END = "<!-- refresh-queue:end -->"
 FEDERAL = "US"
+FEDERAL_WATCH = ROOT / "data" / "federal_watch.json"
+# A statutory clock is surfaced this long before it runs out, then again the
+# day after, so a missed or slipped deadline is recorded rather than assumed.
+DEADLINE_LEAD_DAYS = 14
 
 
 def _load(name: str, key: str) -> list[dict]:
@@ -109,6 +116,8 @@ class Unit:
     follow_ups: list[dict] = field(default_factory=list)
     last_check: Optional[dict] = None
     blocked: Optional[dict] = None  # {date, reason}: stuck on a source; see BLOCKED_COOLDOWN_DAYS
+    sources: list[dict] = field(default_factory=list)  # federal units: first-party pages to open
+    look_for: str = ""  # federal units: what a review is watching for
 
     def is_blocked(self, today: date) -> bool:
         if not self.blocked:
@@ -209,7 +218,26 @@ def derive_units() -> dict[str, Unit]:
             f"country:{c['code']}", "country", f"{c['code']} (international)",
             date.fromisoformat(c["last_reviewed"]), owned,
         )
+    for key, w in load_federal_watch()["units"].items():
+        units[key] = Unit(key, "federal", w["label"], None, {}, sources=w["sources"], look_for=w["look_for"])
     return units
+
+
+def load_federal_watch() -> dict:
+    return json.loads(FEDERAL_WATCH.read_text())
+
+
+def federal_deadlines() -> list[dict]:
+    """Each configured deadline with its computed date, from the dated event it runs from."""
+    watch = load_federal_watch()
+    out = []
+    for d in watch["deadlines"]:
+        ev = watch["events"][d["from"]]
+        start = date.fromisoformat(ev["date"])
+        plus = d["plus"]
+        end = _add_months(start, plus["months"]) if "months" in plus else start + timedelta(days=plus["days"])
+        out.append({**d, "date": end, "verified": ev["verified"]})
+    return out
 
 
 def _add_months(d: date, months: int) -> date:
@@ -236,6 +264,24 @@ def derived_follow_ups() -> dict[str, list[dict]]:
                             "and the next announced step",
                     "derived": True,
                 })
+    ledger_units = load_ledger()["units"]
+    for dl in federal_deadlines():
+        entry = ledger_units.get(dl["unit"], {})
+        seen = [date.fromisoformat(x) for x in
+                (entry.get("last_reviewed"), (entry.get("last_check") or {}).get("date")) if x]
+        note = "" if dl["verified"] else " (date computed from an unverified enactment date)"
+        for due, what in (
+            (dl["date"] - timedelta(days=DEADLINE_LEAD_DAYS),
+             f"{dl['what']}; deadline {dl['date']}, not an announced date{note}. Check whether it "
+             "has been issued early or has slipped"),
+            (dl["date"] + timedelta(days=1),
+             f"{dl['what']}; the {dl['date']} deadline has passed. Record what was issued, or that "
+             "nothing was"),
+        ):
+            # Handled once the unit was reviewed or checked on or after the due date.
+            if not any(s_ >= due for s_ in seen):
+                out.setdefault(dl["unit"], []).append(
+                    {"due": due.isoformat(), "what": what, "derived": True})
     for m in _load("moratoriums.json", "moratoriums"):
         start = m.get("effective_date") or m.get("enacted_date")
         if m["status"] != "enacted" or not m.get("duration_months") or not start:
@@ -330,7 +376,9 @@ def run_plan(units: dict[str, Unit], today: date, n: int) -> list[tuple[Unit, st
                for k in TARGET_DAYS}
     alt = ("state", "company") if today.toordinal() % 2 else ("company", "state")
     # country (v6) takes one slot per cycle, after the US kinds.
-    rhythm = ["site", alt[0], "site", alt[1], "country"]
+    # federal (BAAJA clocks) follows the first state or company, so it makes a
+    # normal run of three or more units.
+    rhythm = ["site", alt[0], "federal", "site", alt[1], "country"]
     assert set(rhythm) == set(TARGET_DAYS), "every unit kind needs a slot in the rhythm"
     plan = due[:n]
     while len(plan) < n:
@@ -371,13 +419,15 @@ def unit_json(u: Unit, why: str, today: date) -> dict:
         "due_follow_ups": u.due_follow_ups(today),
         "upcoming_follow_ups": [f for f in u.follow_ups if f not in u.due_follow_ups(today)],
         "records": u.records,
+        "sources": u.sources or None,
+        "look_for": u.look_for or None,
         "backlog_leads": backlog_leads(u.key) or None,
     }
 
 
 def coverage_line(units: dict[str, Unit], today: date) -> str:
     parts = []
-    for kind in ("site", "company", "state"):
+    for kind in ("site", "company", "state", "federal"):
         us = [u for u in units.values() if u.kind == kind]
         fresh = sum(
             1 for u in us
@@ -412,7 +462,7 @@ def render_backlog_block(units: dict[str, Unit], today: date) -> str:
     lines += ["", "**Next run works through**", ""]
     for i, (u, why) in enumerate(plan, 1):
         lines.append(f"{i}. `{u.key}` ({u.label}): {why}")
-    for kind, n in (("site", 6), ("state", 4), ("company", 4)):
+    for kind, n in (("site", 6), ("state", 4), ("company", 4), ("federal", 4)):
         queue = [t for t in order if t[0].kind == kind and t not in plan][:n]
         lines += ["", f"**Then, {kind if kind != 'company' else 'companie'}s**", "",
                   "| Unit | What | Why now |", "|---|---|---|"]

@@ -205,6 +205,22 @@ Check each of these; skip what no source covers:
    Checklist". Record any others as leads under the company in BACKLOG.md §3.
 3. New verbatim company-level Claims. Bump `last_reviewed` in companies.json.
 
+### 2e. Federal review: `federal:ferc`, `federal:doe`, `federal:eia`, `federal:white-house`
+Config is `data/federal_watch.json`; `--unit <key>` prints its `sources` and
+`look_for`. Monthly cadence.
+1. Open each listed source (first-party only: ferc.gov / eLibrary, energy.gov,
+   eia.gov, federalregister.gov, whitehouse.gov, congress.gov) and look for
+   what `look_for` names, newer than the unit's `last_reviewed`.
+2. Statutory clocks (BAAJA FERC NOPR, DOE program, etc.) arrive as derived
+   follow-ups: "deadline, not an announced date". Record what was issued, or
+   that nothing was. A deadline passing is not news; the agency's own notice
+   is. Mark with `--mark federal:<x>` (a review or `--followups-only` check
+   clears it).
+3. New federal orders, rules or dockets go in as `Policy` / `Tariff` records
+   with `scope: federal` (they land in `state:US`), quoted verbatim from the
+   agency's page. Anything uncertain becomes a lead under `#### federal:<x>`.
+   Do not add or edit a BAAJA statute record here; that is a curated task.
+
 ## 3. Editorial rules (each one has burned this project)
 
 - **`country:XX` units (international, v6) — English sources only.** Records
