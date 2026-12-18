@@ -910,7 +910,7 @@ const DEFAULT_VIEW =
 const STATE_DEEP_LINK = /^#state\/[A-Za-z]{2}$/;
 const ELECTION_DEEP_LINK = /^#elections\/([a-z0-9-]+)$/;
 // #country/IE opens a country page inside the International view.
-const COUNTRY_DEEP_LINK = /^#country\/[A-Za-z]{2}$/;
+const COUNTRY_DEEP_LINK = /^#country\/[A-Za-z]{2}(\/[A-Za-z0-9._-]+)?$/;
 
 // Scroll a tab button into the visible portion of the tabbar. Called both
 // synchronously (on tab click) and deferred (on page-load) so the active tab
@@ -1126,19 +1126,21 @@ async function openRecordRoute(prefix, rawId) {
   };
   // A non-US site or policy lives in international.json; its home is the
   // country page, not the US Sites or Policy tab (Codex review of #137).
-  if (prefix === "site" || prefix === "policy") {
+  if (["site", "policy", "moratorium", "ratecase"].includes(prefix)) {
     const gen0 = state.navGen;
     try {
-      const usList = prefix === "site"
-        ? (await loadProjectData(), state.projects)
-        : (await loadPoliciesData(), state.policies);
+      const usList = prefix === "site" ? (await loadProjectData(), state.projects)
+        : prefix === "policy" ? (await loadPoliciesData(), state.policies)
+        : prefix === "moratorium" ? (await loadMoratoriumsData(), state.moratoriums)
+        : (await loadTariffsData(), state.rateCases);
       if (!(usList || []).some((x) => x.id === id)) {
         const intl = await loadInternationalData();
-        const rec = (prefix === "site" ? intl.projects : intl.policies || []).find((x) => x.id === id);
+        const pool = { site: intl.projects, policy: intl.policies, moratorium: intl.moratoriums, ratecase: intl.rate_cases }[prefix];
+        const rec = (pool || []).find((x) => x.id === id);
         if (rec && state.navGen === gen0) {
           setActiveSubtab("world", "countries");
           activateRoute("world");
-          openCountry(rec.country);
+          openCountry(rec.country, { focusId: id });
           return;
         }
       }
@@ -1241,10 +1243,10 @@ function _routeFromLocation(boot) {
     activateView("explorer");
   } else if (COUNTRY_DEEP_LINK.test(window.location.hash)) {
     // Read the code BEFORE activating: activateView rewrites the hash.
-    const code = window.location.hash.slice("#country/".length).toUpperCase();
+    const [code, focusId] = window.location.hash.slice("#country/".length).split("/");
     setActiveSubtab("world", "countries");
     activateView("world");
-    openCountry(code);
+    openCountry(code.toUpperCase(), { focusId: focusId ? decodeURIComponent(focusId) : null });
   } else if (ELECTION_DEEP_LINK.test(window.location.hash)) {
     const id = ELECTION_DEEP_LINK.exec(window.location.hash)[1];
     _pendingElectionId = id;
@@ -1681,7 +1683,7 @@ function claimSiteLinks(claim) {
   const projects = [...state.projects, ...(state.intl?.projects || [])];
   return claimProjectIds(claim).map(id => {
     const project = projects.find(p => p.id === id);
-    const href = project?.country && project.country !== "US" ? `#country/${project.country}` : `#site/${encodeURIComponent(id)}`;
+    const href = `#site/${encodeURIComponent(id)}`;
     return `<a href="${href}">${escapeHtml(project?.name || id)}</a>`;
   }).join(" · ");
 }
@@ -2886,7 +2888,13 @@ function renderRateCases() {
   const cases = all.filter((rc) => (!statusF || rc.status === statusF) && govLevelMatch("rate_case", rc));
   const rcMeta = document.getElementById("rc-meta");
   if (rcMeta) rcMeta.textContent = `${cases.length} of ${all.length} proceedings`;
-  for (const rc of cases) {
+  // Phones page the list (it ran ~12 screens); a case a reader was sent to
+  // always renders, so a deep link never lands on a "Show more" button.
+  const rcKey = `${statusF}|${state.govLevel || ""}`;
+  let rcShown = phonePageSize("ratecases", cases.length, RATE_CASE_PHONE_PAGE, rcKey);
+  const rcTargetAt = state.rcTarget ? cases.findIndex((rc) => rc.id === state.rcTarget) : -1;
+  if (rcTargetAt >= rcShown) rcShown = rcTargetAt + 1;
+  for (const rc of cases.slice(0, rcShown)) {
     const li = el("li", "rc-item");
     li.id = `rc-${rc.id}`;
     // A re-render must keep the case a reader was sent to flagged (the list
@@ -2980,6 +2988,15 @@ function renderRateCases() {
   }
   if (!cases.length) {
     list.append(el("li", "rc-item rc-item--empty", "No proceedings loaded."));
+  }
+  if (rcShown < cases.length) {
+    list.append(
+      showMoreControl("li", cases.length - rcShown, RATE_CASE_PHONE_PAGE, () => {
+        phonePageMore("ratecases", RATE_CASE_PHONE_PAGE);
+        renderRateCases();
+        focusNth(document.getElementById("rate-cases-list"), rcShown);
+      })
+    );
   }
 }
 
@@ -3256,7 +3273,11 @@ function renderTariffsTable() {
     return;
   }
 
-  for (const t of rows) {
+  const tKey = ["tariff-status-filter", "tariff-state-filter", "tariff-element-filter"]
+    .map((id) => document.getElementById(id)?.value || "")
+    .join("|") + `|${state.govLevel || ""}`;
+  const tShown = phonePageSize("tariffs", rows.length, TARIFF_PHONE_PAGE, tKey);
+  for (const t of rows.slice(0, tShown)) {
     const tr = document.createElement("tr");
     tr.className = `tariff-status-${t.status}`;
     const minLoad = t.min_load_mw != null ? `${t.min_load_mw.toLocaleString()} MW` : "—";
@@ -3292,6 +3313,15 @@ function renderTariffsTable() {
       }
     });
     tbody.appendChild(tr);
+  }
+  if (tShown < rows.length) {
+    tbody.appendChild(
+      showMoreControl("tr", rows.length - tShown, TARIFF_PHONE_PAGE, () => {
+        phonePageMore("tariffs", TARIFF_PHONE_PAGE);
+        renderTariffsTable();
+        focusNth(tbody, tShown);
+      }, 6)
+    );
   }
 }
 
@@ -7836,6 +7866,8 @@ function sortProjects(items, sortKey) {
 }
 
 const SITES_PAGE = 20;
+const RATE_CASE_PHONE_PAGE = 10;
+const TARIFF_PHONE_PAGE = 15;
 const SITES_PAGED_QUERY = "(max-width: 700px)";
 
 // Phone paging (#79): how many of `total` rows to render for list `key`.
@@ -7877,6 +7909,8 @@ if (window.matchMedia) {
     if (state.explorerLoaded) renderProjectList();
     if (state.moratoriums && state.moratoriums.length) renderMoratoriumsView();
     if (document.getElementById("rp-scorecard")?.children.length) renderRatepayerScorecard();
+    if (state.tariffs && state.tariffs.length && document.getElementById("tariffs-tbody")?.children.length) renderTariffsTable();
+    if (state.rateCases && state.rateCases.length && document.getElementById("rate-cases-list")?.children.length) renderRateCases();
     if (state.activeView === "benefits" && benefitsPane() === "agreements" && state.policies.length) renderAgreementsView();
   });
 }
@@ -10824,6 +10858,21 @@ function countryName(code) {
   return COUNTRY_NAMES[code] || SUPRANATIONAL_NAMES[code] || code;
 }
 
+// Level of government, one vocabulary across records that name it three ways
+// (policy.scope, rate_case.jurisdiction_level, moratorium.jurisdiction_type).
+const INTL_LEVEL_LABELS = { national: "National", regional: "State or province", local: "Local", supranational: "EU-wide" };
+function intlLevel(r) {
+  const v = r.scope || r.jurisdiction_level || r.jurisdiction_type || "";
+  if (v === "supranational") return "supranational";
+  if (v === "state" || v === "province" || v === "regional") return "regional";
+  if (v === "city" || v === "county" || v === "local" || v === "municipal") return "local";
+  return v === "national" || v === "federal" ? "national" : "";
+}
+function intlLevelChip(r) {
+  const lv = intlLevel(r);
+  return lv ? el("span", `cba-kind intl-level intl-level--${lv}`, INTL_LEVEL_LABELS[lv]) : null;
+}
+
 function intlPlace(r) {
   const bits = [r.locality, SUBDIVISION_NAMES[r.subdivision], countryName(r.country)];
   return [...new Set(bits.filter(Boolean))].join(", ");
@@ -10934,6 +10983,7 @@ function intlPolicyCard(p, hTag = "h3") {
   head.append(
     el("span", `badge ${POLICY_STATUS_BADGE_CLASS[p.status] || ""}`, POLICY_STATUS_LABELS[p.status] || p.status),
     el("span", "cba-kind", POLICY_INSTRUMENT_LABELS[p.instrument] || p.instrument),
+    ...[intlLevelChip(p)].filter(Boolean),
     el(hTag, "cba-title", p.title),
     el("p", "cba-facts", [intlPlace(p), p.date ? formatAsOf(p.date) : "Date not stated", p.identifier].filter(Boolean).join(" · "))
   );
@@ -10963,6 +11013,7 @@ function intlPauseCard(m, hTag = "h3") {
   head.append(
     el("span", `badge badge-moratorium-status-${effectiveStatus(m)}`, status),
     el("span", `cba-kind world-formality world-formality-${m.formality || "formal"}`, MORATORIUM_FORMALITY_LABELS[m.formality || "formal"]),
+    ...[intlLevelChip(m)].filter(Boolean),
     el(hTag, "cba-title", `${m.jurisdiction}: data center pause`),
     el("p", "cba-facts", [intlPlace(m), m.enacted_date ? formatAsOf(m.enacted_date) : "Date not stated", m.duration_description].filter(Boolean).join(" · "))
   );
@@ -11042,6 +11093,7 @@ function intlRateCaseCard(rc, hTag = "h3") {
   head.append(
     el("span", "badge " + (RATE_CASE_BADGE_CLASS[rc.status] || ""), RATE_CASE_STATUS_LABELS[rc.status] || rc.status),
     el("span", "cba-kind", RATE_CASE_TYPE_LABELS[rc.case_type] || rc.case_type),
+    ...[intlLevelChip(rc)].filter(Boolean),
     el(hTag, "cba-title", rc.title),
     el("p", "cba-facts", [intlPlace(rc), rc.regulator, rc.docket_number, rc.filed_date ? `filed ${formatAsOf(rc.filed_date)}` : null].filter(Boolean).join(" · "))
   );
@@ -11200,22 +11252,52 @@ function openWorldPrinciple(key) {
 }
 
 // The country page: a panel inside #view-world (deep link #country/XX).
-function openCountry(code, { push = false } = {}) {
+function openCountry(code, { push = false, focusId = null, refilter = false } = {}) {
   const d = state.intl;
   if (!d) {
     state.pendingCountry = code;
+    state.pendingFocusId = focusId;
     return;
   }
+  if (focusId == null && !refilter && state.pendingFocusId) focusId = state.pendingFocusId;
+  state.pendingFocusId = null;
   const c = d.countries.find((x) => x.code === code);
   if (!c) return;
-  const url = window.location.pathname + `#country/${code}`;
+  const hash = `#country/${code}` + (focusId ? `/${encodeURIComponent(focusId)}` : "");
+  const url = window.location.pathname + hash;
   if (push && !state._routing) history.pushState(null, "", url);
   // While routing, activateView has just rewritten the entry to #world;
   // put the country back (replace, never push).
-  else if (window.location.hash !== `#country/${code}`) history.replaceState(null, "", url);
+  else if (window.location.hash !== hash) history.replaceState(null, "", url);
   const rs = intlRecordsFor(code);
   const body = document.getElementById("world-country-body");
   const parts = [el("h3", "acc-title world-country-name", countryName(code)), el("p", "muted", countWords(rs))];
+  // Level filter (National / State or province / Local / EU-wide) for the
+  // three record kinds that carry a level; only when a country has more than
+  // one level, since a lone level filters nothing. A record a link points at
+  // always shows, whatever the filter.
+  const levelsPresent = [...new Set([...rs.policies, ...rs.moratoriums, ...rs.rateCases, ...rs.eu].map(intlLevel).filter(Boolean))];
+  if (state.intlLevelCountry !== code) { state.intlLevel = ""; state.intlLevelCountry = code; }
+  if (!levelsPresent.includes(state.intlLevel)) state.intlLevel = "";
+  const keep = (r) => !state.intlLevel || intlLevel(r) === state.intlLevel || r.id === focusId;
+  if (levelsPresent.length > 1) {
+    const bar = el("div", "mor-toggle intl-level-filter");
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Filter records by level of government");
+    for (const lv of ["", "national", "regional", "local", "supranational"]) {
+      if (lv && !levelsPresent.includes(lv)) continue;
+      const on = (state.intlLevel || "") === lv;
+      const b = el("button", "mor-toggle-btn" + (on ? " is-active" : ""), lv ? INTL_LEVEL_LABELS[lv] : "All");
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(on));
+      b.addEventListener("click", () => {
+        state.intlLevel = lv;
+        openCountry(code, { refilter: true });
+      });
+      bar.append(b);
+    }
+    parts.push(bar);
+  }
   // Every section renders, empty or not: "nothing recorded" is an answer,
   // and a missing heading reads as a coverage gap (spec: honest absence).
   const section = (title, items, render) => {
@@ -11230,12 +11312,12 @@ function openCountry(code, { push = false } = {}) {
     ol.append(...items.map((r) => render(r, "h5")));
     parts.push(ol);
   };
-  section("Rules and programmes", rs.policies, intlPolicyCard);
-  section("Pauses", rs.moratoriums, intlPauseCard);
-  section("Electricity rate cases", rs.rateCases, intlRateCaseCard);
+  section("Rules and programmes", rs.policies.filter(keep), intlPolicyCard);
+  section("Pauses", rs.moratoriums.filter(keep), intlPauseCard);
+  section("Electricity rate cases", rs.rateCases.filter(keep), intlRateCaseCard);
   section("Sites", rs.projects, intlSiteCard);
   section("Company statements", rs.statements, intlStatementCard);
-  if (EU_MEMBERS.includes(code)) section("EU rules that apply here", rs.eu, intlPolicyCard);
+  if (EU_MEMBERS.includes(code)) section("EU rules that apply here", rs.eu.filter(keep), intlPolicyCard);
   // Background after the records: readers come for the rules and sites.
   if (c.summary || c.context?.length) {
     const ul = el("ul", "world-context");
@@ -11269,6 +11351,19 @@ function openCountry(code, { push = false } = {}) {
   document.getElementById("world-panes").hidden = true;
   state.openCountry = code;
   state._countryPushed = push && !state._routing;
+  if (refilter) return;
+  // A record link lands on the record: open its fold, mark it, move focus.
+  const target = focusId && body.querySelector(`[data-id="${CSS.escape(focusId)}"]`);
+  if (target) {
+    const fold = target.querySelector("details");
+    if (fold) fold.open = true;
+    target.classList.add("is-target");
+    const head = target.querySelector("summary") || target;
+    if (!head.hasAttribute("tabindex") && head === target) target.tabIndex = -1;
+    head.focus({ preventScroll: true });
+    target.scrollIntoView({ block: "start" });
+    return;
+  }
   document.getElementById("world-country-back")?.focus({ preventScroll: true });
   document.getElementById("world-country").scrollIntoView({ block: "start" });
 }
@@ -11363,7 +11458,6 @@ function civicLink(text, href) {
   const a = el('a', '', text); a.href = href; return a;
 }
 function civicHref(r) {
-  if (r.country !== 'US' && r.kind !== 'company') return `#country/${r.country}`;
   return r.kind === 'election' ? `#elections/${r.id}` : recordHref(r.kind === 'agreement' ? 'policy' : r.kind, r.id);
 }
 function civicNormalize() {

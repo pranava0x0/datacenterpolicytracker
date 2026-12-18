@@ -54,3 +54,16 @@ def test_index_json_ld_date_matches_the_data() -> None:
     html_text = (DOCS / "index.html").read_text(encoding="utf-8")
     generated = json.loads((DOCS / "data" / "home.json").read_text(encoding="utf-8"))["generated_at"]
     assert f'"dateModified": "{generated}"' in html_text
+
+
+def test_link_check_workflow_is_report_only_and_first_party() -> None:
+    """The scheduled link check must never write seed data and may only use
+    GitHub's own actions (AGENTS.md: scan the advisory feed before adding more)."""
+    import re
+    from pathlib import Path
+
+    text = (Path(__file__).resolve().parent.parent / ".github/workflows/link-check.yml").read_text()
+    assert "--fix" not in re.sub(r"#.*", "", text)
+    assert "schedule:" in text and "contents: read" in text
+    for action in re.findall(r"uses:\s*([^@\s]+)@", text):
+        assert action.startswith("actions/"), action

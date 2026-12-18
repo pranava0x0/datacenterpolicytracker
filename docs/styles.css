@@ -7322,3 +7322,67 @@ details[open] > .pb-topic-toggle::before { transform: rotate(90deg); }
 .co-plan { padding: 12px 0; border-bottom: 1px solid var(--border); }
 .co-plan-title { font-size: var(--fs-md); text-align: left; }
 .co-plan-meta { margin: 4px 0 0; color: var(--text-muted); font-size: var(--fs-sm); }
+
+/* ==========================================================================
+   Target-size floor (WCAG 2.2 SC 2.5.8): 24 x 24 CSS px minimum for every
+   control that is not an inline link in a sentence. `tools/target_audit.py`
+   lists what is still under; tests/e2e/test_target_size.py gates it.
+   ========================================================================== */
+.pp-row-src,
+.pbf-src,
+.pbf-record,
+.ledger-ref,
+.linkish,
+.depth-chip,
+#all-field-sources,
+.rp-filter-flag,
+details > summary {
+  min-height: 24px;
+  box-sizing: border-box;
+}
+.pp-row-src,
+.pbf-src {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+}
+.pbf-record,
+#all-field-sources {
+  display: inline-flex;
+  align-items: center;
+}
+.ledger-ref {
+  display: inline-flex;
+  align-items: center;
+}
+.rp-filter-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.rp-filter-flag input {
+  width: 24px;
+  height: 24px;
+  margin: 0;
+}
+.linkish {
+  display: inline-flex;
+  align-items: center;
+}
+.site-footer a,
+.cba-src a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+.election-place-head a,
+.election-source {
+  min-width: 24px;
+  justify-content: center;
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+.world-record.is-target { outline: 2px solid var(--accent); outline-offset: 2px; }
+.intl-level-filter { margin: 8px 0 12px; flex-wrap: wrap; }

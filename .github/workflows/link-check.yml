@@ -1,0 +1,48 @@
+# Weekly link check of every source_url in data/seed. Report only: it never
+# commits or edits seed data (no --fix; the report stays in the runner); the daily refresh decides what to do with a dead
+# link. First-party actions only (checkout, setup-python, upload-artifact).
+# Advisory-feed scan (AGENTS.md) was not reachable when this was written;
+# re-check https://pranava0x0.github.io/vibe-coding-security/llms-ctx.txt
+# before bumping a version here.
+name: Link check
+
+on:
+  schedule:
+    - cron: "17 6 * * 1" # Mondays 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check every source_url
+        run: python check_links.py | tee link-check.log
+      - name: Summarize
+        if: always()
+        run: |
+          {
+            echo "### Link check"
+            tail -n 20 link-check.log || true
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: link-check
+          path: |
+            link-check.log
+            dead_links_report.json
+          if-no-files-found: ignore
