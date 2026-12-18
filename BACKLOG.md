@@ -1769,7 +1769,7 @@ navigation.
   Emit a small `home.json` digest from refresh.py (numbers, dated changes
   across all payloads, upcoming dates). That drops Home to about 140 KB,
   and every landing option needs it. **high**
-- **First-paint test should observe real requests.** `test_perf_budget.py`
+- **DONE 2026-12-18 (`tests/e2e/test_first_paint_requests.py`): first-paint test observes real requests.** `test_perf_budget.py`
   sums a hand-written `FIRST_PAINT` list, so pulling a payload back into boot
   fails nothing. Record requests in Playwright up to the first render and
   fail on any payload not in the allowed set (PR #62 review). **medium**
@@ -1780,7 +1780,7 @@ navigation.
   view. **medium**
 - **Home builds the Pledge view's DOM** (7.5K nodes at load) because both
   share `loadRatepayerView()`. Render only what's visible. **low**
-- **22 W3C validation errors.** 11× `role` on `<th>`, 4× `aria-label` on a
+- **DONE (ceiling is 0 since #137, `test_nu_validator_errors_do_not_grow`; the check skips offline): 22 W3C validation errors.** 11× `role` on `<th>`, 4× `aria-label` on a
   bare `<div>` (silently ignored by screen readers), 3× `role=dialog` on
   `<aside>`, and 1× empty `<thead>` row. Wire the validator into a test so
   the count only goes down. **medium**
@@ -1790,7 +1790,7 @@ navigation.
 - **`.rp-card-details` summaries wrap a `<div>`,** which is non-conforming.
   Fix the markup, then widen `test_summaries_contain_only_conforming_children`.
   **low**
-- **Link checking on a schedule.** `check_links.py` exists but has no CI;
+- **DONE 2026-12-18 (`.github/workflows/link-check.yml`, weekly, report-only; advisory feed not scanned, re-check before bumping versions): link checking on a schedule.** `check_links.py` exists but had no CI;
   the daily routine checks only the records it touches. **low**
 - **Re-check the `<details>` display trap on WebKit/Firefox** if e2e ever
   runs there. **low**
@@ -2050,9 +2050,7 @@ of site notes, country rules newest first, "Date not stated", stat row first.
 - **Stances still to review:** `in-resp-vizag-clearance-guardian-2026-09`,
   `in-resp-vizag-moratorium-demand-2026-10`, `cl-resp-huechuraba-tribunal`
   (name the speaker or set mixed).
-- **UI:** record deep links that open the record, not the country page
-  (and `#pause/`, `#ratecase/` routes); a National / State or province /
-  Local / EU-wide level chip and filter; one line for sparse countries in
+- **UI (2026-12-18: record deep links, `#ratecase/` and `#moratorium/` routes and the level chip + filter shipped; the rest stays open):** one line for sparse countries in
   place of empty sections; a country filter on Sites; EU rules out of a
   member's card count.
 - **Refresh queue:** most `country:*` units have never been reviewed.
