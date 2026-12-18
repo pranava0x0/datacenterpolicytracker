@@ -45,10 +45,7 @@ behind it unblocks.
    runs repeat each other's units, because the ledger lives on `main`. **high**
 3. **Moratorium lifecycle.** DECIDED 2026-12-18 (owner): add curated `ends_on` plus an `expired` status, each end date taken from the record's own source, so lapsed pauses stop counting as enacted. Thread E implements (schema.py, app.js mirrors, Home toplines, `test_home_card_numbers_match_their_tab`). Four already past: Indio CA, St. Charles MO, Larimer County CO, Athens-Clarke GA. **medium**
 4. **Cancelled projects.** DECIDED 2026-12-18 (owner): add a `withdrawn`/`cancelled` Project status and keep such sites in the Pledge ratepayer cohort, labelled withdrawn. Thread E implements. Cases: QTS Prince William Digital Gateway, Microsoft Caledonia WI, AWS Calvert Cliffs MD. **low**
-5. **Tribal jurisdictions.** `jurisdiction_type` has no tribal value.
-   Cherokee Nation (2026-08-10), Seminole Nation (March 2026) and Kickapoo
-   Tribe (July 2026) have data-center bans ready to curate. KGOU, KOSU,
-   Tom's Hardware and Tribal Business News covered Cherokee. **medium**
+5. **Tribal jurisdictions.** DECIDED 2026-12-18 (owner): add a `tribal` jurisdiction_type and curate Cherokee Nation (2026-08-10), Seminole Nation (Mar 2026) and Kickapoo Tribe (Jul 2026), each only with a first-party tribal source. Thread E implements the vocabulary; curation follows. **medium**
 6. **Executive-order "conditions" regimes.** Massachusetts EO 658 (Healey,
    Sept 8: no state permits for >25 MW without framework compliance and a
    host-community benefits agreement; NDA ban; Ratepayer Protection Fund) is
