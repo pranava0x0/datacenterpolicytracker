@@ -46,11 +46,7 @@ behind it unblocks.
 3. **Moratorium lifecycle.** DECIDED 2026-12-18 (owner): add curated `ends_on` plus an `expired` status, each end date taken from the record's own source, so lapsed pauses stop counting as enacted. Thread E implements (schema.py, app.js mirrors, Home toplines, `test_home_card_numbers_match_their_tab`). Four already past: Indio CA, St. Charles MO, Larimer County CO, Athens-Clarke GA. **medium**
 4. **Cancelled projects.** DECIDED 2026-12-18 (owner): add a `withdrawn`/`cancelled` Project status and keep such sites in the Pledge ratepayer cohort, labelled withdrawn. Thread E implements. Cases: QTS Prince William Digital Gateway, Microsoft Caledonia WI, AWS Calvert Cliffs MD. **low**
 5. **Tribal jurisdictions.** DECIDED 2026-12-18 (owner): add a `tribal` jurisdiction_type and curate Cherokee Nation (2026-08-10), Seminole Nation (Mar 2026) and Kickapoo Tribe (Jul 2026), each only with a first-party tribal source. Thread E implements the vocabulary; curation follows. **medium**
-6. **Executive-order "conditions" regimes.** Massachusetts EO 658 (Healey,
-   Sept 8: no state permits for >25 MW without framework compliance and a
-   host-community benefits agreement; NDA ban; Ratepayer Protection Fund) is
-   not a pause. Should it be filed as a Policy `executive_order` like VA EO
-   22? **medium**
+6. **Executive-order "conditions" regimes.** DECIDED 2026-12-18 (owner): file MA EO 658 as a Policy `executive_order`, like VA EO 22. Thread E implements. **medium**
 7. **Nebius.** It has a 1.2 GW Pennsylvania campus, which clears gate 1.
    Does it publish its own community-impact framing (gate 2)? Onboarding a
    company touches four registries. **low**
@@ -58,10 +54,7 @@ behind it unblocks.
    Anthropic-xAI compute rental are `Project` records with no site. Options:
    exclude them, give them their own section, or fold them into the company
    pop-out. **low**
-9. **Taxes filed as tariffs.** `virginia-data-center-electricity-consumption-tax`
-    is a state excise tax scored against a rate-design taxonomy and counted
-    in tariff tiles. It needs an `instrument_type` field or an
-    `excluded_from_stats` flag. **low**
+9. **Taxes filed as tariffs.** DECIDED 2026-12-18 (owner): flag `virginia-data-center-electricity-consumption-tax` with `excluded_from_stats` so it leaves tariff tiles. Thread E implements. **low**
 10. **Per-signatory pages.** Three open questions in
     [notes/specs/SPEC_SIGNATORY_PAGES.md](notes/specs/SPEC_SIGNATORY_PAGES.md) §8:
     whether cooperatives get a light curation pass, modal vs. URL, and the
