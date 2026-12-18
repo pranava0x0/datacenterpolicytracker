@@ -85,6 +85,8 @@
   --moratorium-failed-soft: #f0d4d1;
   --moratorium-lifted: #4b5563;
   --moratorium-lifted-soft: #e5e7eb;
+  --moratorium-expired: #4b5563;
+  --moratorium-expired-soft: #e5e7eb;
 
   /* Per-company subtle accent (NOT brand colors — neutral palette so we
      don't imply endorsement). Used for left borders / chips, not fills. */
@@ -222,6 +224,8 @@
   --tariff-federal-soft: #1f2630;
   --moratorium-lifted: #a3a8b3;
   --moratorium-lifted-soft: #2a2f3a;
+  --moratorium-expired: #a3a8b3;
+  --moratorium-expired-soft: #2a2f3a;
 
   --co-meta: #7eb6e8;
   --co-google: #d6b86a;
@@ -3881,12 +3885,15 @@ body.tariff-modal-open {
   font-weight: 500;
 }
 
-.moratorium-status-lifted {
+.moratorium-status-lifted,
+.moratorium-status-expired {
   --status-color: var(--moratorium-lifted);
 }
 
 .badge-moratorium-lifted,
-.badge-moratorium-status-lifted {
+.badge-moratorium-status-lifted,
+.badge-moratorium-expired,
+.badge-moratorium-status-expired {
   background-color: var(--moratorium-lifted-soft);
   color: var(--moratorium-lifted);
   padding: 0.25rem 0.5rem;

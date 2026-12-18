@@ -238,9 +238,14 @@ def derived_follow_ups() -> dict[str, list[dict]]:
                 })
     for m in _load("moratoriums.json", "moratoriums"):
         start = m.get("effective_date") or m.get("enacted_date")
-        if m["status"] != "enacted" or not m.get("duration_months") or not start:
+        if m["status"] != "enacted" or m.get("lifted_date"):
             continue
-        end = _add_months(date.fromisoformat(start), m["duration_months"])
+        if m.get("ends_on"):  # curated end date wins over the computed one
+            end = date.fromisoformat(m["ends_on"]) + timedelta(days=1)
+        elif m.get("duration_months") and start:
+            end = _add_months(date.fromisoformat(start), m["duration_months"])
+        else:
+            continue
         if date.fromisoformat(m["captured_at"]) < end:
             code = FEDERAL if m["jurisdiction_type"] == "federal" else m.get("state_code")
             out.setdefault(f"state:{code}", []).append({

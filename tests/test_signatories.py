@@ -347,7 +347,8 @@ def test_coverage_rollup_counts_all_three_record_types() -> None:
     """
     cov = json.loads((OUT / "coverage.json").read_text())["states"]
     projects = json.loads((SEED / "projects.json").read_text())["projects"]
-    tariffs = json.loads((SEED / "tariffs.json").read_text())["tariffs"]
+    tariffs = [t for t in json.loads((SEED / "tariffs.json").read_text())["tariffs"]
+               if not t.get("excluded_from_stats")]
     moratoriums = json.loads((SEED / "moratoriums.json").read_text())["moratoriums"]
 
     def tally(records, key):

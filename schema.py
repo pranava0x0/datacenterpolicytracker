@@ -157,7 +157,8 @@ CompanySlug = Literal[
     "pampa-energia",
 ]
 # withdrawn (#78): the operator abandoned the site. The record stays, as
-# history, but leaves the pledge scorecard and the investment/jobs totals.
+# history, but leaves the investment/jobs totals. It stays in the Pledge
+# ratepayer cohort, labelled withdrawn (owner, 2026-12-18).
 ProjectStatus = Literal["announced", "construction", "operational", "withdrawn"]
 Stance = Literal["positive", "mixed", "negative"]
 Constituency = Literal[
@@ -1235,9 +1236,10 @@ class Moratorium(_StrictBase):
         min_length=1,
         description="City, County, State, or 'Federal' — the level at which the moratorium is set.",
     )
-    jurisdiction_type: Literal["city", "county", "state", "federal", "national"] = Field(
+    jurisdiction_type: Literal["city", "county", "state", "federal", "national", "tribal"] = Field(
         description="Geographic scope. 'federal' is the US government only; "
-        "'national' is another country's government (v6).",
+        "'national' is another country's government (v6); 'tribal' is a "
+        "federally recognised tribal government (owner decision 2026-12-18).",
     )
     country: str = Field(default="US", description="ISO 3166-1 alpha-2 (v6).")
     subdivision: Optional[str] = Field(default=None, description="ISO 3166-2, non-US (v6).")
@@ -1250,6 +1252,14 @@ class Moratorium(_StrictBase):
     )
     lifted_date: Optional[Date] = Field(
         default=None, description="Date an enacted pause ended (v6)."
+    )
+    ends_on: Optional[Date] = Field(
+        default=None,
+        description=(
+            "Last day an enacted pause runs, as its own source states it (curated, never "
+            "computed from duration_months). Once it passes, the pause is displayed as "
+            "'expired' and no longer counts as in force (owner decision 2026-12-18)."
+        ),
     )
     state_code: Optional[str] = Field(
         default=None,
@@ -1403,6 +1413,12 @@ class Moratorium(_StrictBase):
                 raise ValueError(f"moratorium {self.id!r}: only an enacted pause can be lifted")
             if self.enacted_date and self.lifted_date < self.enacted_date:
                 raise ValueError(f"moratorium {self.id!r}: lifted before it was enacted")
+        if self.ends_on is not None:
+            if self.status != "enacted":
+                raise ValueError(f"moratorium {self.id!r}: only an enacted pause has ends_on")
+            start = self.effective_date or self.enacted_date
+            if start and self.ends_on < start:
+                raise ValueError(f"moratorium {self.id!r}: ends_on is before it started")
         if self.formality == "de_facto" and not self.resources:
             raise ValueError(
                 f"moratorium {self.id!r}: an unofficial pause needs a second source in resources"
@@ -1836,6 +1852,14 @@ class Tariff(_EvidenceRecord):
     """A state-regulated large-load / data-center electricity tariff or rate design."""
 
     id: str = Field(min_length=1)
+    excluded_from_stats: bool = Field(
+        default=False,
+        description=(
+            "True for an instrument that is listed here but is not a utility rate design (a "
+            "state excise tax). It stays in the directory and is left out of tariff tiles, "
+            "coverage and counts (owner decision 2026-12-18)."
+        ),
+    )
     utility: str = Field(min_length=1, description="Utility filing / holding the tariff.")
     state: str = Field(
         min_length=2,
