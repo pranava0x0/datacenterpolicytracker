@@ -1,0 +1,60 @@
+{
+  "about": "Federal review units for the daily refresh (scripts/refresh_queue.py, kind 'federal'). Curated config, not a payload: sources are first-party pages a reviewer opens, deadlines are statutory clocks computed from a dated event so a date can't drift from its basis. Review dates live in data/refresh_ledger.json like every other unit.",
+  "events": {
+    "baaja_enactment": {
+      "date": "2026-12-03",
+      "what": "BAAJA signed (Bipartisan American Affordability and Jobs Act of 2026)",
+      "verified": false,
+      "basis": "Law-firm and trade summaries (Akin Gump, Venable, Data Center Knowledge); statute text and bill/public-law numbers not yet checked. Confirm on congress.gov, then set verified true."
+    }
+  },
+  "units": {
+    "federal:ferc": {
+      "label": "FERC (large-load pricing, interconnection, co-location)",
+      "sources": [
+        {"name": "FERC eLibrary (docket search: large load, computational load, co-location)", "url": "https://elibrary.ferc.gov/eLibrary/search"},
+        {"name": "FERC news releases", "url": "https://www.ferc.gov/news-events/news"},
+        {"name": "FERC open meeting agendas and sunshine notices", "url": "https://www.ferc.gov/news-events/events"},
+        {"name": "Federal Register: FERC notices", "url": "https://www.federalregister.gov/agencies/federal-energy-regulatory-commission"}
+      ],
+      "look_for": "Dockets and orders on large-load or computational-load interconnection and cost allocation; the BAAJA transmission-pricing NOPR; PJM/ERCOT-region co-location orders; compliance filings."
+    },
+    "federal:doe": {
+      "label": "DOE (community assistance program, assessments, grid orders)",
+      "sources": [
+        {"name": "DOE newsroom", "url": "https://www.energy.gov/newsroom"},
+        {"name": "DOE Office of Electricity", "url": "https://www.energy.gov/oe/office-electricity"},
+        {"name": "Federal Register: Department of Energy", "url": "https://www.federalregister.gov/agencies/energy-department"}
+      ],
+      "look_for": "Launch, guidance or funding notice for the BAAJA Data Center Community Assistance Program and Community Toolkit; project technical-assessment requests; DOE data-center siting and grid orders."
+    },
+    "federal:eia": {
+      "label": "EIA (Form EIA-861 and data-center load data)",
+      "sources": [
+        {"name": "EIA Form EIA-861 page", "url": "https://www.eia.gov/electricity/data/eia861/"},
+        {"name": "EIA survey forms and Federal Register notices", "url": "https://www.eia.gov/survey/"},
+        {"name": "Federal Register: Energy Information Administration", "url": "https://www.federalregister.gov/agencies/energy-information-administration"}
+      ],
+      "look_for": "Revision of Form EIA-861 to report computational-load demand separately (BAAJA, no statutory deadline): proposed-form notices, comment periods, first reporting year."
+    },
+    "federal:white-house": {
+      "label": "White House and agencies (executive orders, Pledge, permitting)",
+      "sources": [
+        {"name": "Presidential actions", "url": "https://www.whitehouse.gov/presidential-actions/"},
+        {"name": "Federal Register: Executive Office of the President", "url": "https://www.federalregister.gov/agencies/executive-office-of-the-president"},
+        {"name": "Congress.gov: data center legislation", "url": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22data+center%22%7D"}
+      ],
+      "look_for": "New or amended executive orders on data centers and federal-land siting; Ratepayer Protection Pledge changes; implementation guidance for BAAJA; enacted or advancing bills."
+    }
+  },
+  "deadlines": [
+    {"id": "baaja-ferc-nopr", "unit": "federal:ferc", "from": "baaja_enactment", "plus": {"days": 90},
+     "what": "BAAJA: FERC to revise its 1994 transmission pricing policy and issue a NOPR within 90 days"},
+    {"id": "baaja-doe-program", "unit": "federal:doe", "from": "baaja_enactment", "plus": {"days": 180},
+     "what": "BAAJA: DOE Data Center Community Assistance Program and Community Toolkit within 180 days"},
+    {"id": "baaja-ferc-ai-rule", "unit": "federal:ferc", "from": "baaja_enactment", "plus": {"months": 12},
+     "what": "BAAJA: FERC rulemaking on AI for interconnection within 1 year"},
+    {"id": "baaja-ferc-interconnection", "unit": "federal:ferc", "from": "baaja_enactment", "plus": {"months": 18},
+     "what": "BAAJA: consolidated interconnection and regional planning process within 18 months"}
+  ]
+}

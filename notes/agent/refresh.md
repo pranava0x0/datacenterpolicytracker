@@ -26,6 +26,12 @@ claude.ai/code/routines.
   `duration_months` comes due at its computed end date. Each clears when the
   record's `captured_at` passes the due date, so a re-check has to bump
   `captured_at`. Don't copy these into the ledger, or they drift.
+- **Federal units (2026-12-18):** `federal:ferc|doe|eia|white-house` come
+  from `data/federal_watch.json` (sources, what to look for, statutory
+  deadlines computed from a dated event). Each deadline yields two derived
+  follow-ups: 14 days before and the day after; a review or check on or after
+  the due date clears it. They own no records (federal records stay in
+  `state:US`). Add a deadline there, not in the ledger.
 - **Run rhythm:** due follow-ups first, as targeted checks marked with
   `--followups-only`, which does *not* count as a review. Then full reviews
   in the order site, state or company on alternating days, site, then one
