@@ -7350,6 +7350,7 @@
     },
     {
       "id": "virginia-data-center-electricity-consumption-tax",
+      "excluded_from_stats": true,
       "utility": "Virginia electric utilities and self-supplying data centers (statewide, via state budget)",
       "state": "VA",
       "tariff_name": "Data Center Electricity Consumption Tax (HB30, Item 3-5.24)",

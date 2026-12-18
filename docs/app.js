@@ -94,9 +94,14 @@ const CONSTITUENCY_LABELS = {
 const MORATORIUM_STATUSES = ["enacted", "proposed", "failed"];
 // Display statuses add "lifted": an enacted record with a lifted_date has
 // ended, so it must not be counted, coloured or exported as enacted.
-const MOR_DISPLAY_STATUSES = [...MORATORIUM_STATUSES, "lifted"];
+// "expired": an enacted pause whose curated ends_on has passed (mirrors
+// refresh.py::moratorium_in_force).
+const MOR_DISPLAY_STATUSES = [...MORATORIUM_STATUSES, "lifted", "expired"];
 function effectiveStatus(m) {
-  return m && m.lifted_date ? "lifted" : m.status;
+  if (!m) return m;
+  if (m.lifted_date) return "lifted";
+  if (m.status === "enacted" && m.ends_on && m.ends_on < new Date().toISOString().slice(0, 10)) return "expired";
+  return m.status;
 }
 const MORATORIUM_REASON_TYPES = [
   "energy",
@@ -469,7 +474,8 @@ const STATUS_LABELS = {
 };
 
 // A withdrawn site stays on the record but is no longer a live project: it
-// leaves the pledge scorecard and the investment / jobs / MW totals (#78).
+// leaves the investment / jobs / MW totals (#78). It stays in the Pledge
+// ratepayer cohort, labelled Withdrawn (owner, 2026-12-18).
 function isLiveProject(p) {
   return p.status !== "withdrawn";
 }
@@ -2239,7 +2245,7 @@ function renderMoratoriumStats(moratoriums) {
   const enacted = moratoriums.filter((m) => effectiveStatus(m) === "enacted");
   const proposed = moratoriums.filter((m) => effectiveStatus(m) === "proposed");
   const failed = moratoriums.filter((m) => effectiveStatus(m) === "failed");
-  const lifted = moratoriums.filter((m) => effectiveStatus(m) === "lifted");
+  const lifted = moratoriums.filter((m) => effectiveStatus(m) === "lifted" || effectiveStatus(m) === "expired");
 
   const statsList = document.getElementById("moratorium-stats");
   if (!statsList) return;
@@ -2266,7 +2272,7 @@ function renderMoratoriumStats(moratoriums) {
     ${lifted.length > 0 ? `
     <li class="rp-stat">
       <span class="rp-stat-value">${lifted.length}</span>
-      <span class="rp-stat-label">Lifted</span>
+      <span class="rp-stat-label">Lifted or expired</span>
     </li>
     ` : ""}
   `;
@@ -2277,7 +2283,7 @@ function renderMoratoriumStats(moratoriums) {
 // light/dark swap without JS and carry no chart-library weight (DESIGN.md §10).
 // Every interpolated value below is a numeric count, a hardcoded label
 // constant, or escapeHtml()'d — no untrusted content reaches innerHTML.
-const MOR_STATUS_LABELS = { enacted: "Enacted", proposed: "Proposed", failed: "Failed", lifted: "Lifted" };
+const MOR_STATUS_LABELS = { enacted: "Enacted", proposed: "Proposed", failed: "Failed", lifted: "Lifted", expired: "Expired" };
 
 function _morRefDate(m) {
   // Best available date for placing a record on the activity timeline.
@@ -2355,7 +2361,7 @@ function _morTimelineChart(moratoriums) {
       const d = _morRefDate(m);
       if (!d) return;
       const k = _morQuarterKey(d);
-      if (!buckets.has(k)) buckets.set(k, { enacted: 0, proposed: 0, failed: 0, lifted: 0 });
+      if (!buckets.has(k)) buckets.set(k, { enacted: 0, proposed: 0, failed: 0, lifted: 0, expired: 0 });
       const b = buckets.get(k);
       const es = effectiveStatus(m);
       if (b[es] !== undefined) b[es] += 1;
@@ -2364,7 +2370,7 @@ function _morTimelineChart(moratoriums) {
   const PLOT_H = 150; // px
   const cols = [];
   for (let k = min; k <= max; k++) {
-    const b = buckets.get(k) || { enacted: 0, proposed: 0, failed: 0, lifted: 0 };
+    const b = buckets.get(k) || { enacted: 0, proposed: 0, failed: 0, lifted: 0, expired: 0 };
     cols.push({
       key: k,
       b,
@@ -2680,7 +2686,7 @@ function showMoratoriumDetail(m) {
 
   // Status badge
   const statusEl = document.getElementById("md-status");
-  statusEl.textContent = m.lifted_date ? `lifted ${formatAsOf(m.lifted_date)}` : m.status;
+  statusEl.textContent = m.lifted_date ? `lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `expired ${formatAsOf(m.ends_on)}` : m.status;
   statusEl.className = `badge badge-moratorium-status-${effectiveStatus(m)}`;
 
   document.getElementById("md-duration").textContent = m.duration_description;
@@ -3026,9 +3032,9 @@ function renderTariffsView() {
   }
 
   // Stats + LBL coverage use the FULL set (not the filtered table).
-  renderTariffStats(state.tariffs);
+  renderTariffStats(statTariffs());
   renderPowerBrief(state.powerBrief);
-  renderTariffCoverage(state.tariffs);
+  renderTariffCoverage(statTariffs());
   renderTariffsTable();
   renderRateCases();
 }
@@ -3263,7 +3269,7 @@ function renderTariffsTable() {
   const tbody = document.getElementById("tariffs-tbody");
   if (!tbody) return;
   const rows = filteredTariffs();
-  setSubtabCount("tariffs-count", state.tariffs.length);
+  setSubtabCount("tariffs-count", statTariffs().length);
   const tmeta = document.getElementById("tariffs-meta");
   if (tmeta) tmeta.textContent = `${rows.length} of ${state.tariffs.length} tariffs`;
   tbody.innerHTML = "";
@@ -3689,7 +3695,7 @@ const DIRECTORY_INSTRUMENTS = [...POLICY_INSTRUMENTS, "moratorium"];
 const DIRECTORY_INSTRUMENT_LABELS = { ...POLICY_INSTRUMENT_LABELS, moratorium: "Moratorium" };
 
 function moratoriumAsPolicyRow(m) {
-  const lifted = Boolean(m.lifted_date);
+  const lifted = effectiveStatus(m) === "lifted" || effectiveStatus(m) === "expired";
   return {
     id: m.id,
     _kind: "moratorium",
@@ -3697,7 +3703,7 @@ function moratoriumAsPolicyRow(m) {
     title: m.bill_number ? `${moratoriumPlace(m)} moratorium (${m.bill_number})` : `${moratoriumPlace(m)} moratorium`,
     instrument: "moratorium",
     // Lifted pauses match no status filter: they are neither in effect nor failed.
-    status: lifted ? "lifted" : MORATORIUM_POLICY_STATUS[m.status] || m.status,
+    status: lifted ? effectiveStatus(m) : MORATORIUM_POLICY_STATUS[m.status] || m.status,
     scope: m.jurisdiction_type,
     jurisdiction: m.jurisdiction,
     state_code: m.state_code,
@@ -3721,7 +3727,7 @@ function directoryMoratoriumRows() {
 }
 
 function directoryStatusLabel(row) {
-  if (row._kind === "moratorium") return row.status === "lifted" ? "Lifted" : MORATORIUM_STATUS_LABEL[row._m.status] || row._m.status;
+  if (row._kind === "moratorium") return row.status === "lifted" ? "Lifted" : row.status === "expired" ? "Expired" : MORATORIUM_STATUS_LABEL[row._m.status] || row._m.status;
   return POLICY_STATUS_LABELS[row.status] || row.status;
 }
 const MORATORIUM_STATUS_LABEL = { enacted: "Enacted", proposed: "Proposed", failed: "Failed" };
@@ -3942,6 +3948,7 @@ function renderMoratoriumCallout() {
     `${count("enacted")} enacted`, `${count("proposed")} proposed`, `${count("failed")} failed`,
   ];
   if (count("lifted")) parts.push(`${count("lifted")} lifted`);
+  if (count("expired")) parts.push(`${count("expired")} expired`);
   document.getElementById("pmc-counts").textContent = `${list.length} moratoriums: ${parts.join(", ")}.`;
   const ul = document.getElementById("pmc-latest");
   ul.replaceChildren(...latest.map((m) => {
@@ -7475,6 +7482,7 @@ const MPDF_STATUS = {
   proposed: { ink: "#b07024", soft: "#f6edda", label: "Proposed" },
   failed: { ink: "#a3372f", soft: "#f6e1de", label: "Failed" },
   lifted: { ink: "#4b5563", soft: "#e5e7eb", label: "Lifted" },
+  expired: { ink: "#4b5563", soft: "#e5e7eb", label: "Expired" },
 };
 
 function _mpdfPill(status) {
@@ -7526,7 +7534,7 @@ async function exportMoratoriumsToPDF() {
 
   // Sort: enacted (date desc) → proposed → failed, matching the on-screen table.
   filtered.sort((a, b) => {
-    const order = { enacted: 0, proposed: 1, failed: 2, lifted: 3 };
+    const order = { enacted: 0, proposed: 1, failed: 2, lifted: 3, expired: 4 };
     if (order[effectiveStatus(a)] !== order[effectiveStatus(b)]) return order[effectiveStatus(a)] - order[effectiveStatus(b)];
     if (a.enacted_date && b.enacted_date) return new Date(b.enacted_date) - new Date(a.enacted_date);
     return a.jurisdiction.localeCompare(b.jurisdiction);
@@ -7669,6 +7677,7 @@ async function exportMoratoriumsToPDF() {
       <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.proposed.ink}"><span class="n">${count((m) => effectiveStatus(m) === "proposed")}</span><span class="l">Proposed</span></div>
       <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.failed.ink}"><span class="n">${count((m) => effectiveStatus(m) === "failed")}</span><span class="l">Failed</span></div>
       <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.lifted.ink}"><span class="n">${count((m) => effectiveStatus(m) === "lifted")}</span><span class="l">Lifted</span></div>
+      <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.expired.ink}"><span class="n">${count((m) => effectiveStatus(m) === "expired")}</span><span class="l">Expired</span></div>
     </div>
 
     <div class="mpdf-summary">
@@ -8428,7 +8437,7 @@ function coverageStates() {
       const entry = touch(p.state);
       if (entry) entry.projects += 1;
     }
-    for (const t of state.tariffs || []) {
+    for (const t of statTariffs()) {
       const entry = touch(t.state);
       if (entry) entry.tariffs += 1;
     }
@@ -8493,6 +8502,12 @@ function moratoriumStateCode(m) {
 
 // Utility signatories operating in a state, resolved through the curated alias
 // map on the tariffs filed there. Exact joins only — no name fuzzing.
+// Tariffs counted in tiles and coverage: excluded_from_stats records (a state
+// excise tax) stay in the directory but not in the numbers.
+function statTariffs() {
+  return (state.tariffs || []).filter((t) => !t.excluded_from_stats);
+}
+
 function stateUtilitySignatories(code) {
   const found = new Map();
   for (const t of state.tariffs || []) {
@@ -9057,7 +9072,7 @@ function ratepayerSignatories() {
 // Projects that carry a curated ratepayer assessment (the post-pledge cohort).
 function ratepayerAssessedProjects() {
   return state.projects
-    .filter((p) => p.ratepayer && isLiveProject(p))
+    .filter((p) => p.ratepayer) // a withdrawn site stays, labelled by its status
     .sort((a, b) => {
       // affirmed first, then by company, then name — stable, scannable order.
       const rank = (s) => RATEPAYER_STATUSES.indexOf(s);
@@ -9960,7 +9975,7 @@ function buildUtilityRollups() {
     return r;
   };
 
-  for (const t of state.tariffs || []) {
+  for (const t of statTariffs()) {
     const sig = state.signatoryByUtilityAlias.get(t.utility) || null;
     const r = touch(t.utility, sig);
     r.tariffs += 1;
@@ -11008,7 +11023,7 @@ function intlPolicyCard(p, hTag = "h3") {
 function intlPauseCard(m, hTag = "h3") {
   const li = el("li", "cba-card world-record");
   li.dataset.id = m.id;
-  const status = m.lifted_date ? `Lifted ${formatAsOf(m.lifted_date)}` : m.status;
+  const status = m.lifted_date ? `Lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `Expired ${formatAsOf(m.ends_on)}` : m.status;
   const head = el("header", "cba-head");
   head.append(
     el("span", `badge badge-moratorium-status-${effectiveStatus(m)}`, status),
@@ -11114,7 +11129,7 @@ function worldInstruments() {
 
 function worldStatusOf(x) {
   const s = x.r.status;
-  if (x.kind === "pause") return x.r.lifted_date || s === "failed" ? "ended" : s === "enacted" ? "in_effect" : s;
+  if (x.kind === "pause") return x.r.lifted_date || s === "failed" || effectiveStatus(x.r) === "expired" ? "ended" : s === "enacted" ? "in_effect" : s;
   if (x.kind === "ratecase") return s === "pending" ? "proposed" : s === "approved" ? "in_effect" : "ended";
   return s === "failed" ? "ended" : s;
 }
@@ -11470,7 +11485,7 @@ function civicNormalize() {
       const source = raw.source_url || raw.dedicated_page_url || raw.result?.evidence?.source_url || '';
       const title = raw.title || raw.name || raw.tariff_name || [raw.jurisdiction, raw.office].filter(Boolean).join(' · ') || raw.jurisdiction;
       const r = { kind: actualKind, id: raw.id || raw.slug, country, region, source, title,
-        status: raw.lifted_date ? 'Lifted' : raw.status || raw.result?.status || '',
+        status: raw.lifted_date ? 'Lifted' : effectiveStatus(raw) === 'expired' ? 'Expired' : raw.status || raw.result?.status || '',
         place: [raw.city || raw.jurisdiction || raw.locality, STATE_NAMES[region] || region, country !== 'US' ? country : ''].filter(Boolean).join(' · '),
         date: raw.effective_date || raw.decided_date || raw.decision_date || raw.enacted_date || raw.date || raw.election_date || '', raw };
       r.key = `${r.kind}:${r.id}`;

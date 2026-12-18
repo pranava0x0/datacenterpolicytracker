@@ -82,8 +82,10 @@ def test_coverage_totals_include_federal_records() -> None:
     assert totals, "coverage.json is missing the totals block — re-run refresh.py"
     for name in ("projects", "tariffs", "moratoriums", "rate_cases"):
         payload = json.loads((ROOT / "docs" / "data" / f"{name}.json").read_text())
-        assert totals[name] == len(payload[name]), (
-            f"totals.{name} = {totals[name]}, payload holds {len(payload[name])} — "
+        # excluded_from_stats records stay in the payload but not in the totals
+        n = sum(not r.get("excluded_from_stats") for r in payload[name])
+        assert totals[name] == n, (
+            f"totals.{name} = {totals[name]}, payload holds {n} counted — "
             "re-run refresh.py"
         )
     fed = [
