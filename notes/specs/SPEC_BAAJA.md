@@ -1,6 +1,7 @@
 # SPEC — How BAAJA shows across the tracker
 
-Status: draft for owner decision, 2026-12-18. Design only; no code in this
+Status: owner decided the Pledge treatment 2026-12-18 (quotes under
+principles only). Design only; no code in this
 change. The law itself is added as a `Policy` record by a separate change
 (working id `us-baaja-2026`; use whatever id that change lands).
 
@@ -68,14 +69,9 @@ The Pledge (2026-03-04) is voluntary. BAAJA sec. 2107 is law on part of the
 same subject. That distinction is one of the few that AGENTS.md says earns
 a sentence ("a promise vs an obligation").
 
-**Top line.** `renderPledgeStatus()` keeps its figure. One sentence follows
-it, inside the same `.hero-status` paragraph, with a link to the law:
-
-> {N} signers as of {date}. Since December 3, 2026, federal law
-> sets electricity-cost rules for data centers. BAAJA, sec. 2107 →
-
-No quotation on the top line (it would be a stacked sub-line). The link
-opens `#policy/us-baaja-2026`.
+**Top line.** Unchanged (owner, 2026-12-18: "Quotes under principles
+only"). `renderPledgeStatus()` keeps its single figure; no sentence about
+the law is added to the hero.
 
 **Commitments section** (`#rp-commitments-section`). Under a principle that
 sec. 2107 addresses, one line: the statute's own words, the section, and
@@ -202,7 +198,6 @@ Rules:
 
 | Place | Text |
 |---|---|
-| Pledge top line, after the figure | Since December 3, 2026, federal law sets electricity-cost rules for data centers. BAAJA, sec. 2107 → |
 | Principle with a counterpart | > "…statute words…" BAAJA, sec. 2107. Source. |
 | Coming up | FERC transmission pricing proposal due. Deadline, not an announced date. |
 | Federal filter, empty area | No federal records. |
@@ -217,7 +212,7 @@ No eyebrows, no subtitles, no "now federal law!" banner.
 - Pledge principle map keys ⊆ `PLEDGE_PRINCIPLES` (derive, don't list).
 - No record carries a BAAJA compliance field (schema has none; a guard test
   greps seed files for `baaja_compliant`/`covered_by_law`).
-- `test_no_eyebrow_labels_on_home` style check on the Pledge hero.
+- The Pledge hero contains no BAAJA text (owner decision).
 - `test_home_card_numbers_match_their_tab` unchanged (no new figure).
 - Interaction-cost: add "find the federal law on data-center power costs
   from Home" to `JOURNEYS`; budget it.
