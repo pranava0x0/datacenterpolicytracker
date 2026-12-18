@@ -38,11 +38,6 @@ Contents: [§1 Decisions](#1-decisions-waiting-on-the-owner) ·
 Each item is blocked on a call only the owner can make. Pick one and the work
 behind it unblocks.
 
-1. **Landing page direction.** Options from the 2026-09-25 review: (A) a
-   "latest changes + coming up" newsroom front page; (B) a location-first
-   front door with search and the 50-state grid; (C) the Policy Playbook as
-   the front page. Recommendation: A, with B's location search on top. All
-   three first need the precomputed `home.json` digest in §5. **high**
 2. **Daily routine merge policy.** The 10:00 routine squash-merges to `main`
    when its gates pass, like the other refresh routines. The alternative is
    to leave each run's PR open for review. Auto-merge keeps the site current
@@ -1707,11 +1702,6 @@ navigation.
 - **Stat tiles stack raggedly on phone.** Content-sized tiles (`flex: 0 1
   auto`) wrap into rows of 1, 1, 1, 2, 1, taking about 1.3 screens before
   any content. Use a two-column grid under ~600 px. **medium**
-- **The Home "Recent changes" feed is unsorted and roster-only.** It lists
-  items in code order, not by date, and never shows new moratoriums,
-  policies, tariffs, rate-case decisions or sites, which is most of what
-  changes. It should be derived from all record types (see `home.json` in
-  §5). **medium**
 - **"Upcoming docket dates" can show past dates.** Between a milestone
   passing and the routine re-checking it (due the next day), Home lists a
   date that is already over. Filter out past dates, or label them "awaiting
@@ -1764,11 +1754,6 @@ navigation.
 
 ## 5. Performance and engineering
 
-- **First paint is at 246.5 of 250 KB gzipped.** Home fetches `claims.json`
-  (49 KB) and `projects.json` (60 KB) to show six numbers and a short list.
-  Emit a small `home.json` digest from refresh.py (numbers, dated changes
-  across all payloads, upcoming dates). That drops Home to about 140 KB,
-  and every landing option needs it. **high**
 - **First-paint test should observe real requests.** `test_perf_budget.py`
   sums a hand-written `FIRST_PAINT` list, so pulling a payload back into boot
   fails nothing. Record requests in Playwright up to the first render and
