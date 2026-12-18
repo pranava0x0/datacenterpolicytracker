@@ -49,16 +49,17 @@ Reported by law firms, not yet checked against the statute:
 - FERC: revise the 1994 transmission pricing policy statement and issue a
   NOPR within 90 days (2027-03-03). DOE program within 180 days
   (2027-06-01). EIA to revise Form EIA-861 (no deadline).
-- **Not found in any source read:** that the cost rule applies only to sites
-  that *interconnect on or after enactment*. The plan carried this from a
-  summary; neither CRS nor Akin Gump says it. Treat it as unconfirmed.
-- Not found: the plan's "final rule 1 year after the NOPR" and
-  "consolidated interconnection process in 18 months". Sec. 2110's one-year
+- Applicability: Baker Hostetler's "BAAJA Is Law" alert says the cost rule
+  covers sites "interconnecting on or after December 3, 2026", and that
+  FERC's final rule is due one year after its proposal. CRS and Akin Gump
+  don't say either. One law-firm source; unconfirmed until sec. 2107 is read.
+- Not found anywhere: a "consolidated interconnection process in 18
+  months". Sec. 2110's one-year
   FERC rulemaking is about computing tools for generator interconnection
   studies, not data-center costs (CRS).
 
-Consequence for design: nothing below depends on an interconnection-date
-boundary, and every BAAJA sentence on the site is a quotation of the
+Consequence for design: even if the boundary holds, nothing below depends
+on it (sites have no interconnection date; section 2), and every BAAJA sentence on the site is a quotation of the
 enacted text with its section number.
 
 ## 1. Ratepayer Pledge: a promise beside an obligation
@@ -137,7 +138,8 @@ No "BAAJA-compliant" flag, chip or count. Compliance is a judgment.
   from eLibrary, and `related: [{kind: "policy", id: "us-baaja-2026",
   relation: "implements", note: "Sec. 2107 directs this rulemaking."}]`.
   Before the NOPR issues it does not exist as a record; the deadline sits
-  in Home's Coming up (from the law record).
+  in Home's Coming up from the law record's `Policy.deadlines` (PR 190),
+  shown as type "Deadline".
 - **Existing `ferc-rm26-4-large-loads`** (DOE-directed large-load ANOPR)
   gets a `related` link to BAAJA only if FERC's own order or notice says
   the act bears on that docket. Otherwise no link.
