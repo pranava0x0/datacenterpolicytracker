@@ -27,3 +27,9 @@ posts (status 0), fallstwp.com, dorchestercountysc.gov (403), 10tv.com (403), pe
 x3, goodman-lax01, microsoft Heath/Hebron/Douglasville/Fayetteville/El Mirage/La Porte/Quincy, nscale x2, openai-abilene,
 prologis-trenton, qts x4, xai-memphis, amazon-falls-twp, meta capacity rows. Third-party-only figures (DCD, news) were
 not used for fills.
+
+## Batch 2 (same day)
+
+- **Filled, supported:** coreweave-muskogee-ok "$4 billion+" (Port Muskogee executive director, quoted in Core Scientific's release; recorded as a floor).
+- **Recorded as not stated (investment):** nscale-madison-nc and nscale-ward-county-tx (loan ceilings are financing, not investment), coreweave-ellendale-nd (lease revenue only), crusoe-abilene-microsoft-tx, ms-goodyear-az, qts-manassas-va, goodman-lax01-vernon-ca, prologis-trenton-oh (spend to date), crusoe-warrenton-mo (per-phase equipment cost from a local official), qts-aurora-co.
+- Still unreached or blocked: Microsoft local.microsoft.com pages (no figure text), microsoft-la-porte, qts-bessemer, qts-richmond (403), xai-memphis (source URL 404), amazon-falls-twp (fetch fails), Meta capacity rows (info-sheet PDFs refuse fetches).
