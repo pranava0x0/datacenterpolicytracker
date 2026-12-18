@@ -2818,47 +2818,24 @@
         "new_power"
       ],
       "key_terms": [
-        "The pilot DC-CFA application will close on 21 November 2022.",
         "achieve at least a Power Usage Effectiveness (PUE) of 1.3 (at 100% IT load) or better"
       ],
-      "summary": "EDB and IMDA launched a pilot Call for Application for new data-centre capacity in 2022. Trade press reports the application window closed on 21 November 2022. The EDB and IMDA joint release of 20 July 2022 (linked under resources) sets a best-in-class efficiency criterion: a PUE of 1.3 (at 100% IT load) or better.",
-      "source_url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
-      "source_title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (DC-CFA)",
-      "captured_at": "2026-10-19",
+      "summary": "EDB and IMDA launched a pilot Call for Application for new data-centre capacity on 20 July 2022. Their joint release says the application closes on 21 November 2022 and sets a best-in-class efficiency criterion: a PUE of 1.3 (at 100% IT load) or better.",
+      "source_url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-and-imda-launch-pilot-data-centre-call-for-application-to-support-sustainable-growth-of-data-centres/Press%20Release%20-%20EDB%20and%20IMDA%20launch%20pilot%20data%20centre%20-%20Call%20for%20Application%20to%20support%20sustainable%20growth%20of%20Data%20Centres.pdf",
+      "source_title": "EDB and IMDA joint release — Launch of pilot Data Centre Call for Application (20 July 2022)",
+      "captured_at": "2026-12-18",
       "country": "SG",
       "source_lang": "en",
       "community_benefits_framework": false,
       "identifier": "DC-CFA (pilot)",
       "resources": [
         {
-          "url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-and-imda-launch-pilot-data-centre-call-for-application-to-support-sustainable-growth-of-data-centres/Press%20Release%20-%20EDB%20and%20IMDA%20launch%20pilot%20data%20centre%20-%20Call%20for%20Application%20to%20support%20sustainable%20growth%20of%20Data%20Centres.pdf",
-          "title": "EDB and IMDA joint release — Launch of pilot Data Centre Call for Application (20 July 2022)"
+          "url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
+          "title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (trade press)"
         }
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The pilot DC-CFA application will close on 21 November 2022.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
-              "title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (DC-CFA)",
-              "quote": "The pilot DC-CFA application will close on 21 November 2022.",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[1]": {
           "value": "achieve at least a Power Usage Effectiveness (PUE) of 1.3 (at 100% IT load) or better",
           "status": "unverified",
           "basis": "text_match",
@@ -2869,12 +2846,12 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
-              "title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (DC-CFA)",
+              "url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-and-imda-launch-pilot-data-centre-call-for-application-to-support-sustainable-growth-of-data-centres/Press%20Release%20-%20EDB%20and%20IMDA%20launch%20pilot%20data%20centre%20-%20Call%20for%20Application%20to%20support%20sustainable%20growth%20of%20Data%20Centres.pdf",
+              "title": "EDB and IMDA joint release — Launch of pilot Data Centre Call for Application (20 July 2022)",
               "quote": "achieve at least a Power Usage Effectiveness (PUE) of 1.3 (at 100% IT load) or better",
               "published_at": null
             }
@@ -3524,13 +3501,12 @@
       ],
       "key_terms": [
         "Mensaje 181/2026",
-        "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión",
-        "La primera obliga a las empresas que instalen centros de datos a construir sus propias subestaciones eléctricas"
+        "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión"
       ],
-      "summary": "An executive bill sent to the Chamber of Deputies as Mensaje 181/2026, proposing a special regime for new or experimental economic activities, with data centres among the sectors named by the source. It would set a minimum of US$1,000 million in qualifying assets per project and require at least 20% to be committed within two years of joining. It is a bill, not law; later stages were not verified. On 2 September 2026 a Senate-stage report said the government accepted changes, including a requirement that companies installing data centres build their own electrical substations and a local-supplier plan; Senate passage was not confirmed. Source check, November 28, 2026: a term is supported by a separate resource, rather than the primary citation. Original wording retained pending evidence review.",
+      "summary": "An executive bill sent to the Chamber of Deputies as Mensaje 181/2026, proposing a special regime for new or experimental economic activities, with data centres among the sectors named by the source. It would set a minimum of US$1,000 million in qualifying assets per project and require at least 20% to be committed within two years of joining. On 24-25 June 2026 the Chamber of Deputies gave it half-sanction, 130 votes for, 106 against and 7 abstentions, according to Diario Uno; it then passes to the Senate committees. It is a bill, not law; no Senate vote was found. On 2 September 2026 a Senate-stage report said the government accepted changes, including a requirement that companies installing data centres build their own electrical substations and a local-supplier plan; Senate passage was not confirmed. Source check, November 28, 2026: a term is supported by a separate resource, rather than the primary citation. Original wording retained pending evidence review.",
       "source_url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
       "source_title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-18",
       "country": "AR",
       "source_lang": "es",
       "community_benefits_framework": false,
@@ -3538,8 +3514,7 @@
       "key_terms_translation": {
         "items": [
           "Message 181/2026",
-          "commit at least 20% of that amount within the first two years from joining",
-          "The first requires companies installing data centers to build their own electrical substations."
+          "commit at least 20% of that amount within the first two years from joining"
         ],
         "by": "machine",
         "reviewed_at": "2026-10-19"
@@ -3548,6 +3523,10 @@
         {
           "url": "https://www.eldiarioar.com/politica/gobierno-acepto-cambios-super-rigi-lograr-apoyo-bloques-aliados-senado_1_13482555.html",
           "title": "elDiarioAR (NA) — Gobierno aceptó cambios al Súper RIGI para lograr apoyo en el Senado (2 Sep 2026)"
+        },
+        {
+          "url": "https://www.diariouno.com.ar/politica/diputados-aprobo-el-super-rigi-el-proyecto-atraer-megainversiones-tecnologicas-n1569247",
+          "title": "Diario Uno — Diputados aprobó el Súper RIGI (25 Jun 2026): 130 votos a favor, 106 en contra y siete abstenciones"
         }
       ],
       "field_evidence": {
@@ -3562,7 +3541,7 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
@@ -3584,35 +3563,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
               "title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
               "quote": "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[2]": {
-          "value": "La primera obliga a las empresas que instalen centros de datos a construir sus propias subestaciones eléctricas",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "This quotation is from a news report. The law’s wording and scope remain unverified.",
-          "sources": [
-            {
-              "url": "https://www.eldiarioar.com/politica/gobierno-acepto-cambios-super-rigi-lograr-apoyo-bloques-aliados-senado_1_13482555.html",
-              "title": null,
-              "quote": "La primera obliga a las empresas que instalen centros de datos a construir sus propias subestaciones eléctricas",
               "published_at": null
             }
           ]
@@ -5095,11 +5052,11 @@
       "status": "proposed",
       "scope": "city",
       "jurisdiction": "Seoul district heads (association of district heads)",
-      "date": "2026-08-15",
+      "date": "2026-08-12",
       "country": "KR",
       "subdivision": "KR-11",
       "locality": "Seoul",
-      "source_lang": "ko",
+      "source_lang": "en",
       "benefit_themes": [
         "engagement"
       ],
@@ -5107,25 +5064,16 @@
         "local_control"
       ],
       "key_terms": [
-        "이 안건은 참석 구청장들의 만장일치로 의결됐다",
-        "제2·3종 일반주거지역 데이터센터 건립 제한해야"
+        "This institutional reform was presented as an agenda item at the 203rd regular meeting of the Association of District Mayors of Seoul on August 12 and was unanimously approved."
       ],
-      "key_terms_translation": {
-        "items": [
-          "This agenda item was approved unanimously by the attending district heads.",
-          "Data-centre construction should be restricted in Type 2 and Type 3 general residential zones"
-        ],
-        "by": "machine",
-        "reviewed_at": "2026-10-19"
-      },
-      "summary": "Herald Economy (15 August 2026) reports that the attending Seoul district heads unanimously approved an agenda item to restrict data-centre construction in Type 2 and Type 3 general residential zones. It is a resolution of the district heads, not a rule; taking effect would need a Seoul city ordinance and related legal changes.",
-      "source_url": "https://www.heraldk.com/article/2026081502522403795",
-      "source_title": "Herald Economy — Seoul district heads' resolution on data centres in residential zones (15 Aug 2026)",
-      "captured_at": "2026-10-19",
+      "summary": "Asia Economy (13 August 2026) reports that the Association of District Mayors of Seoul unanimously approved, at its 203rd regular meeting on 12 August, an agenda item making architectural review mandatory for data-centre construction and restricting data centres in residential areas. The same report describes a Yeongdeungpo District plan to amend the Seoul Urban Planning Ordinance to restrict construction in second and third-class general residential zones. It is a resolution of the district heads, not a rule: it would apply citywide only if the Seoul Metropolitan Government amends the ordinance and the Architectural Committee's operating standards.",
+      "source_url": "https://view.asiae.co.kr/en/article/2026081307284684694",
+      "source_title": "Asia Economy — No More Data Centers in Seoul? District Mayors Move to Restrict Construction (13 Aug 2026)",
+      "captured_at": "2026-12-18",
       "community_benefits_framework": false,
       "field_evidence": {
         "key_terms[0]": {
-          "value": "이 안건은 참석 구청장들의 만장일치로 의결됐다",
+          "value": "This institutional reform was presented as an agenda item at the 203rd regular meeting of the Association of District Mayors of Seoul on August 12 and was unanimously approved.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -5135,35 +5083,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.heraldk.com/article/2026081502522403795",
-              "title": "Herald Economy — Seoul district heads' resolution on data centres in residential zones (15 Aug 2026)",
-              "quote": "이 안건은 참석 구청장들의 만장일치로 의결됐다",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[1]": {
-          "value": "제2·3종 일반주거지역 데이터센터 건립 제한해야",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://www.heraldk.com/article/2026081502522403795",
-              "title": "Herald Economy — Seoul district heads' resolution on data centres in residential zones (15 Aug 2026)",
-              "quote": "제2·3종 일반주거지역 데이터센터 건립 제한해야",
+              "url": "https://view.asiae.co.kr/en/article/2026081307284684694",
+              "title": "Asia Economy — No More Data Centers in Seoul? District Mayors Move to Restrict Construction (13 Aug 2026)",
+              "quote": "This institutional reform was presented as an agenda item at the 203rd regular meeting of the Association of District Mayors of Seoul on August 12 and was unanimously approved.",
               "published_at": null
             }
           ]
@@ -9754,8 +9680,8 @@
       "id": "cl-resp-huechuraba-tribunal",
       "project_id": "cl-aws-huechuraba",
       "date": "2026-03-31",
-      "stance": "negative",
-      "constituency": "residents",
+      "stance": "mixed",
+      "constituency": "regulator",
       "summary": "The Segundo Tribunal Ambiental dismissed, in a ruling of 31 March 2026, a claim that the storage centre was linked to construction of the Huechuraba high-voltage line. The claim was an objection to the approval; the court's dismissal is the outcome.",
       "source_url": "https://forbes.cl/ia/2026-04-06/justicia-ambiental-da-luz-verde-al-proyecto-de-data-center-de-amazon-en-huechuraba/",
       "source_title": "Forbes Chile — Justicia ambiental da luz verde al proyecto de data center de Amazon en Huechuraba (6 Apr 2026)",
@@ -9861,7 +9787,7 @@
       "date": "2026-09-26",
       "stance": "negative",
       "constituency": "journalist",
-      "summary": "The Next Web, reporting the Guardian's investigation, says the site's state environmental clearance covers 2.51 GW, more than double the 1 GW announced, that the state approved it in nine days with no public hearing, and that 520 families in Tarluvada recently had land taken back that the government had given them about 20 years earlier.",
+      "summary": "The Next Web, reporting the Guardian's investigation, says the site's state environmental clearance covers 2.51 GW, more than double the 1 GW announced, that the state approved it in nine days with no public hearing, and that 520 families in Tarluvada recently had land taken back that the government had given them about 20 years earlier. One farmer, P Venkat Rao, told the Guardian: \"I am a farmer, without my land I am nothing.\"",
       "source_url": "https://thenextweb.com/news/google-india-ai-datacentre-andhra-pradesh-land",
       "source_title": "The Next Web — Google's India AI hub cleared for 2.51GW, not 1GW, the Guardian reports",
       "source_lang": "en",
@@ -9919,7 +9845,7 @@
       "id": "in-resp-vizag-moratorium-demand-2026-10",
       "project_id": "in-google-visakhapatnam",
       "date": "2026-10-11",
-      "stance": "negative",
+      "stance": "mixed",
       "constituency": "ngo",
       "summary": "Activists in Andhra Pradesh are demanding a moratorium on new data centres across the state until independent environmental and social impact evaluations are published. The demand is reported in an AFP-sourced feature on resident fears over water, power and jobs at the Google Visakhapatnam hub.",
       "source_url": "https://www.malaymail.com/news/world/2026/10/11/why-here-india-activists-demand-moratorium-as-googles-ai-hub-scars-land-and-sparks-water-fears/238662",

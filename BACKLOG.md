@@ -2035,21 +2035,24 @@ proposed, Finland tense, Jeju English source, AWS Querétaro water figure, three
 Amazon India quotes made contiguous, three stances to mixed, field names out
 of site notes, country rules newest first, "Date not stated", stat row first.
 
-- **New records (English sources):** CN Green DC Action Plan (gov.cn), GB
-  data centres as Critical National Infrastructure (gov.uk), TW Taipower 5 MW
-  limit (Taipei Times); then DE Energy Efficiency Act duties, BR Redata, TH
-  BOI rules once the primary text is fetched. Leads: NL, ES, IT, KE, AU, NO, MY
-  (see gaps.md).
+- **New records (English sources):** done 2026-12-18: CN Green DC Action
+  Plan, GB data centres as Critical National Infrastructure, TW Taipower 5 MW
+  suspension (CN, TW and `zh` added to the registries). Still to add once the
+  primary text is fetched: DE Energy Efficiency Act duties, BR Redata, TH BOI
+  rules. Leads: NL, ES, IT, KE, AU, NO, MY (see gaps.md).
 - **Held, non-English evidence only:** KR grid impact assessment in force
-  16 Nov 2026 (75-point capital-region pass mark); AR Super RIGI Diputados
-  half-sanction 130–106; BR Pecém public civil action 10 Sep 2026.
-- **Alberta:** both `ca-ab-*` records quote a page since rewritten; cite the
-  AESO page for the 1,200 MW interim limit or retire them.
-- **Weak sources:** ~14 records on press or aggregator pages (policies.md,
-  "WEAK SOURCE"); swap to the government page where one exists.
-- **Stances still to review:** `in-resp-vizag-clearance-guardian-2026-09`,
-  `in-resp-vizag-moratorium-demand-2026-10`, `cl-resp-huechuraba-tribunal`
-  (name the speaker or set mixed).
+  16 Nov 2026 (75-point capital-region pass mark); BR Pecém public civil
+  action 10 Sep 2026. (AR Super RIGI half-sanction done 2026-12-18, Spanish
+  press as a resource.)
+- **Alberta:** done 2026-12-18. The regulation record cites
+  alberta.ca/datacentres/index (load-reduction sentence); the allocation
+  record cites the AESO Large Load Projects page.
+- **Weak sources:** SG DC-CFA pilot (EDB/IMDA release) and Seoul district heads
+  (English) swapped 2026-12-18. Still on press or non-government pages:
+  `sg-green-data-centre-roadmap-2024` (IMDA page has no usable text),
+  `se-stockholm-data-parks`, the `in-*` state records, `kr-*` MOUs.
+- **Stances:** resolved 2026-12-18: Guardian record names the farmer,
+  moratorium-demand and Huechuraba tribunal records set to mixed.
 - **UI:** record deep links that open the record, not the country page
   (and `#pause/`, `#ratecase/` routes); a National / State or province /
   Local / EU-wide level chip and filter; one line for sparse countries in
