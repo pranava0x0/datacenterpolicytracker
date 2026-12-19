@@ -1652,10 +1652,11 @@ class TestTariffsView:
         self._open(page, base_url)
         # The FERC co-location case carries a FED badge so it doesn't read as a
         # state tariff, and the approved-tariff tile counts state tariffs only
-        # (v7 cut the separate "Federal cases" tile).
+        # (v7 cut the separate "Federal cases" tile). Records with
+        # excluded_from_stats (the VA electricity tax) leave the tiles.
         assert page.locator("#tariffs-tbody .badge-tariff-federal").count() >= 1
         expected = page.evaluate(
-            "() => state.tariffs.filter(t => !isFederalTariff(t) && t.status === 'approved').length"
+            "() => statTariffs().filter(t => !isFederalTariff(t) && t.status === 'approved').length"
         )
         tiles = page.eval_on_selector_all(
             "#tariff-stats .rp-stat", "els => els.map(e => e.textContent.replace(/\\s+/g, ' ').trim())"
@@ -3933,7 +3934,7 @@ class TestIssue72Navigation:
 class TestIssues78And79:
     """#78 withdrawn sites; #79 phone page length."""
 
-    def test_withdrawn_sites_leave_the_scorecard_and_totals(self, page: Page, base_url: str):
+    def test_withdrawn_sites_leave_the_totals(self, page: Page, base_url: str):
         withdrawn = [
             p for p in json.loads((ROOT / "docs/data/projects.json").read_text())["projects"]
             if p["status"] == "withdrawn"
@@ -3941,11 +3942,8 @@ class TestIssues78And79:
         assert withdrawn, "seed should carry at least one withdrawn site (Calvert Cliffs)"
         page.goto(base_url + "/#ratepayer")
         page.wait_for_function("() => state.projects.length > 0", timeout=E2E_WAIT)
-        ids = page.evaluate(
-            "() => [...ratepayerAssessedProjects(), ...ratepayerPrePledgeProjects(),"
-            " ...ratepayerUnassessedProjects(), ...ratepayerNonSignatoryProjects()].map(p => p.id)"
-        )
-        assert not set(ids) & {p["id"] for p in withdrawn}
+        # Withdrawn sites stay in the Pledge ratepayer cohort, labelled
+        # Withdrawn (owner, 2026-12-18); only the totals drop them.
         # Totals: a withdrawn site's MW / jobs / investment are not counted.
         # (Sonnet review of #82: the capex-only check passed without the fix,
         # because both withdrawn sites have no investment figure.)
