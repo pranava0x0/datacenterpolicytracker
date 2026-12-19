@@ -673,9 +673,9 @@
     {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth/",
       "first_cited_at": "2026-05-15",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/alabama-investment-june-2026/",
@@ -1528,9 +1528,9 @@
     {
       "url": "https://datacenterbans.com/",
       "first_cited_at": "2026-01-15",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://datacenters.atmeta.com/",
@@ -1623,9 +1623,10 @@
     {
       "url": "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
       "first_cited_at": "2026-06-18",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260630005757/https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
+      "snapshot_at": "2026-06-30T00:57:57Z"
     },
     {
       "url": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
@@ -3175,9 +3176,10 @@
     {
       "url": "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260421050421/https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
+      "snapshot_at": "2026-04-21T05:04:21Z"
     },
     {
       "url": "https://governor.nc.gov/news/press-releases/2025/08/26/governor-stein-establishes-energy-policy-task-force-promote-energy-affordability",
@@ -3404,9 +3406,9 @@
     {
       "url": "https://hudsonvalley.news12.com/2026/04/20/ai-data-center-under-construction-in-kenilworth-draws-mixed-reactions-from-residents/73qGMUnu1BjBupokxeSIjG",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://ia.acs.org.au/article/2026/controversial-sydney-data-centre-plan-scrapped.html",
@@ -5115,9 +5117,10 @@
     {
       "url": "https://openai.com/index/five-new-stargate-sites/",
       "first_cited_at": "2026-05-14",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260528010316/https://openai.com/index/five-new-stargate-sites/",
+      "snapshot_at": "2026-05-28T01:03:16Z"
     },
     {
       "url": "https://openai.com/index/grid-protectors-program/",
@@ -5137,9 +5140,10 @@
     {
       "url": "https://openai.com/index/stargate-michigan-data-center/",
       "first_cited_at": "2026-06-04",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260604165244/https://openai.com/index/stargate-michigan-data-center/",
+      "snapshot_at": "2026-06-04T16:52:44Z"
     },
     {
       "url": "https://openai.com/index/stargate-sb-energy-partnership/",
@@ -5657,9 +5661,10 @@
     {
       "url": "https://q.com/resources/building-the-right-way-every-day-our-commitment-to-communities/",
       "first_cited_at": "2026-05-14",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260516202227/http://q.com/resources/building-the-right-way-every-day-our-commitment-to-communities/",
+      "snapshot_at": "2026-05-16T20:22:27Z"
     },
     {
       "url": "https://q.com/sustainability/",
@@ -5909,9 +5914,10 @@
     {
       "url": "https://sciotocountydailynews.com/google-speaks-out-on-scioto-county-data-center/",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260611235458/https://sciotocountydailynews.com/google-speaks-out-on-scioto-county-data-center/",
+      "snapshot_at": "2026-06-11T23:54:58Z"
     },
     {
       "url": "https://sciotovalleyguardian.com/2026/05/04/ohio-epa-to-hold-public-meeting-wednesday-on-wetland-permit-for-googles-1-billion-franklin-furnace-data-center/",
@@ -6658,9 +6664,9 @@
     {
       "url": "https://virginiabusiness.com/google-announces-chesterfield-data-center-as-part-of-9b-investment/",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://vote.franklincountyohio.gov/getmedia/ffc90b30-02a8-47b3-99de-e020a0ff1220/Franklin-Only-Official-Group-Detail",
@@ -7389,9 +7395,10 @@
     {
       "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260515121342/https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "snapshot_at": "2026-05-15T12:13:42Z"
     },
     {
       "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
@@ -7545,9 +7552,10 @@
     {
       "url": "https://www.actionnews5.com/2026/04/09/xai-pauses-plans-build-water-recycling-plant-memphis/",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260605223732/https://www.actionnews5.com/2026/04/09/xai-pauses-plans-build-water-recycling-plant-memphis/",
+      "snapshot_at": "2026-06-05T22:37:32Z"
     },
     {
       "url": "https://www.actionnews5.com/2026/07/31/xai-announces-fourth-data-center-turbines-be-removed-southaven-site/",
@@ -7826,9 +7834,10 @@
     {
       "url": "https://www.anthropic.com/news/covering-electricity-price-increases",
       "first_cited_at": "2026-05-14",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260511204324/https://www.anthropic.com/news/covering-electricity-price-increases",
+      "snapshot_at": "2026-05-11T20:43:24Z"
     },
     {
       "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
@@ -8548,9 +8557,10 @@
     {
       "url": "https://www.chalkbeat.org/tennessee/2025/07/30/memphis-board-approves-musk-xai-offer-funding-school-repairs/",
       "first_cited_at": "2026-05-15",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260214010345/https://www.chalkbeat.org/tennessee/2025/07/30/memphis-board-approves-musk-xai-offer-funding-school-repairs/",
+      "snapshot_at": "2026-02-14T01:03:45Z"
     },
     {
       "url": "https://www.channel3000.com/news/doa-opposes-qts-deforest-data-center-proposal/article_2b107732-43ab-42dd-9865-be2f5785417c.html",
@@ -8956,9 +8966,10 @@
     {
       "url": "https://www.coreweave.com/news/coreweave-announces-significant-commitment-to-power-uk-ai-innovation-and-growth",
       "first_cited_at": "2026-05-15",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260509235016/https://coreweave.com/news/coreweave-announces-significant-commitment-to-power-uk-ai-innovation-and-growth",
+      "snapshot_at": "2026-05-09T23:50:16Z"
     },
     {
       "url": "https://www.coreweave.com/newsroom",
@@ -9026,9 +9037,10 @@
     {
       "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
       "first_cited_at": "2026-05-15",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260508151959/https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
+      "snapshot_at": "2026-05-08T15:19:59Z"
     },
     {
       "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
@@ -9041,23 +9053,24 @@
     {
       "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
       "first_cited_at": "2026-05-15",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.crusoe.ai/resources/newsroom/crusoe-expands-north-dakota",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260417002157/https://www.crusoe.ai/resources/newsroom/crusoe-expands-north-dakota",
+      "snapshot_at": "2026-04-17T00:21:57Z"
     },
     {
       "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
@@ -9111,9 +9124,9 @@
     {
       "url": "https://www.datacenterbans.com/",
       "first_cited_at": "2026-04-05",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/amazon-breaks-ground-on-10bn-data-center-complex-in-richmond-county-north-carolina/",
@@ -9141,9 +9154,9 @@
     {
       "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/aws-data-center-project-tabled-in-wilmington-ohio/",
@@ -9221,16 +9234,18 @@
     {
       "url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260317173953/https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
+      "snapshot_at": "2026-03-17T17:39:53Z"
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
       "first_cited_at": "2026-06-01",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260819033322/https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
+      "snapshot_at": "2026-08-19T03:33:22Z"
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/",
@@ -9272,9 +9287,9 @@
     {
       "url": "https://www.datacenterdynamics.com/en/news/microsoft-ceo-says-fairwater-data-center-site-is-going-live-ahead-of-schedule/",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/microsoft-expands-plans-for-la-porte-indiana-data-center-campus/",
@@ -9918,9 +9933,10 @@
     {
       "url": "https://www.fallstwp.com/resources/news/article/?id=10070",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260510012351/https://www.fallstwp.com/resources/news/article/?id=10070",
+      "snapshot_at": "2026-05-10T01:23:51Z"
     },
     {
       "url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
@@ -10373,9 +10389,9 @@
     {
       "url": "https://www.gohammond.com/hammond-approves-development-agreement-for-new-data-center/",
       "first_cited_at": "2026-05-15",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.golaurens.com/news/sc-counties-enacting-data-center-moratoriums/article_e7888ad9-9d73-56a0-9cc2-ca9263c1b5dd.html",
@@ -11017,9 +11033,9 @@
     {
       "url": "https://www.insideindianabusiness.com/articles/labor-union-calls-for-review-of-googles-michigan-city-data-center-project",
       "first_cited_at": "2026-05-16",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.insideindianabusiness.com/articles/starke-county-commissioners-approve-data-center-moratorium",
@@ -11838,9 +11854,9 @@
     {
       "url": "https://www.leesburgva.gov/",
       "first_cited_at": "2026-05-28",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.legis.ga.gov/",
@@ -15461,9 +15477,10 @@
     {
       "url": "https://www.wemu.org/wemu-news/2025-10-02/saline-township-approves-consent-agreement-for-rejected-data-center",
       "first_cited_at": "2026-06-08",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260410203123/https://www.wemu.org/wemu-news/2025-10-02/saline-township-approves-consent-agreement-for-rejected-data-center",
+      "snapshot_at": "2026-04-10T20:31:23Z"
     },
     {
       "url": "https://www.wfae.org/2026-07-21/surry-county-enacts-two-year-data-center-development-moratorium",
@@ -16827,9 +16844,9 @@
     {
       "url": "https://x.ai/colossus",
       "first_cited_at": "2026-05-14",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-19",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://x.ai/memphis/our-commitment",
