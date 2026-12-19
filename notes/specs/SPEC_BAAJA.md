@@ -1,7 +1,9 @@
 # SPEC — How BAAJA shows across the tracker
 
 Status: built 2026-12-19. Owner direction, 2026-12-19: "treat baaja like
-RPP, but much smaller. think of it as federal compliance actions." That
+RPP, but much smaller. think of it as federal compliance actions." and
+"combine baaja and ratepayer protection"; placement picked on a decision
+card: a section on the Ratepayer Pledge tab. That
 supersedes the 2026-12-18 line that BAAJA gets no view of its own and no
 compliance treatment; it keeps the 2026-12-18 decision on the Pledge
 (top line unchanged, sec. 2107 quoted under two commitments). Law record:
@@ -17,11 +19,13 @@ v7 linked records), notes/agent/data-rules.md.
 body has acted on them. It never means grading a site, utility or company
 as compliant (sections 2 and 3 still hold).
 
-**Where.** Government actions > Laws and orders > **Federal compliance**
-(`#policies/federal`, sub-tab key `federal` in `SUBTAB_GROUPS.pol`). The
-six-tab nav is unchanged. Any federal `Policy` with `deadlines` gets a
-block, newest first; today that is BAAJA alone. Under a State or Local
-level filter the pane reads "No state records." / "No local records."
+**Where.** Ratepayer Pledge > **Federal compliance**: a collapsed band
+(`#rp-federal-section`, `PLEDGE_TARGETS.federal`) right after Five
+commitments, so the promise and the obligation sit together. The bar shows
+"0 of 7 taken" from home.json; the body loads policies.json on first open.
+The Pledge hero is unchanged and the six-tab nav is unchanged. Any federal
+`Policy` with `deadlines` gets a block, newest first; today that is BAAJA
+alone. The law record itself still lists under Laws and orders (Federal).
 
 **Shape: the Pledge tab in miniature.**
 
@@ -46,8 +50,8 @@ level filter the pane reads "No state records." / "No local records."
   `PLEDGE_PRINCIPLES` key. refresh.py copies them to `home.json`
   `pledge_law` so the Pledge tab doesn't load policies.json for two quotes.
 
-**Home.** Government actions' supporting line gains "0 of 7 BAAJA actions
-taken" from `toplines.federal` (`refresh.py::_build_toplines`, same rule
+**Home.** The Ratepayer Pledge line (empty before) reads "0 of 7 BAAJA
+federal actions taken" from `toplines.federal` (`refresh.py::_build_toplines`, same rule
 as the pane: federal policies with deadlines; taken = steps with
 `action`). No new lead figure; Coming up still lists the deadlines.
 
@@ -143,7 +147,7 @@ carried to `home.json` `pledge_law`. delivery_infra quotes sec.
 them"); separate_rate quotes FPA 229(b)(3) (recovery continues after a
 site stops buying power). Rendered under the principle as a
 `<blockquote>` with "Federal law, BAAJA sec. ... Source.", the first words
-linking to Federal compliance.
+opening the Federal compliance band.
 
 **What does not change.** The site scorecard (`affirmed`, `pledge_only`,
 `contested`) and the per-principle statuses (`met`, `partial`, `not_met`,
@@ -240,13 +244,13 @@ Rules:
 
 - An area with no federal records says "No federal records." — no
   explanation, no hidden pane.
-- No separate Federal tab. The level filter is the federal view; Federal
-  compliance (above) is a sub-tab of Laws and orders, not a seventh tab.
+- No separate Federal tab. The level filter is the federal view of
+  records; Federal compliance lives on the Ratepayer Pledge tab.
 - Laws and orders sorts BAAJA first under Federal by date; nothing pins it.
 - Home's Government actions top line still leads with moratoriums in
   force. BAAJA reaches Home through Latest (its 2026-12-03 date), Coming
-  up (deadlines) and, since 2026-12-19, one supporting figure ("0 of 7
-  BAAJA actions taken").
+  up (deadlines) and, since 2026-12-19, the Pledge line ("0 of 7 BAAJA
+  federal actions taken").
 - Deadlines on Coming up carry "Deadline, not an announced date." and drop
   off when the agency acts (the federal refresh unit records the action).
 
@@ -271,8 +275,8 @@ No eyebrows, no subtitles, no "now federal law!" banner.
 - The Pledge hero contains no BAAJA text (owner decision).
 - `test_home_card_numbers_match_their_tab` unchanged (no new lead figure);
   the supporting figure is checked against policies.json.
-- Interaction-cost task `federal_compliance` (journey `policy`): Home >
-  Laws and orders > Federal compliance, 2 taps on every device.
+- Interaction-cost task `federal_compliance` (journey `pledge`): Ratepayer
+  Pledge tab > Federal compliance band, 2 taps on every device.
 
 ## 8. Out of scope
 

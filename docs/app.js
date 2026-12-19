@@ -3970,7 +3970,6 @@ function renderPoliciesView() {
   if (state.activeView === "benefits" && benefitsPane() === "agreements") renderAgreementsView();
   renderPolicyPrinciples(all);
   renderPolicyActions(all);
-  renderFederalCompliance(all);
   applyPolicyUrl();
   renderPoliciesTable();
   writePolicyUrl();
@@ -4458,7 +4457,7 @@ function renderPolicyActions(all) {
 }
 
 // --------------------------------------------------------------------------
-// Federal compliance (Laws and orders > Federal compliance, 2026-12-19)
+// Federal compliance (Ratepayer Pledge > Federal compliance, 2026-12-19)
 //
 // The Pledge tab in miniature, for a law instead of a promise: one status
 // line, the steps the text directs by a date, the standing duties, and the
@@ -4473,6 +4472,27 @@ function federalLaws(all) {
     .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 }
 
+// The collapsed bar carries the figure from home.json; the body needs
+// policies.json, so it loads on first open, not with the tab.
+function renderFederalCount() {
+  const fe = (state.home && state.home.toplines && state.home.toplines.federal) || {};
+  const c = document.getElementById("rp-federal-count");
+  if (c) c.textContent = fe.required ? `${fe.taken} of ${fe.required} taken` : "";
+}
+function wireFederalSection() {
+  const d = document.getElementById("rp-federal-section");
+  if (!d || d.dataset.wired === "1") return;
+  d.dataset.wired = "1";
+  const draw = () => {
+    if (!d.open || d.dataset.drawn === "1") return;
+    loadPoliciesData()
+      .then(() => { d.dataset.drawn = "1"; renderFederalCompliance(); })
+      .catch((err) => console.error("Could not load federal compliance:", err));
+  };
+  d.addEventListener("toggle", draw);
+  draw();
+}
+
 function federalStepStatus(d, today) {
   if (d.action) return ["taken", `Taken ${formatAsOf(d.action.date)}`];
   if (d.date < today) return ["lapsed", "Deadline passed. None recorded"];
@@ -4483,11 +4503,6 @@ function renderFederalCompliance(all) {
   const root = document.getElementById("federal-compliance");
   if (!root) return;
   const laws = federalLaws(all);
-  setSubtabCount("federal-actions-count", laws.reduce((n, p) => n + p.deadlines.length, 0));
-  if (state.govLevel && state.govLevel !== "federal") {
-    root.replaceChildren(el("p", "muted", `No ${GOV_LEVELS[state.govLevel].toLowerCase()} records.`));
-    return;
-  }
   if (!laws.length) {
     root.replaceChildren(el("p", "muted", "No federal records."));
     return;
@@ -5175,10 +5190,10 @@ function renderHome() {
   }
   const join = (parts) => parts.filter(Boolean).join(" · ");
   const lines = {
-    pledge: "",
+    // Federal compliance sits on the Pledge tab (owner, 2026-12-19).
+    pledge: fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA federal actions taken` : "",
     government: join([
       po.in_effect != null && `${fmt(po.in_effect)} laws and orders in effect`,
-      fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA actions taken` : "",
       ag.signed != null && `${fmt(ag.signed)} signed community agreements`,
       pw.pending != null && `${fmt(pw.pending)} rate cases pending`,
       mo.last_90_days != null && `${fmt(mo.last_90_days)} moratoriums in the last 90 days`,
@@ -5370,6 +5385,7 @@ const PLEDGE_TARGETS = {
   roster: { view: "ratepayer", anchor: "rp-roster-details" },
   coverage: { view: "ratepayer", anchor: "rp-coverage-section" },
   commitments: { view: "ratepayer", anchor: "rp-commitments-section" },
+  federal: { view: "ratepayer", anchor: "rp-federal-section" },
   // `subtab` pins the cohort this entry point PROMISES. The Overview's
   // "Which sites have real evidence?" card means the assessed, five-commitment
   // scorecard -- but the cohort persists across navigations, so a reader who
@@ -5468,7 +5484,7 @@ const SUBTAB_GROUPS = {
   sites: ["map", "contested", "states"],
   tar: ["tariffs", "ratecases", "elements"],
   // Community agreements share the Policy view; pauses have their own directory.
-  pol: ["principles", "latest", "rules", "federal"],
+  pol: ["principles", "latest", "rules"],
   ben: ["agreements", "plans", "compare"],
   mor: ["directory", "map", "trends"],
   cba: ["strongest", "all", "features", "drafts", "evidence"],
@@ -8403,8 +8419,11 @@ function renderRatepayerView() {
   }
 
   renderPledgeCommitments();
-  // The law quotes ride in home.json; a deep link can land here first.
-  if (!state.home) loadHomeData().then(renderPledgeCommitments).catch(() => {});
+  // The law quotes and the federal count ride in home.json; a deep link can
+  // land here first.
+  if (!state.home) loadHomeData().then(() => { renderPledgeCommitments(); renderFederalCount(); }).catch(() => {});
+  else renderFederalCount();
+  wireFederalSection();
   renderCoverageStats();
   // The proportional roster bar and the 50-state strip render into the
   // Coverage section here (they moved from the Home band in the v3 minimal
@@ -8491,8 +8510,9 @@ function renderPledgeCommitments() {
         src.href = q.source_url;
         src.target = "_blank";
         src.rel = "noopener noreferrer";
-        const law = el("a", null, "Federal law");
-        law.href = "#policies/federal";
+        const law = el("button", "linkish", "Federal law");
+        law.type = "button";
+        law.addEventListener("click", () => goToPledgeTarget("federal"));
         const cap = el("figcaption", "rp-commit-law-cite");
         cap.append(law, `, BAAJA ${q.section.replace(/^Sec\./, "sec.")}. `, src, ".");
         fig.append(el("blockquote", null, q.quote), cap);

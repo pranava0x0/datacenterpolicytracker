@@ -728,8 +728,8 @@ Primary nav cut from ten tabs to six: Overview, Ratepayer Pledge, Government act
 
 ## 2026-12-19 — Federal compliance (BAAJA)
 
-New task `federal_compliance` (journey `policy`): Home > Laws and orders >
-Federal compliance sub-tab, measured 2 taps on mobile, tablet and desktop;
+New task `federal_compliance` (journey `pledge`): Ratepayer Pledge tab >
+Federal compliance band (owner's placement), measured 2 taps on mobile, tablet and desktop;
 budget 2. No budget raised. One e2e run measured `home_latest` and
 `home_coming_up` at 2 swipes on desktop (budget 1); the full rerun passed,
 and element positions at 1366×900 are identical with main's app.js and
