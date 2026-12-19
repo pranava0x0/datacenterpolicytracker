@@ -4456,6 +4456,146 @@ function renderPolicyActions(all) {
   );
 }
 
+// --------------------------------------------------------------------------
+// Federal compliance (Ratepayer protection > Federal compliance, 2026-12-19)
+//
+// The Pledge tab in miniature, for a law instead of a promise: one status
+// line, the steps the text directs by a date, the standing duties, and the
+// filings that cite the act. A step is "taken" only when the directed body's
+// own record is curated on it (`deadlines[].action`); a passed deadline with
+// none reads as "None recorded", never as a failure. Same rule as
+// refresh.py::_build_toplines "federal" (Home's Government actions line).
+// --------------------------------------------------------------------------
+function federalLaws(all) {
+  return (all || governmentPolicies())
+    .filter((p) => p.scope === "federal" && (p.deadlines || []).length)
+    .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+}
+
+// The collapsed bar carries the figure from home.json; the body needs
+// policies.json, so it loads on first open, not with the tab.
+function renderFederalCount() {
+  const fe = (state.home && state.home.toplines && state.home.toplines.federal) || {};
+  const c = document.getElementById("rp-federal-count");
+  if (c) c.textContent = fe.required ? `${fe.taken} of ${fe.required} taken` : "";
+}
+function wireFederalSection() {
+  const d = document.getElementById("rp-federal-section");
+  if (!d || d.dataset.wired === "1") return;
+  d.dataset.wired = "1";
+  const draw = () => {
+    if (!d.open || d.dataset.drawn === "1") return;
+    loadPoliciesData()
+      .then(() => { d.dataset.drawn = "1"; renderFederalCompliance(); })
+      .catch((err) => console.error("Could not load federal compliance:", err));
+  };
+  d.addEventListener("toggle", draw);
+  draw();
+}
+
+function federalStepStatus(d, today) {
+  if (d.action) return ["taken", `Taken ${formatAsOf(d.action.date)}`];
+  if (d.date < today) return ["lapsed", "Deadline passed. None recorded"];
+  return ["due", "Due"];
+}
+
+function renderFederalCompliance(all) {
+  const root = document.getElementById("federal-compliance");
+  if (!root) return;
+  const laws = federalLaws(all);
+  if (!laws.length) {
+    root.replaceChildren(el("p", "muted", "No federal records."));
+    return;
+  }
+  const today = todayIso();
+  root.replaceChildren(...laws.map((p) => {
+    const sec = el("section", "fc-law");
+    sec.setAttribute("aria-labelledby", `fc-${p.id}`);
+    const steps = [...p.deadlines].sort((a, b) => a.date.localeCompare(b.date));
+    const taken = steps.filter((d) => d.action).length;
+    const next = steps.find((d) => !d.action && d.date >= today);
+
+    // Top line: a figure and the next step, like the Pledge's status line.
+    const status = el("p", "fc-status");
+    status.append(
+      el("span", "fc-status-num", `${taken} of ${steps.length}`),
+      ` required federal actions taken.`
+    );
+    if (next) status.append(` Next due ${formatAsOf(next.date)}: ${next.authority}.`);
+    const h = el("h3", "fc-law-title");
+    h.id = `fc-${p.id}`;
+    const a = el("a", null, p.title);
+    a.href = recordHref("policy", p.id);
+    h.append(a);
+    const meta = el("p", "fc-meta", [p.identifier, p.date && `signed ${formatAsOf(p.date)}`].filter(Boolean).join(" · "));
+    const src = el("a", null, "Enrolled text");
+    src.href = p.source_url;
+    src.target = "_blank";
+    src.rel = "noopener noreferrer";
+    meta.append(" · ", src);
+    sec.append(status, h, meta);
+
+    const ol = el("ol", "fc-steps");
+    ol.setAttribute("aria-label", "Required actions");
+    for (const d of steps) {
+      const [cls, label] = federalStepStatus(d, today);
+      const li = el("li", `fc-step is-${cls}`);
+      const when = el("time", "fc-step-date", formatAsOf(d.date));
+      when.setAttribute("datetime", d.date);
+      const body = el("div", "fc-step-body");
+      body.append(
+        el("h4", "fc-step-title", d.title),
+        el("p", "fc-meta", [d.authority, d.section].filter(Boolean).join(" · "))
+      );
+      const chip = el("span", `fc-chip is-${cls}`, label);
+      if (d.action) {
+        const ev = el("a", null, d.action.title);
+        ev.href = d.action.url;
+        ev.target = "_blank";
+        ev.rel = "noopener noreferrer";
+        chip.append(". ", ev);
+      }
+      body.append(chip, el("blockquote", "fc-quote", d.quote));
+      li.append(when, body);
+      ol.append(li);
+    }
+    sec.append(el("h4", "fc-sub", "Required by a date"), ol);
+
+    if ((p.duties || []).length) {
+      const ul = el("ul", "fc-duties");
+      for (const d of p.duties) {
+        const li = el("li", "fc-duty");
+        li.append(
+          el("h4", "fc-step-title", d.title),
+          el("p", "fc-meta", [d.who, d.section].filter(Boolean).join(" · ")),
+          el("blockquote", "fc-quote", d.quote)
+        );
+        ul.append(li);
+      }
+      sec.append(el("h4", "fc-sub", "Standing and undated requirements"), ul);
+    }
+
+    // Filings that cite the act: a tariff or rate case links `implements`
+    // only when its own text cites the law (SPEC_BAAJA.md section 3).
+    const filings = el("ul", "fc-filings");
+    const drawFilings = () => {
+      const edges = ((state.links || {})[`policy:${p.id}`] || [])
+        .filter((e) => e.relation === "authorizes");
+      filings.replaceChildren(...(edges.length ? edges.map((e) => {
+        const li = el("li");
+        const fa = el("a", null, recordLabel(e.kind, e.id));
+        fa.href = recordHref(e.kind, e.id);
+        li.append(el("span", "fc-meta", `${RECORD_KIND_LABELS[e.kind]} · `), fa);
+        return li;
+      }) : [el("li", "muted", "None recorded.")]));
+    };
+    if (state.links) drawFilings();
+    else loadLinksData().then(drawFilings).catch((err) => console.error("Failed to load links:", err));
+    sec.append(el("h4", "fc-sub", "Filings that cite the act"), filings);
+    return sec;
+  }));
+}
+
 function formatActionDate(iso) {
   const d = new Date(`${iso}T00:00:00`);
   return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
@@ -5031,7 +5171,7 @@ function renderHome() {
   const tl = h.toplines || {};
   const fmt = (n) => (Number.isFinite(n) ? n.toLocaleString() : "—");
   const pl = tl.pledge || {}, mo = tl.moratoriums || {}, ag = tl.agreements || {};
-  const pw = tl.power || {}, po = tl.policy || {};
+  const pw = tl.power || {}, po = tl.policy || {}, fe = tl.federal || {};
   // Each lead number is the number its tab leads with, under the same rule
   // (test_home_card_numbers_match_their_tab). Government actions leads with
   // its first area, Moratoriums.
@@ -5050,7 +5190,8 @@ function renderHome() {
   }
   const join = (parts) => parts.filter(Boolean).join(" · ");
   const lines = {
-    pledge: "",
+    // Federal compliance sits on the Pledge tab (owner, 2026-12-19).
+    pledge: fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA federal actions taken` : "",
     government: join([
       po.in_effect != null && `${fmt(po.in_effect)} laws and orders in effect`,
       ag.signed != null && `${fmt(ag.signed)} signed community agreements`,
@@ -5244,6 +5385,7 @@ const PLEDGE_TARGETS = {
   roster: { view: "ratepayer", anchor: "rp-roster-details" },
   coverage: { view: "ratepayer", anchor: "rp-coverage-section" },
   commitments: { view: "ratepayer", anchor: "rp-commitments-section" },
+  federal: { view: "ratepayer", anchor: "rp-federal-section" },
   // `subtab` pins the cohort this entry point PROMISES. The Overview's
   // "Which sites have real evidence?" card means the assessed, five-commitment
   // scorecard -- but the cohort persists across navigations, so a reader who
@@ -8277,6 +8419,11 @@ function renderRatepayerView() {
   }
 
   renderPledgeCommitments();
+  // The law quotes and the federal count ride in home.json; a deep link can
+  // land here first.
+  if (!state.home) loadHomeData().then(() => { renderPledgeCommitments(); renderFederalCount(); }).catch(() => {});
+  else renderFederalCount();
+  wireFederalSection();
   renderCoverageStats();
   // The proportional roster bar and the 50-state strip render into the
   // Coverage section here (they moved from the Home band in the v3 minimal
@@ -8355,6 +8502,22 @@ function renderPledgeCommitments() {
         }
       }
       body.append(meter);
+      // The law's words on the same subject (owner, 2026-12-18): a promise
+      // beside an obligation. Says nothing about any signer or site.
+      for (const q of ((state.home && state.home.pledge_law) || []).filter((x) => x.principle === key)) {
+        const fig = el("figure", "rp-commit-law");
+        const src = el("a", null, "Source");
+        src.href = q.source_url;
+        src.target = "_blank";
+        src.rel = "noopener noreferrer";
+        const law = el("button", "linkish", "Federal law");
+        law.type = "button";
+        law.addEventListener("click", () => goToPledgeTarget("federal"));
+        const cap = el("figcaption", "rp-commit-law-cite");
+        cap.append(law, `, BAAJA ${q.section.replace(/^Sec\./, "sec.")}. `, src, ".");
+        fig.append(el("blockquote", null, q.quote), cap);
+        body.append(fig);
+      }
       li.append(body);
       return li;
     })

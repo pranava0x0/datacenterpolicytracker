@@ -10,7 +10,7 @@ Last refreshed 2026-12-19. Record counts: 197 sites, 17 companies, 366 moratoriu
 - [Community agreements](https://pranava0x0.github.io/datacenterpolicytracker/#benefits): Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs.
 - [Updates](https://pranava0x0.github.io/datacenterpolicytracker/#updates): Dated actions and material changes to published records.
 - [Elections](https://pranava0x0.github.io/datacenterpolicytracker/#elections): Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures.
-- [Ratepayer Pledge](https://pranava0x0.github.io/datacenterpolicytracker/#ratepayer): The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard.
+- [Ratepayer protection](https://pranava0x0.github.io/datacenterpolicytracker/#ratepayer): The White House Ratepayer Protection Pledge (its five commitments, quoted; every signatory; a per-site scorecard) beside federal law: the actions BAAJA requires of FERC, DOE, EIA and utilities, and which have been taken.
 - [Laws and orders](https://pranava0x0.github.io/datacenterpolicytracker/#policies): Federal, state and local laws, bills, executive orders, regulations and rules, by topic.
 - [Moratoriums](https://pranava0x0.github.io/datacenterpolicytracker/#moratoriums): Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends.
 - [Tariffs and rate cases](https://pranava0x0.github.io/datacenterpolicytracker/#tariffs): Large-load electricity tariff terms, source documents and related rate cases.

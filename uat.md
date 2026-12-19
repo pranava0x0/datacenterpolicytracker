@@ -725,3 +725,12 @@ comparison is in `notes/refresh/2026-11-29/interaction-review.json`.
 ## 2026-11-30 — six-tab navigation (Government actions)
 
 Primary nav cut from ten tabs to six: Overview, Ratepayer Pledge, Government actions (Moratoriums, Laws and orders, Community agreements, Tariffs and rate cases, Elections, plus an All / Federal / State / Local filter), Company actions (adds Company plans), Sites, International actions. Home rows follow the tabs; the Government actions row links to each area and keeps the Signed agreements / Agreement templates / Impact case study links. Interaction cost: no task got more expensive; 19 device-task budgets lowered to measured (e.g. mobile election_result 3→1, ratecase_milestone 2→1, site_comment 7→6). Paths that start on another tab and go to a Government area cost one extra tap (Government actions, then the area); the measured journeys start on Home, which links straight to each area.
+
+## 2026-12-19 — Federal compliance (BAAJA)
+
+New task `federal_compliance` (journey `pledge`): Ratepayer protection tab >
+Federal compliance band (owner's placement), measured 2 taps on mobile, tablet and desktop;
+budget 2. No budget raised. One e2e run measured `home_latest` and
+`home_coming_up` at 2 swipes on desktop (budget 1); the full rerun passed,
+and element positions at 1366×900 are identical with main's app.js and
+home.json, so the change doesn't move them. Watch for flakiness there.

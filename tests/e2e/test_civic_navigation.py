@@ -100,7 +100,7 @@ def test_phone_primary_navigation_and_updates(page, base_url):
     # The first top line is readable on the first phone screen.
     expect(page.locator('[data-count-for="pledge"]')).not_to_be_empty()
     assert page.locator('[data-count-for="pledge"]').bounding_box()['y'] < 600
-    for name in ['Overview', 'Ratepayer Pledge', 'Government actions']:
+    for name in ['Overview', 'Ratepayer protection', 'Government actions']:
         expect(page.get_by_role('link', name=name, exact=True)).to_be_in_viewport()
     # Updates has no tab (2026-11-23); Home's Latest links to it.
     page.locator('.home-all-updates').click()

@@ -57,7 +57,7 @@
       <nav class="primary-nav" aria-label="Main navigation">
         <div class="tabbar nav-tabs">
           <a id="tab-overview" class="tab" aria-controls="view-overview" href="#overview" aria-current="page">Overview</a>
-          <a id="tab-ratepayer" class="tab" aria-controls="view-ratepayer" href="#ratepayer">Ratepayer Pledge</a>
+          <a id="tab-ratepayer" class="tab" aria-controls="view-ratepayer" href="#ratepayer">Ratepayer protection</a>
           <a id="tab-government" class="tab" href="#moratoriums">Government actions</a>
           <a id="tab-comparison" class="tab" aria-controls="view-comparison" href="#comparison">Company actions</a>
           <a id="tab-explorer" class="tab" aria-controls="view-explorer" href="#explorer">Sites</a>
@@ -117,7 +117,7 @@
           <ol class="ledger" id="home-cards">
             <li class="ledger-row" data-topic="pledge">
               <button class="home-card ledger-head" type="button" data-path-target="pledge">
-                <span class="home-card-title">Ratepayer Pledge</span>
+                <span class="home-card-title">Ratepayer protection</span>
                 <span class="home-card-num" data-count-for="pledge">&mdash;</span>
                 <span class="home-card-sub" data-sub-for="pledge"></span>
               </button>
@@ -668,7 +668,7 @@
       >
         <div class="hero">
 
-          <h2 class="hero-title">Ratepayer Pledge</h2>
+          <h2 class="hero-title">Ratepayer protection</h2>
           <p class="hero-dek hero-status"><span id="rp-status"></span> <a id="rp-pledge-link" href="#" target="_blank" rel="noopener noreferrer">White House pledge, <span id="rp-pledge-date">March 4, 2026</span> →</a></p>
         </div>
 
@@ -714,6 +714,23 @@
                 >White House Ratepayer Protection Pledge</a
               >. Counts cover sites with recorded electricity commitments.
             </p>
+          </div>
+        </details>
+
+        <!-- Federal compliance (owner, 2026-12-19: "treat baaja like RPP, but
+             much smaller ... federal compliance actions"; placed on this tab
+             by the owner's pick). What the law directs agencies and utilities
+             to do and what they have recorded doing; the promise above, the
+             obligation here. No signer or site is graded. Collapsed; its body
+             loads the policy payload on first open. -->
+        <details class="rp-band acc acc--band" id="rp-federal-section">
+          <summary>
+            <h3 class="rp-band-title acc-title" id="rp-federal-heading">Federal compliance</h3>
+            <span class="acc-count" id="rp-federal-count"></span>
+            <span class="acc-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="acc-body">
+            <div id="federal-compliance"></div>
           </div>
         </details>
 

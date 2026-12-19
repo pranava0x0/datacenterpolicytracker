@@ -2319,6 +2319,61 @@ class PolicyDeadline(_StrictBase):
     authority: str = Field(min_length=1, description="The body the text directs (FERC, DOE).")
     quote: str = Field(min_length=1, description="The deadline language, verbatim from source_url.")
     section: Optional[str] = Field(default=None, description="Section of the instrument ('Sec. 2107').")
+    action: Optional["PolicyAction"] = Field(
+        default=None,
+        description="The directed body's own record that it took this step. Absent = "
+        "no action recorded yet, never an implied failure.",
+    )
+
+
+class PolicyAction(_StrictBase):
+    """What the directed body did about a deadline (2026-12-19, BAAJA compliance).
+
+    Curated from the agency's own page (a Federal Register notice, an order, a
+    published form), never from news. `date` is when the agency acted.
+    """
+
+    date: Date
+    title: str = Field(min_length=1, max_length=160, description="The agency's own name for what it issued.")
+    url: HttpUrl
+    captured_at: Date
+
+
+class PolicyDuty(_StrictBase):
+    """A standing or undated requirement the instrument sets (2026-12-19).
+
+    "An electric utility shall require ... financial assurances" binds from
+    enactment with no due date; "a final rule one year after the proposed
+    rule" runs from an undated event. `quote` is verbatim from source_url.
+    """
+
+    who: str = Field(min_length=1, description="Who the text binds (Electric utilities, FERC, DOE).")
+    title: str = Field(min_length=1, max_length=120, description="The requirement, plain English.")
+    quote: str = Field(min_length=1)
+    section: Optional[str] = None
+
+
+PolicyDeadline.model_rebuild()
+
+
+class PolicyPledgeLink(_StrictBase):
+    """The law's own words under a Ratepayer Pledge commitment (owner, 2026-12-18).
+
+    A curated pairing of a voluntary promise with a statute on the same
+    subject. It says nothing about any signer or site. `quote` is verbatim
+    from the policy's source_url.
+    """
+
+    principle: str = Field(description="A PLEDGE_PRINCIPLES key.")
+    quote: str = Field(min_length=1)
+    section: str = Field(min_length=1)
+
+    @field_validator("principle")
+    @classmethod
+    def _known_principle(cls, v: str) -> str:
+        if v not in PLEDGE_PRINCIPLES:
+            raise ValueError(f"unknown pledge principle {v!r}")
+        return v
 
 
 class Policy(_EvidenceRecord):
@@ -2415,6 +2470,14 @@ class Policy(_EvidenceRecord):
         default=None,
         description="Dates the instrument sets for later steps; shown under Home's Coming up as deadlines.",
     )
+    duties: Optional[list[PolicyDuty]] = Field(
+        default=None,
+        description="Standing or undated requirements; shown with deadlines on Federal compliance.",
+    )
+    pledge_counterparts: Optional[list[PolicyPledgeLink]] = Field(
+        default=None,
+        description="Statute text quoted under a Ratepayer Pledge commitment on the same subject.",
+    )
     related: list[RecordRef] = Field(
         default_factory=list,
         description="Typed links to other records (v7). Store one direction only; links.json derives the reverse.",
@@ -2502,6 +2565,8 @@ class Policy(_EvidenceRecord):
         for d in self.deadlines or []:
             if self.date is None or d.date <= self.date:
                 raise ValueError(f"policy {self.id!r}: a deadline falls after the policy's own date")
+            if d.action is not None and d.action.date < self.date:
+                raise ValueError(f"policy {self.id!r}: an action predates the policy it answers")
         if self.delivered is not None and self.status != "in_effect":
             raise ValueError(f"policy {self.id!r}: only an in-effect record can carry `delivered`")
         if self.agreement_features is not None:
