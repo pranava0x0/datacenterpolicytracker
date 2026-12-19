@@ -41,3 +41,24 @@ def test_laws_and_orders_stats_exclude_company_plans_on_every_pane(page: Page, b
     page.wait_for_function("() => state.moratoriums && state.policies", timeout=E2E_WAIT)
     total = page.evaluate("() => governmentPolicies().length")
     expect(page.locator("#policy-stats")).to_contain_text(f"{total} Policy records")
+
+
+def test_elections_and_company_profiles_page_on_phones(page, base_url, election_counts):
+    """Phones show 10 election records and 8 company profiles, then "Show more";
+    desktop renders every row."""
+    page.set_viewport_size({"width": 390, "height": 844})
+    page.goto(f"{base_url}/#elections")
+    page.wait_for_selector("#elections-directory .election-row", state="attached")
+    assert page.locator(".election-row").count() == 10
+    page.locator(".election-more button").click()
+    assert page.locator(".election-row").count() == 20
+    page.goto(f"{base_url}/#comparison")
+    page.wait_for_selector("#co-cards .co-card")
+    assert page.locator("#co-cards .co-card").count() == 8
+    page.locator("#co-cards .project-list-more button").click()
+    assert page.locator("#co-cards .co-card").count() == 16
+    page.set_viewport_size({"width": 1366, "height": 900})
+    page.wait_for_function("document.querySelectorAll('#co-cards .co-card').length > 16")
+    assert page.locator("#co-cards .project-list-more").count() == 0
+    page.goto(f"{base_url}/#elections")
+    page.wait_for_function(f"document.querySelectorAll('.election-row').length === {election_counts['total']}")
