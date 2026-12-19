@@ -1156,6 +1156,46 @@
       }
     },
     {
+      "id": "google-the-dalles-or-energy-impact-fund-2026",
+      "company_slug": "google",
+      "theme": "community_grants",
+      "statement": "We're also launching a $10 million Energy Impact Fund to support energy affordability and efficiency for residents of the Columbia Gorge, with the first grant going to Energy Trust of Oregon.",
+      "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years/",
+      "source_title": "Google — Building the right way: Lessons from 20 years in The Dalles",
+      "captured_at": "2026-12-19",
+      "published_at": "2026-11-19",
+      "project_id": "google-the-dalles-or",
+      "metric": {
+        "value": 10000000.0,
+        "unit": "usd",
+        "kind": "community_investment"
+      },
+      "field_evidence": {
+        "statement": {
+          "value": "We're also launching a $10 million Energy Impact Fund to support energy affordability and efficiency for residents of the Columbia Gorge, with the first grant going to Energy Trust of Oregon.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/the-dalles-data-center-20-years/",
+              "title": "Google — Building the right way: Lessons from 20 years in The Dalles",
+              "quote": "We're also launching a $10 million Energy Impact Fund to support energy affordability and efficiency for residents of the Columbia Gorge, with the first grant going to Energy Trust of Oregon.",
+              "published_at": "2026-11-19"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "google-council-bluffs-ia-infrastructure-investment",
       "company_slug": "google",
       "theme": "infrastructure",

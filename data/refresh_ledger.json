@@ -47,6 +47,10 @@
       "last_reviewed": "2026-11-24",
       "summary": "Partial pass: re-read Community-First AI Infrastructure page (Jan 13 2026; no later update; training claim wording confirmed); searched Microsoft newsroom/Local for new US community commitments since Oct: none new (NDA end already tracked). Per-site reviews of 24 sites not done this run."
     },
+    "company:nscale": {
+      "last_reviewed": "2026-12-19",
+      "summary": "Nscale press-releases page 404s; no new US site found in searches. Added to Monarch (WV) notes: TNW Aug 26 2026 reports Anthropic's $45B six-year deal for ~460 MW at Nscale's flagship West Virginia development. Ward County and Madison unchanged."
+    },
     "company:openai": {
       "last_reviewed": "2026-11-15",
       "summary": "Newsroom RSS checked: no new sites since Effingham. New Nov 5 National Community Compact not yet recorded; openai.com + Wayback blocked, coverage paraphrases only. BACKLOG lead (high). last_reviewed bumped."
@@ -77,13 +81,17 @@
         "reason": "Dec 8: Régie R-4333-2026 docket (French only) shows the second hearing block under way (Dec 7 transcript A-0059; calendar Dec 7-18, maintained Dec 4); no decision. Held under the English-only rule; unblocks with an English source or a curated session, or once a decision issues after Dec 18."
       },
       "last_check": {
-        "date": "2026-12-09",
-        "summary": "Dec 9: CP24/Canadian Press (Dec 7) says the hearing continues through Dec. 18; next_milestone moved to 2026-12-18 with that English source. No decision date announced."
+        "date": "2026-12-19",
+        "summary": "2026-12-19: Régie R-4333-2026 docket (French) lists hearing transcripts through Dec 17 (A-0074) and no decision on the rate; record unchanged (English-only rule); lead updated."
       },
       "follow_ups": [
         {
           "due": "2026-12-21",
           "what": "Québec R-4333-2026: hearing ended Dec 18? Record any announced decision date (English Hydro-Québec or press page)"
+        },
+        {
+          "due": "2027-01-12",
+          "what": "Québec R-4333-2026: decision on the data-centre rate filed? Need an English source (Hydro-Québec or press)."
         }
       ]
     },
@@ -91,6 +99,16 @@
       "last_check": {
         "date": "2026-11-18",
         "summary": "Epping Forest: Capacity (Jul 6, 2026) reports the council granted planning permission for Nscale's revised Loughton scheme 'last month' (June 2026); added as a news update. Guardian UKPN timeline not re-fetched."
+      }
+    },
+    "federal:doe": {
+      "last_reviewed": "2026-12-19",
+      "summary": "Searched energy.gov / DOE newsroom for the BAAJA Data Center Community Assistance Program and Toolkit: nothing issued. Found the Dec 2 2026 Digital Infrastructure Innovation Forum release (a convening, not a rule); filed as a lead. No records changed."
+    },
+    "federal:eia": {
+      "last_check": {
+        "date": "2026-12-19",
+        "summary": "2026-12-19: No Form EIA-861 revision for computational load sites found (web search; federalregister.gov API unreachable). EIA instead noticed a proposed new survey, Form EIA-872 Data Center Energy Consumption Survey (FR doc 2026-24077, scheduled for publication 2026-11-27, 60-day comment period); filed as a lead."
       }
     },
     "site:amazon-boardman-or": {
@@ -262,8 +280,8 @@
       "summary": "Checked project site (projectspringok.com), Public Radio Tulsa, Sand Springs Line, news since Jul 15. Set project_page_url and serving_utility (PSO, per project site); verified 827 acres and up-to-1,000 temporary construction jobs on the project site; added Planning Commission 6-1 recommendation (Jan 27) and school-board incentive agreement (May 18) responses. DCD source_url 403 to curl (blocked, not dead). Leads: Osage Mineral Council review outcome; council Feb 3 vote and the city PILOT agreement text."
     },
     "site:google-the-dalles-or": {
-      "last_reviewed": "2026-09-30",
-      "summary": "Checked status/figures/news; added resp-google-dalles-mthood-water-2026 (OPB, Jan 2026): Google's Dalles water use now ~1/3 of city supply, city seeking federal legislation to expand Mount Hood reservoir without standard Forest Service review, WaterWatch/Bark objected; captured_at bumped."
+      "last_reviewed": "2026-12-19",
+      "summary": "source_url/project_page_url (datacenters.google/locations/oregon/) live again (200). Page dates the first data center to 2006 (\"Google opens our first data center\"), an opening, not an announcement, so announced_year 2005 left. $7B+ is Oregon-wide; $1.8B/200 jobs left as unverified. Added Claim: $10M Columbia Gorge Energy Impact Fund (Google blog, Nov 19 2026). No new council/water action found since Jan 2026 OPB."
     },
     "site:google-van-buren-mi": {
       "last_reviewed": "2026-09-30",
@@ -471,10 +489,8 @@
       "summary": "Searched planning board outcome for the second building: only aggregator (Baxtel) claims May 2026 approval; NJ101.5 May 1 confirms a third hearing pending. Township news has only the 2024 topping-out. No change; lead added."
     },
     "site:qts-fayetteville-ga": {
-      "blocked": {
-        "date": "2026-12-04",
-        "reason": "2026-12-04: q.com project page returns 403 to the cloud fetcher; DCD source blocks scripts; newer items found only on Baxtel (aggregator: claims an Oct 1, 2026 council development-agreement vote with a ~9-acre fire-station dedication). Unblock with The Citizen or City of Fayetteville GA agenda/minutes for Oct 2026."
-      }
+      "last_reviewed": "2026-12-19",
+      "summary": "Re-fetched project_page_url (q.com Fayetteville page live via WebFetch; 403 to curl; no acreage/MW/completion figures on it) and source_url (DCD 403). News: added the Flint Riverkeeper Clean Water Act notice of intent to sue (ANF Aug 13 2026, NGO, negative); ANF Nov 23 2026 repeats it with no lawsuit filed. Status, jobs and acreage left unchanged (no new first-party figures)."
     },
     "site:qts-manassas-va": {
       "last_reviewed": "2026-12-05",
@@ -606,8 +622,8 @@
         "summary": "2026-12-17: Archuleta: Resolution 2026-47 ran to Dec 15 2026 per a search snippet of the June 16 proceedings; an extension (reported Resolution 26-12-01754, Dec 8, to June 16 2027) appears only in a newsletter aggregator. archuletacounty.gov PDFs sit behind a bot check; no Pagosa Sun story found. Not recorded."
       },
       "blocked": {
-        "date": "2026-12-18",
-        "reason": "Archuleta County: Pagosa Sun (Jun 17) confirms the term ends Dec. 15 'unless terminated or extended by a resolution from the BoCC'; no fetchable source for the reported Dec 8 extension (Resolution 26-12-01754) and no Pagosa Sun December story. Unblock with the BoCC Dec 8 proceedings or a Pagosa Sun story."
+        "date": "2026-12-19",
+        "reason": "2026-12-19: Archuleta County Res. 2026-47 ran to Dec 15; searches find no Pagosa Springs Sun story or fetchable proceedings on the reported Dec 8 extension (Res. 26-12-01754 to June 16 2027). Unblock with the Dec 8 BoCC proceedings PDF or a Pagosa Sun story."
       }
     },
     "state:DE": {
@@ -779,8 +795,8 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-05",
-        "summary": "Dec 5: Ameren GRC ER-2026-0291: Staff, OPC, IBEW and Warrenton DC Owner filed revenue-requirement direct testimony Dec 4 (EFIS); Nov 20 order set in-person local public hearings Jan 19-25, 2027; next milestone rate-design direct Dec 18."
+        "date": "2026-12-19",
+        "summary": "2026-12-19: ER-2026-0291 docket sheet shows rate-design direct testimony filed Dec 18 (Staff, OPC, Google, Warrenton DC Owner, MECG, MIEC, Sierra Club) and an Order Changing Location of St. Louis Local Public Hearing (Dec 18). Next milestone set to rebuttal Jan 15 2027."
       }
     },
     "state:NC": {
@@ -813,8 +829,8 @@
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
       "blocked": {
-        "date": "2026-12-18",
-        "reason": "Vance County: 30-day extension expired Dec 13 (WIZS Nov). No December WIZS or Henderson Dispatch story on a further extension or lapse. Unblock with the commissioners' December minutes/agenda."
+        "date": "2026-12-19",
+        "reason": "2026-12-19: Vance County moratorium (30-day extension to Dec 13): web search, WIZS search (Cloudflare blocks the feed) and vancecounty.org agendas page show no December extension, lapse or UDO adoption. Duke DEC NCUC order still needs a manual download. Unblock with the commissioners' December minutes or a WIZS/Henderson Daily Dispatch story."
       }
     },
     "state:NE": {

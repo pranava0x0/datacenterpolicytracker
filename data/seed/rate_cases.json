@@ -200,8 +200,8 @@
       "filed_date": "2026-06-26",
       "decided_date": null,
       "effective_date": null,
-      "next_milestone": "Procedural schedule (Order Setting Procedural Schedule, July 30, 2026, as amended Aug. 5, 2026): rate-design direct testimony Dec. 18, 2026; in-person local public hearings Jan. 19 (Cape Girardeau), Jan. 20 (St. Louis and St. Charles), Jan. 21 (Jefferson City) and Jan. 25, 2027 (St. Louis), plus virtual hearings (Order Setting Local Public Hearings, Nov. 20, 2026); rebuttal Jan. 15, 2027; surrebuttal/true-up direct Feb. 16, 2027; settlement conference Feb. 18–19, 2027; position statements Mar. 9, 2027; evidentiary hearing March 15–26, 2027; initial briefs Apr. 6 and reply briefs Apr. 16, 2027. Staff, Public Counsel, IBEW Locals 1439 and 1455 and Warrenton DC Owner 1 and 2 LLC filed revenue-requirement direct testimony Dec. 4, 2026. Intervenors include Google LLC, Amazon Data Services, Warrenton DC Owner 1 and 2 LLC, Sierra Club, IBEW Locals 2, 1439 and 1455, MIEC, MECG and Consumers Council of Missouri.",
-      "next_milestone_date": "2026-12-18",
+      "next_milestone": "Procedural schedule (Order Setting Procedural Schedule, July 30, 2026, as amended Aug. 5, 2026): rebuttal Jan. 15, 2027; in-person local public hearings Jan. 19 (Cape Girardeau), Jan. 20 (St. Louis and St. Charles), Jan. 21 (Jefferson City) and Jan. 25, 2027 (St. Louis), plus virtual hearings (Order Setting Local Public Hearings, Nov. 20, 2026; St. Louis location changed by order of Dec. 18, 2026); surrebuttal/true-up direct Feb. 16, 2027; settlement conference Feb. 18–19, 2027; position statements Mar. 9, 2027; evidentiary hearing March 15–26, 2027; initial briefs Apr. 6 and reply briefs Apr. 16, 2027. Staff, Public Counsel, IBEW Locals 1439 and 1455 and Warrenton DC Owner 1 and 2 LLC filed revenue-requirement direct testimony Dec. 4, 2026; Staff, Public Counsel, Google LLC, Warrenton DC Owner 1 and 2 LLC, MECG, MIEC and Sierra Club filed rate-design direct testimony Dec. 18, 2026. Intervenors include Google LLC, Amazon Data Services, Warrenton DC Owner 1 and 2 LLC, Sierra Club, IBEW Locals 2, 1439 and 1455, MIEC, MECG and Consumers Council of Missouri.",
+      "next_milestone_date": "2027-01-15",
       "related_tariff_id": null,
       "related_project_ids": null,
       "summary": "Ameren Missouri filed to adjust electric revenues (an average residential increase of roughly $13/month per press coverage), its first general rate case since the large-load rate plan took effect. The case number was opened April 24, 2026 on Ameren's notice of intent and the tariff was filed June 26, 2026; the Commission suspended the tariff on July 8, 2026, established contested-case status, and adopted the parties' jointly proposed procedural schedule on July 30, 2026 (amended August 5, 2026); intervenors include consumer advocates, environmental groups, and major data-center operators. The Commission cancelled the November 5, 2026 discovery conference by order of November 4, 2026. On November 20, 2026 it set local public hearings for January 2027.",
@@ -221,7 +221,7 @@
           "title": "Missouri PSC — Order Setting Local Public Hearings (Nov. 20, 2026)"
         }
       ],
-      "captured_at": "2026-12-05"
+      "captured_at": "2026-12-19"
     },
     {
       "id": "mn-puc-xcel-large-load-2026",
