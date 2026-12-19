@@ -890,55 +890,75 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Salem Township campus (12 buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://q.com/data-centers/qts-pennsylvania/",
-              "title": null,
-              "quote": null,
+              "url": "https://q.com/data-centers/salem-township/",
+              "title": "QTS — Salem Township data center page",
+              "quote": "This project represents a $10 billion QTS investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$10 billion"
         },
         "acreage": {
           "value": 1700,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Salem Township campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.timesleader.com/news/1736785/salem-twp-planning-commission-tables-data-center-plan-solar-facility-application",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://q.com/data-centers/qts-pennsylvania/",
-              "title": null,
-              "quote": null,
+              "url": "https://q.com/data-centers/salem-township/",
+              "title": "QTS — Salem Township data center page",
+              "quote": "12 data center buildings across approximately 1,700 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 1,700 acres"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Salem Township campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/salem-township/",
+              "title": "QTS — Salem Township data center page",
+              "quote": "nearly 100 permanent jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "nearly 100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "qts-van-wert-oh",
@@ -953,7 +973,7 @@
       "announced_year": 2026,
       "announced_date": "2026-05-29",
       "claimed_investment_usd": 10000000000,
-      "claimed_jobs": 1700,
+      "claimed_jobs": null,
       "notes": "902-acre campus in Van Wert County, northwest Ohio (bordered by Mendon Rd, US-224, and US-30). Up to seven buildings; 500 MW total capacity. AEP partnership for energy supply. First groundbreaking targeted Q4 2026; first building operational Q1 2029. Closed-loop cooling with zero water consumption. QTS funds 100% of energy infrastructure at no cost to existing ratepayers. Community betterment fund covering education, workforce, public safety, and community amenities. $100K donated to Vantage Career Center at announcement. Projected $200M in local tax revenue over 20 years; 1,500+ construction workers and 200 permanent QTS positions. Oct 28 2026: Construction Review Online reported ground broken on Phase 1 with excavation underway; building construction expected to begin in spring 2027. QTS's own Van Wert page does not disclose a power capacity. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.datacenterdynamics.com/en/news/qts-behind-van-wert-ohio-mega-site-acquisition-announces-10-billion-data-center-campus/",
       "source_title": "Data Center Dynamics — QTS announces $10B Van Wert, Ohio data center campus (May 2026)",
@@ -988,43 +1008,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus (seven buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://q.com/data-centers/van-wert/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Van Wert data center page",
+              "quote": "QTS is investing up to $10 billion in Van Wert",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "up to $10 billion"
         },
         "claimed_jobs": {
-          "value": 1700,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Van Wert campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/qts-behind-van-wert-ohio-mega-site-acquisition-announces-10-billion-data-center-campus/",
-              "title": "Data Center Dynamics — QTS announces $10B Van Wert, Ohio data center campus (May 2026)",
+              "url": "https://q.com/data-centers/van-wert/",
+              "title": "QTS — Van Wert data center page",
               "quote": null,
               "published_at": null
             }
@@ -1054,27 +1075,76 @@
         },
         "acreage": {
           "value": 902,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://q.com/data-centers/van-wert/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Van Wert data center page",
+              "quote": "seven data center buildings across approximately 902 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 902 acres"
+        },
+        "construction_jobs": {
+          "value": 1500,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/van-wert/",
+              "title": "QTS — Van Wert data center page",
+              "quote": "more than 1,500 construction jobs during the 5-6 year building phase",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "more than 1,500"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Stated as 'up to', depending on final design.",
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/van-wert/",
+              "title": "QTS — Van Wert data center page",
+              "quote": "up to 200 full-time QTS positions",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "up to 200 full-time QTS positions"
         }
-      }
+      },
+      "construction_jobs": 1500,
+      "operational_jobs": 200
     },
     {
       "id": "crusoe-cheyenne-wy",
@@ -3564,7 +3634,7 @@
       "lon": -91.748,
       "status": "construction",
       "announced_year": 2025,
-      "claimed_investment_usd": 1750000000,
+      "claimed_investment_usd": 10000000000,
       "claimed_jobs": 2000,
       "notes": "612-acre campus at Big Cedar Industrial Center (6200 76th Ave SW), southwest Cedar Rapids near the airport. Up to seven data center buildings totaling ~1.4M sq ft; first phase targeting late-2028 commissioning. Reported 1.05 GW total planned capacity. Lead utility partner: Alliant Energy. Canonical reference for QTS's 'ratepayer protection pledge' commitment — QTS pledged to pay 100% of its own energy costs and Alliant CEO Lisa Barton publicly committed to a five-year, zero-percent rate freeze for existing Iowa customers. Investment grew from $750M (Feb 2025) to $1.75B (April 2026). ~8,500 construction workers on-site daily as of April 2026. Nov 1 2026: Epoch AI's directory reports that \"A QTS spokesperson said in July [2025] that the first phase of the project was expected to be completed in late 2026,\" which differs from the late-2028 first-phase target above; Epoch lists buildings 1-3 as externally complete with commissioning ongoing and none yet counted operational.",
       "source_url": "https://www.alliantenergy.com/news/news-center/2025/02/021225-qtsannouncementcr",
@@ -3584,48 +3654,50 @@
       "serving_utility_signatory_id": "alliant-energy",
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 1750000000,
+          "value": 10000000000,
           "status": "supported",
           "basis": "source_review",
-          "scope": "QTS Cedar Rapids campus; anticipated private investment",
+          "scope": "Cedar Rapids campus (up to seven buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The exact cited passage supports this field at the stated site scope.",
+          "checked_at": "2026-12-19",
+          "limitation": "Replaces $1.75B (April 2026 reporting, kept in the record notes). QTS's own page now states a planned $10 billion for the campus; a plan, not spend to date.",
           "sources": [
             {
-              "url": "https://www.thegazette.com/news/data-center-project-pitched-as-win-for-jobs-rates-in-iowa/article_6ba03ef8-81a2-4215-ba6c-d92188174b31.html",
-              "title": null,
-              "quote": "“anticipated private investment has risen to $1.75 billion”",
+              "url": "https://q.com/data-centers/cedar-rapids/",
+              "title": "QTS — Cedar Rapids data center page",
+              "quote": "With a planned $10 billion investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "planned $10 billion"
         },
         "claimed_jobs": {
           "value": 2000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Cedar Rapids campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "QTS states one combined figure for construction and permanent jobs; it gives no split.",
           "sources": [
             {
               "url": "https://q.com/data-centers/cedar-rapids/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Cedar Rapids data center page",
+              "quote": "expected to support over 2,000 high-quality construction and permanent jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "over 2,000 construction and permanent jobs"
         },
         "power_mw": {
           "value": 1050,
@@ -3651,31 +3723,26 @@
         },
         "acreage": {
           "value": 612,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Cedar Rapids campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.alliantenergy.com/news/news-center/2025/02/021225-qtsannouncementcr",
-              "title": "City of Cedar Rapids, Alliant Energy, and QTS Collaborate on New Data Center Campus in Cedar Rapids",
-              "quote": null,
-              "published_at": null
-            },
-            {
               "url": "https://q.com/data-centers/cedar-rapids/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Cedar Rapids data center page",
+              "quote": "The campus will span 612 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "612 acres"
         }
       }
     },
@@ -5591,7 +5658,7 @@
       "status": "construction",
       "announced_year": 2025,
       "claimed_investment_usd": 6000000000,
-      "claimed_jobs": 2100,
+      "claimed_jobs": null,
       "notes": "193-acre QTS campus; QTS's project page says it expects to build five data center buildings, with first-phase buildings of 579K–592K sq ft and Buildings 1–3 under construction (page checked 2026-11-16). Topping-out ceremony April 18, 2026 with ~2,000 peak construction workers; ~100 permanent operational FTEs. Closed-loop zero-water cooling. QTS publicly commits no impact on local utility rates per its Ratepayer Protection Pledge. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.utahbusiness.com/press-releases/2026/04/20/layton-construction-qts-data-centers-campus-eagle-mountain/",
       "source_title": "Utah Business — QTS Eagle Mountain topping out (Apr 20 2026)",
@@ -5607,43 +5674,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 6000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://q.com/data-centers/eagle-mountain/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "This project represents a $6 billion QTS investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$6 billion"
         },
         "claimed_jobs": {
-          "value": 2100,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs.",
           "sources": [
             {
-              "url": "https://www.utahbusiness.com/press-releases/2026/04/20/layton-construction-qts-data-centers-campus-eagle-mountain/",
-              "title": "Utah Business — QTS Eagle Mountain topping out (Apr 20 2026)",
+              "url": "https://q.com/data-centers/eagle-mountain/",
+              "title": "QTS — Eagle Mountain data center page",
               "quote": null,
               "published_at": null
             }
@@ -5651,27 +5719,76 @@
         },
         "acreage": {
           "value": 193,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus, first phase",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "First phase only; the page plans expansion over the next 5 years.",
           "sources": [
             {
               "url": "https://q.com/data-centers/eagle-mountain/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "five data center buildings across approximately 193 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 193 acres"
+        },
+        "construction_jobs": {
+          "value": 2000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/eagle-mountain/",
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "more than 2,000 construction jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "more than 2,000"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Includes QTS, tenant and contractor roles.",
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/eagle-mountain/",
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "around 100 permanent positions",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "around 100 permanent positions"
         }
-      }
+      },
+      "construction_jobs": 2000,
+      "operational_jobs": 100
     },
     {
       "id": "qts-york-county-sc",
@@ -5685,7 +5802,7 @@
       "status": "construction",
       "announced_year": 2023,
       "claimed_investment_usd": 8000000000,
-      "claimed_jobs": 1100,
+      "claimed_jobs": null,
       "notes": "$8B QTS campus on Hands Mill Hwy / Campbell Rd. ~9 buildings approved with future expansion under evaluation. ~200 permanent jobs / ~1,000 peak construction. $40M in projected tax revenue earmarked for local schools, $16M for York County. May 12, 2026 community Q&A at Oakridge Elementary School amid growing residential opposition. Nov 16 2026: QTS's York County page says the current project is 9 buildings, 2 of them under construction and none completed or operational, and estimates around 1,000 construction jobs and around 100 permanent jobs (the ~200 permanent figure above is from earlier coverage). Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.postandcourier.com/york-county/news/qts-data-centers-clover-york-utilities-noise/article_b786fc3b-6416-4e0d-9414-a8f0add5facb.html",
       "source_title": "Post and Courier — QTS meets with York County residents about $8B plant (May 2026)",
@@ -5708,61 +5825,98 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 8000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "York County currently approved campus (9 buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.postandcourier.com/york-county/news/qts-data-centers-clover-york-utilities-noise/article_b786fc3b-6416-4e0d-9414-a8f0add5facb.html",
-              "title": "Post and Courier — QTS meets with York County residents about $8B plant (May 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/york/",
+              "title": "QTS — York County data center page",
+              "quote": "a QTS investment of $8 billion",
               "published_at": null
-            },
+            }
+          ],
+          "value_as_stated": "$8 billion"
+        },
+        "claimed_jobs": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "York County campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs.",
+          "sources": [
             {
               "url": "https://q.com/data-centers/york/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://www.postandcourier.com/york-county/news/qts-data-center-york-county-community-meeting/article_fb2c12f3-d1a8-41eb-bd58-d89d8dfb92d5.html",
-              "title": null,
+              "title": "QTS — York County data center page",
               "quote": null,
               "published_at": null
             }
           ]
         },
-        "claimed_jobs": {
-          "value": 1100,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+        "construction_jobs": {
+          "value": 1000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "York County campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "construction",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.postandcourier.com/york-county/news/qts-data-centers-clover-york-utilities-noise/article_b786fc3b-6416-4e0d-9414-a8f0add5facb.html",
-              "title": "Post and Courier — QTS meets with York County residents about $8B plant (May 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/york/",
+              "title": "QTS — York County data center page",
+              "quote": "around 1,000 construction jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "around 1,000"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "York County campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "The same page's summary table lists Permanent Jobs 200; the text says 100 QTS roles only.",
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/york/",
+              "title": "QTS — York County data center page",
+              "quote": "around 100 permanent jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "around 100 permanent jobs"
         }
-      }
+      },
+      "construction_jobs": 1000,
+      "operational_jobs": 100
     },
     {
       "id": "crusoe-sweetwater-tx",
