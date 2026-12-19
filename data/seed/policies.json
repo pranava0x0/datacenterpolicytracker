@@ -16500,6 +16500,300 @@
       }
     },
     {
+      "id": "us-baaja-2026",
+      "title": "Bipartisan American Affordability and Jobs Act of 2026",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "federal",
+      "jurisdiction": "United States",
+      "state_code": null,
+      "identifier": "H.R. 2347 (119th Congress)",
+      "date": "2026-12-03",
+      "benefit_themes": [
+        "energy",
+        "infrastructure",
+        "engagement"
+      ],
+      "principles": [
+        "pay_own_way",
+        "transparency",
+        "new_power"
+      ],
+      "community_benefits_framework": false,
+      "key_terms": [
+        "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them, regardless of whether they take the electric service that they request, so that such costs are not borne by other customers, including residential customers",
+        "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
+        "an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site",
+        "treat computational load owners and computational load operators as a separate class of retail electric service",
+        "Subsections (b) and (c) apply to any computational load site that interconnects on or after the date of enactment of this section.",
+        "Any arrangement to serve a computational load site that was approved by a State before the date of enactment of this section shall remain in effect",
+        "the Secretary shall establish a program, to be known as the ``Data Center Community Assistance Program''",
+        "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized",
+        "shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites"
+      ],
+      "summary": "Federal permitting and energy law whose Division B, Title I adds data-center provisions to the Federal Power Act. Section 2107 directs FERC to revise its 1994 transmission pricing policy for computational load customers and sets a retail floor: the incremental cost of serving a computational load site may not be recovered from other customers, with financial assurances before utilities build for it. The floor applies to sites that interconnect on or after enactment; State-approved arrangements already in place remain in effect. Section 2117 has DOE offer local governments information and assessments of proposed sites without recommending approval or rejection.",
+      "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+      "source_title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+      "resources": [
+        {
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+          "title": "The White House — Congressional Bill H.R. 2347 Signed into Law (December 3, 2026)"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-01-01",
+          "title": "Revise Form EIA-861 to report computational load sites separately",
+          "authority": "EIA",
+          "section": "Sec. 2114",
+          "quote": "Not later than 90 days before the first April 1 after the date of enactment of this Act, the Administrator of the Energy Information Administration shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites."
+        },
+        {
+          "date": "2027-03-03",
+          "title": "Revise the 1994 transmission pricing policy and propose a rule on computational load rates",
+          "authority": "FERC",
+          "section": "Sec. 2107",
+          "quote": "Not later than 90 days after the date of enactment of this Act, the Commission shall--"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Establish the Data Center Community Assistance Program",
+          "authority": "DOE",
+          "section": "Sec. 2117",
+          "quote": "Not later than 180 days after the date of enactment of this Act, the Secretary shall establish a program, to be known as the ``Data Center Community Assistance Program''"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Publish the Data Center Community Toolkit",
+          "authority": "DOE",
+          "section": "Sec. 2117",
+          "quote": "Not later than 180 days after the date of enactment of this Act, the Secretary shall develop a Data Center Community Toolkit"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Start a rulemaking on AI and automation in interconnection queues",
+          "authority": "FERC",
+          "section": "Sec. 2110",
+          "quote": "Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking"
+        },
+        {
+          "date": "2028-06-03",
+          "title": "Issue a rule for consolidated interconnection and regional transmission planning",
+          "authority": "FERC",
+          "section": "Sec. 2106",
+          "quote": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission (referred to in this section as the `Commission') shall issue a rule"
+        },
+        {
+          "date": "2028-12-03",
+          "title": "File consolidated planning processes with FERC",
+          "authority": "Transmission Organizations",
+          "section": "Sec. 2106",
+          "quote": "filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026"
+        }
+      ],
+      "captured_at": "2026-12-18",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them, regardless of whether they take the electric service that they request, so that such costs are not borne by other customers, including residential customers",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them, regardless of whether they take the electric service that they request, so that such costs are not borne by other customers, including residential customers",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "treat computational load owners and computational load operators as a separate class of retail electric service",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "treat computational load owners and computational load operators as a separate class of retail electric service",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[4]": {
+          "value": "Subsections (b) and (c) apply to any computational load site that interconnects on or after the date of enactment of this section.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "Subsections (b) and (c) apply to any computational load site that interconnects on or after the date of enactment of this section.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[5]": {
+          "value": "Any arrangement to serve a computational load site that was approved by a State before the date of enactment of this section shall remain in effect",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "Any arrangement to serve a computational load site that was approved by a State before the date of enactment of this section shall remain in effect",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[6]": {
+          "value": "the Secretary shall establish a program, to be known as the ``Data Center Community Assistance Program''",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "the Secretary shall establish a program, to be known as the ``Data Center Community Assistance Program''",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[7]": {
+          "value": "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[8]": {
+          "value": "shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "us-eo-federal-permitting-data-centers-2025",
       "title": "Accelerating Federal Permitting of Data Center Infrastructure",
       "instrument": "executive_order",

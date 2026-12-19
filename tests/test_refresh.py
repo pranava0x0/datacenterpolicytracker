@@ -405,3 +405,36 @@ def test_international_site_news_keeps_its_date_source_and_country(tmp_path: Pat
     assert event["source_url"] == "https://news.example/site-report"
     assert event["href"] == f"#country/{project.country}"
     assert not any(action["title"] == "Future hearing" for action in actions)
+
+
+class TestPolicyDeadlines:
+    """2026-12-18: a law's own deadlines reach Home's Coming up, marked as deadlines."""
+
+    @staticmethod
+    def _law(deadlines):
+        return Policy(
+            id="fed-law", title="Test Act", instrument="legislation", status="in_effect",
+            scope="federal", jurisdiction="United States", date=date(2026, 12, 3),
+            benefit_themes=["energy"], principles=["pay_own_way"],
+            key_terms=["test term"], summary="Test summary.",
+            source_url="https://example.gov/act", source_title="Test Act",
+            captured_at=date(2026, 12, 18), deadlines=deadlines,
+        )
+
+    def test_deadline_must_follow_the_policy_date(self) -> None:
+        with pytest.raises(ValueError, match="deadline"):
+            self._law([{"date": "2026-12-01", "title": "x", "authority": "FERC", "quote": "q"}])
+
+    def test_future_deadlines_reach_upcoming_as_deadlines(self, monkeypatch) -> None:
+        law = self._law([
+            {"date": "2027-03-03", "title": "Proposed rule due", "authority": "FERC", "quote": "q"},
+            {"date": "2026-12-10", "title": "Already passed", "authority": "DOE", "quote": "q"},
+        ])
+        payloads = {n: refresh._load_payload(n, m) for n, m in refresh.PAYLOAD_FILES.items()}
+        payloads["policies"] = PoliciesPayload(generated_at=date(2026, 12, 18), policies=[law])
+        home = refresh._build_home(payloads, date(2026, 12, 18), full=True)
+        items = [u for u in home["upcoming"] if u.get("date_kind") == "deadline"]
+        assert [(u["date"], u["type"], u["title"]) for u in items] == [
+            ("2027-03-03", "Deadline", "FERC: Proposed rule due")
+        ]
+        assert items[0]["target"] == {"kind": "policy", "id": "fed-law"}
