@@ -2367,6 +2367,14 @@
         "zh"
       ],
       "last_reviewed": "2026-12-18"
+    },
+    {
+      "code": "DE",
+      "summary": "Germany's Energy Efficiency Act sets efficiency, heat-reuse and renewable-electricity duties for data centres in its section 11. The record quotes the statute's own text with a machine translation.",
+      "primary_languages": [
+        "de"
+      ],
+      "last_reviewed": "2026-12-19"
     }
   ],
   "policies": [
@@ -6403,6 +6411,170 @@
               "url": "https://www.taipeitimes.com/News/biz/archives/2026/07/16/2003860797",
               "title": "Taipei Times — Taipower backs AI data center plans (16 July 2026)",
               "quote": "Taipower in September 2023 suspended new applications for data centers with electricity demand exceeding 5 megawatts (MW) north of Taoyuan",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "de-enefg-data-centre-duties",
+      "title": "Energy Efficiency Act (EnEfG) § 11: climate-neutral data centres",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Germany (national)",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power",
+        "heat_reuse"
+      ],
+      "country": "DE",
+      "source_lang": "de",
+      "community_benefits_framework": false,
+      "date": null,
+      "key_terms": [
+        "eine Energieverbrauchseffektivität von kleiner oder gleich 1,2 erreichen",
+        "ab dem 1. Januar 2027 zu 100 Prozent durch Strom aus erneuerbaren Energien"
+      ],
+      "key_terms_translation": {
+        "items": [
+          "achieve a power usage effectiveness of 1.2 or less",
+          "from 1 January 2027, 100 percent from renewable electricity"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-19"
+      },
+      "summary": "Section 11 of the Federal Energy Efficiency Act sets duties for data centres. Those starting operation from 1 July 2026 must reach a PUE of 1.2 or less and a minimum share of reused energy (10 percent, rising to 15 and 20 percent for 2027 and 2028 starts). Operators must cover electricity use with renewables on a balance basis, 50 percent from 1 January 2024 and 100 percent from 1 January 2027. The statute's signature date is not shown on the cited page.",
+      "source_url": "https://www.gesetze-im-internet.de/enefg/__11.html",
+      "source_title": "Federal Ministry of Justice — EnEfG § 11 Klimaneutrale Rechenzentren (gesetze-im-internet.de)",
+      "captured_at": "2026-12-19",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "eine Energieverbrauchseffektivität von kleiner oder gleich 1,2 erreichen",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/enefg/__11.html",
+              "title": "Federal Ministry of Justice — EnEfG § 11 Klimaneutrale Rechenzentren (gesetze-im-internet.de)",
+              "quote": "eine Energieverbrauchseffektivität von kleiner oder gleich 1,2 erreichen",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "ab dem 1. Januar 2027 zu 100 Prozent durch Strom aus erneuerbaren Energien",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gesetze-im-internet.de/enefg/__11.html",
+              "title": "Federal Ministry of Justice — EnEfG § 11 Klimaneutrale Rechenzentren (gesetze-im-internet.de)",
+              "quote": "ab dem 1. Januar 2027 zu 100 Prozent durch Strom aus erneuerbaren Energien",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "br-redata-law-15504-2026",
+      "title": "Redata: special tax regime for data centres (Law 15.504/2026)",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Brazil (national)",
+      "benefit_themes": [
+        "energy",
+        "water"
+      ],
+      "principles": [
+        "incentive_terms",
+        "water",
+        "new_power"
+      ],
+      "country": "BR",
+      "source_lang": "pt",
+      "community_benefits_framework": false,
+      "date": "2026-09-15",
+      "key_terms": [
+        "direcionar ao mercado interno pelo menos 10% do fornecimento efetivo de processamento, armazenagem e tratamento de dados",
+        "Índice de Eficiência Hídrica para resfriamento dos equipamentos igual ou inferior a 0,05 litro de água/kWh"
+      ],
+      "key_terms_translation": {
+        "items": [
+          "direct at least 10% of the effective supply of data processing, storage and handling to the domestic market",
+          "Water Efficiency Index for equipment cooling of 0.05 litre of water/kWh or less"
+        ],
+        "by": "machine",
+        "reviewed_at": "2026-12-19"
+      },
+      "summary": "The Finance Ministry reports that the Redata was signed on 15 September 2026 and gives five years of tax suspension on data-centre equipment in return for commitments. They include renewable or low-emission power, a domestic-market share and a cooling-water index. Agência Senado names it Law 15.504 and notes the 2025 provisional measure (MP 1.318) lapsed unvoted. The sustainability criteria are left to regulation, and a November 2026 report says companies cannot use it until a decree issues.",
+      "source_url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
+      "source_title": "Ministério da Fazenda — Regime Especial de Tributação para Serviços de Datacenter é sancionado (16 Sep 2026)",
+      "captured_at": "2026-12-19",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "direcionar ao mercado interno pelo menos 10% do fornecimento efetivo de processamento, armazenagem e tratamento de dados",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
+              "title": "Ministério da Fazenda — Regime Especial de Tributação para Serviços de Datacenter é sancionado (16 Sep 2026)",
+              "quote": "direcionar ao mercado interno pelo menos 10% do fornecimento efetivo de processamento, armazenagem e tratamento de dados",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Índice de Eficiência Hídrica para resfriamento dos equipamentos igual ou inferior a 0,05 litro de água/kWh",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
+              "title": "Ministério da Fazenda — Regime Especial de Tributação para Serviços de Datacenter é sancionado (16 Sep 2026)",
+              "quote": "Índice de Eficiência Hídrica para resfriamento dos equipamentos igual ou inferior a 0,05 litro de água/kWh",
               "published_at": null
             }
           ]
