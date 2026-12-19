@@ -1653,6 +1653,7 @@ come first, then locations, companies and sites.
 
 ## 4. Product and UX
 
+- **Show the archived copy beside each source (2026-12-19).** `docs/data/source_archive.json` now carries every cited URL with its first-cited date and, where one exists, a Wayback snapshot. The views don't read it yet: add an "Archived copy" link (with the snapshot date) next to source links, lazy-loaded with the evidence companions, and save the remaining pending pages in `--save` batches.
 - **Field-level evidence model (2026-11-28).** Compact Community benefits
   and clearer plan names are implemented. C remains an owner decision:
   (1) evidence metadata beside existing fields, (2) typed figures/quoted terms,

@@ -1306,6 +1306,28 @@ def _write_field_sources(payloads: dict) -> int:
     return len(text.encode("utf-8"))
 
 
+def _write_source_archive(*, pretty: bool) -> int:
+    """docs/data/source_archive.json: every cited URL with the day it was first
+    cited and, where one exists, a Wayback snapshot. Rows come from the seed
+    sidecar (scripts/archive_sources.py); a URL cited since the last sync is
+    published as pending with its date, so the list can't fall behind."""
+    from schema import SourceArchivePayload
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
+    import archive_sources  # noqa: E402  (imports this module; loaded lazily)
+
+    seed = SEED_DIR / "source_archive.json"
+    doc = json.loads(seed.read_text(encoding="utf-8")) if seed.exists() else {
+        "generated_at": date.today().isoformat(), "sources": []}
+    archive_sources.sync(doc)
+    model = SourceArchivePayload.model_validate(doc)
+    data = model.model_dump(mode="json", exclude_none=True)
+    text = (json.dumps(data, indent=2, ensure_ascii=False) + "\n") if pretty else json.dumps(
+        data, separators=(",", ":"), ensure_ascii=False)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUT_DIR / "source_archive.json").write_text(text, encoding="utf-8")
+    return len(text.encode("utf-8"))
+
+
 def _write_payload(name: str, model_obj, *, pretty: bool) -> int:
     """Emit one payload to docs/data/<name>.json. Returns bytes written."""
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -1520,6 +1542,9 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
     total += nbytes
     logger.info("Wrote links.json (%d bytes)", nbytes)
     total += _write_field_sources(payloads)
+    nbytes = _write_source_archive(pretty=pretty)
+    total += nbytes
+    logger.info("Wrote source_archive.json (%d bytes)", nbytes)
     _write_preview_adapters()
     _write_agent_files(payloads, today=payloads["projects"].generated_at)
     _stamp_index_date(payloads["projects"].generated_at)

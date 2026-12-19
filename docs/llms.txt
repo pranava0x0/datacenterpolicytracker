@@ -50,6 +50,7 @@ Last refreshed 2026-12-19. Record counts: 197 sites, 17 companies, 366 moratoriu
 - [responses.json](https://pranava0x0.github.io/datacenterpolicytracker/data/responses.json)
 - [signatories.evidence.json](https://pranava0x0.github.io/datacenterpolicytracker/data/signatories.evidence.json)
 - [signatories.json](https://pranava0x0.github.io/datacenterpolicytracker/data/signatories.json)
+- [source_archive.json](https://pranava0x0.github.io/datacenterpolicytracker/data/source_archive.json)
 - [tariffs.evidence.json](https://pranava0x0.github.io/datacenterpolicytracker/data/tariffs.evidence.json)
 - [tariffs.json](https://pranava0x0.github.io/datacenterpolicytracker/data/tariffs.json)
 

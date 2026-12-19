@@ -1,5 +1,7 @@
 # Quotation re-check, 2026-12-19
 
+**Resolved the same day:** see [quote-fixes.md](quote-fixes.md). 67 of the 69 now match; the 2 left are confirmed by reading the PDF.
+
 Whole-seed `scripts/revalidate.py --cached` (1,450 of ~1,630 source URLs fetched before the run was stopped for time) found **67** quote misses, down from 116 on 2026-11-28 (the rest were fixed since). Counts by closeness to the page's nearest sentence: unfetched 22, para 29, mid 9, close 7.
 
 - **close / mid**: extraction differences (PDF spacing, OCR `xAl`, a link label inserted into the page text, a stray quote mark) or a lightly reworded sentence. No data change made; each needs the page's exact wording copied in before it can be marked supported.

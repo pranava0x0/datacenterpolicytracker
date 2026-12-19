@@ -38,7 +38,7 @@
       "id": "meta-water-positive-2030",
       "company_slug": "meta",
       "theme": "water",
-      "statement": "Becoming water positive means that Meta will return more water than we consume in our operations",
+      "statement": "As part of our water positive goal, we aim to restore 200% of water consumption in high water stress regions and 100% of water consumption in medium water stress regions.",
       "source_url": "https://sustainability.atmeta.com/water/",
       "source_title": "Meta Sustainability — Water",
       "captured_at": "2026-05-14",
@@ -49,12 +49,11 @@
         "source_title": "Meta Data Centers — Restoring Water in Our Data Center Communities (Apr 2026)",
         "assessed_at": "2026-05-17"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Becoming water positive means that Meta will return more water than we consume in our operations",
+          "value": "As part of our water positive goal, we aim to restore 200% of water consumption in high water stress regions and 100% of water consumption in medium water stress regions.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -62,13 +61,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sustainability.atmeta.com/water/",
               "title": "Meta Sustainability — Water",
-              "quote": "Water-Meta Sustainability Skip to content Visit about Meta Search for: Search Tap to open Primary Menu Sustainability Logo Focus Areas Climate & Energy Net Zero Supplier Engagement Water Responsible Supply Chain Biodiversity Circularity & Waste Data Centers Ne",
+              "quote": "As part of our water positive goal, we aim to restore 200% of water consumption in high water stress regions and 100% of water consumption in medium water stress regions.",
               "published_at": null
             }
           ]
@@ -251,29 +250,29 @@
       "id": "aws-water-positive-2030",
       "company_slug": "amazon",
       "theme": "water",
-      "statement": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our data center operations.",
+      "statement": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our direct data center operations.",
       "source_url": "https://sustainability.aboutamazon.com/natural-resources/water",
       "source_title": "Amazon Sustainability — Water (AWS water positive by 2030)",
       "captured_at": "2026-05-14",
       "field_evidence": {
         "statement": {
-          "value": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our data center operations.",
-          "status": "supported",
-          "basis": "source_review",
-          "scope": "Amazon data center operations; company-wide target.",
-          "unit": "text",
+          "value": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our direct data center operations.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
           "source_unit": null,
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "No site-level delivery inference follows from this target.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://sustainability.aboutamazon.com/natural-resources/water",
               "title": "Amazon Sustainability — Water (AWS water positive by 2030)",
-              "quote": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our data center operations.",
+              "quote": "In 2022, we announced our commitment to being water positive by 2030. That means we'll return more water to communities and the environment than we use in our direct data center operations.",
               "published_at": null
             }
           ]
@@ -493,16 +492,15 @@
       "id": "xai-memphis-colossus",
       "company_slug": "xai",
       "theme": "infrastructure",
-      "statement": "Colossus is the largest AI supercomputer in the world. The xAI team brought it online in just 122 days from the time the first rack was installed.",
+      "statement": "The world's largest SI supercomputer. Built in Memphis in 122 days, then doubled in 92 more, Colossus is the most powerful SI training system yet.",
       "source_url": "https://x.ai/colossus",
       "source_title": "xAI — Colossus",
       "captured_at": "2026-05-14",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Colossus is the largest AI supercomputer in the world. The xAI team brought it online in just 122 days from the time the first rack was installed.",
+          "value": "The world's largest SI supercomputer. Built in Memphis in 122 days, then doubled in 92 more, Colossus is the most powerful SI training system yet.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -510,13 +508,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://x.ai/colossus",
               "title": "xAI — Colossus",
-              "quote": null,
+              "quote": "The world's largest SI supercomputer. Built in Memphis in 122 days, then doubled in 92 more, Colossus is the most powerful SI training system yet.",
               "published_at": null
             }
           ]
@@ -2360,17 +2358,16 @@
       "id": "wonder-valley-box-elder-ut-engagement-county-partner",
       "company_slug": "wonder-valley",
       "theme": "engagement",
-      "statement": "It's just going to take some time for the residents of Box Elder to see that we are a good partner.",
-      "source_url": "https://utahnewsdispatch.com/2026/05/04/box-elder-commissioners-approve-data-center/",
-      "source_title": "Box Elder commissioners approve data center — Utah News Dispatch",
+      "statement": "We will have the opportunity to show the members of this community that we are a good partner, and we will continue to be a good partner",
+      "source_url": "https://www.abc4.com/news/northern-utah/box-elder-county-data-center/amp/",
+      "source_title": "ABC4 — Casey Hill (O'Leary Digital) after the Box Elder County vote",
       "captured_at": "2026-05-14",
       "project_id": "wonder-valley-box-elder-ut",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "It's just going to take some time for the residents of Box Elder to see that we are a good partner.",
+          "value": "We will have the opportunity to show the members of this community that we are a good partner, and we will continue to be a good partner",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2378,13 +2375,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://utahnewsdispatch.com/2026/05/04/box-elder-commissioners-approve-data-center/",
-              "title": "Box Elder commissioners approve data center — Utah News Dispatch",
-              "quote": null,
+              "url": "https://www.abc4.com/news/northern-utah/box-elder-county-data-center/amp/",
+              "title": "ABC4 — Casey Hill (O'Leary Digital) after the Box Elder County vote",
+              "quote": "We will have the opportunity to show the members of this community that we are a good partner, and we will continue to be a good partner",
               "published_at": null
             }
           ]
@@ -3538,46 +3535,6 @@
               "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-reliability-michigan/",
               "title": "Scaling clean energy and reliability in Michigan",
               "quote": "Google's data center operations will be served by 2.7 gigawatts (GW) of new resources for the grid, including solar power, advanced storage technologies and demand flexibility.",
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-van-buren-mi-customer-affordability",
-      "company_slug": "google",
-      "theme": "tax_revenue",
-      "statement": "The contract with Google is expected to have nearly $1.7 billion in 'positive affordability benefits' for existing customers, according to DTE.",
-      "source_url": "https://planetdetroit.org/2026/03/google-dte-data-center-van-buren/",
-      "source_title": "Google, DTE plan 1 gigawatt Michigan data center, eye Van Buren Township site",
-      "captured_at": "2026-05-14",
-      "project_id": "google-van-buren-mi",
-      "metric": {
-        "value": 1700000000.0,
-        "unit": "usd",
-        "kind": "ratepayer_benefit"
-      },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
-      "field_evidence": {
-        "statement": {
-          "value": "The contract with Google is expected to have nearly $1.7 billion in 'positive affordability benefits' for existing customers, according to DTE.",
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
-          "sources": [
-            {
-              "url": "https://planetdetroit.org/2026/03/google-dte-data-center-van-buren/",
-              "title": "Google, DTE plan 1 gigawatt Michigan data center, eye Van Buren Township site",
-              "quote": null,
               "published_at": null
             }
           ]
@@ -6837,14 +6794,14 @@
       "id": "coreweave-energy-grid-upgrades-ratepayers",
       "company_slug": "coreweave",
       "theme": "energy",
-      "statement": "Our commitment is that we pay for the grid connection and infrastructure upgrades each project requires, so those costs are not passed on to ratepayers.",
+      "statement": "We pay for the grid connections and infrastructure upgrades our projects require, so those costs are not passed on to local ratepayers.",
       "source_url": "https://www.coreweave.com/ai-data-center-development",
       "source_title": "CoreWeave — AI data center development (commitments page)",
       "captured_at": "2026-11-29",
       "published_at": null,
       "field_evidence": {
         "statement": {
-          "value": "Our commitment is that we pay for the grid connection and infrastructure upgrades each project requires, so those costs are not passed on to ratepayers.",
+          "value": "We pay for the grid connections and infrastructure upgrades our projects require, so those costs are not passed on to local ratepayers.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -6854,13 +6811,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-29",
+          "checked_at": "2026-12-19",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.coreweave.com/ai-data-center-development",
               "title": "CoreWeave — AI data center development (commitments page)",
-              "quote": "Our commitment is that we pay for the grid connection and infrastructure upgrades each project requires, so those costs are not passed on to ratepayers.",
+              "quote": "We pay for the grid connections and infrastructure upgrades our projects require, so those costs are not passed on to local ratepayers.",
               "published_at": null
             }
           ]
@@ -7047,7 +7004,7 @@
       "id": "microsoft-fairwater-energy-nadella-2026",
       "company_slug": "microsoft",
       "theme": "energy",
-      "statement": "Our Fairwater datacenter in Wisconsin is going live, ahead of schedule. As the world's most powerful AI datacenter, it will bring together hundreds of thousands of GB200s into a single seamless cluster.",
+      "statement": "Fairwater data center in Wisconsin is going live, ahead of schedule … the world's most powerful AI data center … hundreds of thousands of GB200s into a single seamless cluster.",
       "source_url": "https://www.datacenterdynamics.com/en/news/microsoft-ceo-says-fairwater-data-center-site-is-going-live-ahead-of-schedule/",
       "source_title": "Data Center Dynamics — Satya Nadella (Microsoft CEO) on Fairwater data center site going live",
       "captured_at": "2026-05-16",
@@ -7060,12 +7017,11 @@
         "source_title": "JT Irregulars — Bowen Wallace on Mount Pleasant 375 FTEs and Fairwater operational status (May 7 2026)",
         "assessed_at": "2026-05-17"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Our Fairwater datacenter in Wisconsin is going live, ahead of schedule. As the world's most powerful AI datacenter, it will bring together hundreds of thousands of GB200s into a single seamless cluster.",
+          "value": "Fairwater data center in Wisconsin is going live, ahead of schedule … the world's most powerful AI data center … hundreds of thousands of GB200s into a single seamless cluster.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7073,136 +7029,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/microsoft-ceo-says-fairwater-data-center-site-is-going-live-ahead-of-schedule/",
               "title": "Data Center Dynamics — Satya Nadella (Microsoft CEO) on Fairwater data center site going live",
-              "quote": null,
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-linn-county-community-grants-2026",
-      "company_slug": "google",
-      "theme": "community_grants",
-      "statement": "Google offered yearly community betterment payments of $1 million for each of the buildings (between two and six) that would make up the Linn County, Iowa data center, with a 2% annual escalator.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/google-looks-to-build-up-to-six-data-centers-near-nuclear-power-site-in-linn-county-iowa/",
-      "source_title": "Data Center Dynamics — Google Linn County community-betterment payment commitment",
-      "captured_at": "2026-05-16",
-      "published_at": "2026-04-30",
-      "project_id": "google-linn-county-ia",
-      "metric": {
-        "value": 1000000.0,
-        "unit": "usd_per_building_per_year",
-        "kind": "community_betterment"
-      },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
-      "field_evidence": {
-        "statement": {
-          "value": "Google offered yearly community betterment payments of $1 million for each of the buildings (between two and six) that would make up the Linn County, Iowa data center, with a 2% annual escalator.",
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
-          "sources": [
-            {
-              "url": "https://www.datacenterdynamics.com/en/news/google-looks-to-build-up-to-six-data-centers-near-nuclear-power-site-in-linn-county-iowa/",
-              "title": "Data Center Dynamics — Google Linn County community-betterment payment commitment",
-              "quote": null,
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-lima-infrastructure-2026",
-      "company_slug": "google",
-      "theme": "infrastructure",
-      "statement": "$50 million will fund local infrastructure upgrades — roundabouts at Bluelick Road / N Cole Street and SR-115 / N Cole Street — plus a $13.6 million investment in local water infrastructure.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-      "source_title": "Data Center Dynamics — Google Lima OH infrastructure commitment",
-      "captured_at": "2026-05-16",
-      "published_at": "2026-05-01",
-      "project_id": "google-lima-oh",
-      "metric": {
-        "value": 63600000.0,
-        "unit": "usd",
-        "kind": "infrastructure_total"
-      },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
-      "field_evidence": {
-        "statement": {
-          "value": "$50 million will fund local infrastructure upgrades — roundabouts at Bluelick Road / N Cole Street and SR-115 / N Cole Street — plus a $13.6 million investment in local water infrastructure.",
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
-          "sources": [
-            {
-              "url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-              "title": "Data Center Dynamics — Google Lima OH infrastructure commitment",
-              "quote": null,
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-lima-education-2026",
-      "company_slug": "google",
-      "theme": "education",
-      "statement": "Google will provide $250,000 in annual funding to Elida Local Schools as part of a 15-year tax-abatement offset agreement at the Lima, Ohio site.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-      "source_title": "Data Center Dynamics — Google Lima OH Elida Schools commitment",
-      "captured_at": "2026-05-16",
-      "published_at": "2026-05-01",
-      "project_id": "google-lima-oh",
-      "metric": {
-        "value": 250000.0,
-        "unit": "usd_per_year",
-        "kind": "school_funding"
-      },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
-      "field_evidence": {
-        "statement": {
-          "value": "Google will provide $250,000 in annual funding to Elida Local Schools as part of a 15-year tax-abatement offset agreement at the Lima, Ohio site.",
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
-          "sources": [
-            {
-              "url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-              "title": "Data Center Dynamics — Google Lima OH Elida Schools commitment",
-              "quote": null,
+              "quote": "Fairwater data center in Wisconsin is going live, ahead of schedule … the world's most powerful AI data center … hundreds of thousands of GB200s into a single seamless cluster.",
               "published_at": null
             }
           ]
@@ -7213,9 +7046,9 @@
       "id": "anthropic-colossus-1-infrastructure-2026",
       "company_slug": "anthropic",
       "theme": "infrastructure",
-      "statement": "Anthropic said the new compute allocation (xAI Colossus 1, over 300 MW, more than 220,000 NVIDIA GPUs) will directly improve capacity for Claude Pro and Claude Max subscribers.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
-      "source_title": "Data Center Dynamics — Anthropic to use all of SpaceX-xAI's Colossus 1 compute (May 6 2026)",
+      "statement": "We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month. This additional capacity will directly improve capacity for Claude Pro and Claude Max subscribers.",
+      "source_url": "https://www.anthropic.com/news/higher-limits-spacex",
+      "source_title": "Anthropic — Higher usage limits and a SpaceX compute deal (May 6, 2026)",
       "captured_at": "2026-05-16",
       "published_at": "2026-05-06",
       "project_id": "xai-memphis-tn",
@@ -7224,12 +7057,11 @@
         "unit": "MW",
         "kind": "compute_capacity_rented"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Anthropic said the new compute allocation (xAI Colossus 1, over 300 MW, more than 220,000 NVIDIA GPUs) will directly improve capacity for Claude Pro and Claude Max subscribers.",
+          "value": "We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month. This additional capacity will directly improve capacity for Claude Pro and Claude Max subscribers.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7237,13 +7069,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
-              "title": "Data Center Dynamics — Anthropic to use all of SpaceX-xAI's Colossus 1 compute (May 6 2026)",
-              "quote": null,
+              "url": "https://www.anthropic.com/news/higher-limits-spacex",
+              "title": "Anthropic — Higher usage limits and a SpaceX compute deal (May 6, 2026)",
+              "quote": "We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month. This additional capacity will directly improve capacity for Claude Pro and Claude Max subscribers.",
               "published_at": null
             }
           ]
@@ -7254,9 +7086,9 @@
       "id": "oracle-saline-twp-jobs-related-2026",
       "company_slug": "oracle",
       "theme": "jobs",
-      "statement": "The Saline Township project will create more than 2,500 union construction jobs, more than 450 jobs on site, and more than 1,500 jobs county-wide.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/related-digital-closes-in-on-16bn-financing-for-oracle-data-center-in-michigan-report/",
-      "source_title": "Data Center Dynamics — Related Digital on Oracle Saline Township jobs (Apr 24 2026)",
+      "statement": "The project is expected to create 2,500+ union construction jobs, 450+ permanent jobs onsite, and 1,500+ jobs county-wide to support the project.",
+      "source_url": "https://www.oracle.com/data-centers/saline-township/",
+      "source_title": "Oracle — Saline Township, Michigan Data Center",
       "captured_at": "2026-05-16",
       "published_at": "2026-04-24",
       "project_id": "openai-saline-mi",
@@ -7265,12 +7097,11 @@
         "unit": "construction_jobs",
         "kind": "union"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "The Saline Township project will create more than 2,500 union construction jobs, more than 450 jobs on site, and more than 1,500 jobs county-wide.",
+          "value": "The project is expected to create 2,500+ union construction jobs, 450+ permanent jobs onsite, and 1,500+ jobs county-wide to support the project.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7278,13 +7109,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/related-digital-closes-in-on-16bn-financing-for-oracle-data-center-in-michigan-report/",
-              "title": "Data Center Dynamics — Related Digital on Oracle Saline Township jobs (Apr 24 2026)",
-              "quote": null,
+              "url": "https://www.oracle.com/data-centers/saline-township/",
+              "title": "Oracle — Saline Township, Michigan Data Center",
+              "quote": "The project is expected to create 2,500+ union construction jobs, 450+ permanent jobs onsite, and 1,500+ jobs county-wide to support the project.",
               "published_at": null
             }
           ]
@@ -7295,17 +7126,16 @@
       "id": "meta-levelup-education-cbre-2026",
       "company_slug": "meta",
       "theme": "education",
-      "statement": "Meta and CBRE announced LevelUp, a multi-year program to recruit and train thousands of US data center fiber technicians for free; a four-week paid program with no prior experience required and relocation costs covered.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
-      "source_title": "Data Center Dynamics — Meta and CBRE LevelUp Fiber Technician Pathway",
+      "statement": "Today, we're announcing the LevelUp Fiber Technician Pathway: a free, four-week training program designed to prepare people to fill fiber technician jobs across the country. We're launching this multi-year initiative in partnership with global real estate and critical infrastructure services firm CBRE, which will operate the program.",
+      "source_url": "https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+      "source_title": "Meta Newsroom — Meta and CBRE Invest in American Jobs Through New Fiber Technician Training Program (Apr 20, 2026)",
       "captured_at": "2026-05-16",
       "published_at": "2026-04-20",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Meta and CBRE announced LevelUp, a multi-year program to recruit and train thousands of US data center fiber technicians for free; a four-week paid program with no prior experience required and relocation costs covered.",
+          "value": "Today, we're announcing the LevelUp Fiber Technician Pathway: a free, four-week training program designed to prepare people to fill fiber technician jobs across the country. We're launching this multi-year initiative in partnership with global real estate and critical infrastructure services firm CBRE, which will operate the program.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7313,13 +7143,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
-              "title": "Data Center Dynamics — Meta and CBRE LevelUp Fiber Technician Pathway",
-              "quote": null,
+              "url": "https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+              "title": "Meta Newsroom — Meta and CBRE Invest in American Jobs Through New Fiber Technician Training Program (Apr 20, 2026)",
+              "quote": "Today, we're announcing the LevelUp Fiber Technician Pathway: a free, four-week training program designed to prepare people to fill fiber technician jobs across the country. We're launching this multi-year initiative in partnership with global real estate and critical infrastructure services firm CBRE, which will operate the program.",
               "published_at": null
             }
           ]
@@ -9322,18 +9152,17 @@
       "id": "google-van-buren-mi-energy-pay-costs-2026",
       "company_slug": "google",
       "theme": "energy",
-      "statement": "We've agreed to finance the entire 2.7 gigawatts of new power supply through an agreement with DTE to help ensure any costs associated with our data center project come to us (Google).",
-      "source_url": "https://michiganadvance.com/2026/03/17/google-and-dte-announce-van-buren-township-data-center-agreement-commit-to-contested-case-hearing/",
-      "source_title": "Michigan Advance — Google and DTE: Van Buren Township data center agreement and contested case hearing",
+      "statement": "As part of our standard approach to building new data centers, Google will fully cover its electricity costs and infrastructure needs, helping to ensure that its growth protects local ratepayers and actively bolsters the long-term resilience of the state's electricity grid.",
+      "source_url": "https://www.wkar.org/wkar-news/2026-03-18/google-revealed-as-company-behind-hyperscale-data-center-project-cannoli",
+      "source_title": "WKAR — Google's Will Conkling on the Van Buren Township data center (blog statement)",
       "captured_at": "2026-06-01",
       "published_at": "2026-03-17",
       "project_id": "google-van-buren-mi",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "We've agreed to finance the entire 2.7 gigawatts of new power supply through an agreement with DTE to help ensure any costs associated with our data center project come to us (Google).",
+          "value": "As part of our standard approach to building new data centers, Google will fully cover its electricity costs and infrastructure needs, helping to ensure that its growth protects local ratepayers and actively bolsters the long-term resilience of the state's electricity grid.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9341,13 +9170,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://michiganadvance.com/2026/03/17/google-and-dte-announce-van-buren-township-data-center-agreement-commit-to-contested-case-hearing/",
-              "title": "Michigan Advance — Google and DTE: Van Buren Township data center agreement and contested case hearing",
-              "quote": null,
+              "url": "https://www.wkar.org/wkar-news/2026-03-18/google-revealed-as-company-behind-hyperscale-data-center-project-cannoli",
+              "title": "WKAR — Google's Will Conkling on the Van Buren Township data center (blog statement)",
+              "quote": "As part of our standard approach to building new data centers, Google will fully cover its electricity costs and infrastructure needs, helping to ensure that its growth protects local ratepayers and actively bolsters the long-term resilience of the state's electricity grid.",
               "published_at": null
             }
           ]
@@ -9664,23 +9493,17 @@
       "id": "openai-saline-mi-energy-1400mw",
       "company_slug": "openai",
       "theme": "energy",
-      "statement": "The Stargate Michigan campus will operate at 1,400 megawatts of DTE Energy-served capacity, using 100% existing DTE resources supplemented with new battery storage to power the three-building data center campus.",
+      "statement": "First, local residents will not bear the cost of the infrastructure required to support this project. The infrastructure and energy needed for The Barn will be paid for by the project, and costs will not be passed on to local ratepayers.",
       "source_url": "https://openai.com/index/stargate-michigan-data-center/",
       "source_title": "OpenAI — Stargate Michigan groundbreaking",
       "captured_at": "2026-06-04",
       "published_at": "2026-06-01",
       "project_id": "openai-saline-mi",
-      "metric": {
-        "value": 1400,
-        "unit": "mw",
-        "kind": "capacity"
-      },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "The Stargate Michigan campus will operate at 1,400 megawatts of DTE Energy-served capacity, using 100% existing DTE resources supplemented with new battery storage to power the three-building data center campus.",
+          "value": "First, local residents will not bear the cost of the infrastructure required to support this project. The infrastructure and energy needed for The Barn will be paid for by the project, and costs will not be passed on to local ratepayers.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9688,13 +9511,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-michigan-data-center/",
               "title": "OpenAI — Stargate Michigan groundbreaking",
-              "quote": "Building the infrastructure for the Intelligence Age in Michigan | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Com",
+              "quote": "First, local residents will not bear the cost of the infrastructure required to support this project. The infrastructure and energy needed for The Barn will be paid for by the project, and costs will not be passed on to local ratepayers.",
               "published_at": null
             }
           ]
@@ -11675,16 +11498,15 @@
       "company_slug": "xai",
       "project_id": "xai-southaven-ms",
       "theme": "engagement",
-      "statement": "[SpaceXAI has] entered into an agreed order with the Mississippi Department of Environmental Quality establishing a fixed removal timeline for all 69 of the temporary, mobile turbines. … We care deeply about being good neighbors and we regularly reconfigure power operations to reduce noise from the facility and minimize our impact on the local community.",
+      "statement": "entered into an agreed order with the Mississippi Department of Environmental Quality establishing a fixed removal timeline for all 69 of the temporary, mobile turbines … We care deeply about being good neighbors and we regularly reconfigure power operations to reduce noise from the facility and minimize our impact on the local community.",
       "source_url": "https://www.datacenterdynamics.com/en/news/musk-confirms-fourth-spacexai-data-center-in-memphis-company-starts-removing-illegal-gas-turbines/",
       "source_title": "DCD — SpaceXAI statement on the MDEQ agreed order and turbine removal",
       "captured_at": "2026-08-03",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "[SpaceXAI has] entered into an agreed order with the Mississippi Department of Environmental Quality establishing a fixed removal timeline for all 69 of the temporary, mobile turbines. … We care deeply about being good neighbors and we regularly reconfigure power operations to reduce noise from the facility and minimize our impact on the local community.",
+          "value": "entered into an agreed order with the Mississippi Department of Environmental Quality establishing a fixed removal timeline for all 69 of the temporary, mobile turbines … We care deeply about being good neighbors and we regularly reconfigure power operations to reduce noise from the facility and minimize our impact on the local community.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -11692,13 +11514,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/musk-confirms-fourth-spacexai-data-center-in-memphis-company-starts-removing-illegal-gas-turbines/",
               "title": "DCD — SpaceXAI statement on the MDEQ agreed order and turbine removal",
-              "quote": null,
+              "quote": "entered into an agreed order with the Mississippi Department of Environmental Quality establishing a fixed removal timeline for all 69 of the temporary, mobile turbines … We care deeply about being good neighbors and we regularly reconfigure power operations to reduce noise from the facility and minimize our impact on the local community.",
               "published_at": null
             }
           ]
@@ -14494,22 +14316,22 @@
       "field_evidence": {
         "statement": {
           "value": "Our agreement with Georgia Power also includes up to 1,000 megawatts of flexible demand response, freeing up power to help keep air conditioning running in hundreds of thousands of homes during extreme heat.",
-          "status": "supported",
-          "basis": "source_review",
-          "scope": "OpenAI's Georgia Power demand-response agreement",
-          "unit": "text",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
           "source_unit": null,
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The quotation was checked against the cited source.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/grid-protectors-program/",
               "title": "OpenAI — Introducing the Grid Protectors Program",
-              "quote": "Our agreement with Georgia Power also includes ⁠ (opens in a new window) up to 1,000 megawatts of flexible demand response, freeing up power to help keep air conditioning running in hundreds of thousands of homes during extreme heat.",
+              "quote": "Our agreement with Georgia Power also includes up to 1,000 megawatts of flexible demand response, freeing up power to help keep air conditioning running in hundreds of thousands of homes during extreme heat.",
               "published_at": null
             }
           ]
