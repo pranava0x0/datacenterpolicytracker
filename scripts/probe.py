@@ -110,9 +110,38 @@ def pdf_text_best(data: bytes) -> str:
                     return norm(out.stdout)
             except subprocess.TimeoutExpired:
                 pass
+    layers = _pdf_library_text(data)
+    if layers:
+        return layers
     if len(data) > MAX_FALLBACK_PDF:
         return ""
     return pdf_text(data)
+
+
+def _pdf_library_text(data: bytes) -> str:
+    """Off macOS, read the text layer with pypdf and pdfminer.six when they are
+    installed. The stream parser below splits words at font runs ("C o-L ocated",
+    "1 5 years") and leaves octal escapes, so correct quotes from FERC orders,
+    tariffs and enrolled bills missed on Linux. The two libraries drop different
+    glyphs, so both layers are kept: a quote passes if either reads it."""
+    import io
+    import logging
+
+    logging.getLogger("pdfminer").setLevel(logging.ERROR)
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
+    texts = []
+    try:
+        import pypdf
+        reader = pypdf.PdfReader(io.BytesIO(data))
+        texts.append(" ".join(page.extract_text() or "" for page in reader.pages))
+    except Exception:  # noqa: BLE001  (missing library or a malformed file)
+        pass
+    try:
+        from pdfminer.high_level import extract_text
+        texts.append(extract_text(io.BytesIO(data)))
+    except Exception:  # noqa: BLE001
+        pass
+    return norm("\n".join(t for t in texts if t and t.strip()))
 
 
 def _meta_charset(raw: bytes) -> str:
