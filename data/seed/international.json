@@ -4029,7 +4029,7 @@
       }
     },
     {
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-19",
       "community_benefits_framework": false,
       "source_lang": "en",
       "id": "sg-green-data-centre-roadmap-2024",
@@ -4045,17 +4045,17 @@
         "new_power"
       ],
       "key_terms": [
-        "at least 300 megawatts of additional capacity for data centres and further additional capacity if green energy is used",
-        "Power Usage Effectiveness (PUE) of less than or equal to 1.3 at 100% IT load"
+        "We aim to provide at least 300 megawatts (MW) of additional capacity in the near term, with much more through green energy deployments.",
+        "We aim to uplift all DCs in Singapore to similarly achieve PUE ≤1.3 at 100% IT load over the next 10 years."
       ],
-      "summary": "The Infocomm Media Development Authority launched Singapore's Green Data Centre Roadmap on 30 May 2024. Singapore aims to provide at least 300 megawatts of additional data-centre capacity, and further capacity if green energy is used. The IMDA has set a target for data centres to reach a PUE of 1.3 or lower at 100% IT load over the next 10 years. The text is taken from a law-firm summary because the IMDA pages were script-rendered and the factsheet was unreachable.",
-      "source_url": "https://www.mayerbrown.com/ja/insights/publications/2024/08/singapores-green-data-centre-roadmap-representing-a-necessary-intersection-between-digital-infrastructure-and-sustainability",
-      "source_title": "Mayer Brown — Singapore's Green Data Centre Roadmap (Aug 2024)",
+      "summary": "The Infocomm Media Development Authority published Singapore's Green Data Centre Roadmap in 2024. It aims to provide at least 300 MW of additional data-centre capacity in the near term, with more through green energy deployments, and to bring all data centres in Singapore to a PUE of 1.3 or lower at 100% IT load over ten years. The text is read from IMDA's own PDF; the page launch date of 30 May 2024 comes from the earlier record.",
+      "source_url": "https://www.imda.gov.sg/-/media/imda/files/how-we-can-help/green-dc-roadmap/green-dc-roadmap.pdf",
+      "source_title": "IMDA — Green Data Centre Roadmap (2024, PDF)",
       "country": "SG",
       "date": "2024-05-30",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "at least 300 megawatts of additional capacity for data centres and further additional capacity if green energy is used",
+          "value": "We aim to provide at least 300 megawatts (MW) of additional capacity in the near term, with much more through green energy deployments.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -4065,19 +4065,19 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-19",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.mayerbrown.com/ja/insights/publications/2024/08/singapores-green-data-centre-roadmap-representing-a-necessary-intersection-between-digital-infrastructure-and-sustainability",
-              "title": "Mayer Brown — Singapore's Green Data Centre Roadmap (Aug 2024)",
-              "quote": "at least 300 megawatts of additional capacity for data centres and further additional capacity if green energy is used",
+              "url": "https://www.imda.gov.sg/-/media/imda/files/how-we-can-help/green-dc-roadmap/green-dc-roadmap.pdf",
+              "title": "IMDA — Green Data Centre Roadmap (2024, PDF)",
+              "quote": "We aim to provide at least 300 megawatts (MW) of additional capacity in the near term, with much more through green energy deployments.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Power Usage Effectiveness (PUE) of less than or equal to 1.3 at 100% IT load",
+          "value": "We aim to uplift all DCs in Singapore to similarly achieve PUE ≤1.3 at 100% IT load over the next 10 years.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -4087,13 +4087,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-19",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.mayerbrown.com/ja/insights/publications/2024/08/singapores-green-data-centre-roadmap-representing-a-necessary-intersection-between-digital-infrastructure-and-sustainability",
-              "title": "Mayer Brown — Singapore's Green Data Centre Roadmap (Aug 2024)",
-              "quote": "Power Usage Effectiveness (PUE) of less than or equal to 1.3 at 100% IT load",
+              "url": "https://www.imda.gov.sg/-/media/imda/files/how-we-can-help/green-dc-roadmap/green-dc-roadmap.pdf",
+              "title": "IMDA — Green Data Centre Roadmap (2024, PDF)",
+              "quote": "We aim to uplift all DCs in Singapore to similarly achieve PUE ≤1.3 at 100% IT load over the next 10 years.",
               "published_at": null
             }
           ]
