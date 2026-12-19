@@ -4457,7 +4457,7 @@ function renderPolicyActions(all) {
 }
 
 // --------------------------------------------------------------------------
-// Federal compliance (Ratepayer Pledge > Federal compliance, 2026-12-19)
+// Federal compliance (Ratepayer protection > Federal compliance, 2026-12-19)
 //
 // The Pledge tab in miniature, for a law instead of a promise: one status
 // line, the steps the text directs by a date, the standing duties, and the

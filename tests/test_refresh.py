@@ -441,7 +441,7 @@ class TestPolicyDeadlines:
 
 
 class TestFederalCompliance:
-    """2026-12-19: BAAJA as federal compliance actions (Ratepayer Pledge >
+    """2026-12-19: BAAJA as federal compliance actions (Ratepayer protection >
     Federal compliance; Home's Pledge line)."""
 
     _law = staticmethod(TestPolicyDeadlines._law)

@@ -130,7 +130,7 @@ TASKS: list[Task] = [
     Task("topline_policy", "How many laws and orders are in effect?",
          [("see", '[data-line-for="government"]')], "policy"),
     # Federal compliance (2026-12-19): BAAJA's required actions, a section
-    # of the Ratepayer Pledge tab (owner's pick).
+    # of the Ratepayer protection tab (owner's pick).
     Task("federal_compliance", "Which federal actions does BAAJA require, and have agencies taken them?",
          [("tap", "#tab-ratepayer"),
           ("tap", "#rp-federal-section > summary"),

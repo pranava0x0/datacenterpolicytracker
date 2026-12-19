@@ -37,7 +37,7 @@ claude.ai/code/routines.
   `{date, title, url, captured_at}` to that entry of `us-baaja-2026`'s
   `deadlines` in `data/seed/policies.json`, citing the agency's own page
   (Federal Register, eLibrary order, published form), never news. That
-  flips the step to "Taken" in Ratepayer Pledge > Federal compliance, moves
+  flips the step to "Taken" in Ratepayer protection > Federal compliance, moves
   Home's "N of 7 BAAJA federal actions taken", and drops it from Coming
   up. A tariff or rate case whose own filing cites the act gets
   `related: [{kind: "policy", id: "us-baaja-2026", relation: "implements"}]`

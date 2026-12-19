@@ -1173,7 +1173,7 @@ VIEW_GUIDE = {
     "benefits": ("Community agreements", "Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs."),
     "updates": ("Updates", "Dated actions and material changes to published records."),
     "elections": ("Elections", "Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures."),
-    "ratepayer": ("Ratepayer Pledge", "The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard."),
+    "ratepayer": ("Ratepayer protection", "The White House Ratepayer Protection Pledge (its five commitments, quoted; every signatory; a per-site scorecard) beside federal law: the actions BAAJA requires of FERC, DOE, EIA and utilities, and which have been taken."),
     "policies": ("Laws and orders", "Federal, state and local laws, bills, executive orders, regulations and rules, by topic."),
     "moratoriums": ("Moratoriums", "Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends."),
     "tariffs": ("Tariffs and rate cases", "Large-load electricity tariff terms, source documents and related rate cases."),
