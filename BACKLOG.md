@@ -43,10 +43,10 @@ behind it unblocks.
    to leave each run's PR open for review. Auto-merge keeps the site current
    and the review ledger moving. PR-only is safer editorially, but unmerged
    runs repeat each other's units, because the ledger lives on `main`. **high**
-3. **Moratorium lifecycle.** DECIDED 2026-12-18 (owner): add curated `ends_on` plus an `expired` status, each end date taken from the record's own source, so lapsed pauses stop counting as enacted. Thread E implements (schema.py, app.js mirrors, Home toplines, `test_home_card_numbers_match_their_tab`). Four already past: Indio CA, St. Charles MO, Larimer County CO, Athens-Clarke GA. **medium**
-4. **Cancelled projects.** DECIDED 2026-12-18 (owner): add a `withdrawn`/`cancelled` Project status and keep such sites in the Pledge ratepayer cohort, labelled withdrawn. Thread E implements. Cases: QTS Prince William Digital Gateway, Microsoft Caledonia WI, AWS Calvert Cliffs MD. **low**
-5. **Tribal jurisdictions.** DECIDED 2026-12-18 (owner): add a `tribal` jurisdiction_type and curate Cherokee Nation (2026-08-10), Seminole Nation (Mar 2026) and Kickapoo Tribe (Jul 2026), each only with a first-party tribal source. Thread E implements the vocabulary; curation follows. **medium**
-6. **Executive-order "conditions" regimes.** DECIDED 2026-12-18 (owner): file MA EO 658 as a Policy `executive_order`, like VA EO 22. Thread E implements. **medium**
+3. **Moratorium lifecycle.** DECIDED 2026-12-18 (owner): add curated `ends_on` plus an `expired` status, each end date taken from the record's own source, so lapsed pauses stop counting as enacted. Implemented 2026-12-18 (PR 194): `ends_on` backfilled where the record states an end date (Indio CA 2027-10-16, Larimer County CO 2027-02-25); none has expired yet, so the "four already past" was stale. **medium**
+4. **Cancelled projects.** DECIDED 2026-12-18 (owner): add a `withdrawn`/`cancelled` Project status and keep such sites in the Pledge ratepayer cohort, labelled withdrawn. Implemented 2026-12-18 (PR 194) with the existing `withdrawn` status. Still to curate with first-party sources: QTS Prince William Digital Gateway, Microsoft Caledonia WI. **low**
+5. **Tribal jurisdictions.** DECIDED 2026-12-18 (owner): add a `tribal` jurisdiction_type and curate Cherokee Nation (2026-08-10), Seminole Nation (Mar 2026) and Kickapoo Tribe (Jul 2026), each only with a first-party tribal source. Vocabulary implemented 2026-12-18 (PR 194); the three records still need curating. **medium**
+6. **Executive-order "conditions" regimes.** DECIDED 2026-12-18 (owner): file MA EO 658 as a Policy `executive_order`, like VA EO 22. Already filed as `ma-eo658-2026`; nothing to change. **medium**
 7. **Nebius.** It has a 1.2 GW Pennsylvania campus, which clears gate 1.
    Does it publish its own community-impact framing (gate 2)? Onboarding a
    company touches four registries. **low**
@@ -54,7 +54,7 @@ behind it unblocks.
    Anthropic-xAI compute rental are `Project` records with no site. Options:
    exclude them, give them their own section, or fold them into the company
    pop-out. **low**
-9. **Taxes filed as tariffs.** DECIDED 2026-12-18 (owner): flag `virginia-data-center-electricity-consumption-tax` with `excluded_from_stats` so it leaves tariff tiles. Thread E implements. **low**
+9. **Taxes filed as tariffs.** DECIDED 2026-12-18 (owner): flag `virginia-data-center-electricity-consumption-tax` with `excluded_from_stats` so it leaves tariff tiles. Implemented 2026-12-18 (PR 194). **low**
 10. **Per-signatory pages.** Three open questions in
     [notes/specs/SPEC_SIGNATORY_PAGES.md](notes/specs/SPEC_SIGNATORY_PAGES.md) §8:
     whether cooperatives get a light curation pass, modal vs. URL, and the
