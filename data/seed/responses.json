@@ -2202,6 +2202,17 @@
       "single_source": false
     },
     {
+      "id": "resp-qts-fayetteville-flint-riverkeeper-notice-2026",
+      "project_id": "qts-fayetteville-ga",
+      "date": "2026-08-13",
+      "stance": "negative",
+      "constituency": "ngo",
+      "summary": "The Flint Riverkeeper and local homeowners sent QTS a Clean Water Act notice of intent to sue, alleging repeated discharges of contaminated, muddy construction runoff into a creek that feeds the Flint River; the notice gives QTS 60 days to resolve the issues before a federal suit. The Riverkeeper said QTS had reached out to discuss a resolution.",
+      "source_url": "https://www.atlantanewsfirst.com/2026/08/13/watchdog-group-threatens-sue-data-center-over-georgia-water-pollution/",
+      "source_title": "Atlanta News First — Watchdog group threatens to sue data center over Georgia water pollution",
+      "single_source": true
+    },
+    {
       "id": "resp-amazon-clinton-synapse-ratepayer-2026",
       "project_id": "amazon-clinton-ms",
       "date": "2026-05-28",
