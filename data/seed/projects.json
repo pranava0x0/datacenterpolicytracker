@@ -9935,59 +9935,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Huntsville data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/us-locations/",
-              "title": "Meta Data Centers — United States",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/huntsville-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf",
+              "title": "Meta — Huntsville Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in Huntsville, Alabama",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
         },
         "claimed_jobs": {
           "value": 300,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Huntsville data center, per its info sheet",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/us-locations/",
-              "title": "Meta Data Centers — United States",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/huntsville-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf",
+              "title": "Meta — Huntsville Data Center info sheet",
+              "quote": "300+ Operational jobs supported",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "300+"
         }
       }
     },
@@ -10441,47 +10431,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 2500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Sarpy data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf",
               "title": "Meta — Sarpy Data Center info sheet",
-              "quote": null,
+              "quote": "$2.5B+ Data center investment in Nebraska",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$2.5B+"
         },
         "claimed_jobs": {
           "value": 300,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Sarpy data center, per its info sheet",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf",
               "title": "Meta — Sarpy Data Center info sheet",
-              "quote": null,
+              "quote": "300+ Operational jobs supported",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "300+"
         }
       }
     },
@@ -14059,7 +14051,7 @@
       "project_page_url": "https://datacenters.atmeta.com/asset/mesa-data-center-info-sheet/",
       "source_title": "Meta — Hello, Mesa!",
       "captured_at": "2026-11-07",
-      "claimed_investment_usd": 1000000000,
+      "claimed_investment_usd": 1200000000,
       "status": "operational",
       "announced_year": 2021,
       "announced_date": "2021-08-12",
@@ -14082,28 +14074,53 @@
       ],
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "value": 1200000000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Mesa data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "Corrected from $1B to the info sheet's $1.2B.",
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2025/01/mesa-we-are-online/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf",
+              "title": "Meta — Mesa Data Center info sheet",
+              "quote": "$1.2B Data center investment in Arizona",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Mesa data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf",
+              "title": "Meta — Mesa Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-dekalb-il",
@@ -14139,39 +14156,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Dekalb data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2022/04/good-news-from-dekalb/",
-              "title": "Meta — Good news from DeKalb!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/dekalb-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/2023/11/dekalb-we-are-online/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf",
+              "title": "Meta — Dekalb Data Center info sheet",
+              "quote": "$1B+ Data center investment in Illinois",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1B+"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Dekalb data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf",
+              "title": "Meta — Dekalb Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-jeffersonville-in",
@@ -14201,33 +14231,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Jeffersonville data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2024/01/hello-jeffersonville/",
-              "title": "Meta — Hello, Jeffersonville!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/jeffersonville-data-center/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Jeffersonville-Data-Center.pdf",
+              "title": "Meta — Jeffersonville Data Center info sheet",
+              "quote": "$800M+ Data center investment in Jeffersonville, Indiana",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Jeffersonville data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Jeffersonville-Data-Center.pdf",
+              "title": "Meta — Jeffersonville Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-altoona-ia",
@@ -14257,33 +14306,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 2500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Altoona data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/altoona-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf",
+              "title": "Meta — Altoona Data Center info sheet",
+              "quote": "$2.5B+ Data center investment in Iowa",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$2.5B+"
+        },
+        "operational_jobs": {
+          "value": 400,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Altoona data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf",
+              "title": "Meta — Altoona Data Center info sheet",
+              "quote": "400+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "400+"
         }
-      }
+      },
+      "operational_jobs": 400
     },
     {
       "id": "meta-rosemount-mn",
@@ -14313,33 +14381,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Rosemount data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2024/03/hello-rosemount/",
-              "title": "Meta — Hello, Rosemount!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/rosemount-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Rosemount-Data-Center.pdf",
+              "title": "Meta — Rosemount Data Center info sheet",
+              "quote": "$800M+ Data center investment in Minnesota",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Rosemount data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Rosemount-Data-Center.pdf",
+              "title": "Meta — Rosemount Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-kansas-city-mo",
@@ -14376,27 +14463,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1200000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Kansas City data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/kansas-city-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf",
+              "title": "Meta — Kansas City Data Center info sheet",
+              "quote": "$1.2B Data center investment in Missouri",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Kansas City data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf",
+              "title": "Meta — Kansas City Data Center info sheet",
+              "quote": "100+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "100+"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-forest-city-nc",
@@ -14425,27 +14537,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 750000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Forest City data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/forest-city-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf",
+              "title": "Meta — Forest City Data Center info sheet",
+              "quote": "$750M+ Data center investment in North Carolina",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$750M+"
+        },
+        "operational_jobs": {
+          "value": 275,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Forest City data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf",
+              "title": "Meta — Forest City Data Center info sheet",
+              "quote": "275+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "275+"
         }
-      }
+      },
+      "operational_jobs": 275
     },
     {
       "id": "meta-bowling-green-oh",
@@ -14475,33 +14612,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Bowling Green data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2025/04/hello-bowling-green/",
-              "title": "Meta — Hello, Bowling Green!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/bowling-green-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Bowling-Green-Data-Center.pdf",
+              "title": "Meta — Bowling Green Data Center info sheet",
+              "quote": "$800M+ Data center investment in Bowling Green, Ohio",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Bowling Green data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Bowling-Green-Data-Center.pdf",
+              "title": "Meta — Bowling Green Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-new-albany-oh",
@@ -14530,33 +14686,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta New Albany data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2026/10/new-albany-where-ohios-community-spirit-meets-the-frontier-of-ai/",
-              "title": "Meta — New Albany: where Ohio’s community spirit meets the frontier of AI",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/new-albany-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf",
+              "title": "Meta — New Albany Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in New Albany, Ohio",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
+        },
+        "operational_jobs": {
+          "value": 300,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta New Albany data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf",
+              "title": "Meta — New Albany Data Center info sheet",
+              "quote": "300+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "300+"
         }
-      }
+      },
+      "operational_jobs": 300
     },
     {
       "id": "meta-aiken-sc",
@@ -14578,33 +14753,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Aiken data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://governor.sc.gov/news/2024-08/meta-selects-aiken-county-first-south-carolina-data-center",
-              "title": "SouthCarolinaGovernor — Meta selects Aiken County for first South Carolina data center",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/aiken-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Aiken-Data-Center.pdf",
+              "title": "Meta — Aiken Data Center info sheet",
+              "quote": "$800M+ Data center investment in South Carolina",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Aiken data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Aiken-Data-Center.pdf",
+              "title": "Meta — Aiken Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-gallatin-tn",
@@ -14641,33 +14835,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Gallatin data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/gallatin-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/2024/11/gallatin-we-are-online/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf",
+              "title": "Meta — Gallatin Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in Tennessee",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Gallatin data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf",
+              "title": "Meta — Gallatin Data Center info sheet",
+              "quote": "100+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "100+"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-fort-worth-tx",
@@ -14696,33 +14909,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Fort Worth data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2020/12/expanding-facebooks-fort-worth-data-center-by-approximately-170000-square-feet/",
-              "title": "Meta — Expanding our Fort Worth Data Center by approximately 170,000 square feet",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/fort-worth-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf",
+              "title": "Meta — Fort Worth Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in Fort Worth, Texas",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Fort Worth data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf",
+              "title": "Meta — Fort Worth Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-henrico-va",
@@ -14752,33 +14984,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Henrico data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2020/08/henrico-county-we-are-online/",
-              "title": "Meta — Henrico County, We Are Online!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/henrico-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf",
+              "title": "Meta — Henrico Data Center info sheet",
+              "quote": "$1B+ Data center investment in Virginia",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1B+"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Henrico data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf",
+              "title": "Meta — Henrico Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-cheyenne-wy",
@@ -14808,27 +15059,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1200000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Cheyenne data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/cheyenne-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Cheyenne-Data-Center.pdf",
+              "title": "Meta — Cheyenne Data Center info sheet",
+              "quote": "$1.2B Data center investment in Wyoming",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Cheyenne data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Cheyenne-Data-Center.pdf",
+              "title": "Meta — Cheyenne Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "nscale-ward-county-tx",
