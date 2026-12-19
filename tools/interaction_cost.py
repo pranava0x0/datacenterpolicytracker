@@ -129,6 +129,11 @@ TASKS: list[Task] = [
          [("see", '[data-latest-for="tariffs"] .ledger-ref')], "power"),
     Task("topline_policy", "How many laws and orders are in effect?",
          [("see", '[data-line-for="government"]')], "policy"),
+    # Federal compliance (2026-12-19): BAAJA's required actions from Home.
+    Task("federal_compliance", "Which federal actions does BAAJA require, and have agencies taken them?",
+         [("tap", '[data-topic="government"] .ledger-links [data-path-target="policies"]'),
+          ("tap", "#subtab-pol-federal"),
+          ("see", "#federal-compliance .fc-step")], "policy"),
     Task("plans_rural", "Read the draft plan for a rural county.",
          [("tap", '[data-topic="government"] .ledger-links [data-path-target="benefits"]'),
           ("tap", "#subtab-ben-plans"),

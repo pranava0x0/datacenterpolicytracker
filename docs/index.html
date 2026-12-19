@@ -1280,6 +1280,9 @@
           <button class="subtab" role="tab" type="button" id="subtab-pol-rules" aria-selected="false" tabindex="-1" aria-controls="subpane-pol-rules">
             Rules <span class="subtab-count" id="policies-count"></span>
           </button>
+          <button class="subtab" role="tab" type="button" id="subtab-pol-federal" aria-selected="false" tabindex="-1" aria-controls="subpane-pol-federal">
+            Federal compliance <span class="subtab-count" id="federal-actions-count"></span>
+          </button>
         </div>
 
         <div id="policy-pane-error" hidden><span id="policy-error-message" role="status"></span> <button type="button" class="linkish" id="policy-retry">Retry</button></div>
@@ -1295,6 +1298,14 @@
           <div id="policy-actions-section">
             <ol id="policy-actions" class="pb-actions"></ol>
           </div>
+        </div>
+
+        <!-- Federal compliance (2026-12-19, owner: "treat baaja like RPP, but
+             much smaller ... federal compliance actions"): what a federal law
+             directs agencies and utilities to do, and what they have recorded
+             doing. No site or utility is graded. -->
+        <div class="subtab-panel" id="subpane-pol-federal" role="tabpanel" aria-labelledby="subtab-pol-federal" hidden>
+          <div id="federal-compliance"></div>
         </div>
 
         <div class="subtab-panel" id="subpane-pol-rules" role="tabpanel" aria-labelledby="subtab-pol-rules" hidden>

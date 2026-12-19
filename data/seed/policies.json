@@ -16553,7 +16553,7 @@
           "title": "Revise the 1994 transmission pricing policy and propose a rule on computational load rates",
           "authority": "FERC",
           "section": "Sec. 2107",
-          "quote": "Not later than 90 days after the date of enactment of this Act, the Commission shall--"
+          "quote": "Not later than 90 days after the date of enactment of this Act, the Commission shall-- (i) revise the 1994 transmission pricing policy statement"
         },
         {
           "date": "2027-06-01",
@@ -16589,6 +16589,56 @@
           "authority": "Transmission Organizations",
           "section": "Sec. 2106",
           "quote": "filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026"
+        }
+      ],
+      "duties": [
+        {
+          "who": "Electric utilities",
+          "title": "Require financial assurances before building to serve a data center",
+          "section": "Sec. 2107, FPA sec. 229(b)(4)",
+          "quote": "Before constructing, or making an upgrade to, a generation, transmission, or distribution facility necessary to serve a computational load site, an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site"
+        },
+        {
+          "who": "Utilities and States",
+          "title": "Keep a data center's incremental cost out of other customers' rates",
+          "section": "Sec. 2107, FPA sec. 229(b)(1)",
+          "quote": "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator."
+        },
+        {
+          "who": "Utilities and States",
+          "title": "Keep recovering costs if a data center leaves early",
+          "section": "Sec. 2107, FPA sec. 229(b)(3)",
+          "quote": "A rate, charge, or agreement for service to a computational load site shall be designed to recover from the computational load owner or computational load operator the full retail incremental cost of the electric utility, and such recovery shall continue notwithstanding the termination by the computational load owner or computational load operator of a contract or other agreement pertaining to the sale of electric energy"
+        },
+        {
+          "who": "FERC",
+          "title": "Issue the final transmission pricing rule a year after the proposal",
+          "section": "Sec. 2107(a)(3)(B)",
+          "quote": "Not later than 1 year after the date on which the notice of proposed rulemaking described in subparagraph (A)(ii) is issued, the Commission shall issue a final rule"
+        },
+        {
+          "who": "FERC",
+          "title": "Revisit interconnection-queue computing practices every four years",
+          "section": "Sec. 2110(b)",
+          "quote": "The Federal Energy Regulatory Commission shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
+        },
+        {
+          "who": "DOE",
+          "title": "Stay neutral on whether any site should be approved",
+          "section": "Sec. 2117(e)",
+          "quote": "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized"
+        }
+      ],
+      "pledge_counterparts": [
+        {
+          "principle": "delivery_infra",
+          "section": "Sec. 2107(a)(1)(A)",
+          "quote": "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them"
+        },
+        {
+          "principle": "separate_rate",
+          "section": "Sec. 2107, FPA sec. 229(b)(3)",
+          "quote": "such recovery shall continue notwithstanding the termination by the computational load owner or computational load operator of a contract or other agreement pertaining to the sale of electric energy, or the cessation by the computational load owner or computational load operator of the purchase of electric energy"
         }
       ],
       "captured_at": "2026-12-18",

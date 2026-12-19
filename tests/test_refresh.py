@@ -438,3 +438,66 @@ class TestPolicyDeadlines:
             ("2027-03-03", "Deadline", "FERC: Proposed rule due")
         ]
         assert items[0]["target"] == {"kind": "policy", "id": "fed-law"}
+
+
+class TestFederalCompliance:
+    """2026-12-19: BAAJA as federal compliance actions (Laws and orders >
+    Federal compliance; Home's Government actions line)."""
+
+    _law = staticmethod(TestPolicyDeadlines._law)
+
+    def _home(self, law, today=date(2026, 12, 18)):
+        payloads = {n: refresh._load_payload(n, m) for n, m in refresh.PAYLOAD_FILES.items()}
+        payloads["policies"] = PoliciesPayload(generated_at=today, policies=[law])
+        return refresh._build_home(payloads, today, full=True)
+
+    def test_a_taken_step_counts_and_leaves_coming_up(self) -> None:
+        action = {"date": "2027-02-01", "title": "Order No. 1", "url": "https://example.gov/order",
+                  "captured_at": "2027-02-02"}
+        law = self._law([
+            {"date": "2027-03-03", "title": "Proposed rule due", "authority": "FERC", "quote": "q",
+             "action": action},
+            {"date": "2027-06-01", "title": "Program due", "authority": "DOE", "quote": "q"},
+        ])
+        home = self._home(law)
+        fed = home["toplines"]["federal"]
+        assert (fed["laws"], fed["required"], fed["taken"]) == (1, 2, 1)
+        assert fed["next"] == {"date": "2027-06-01", "title": "DOE: Program due"}
+        titles = [u["title"] for u in home["upcoming"] if u.get("date_kind") == "deadline"]
+        assert titles == ["DOE: Program due"]
+
+    def test_an_action_cannot_predate_the_law(self) -> None:
+        with pytest.raises(ValueError, match="predates"):
+            self._law([{"date": "2027-03-03", "title": "x", "authority": "FERC", "quote": "q",
+                        "action": {"date": "2026-11-01", "title": "t", "url": "https://example.gov/a",
+                                   "captured_at": "2026-12-18"}}])
+
+    def test_pledge_counterparts_name_real_principles(self) -> None:
+        from schema import PLEDGE_PRINCIPLES, PolicyPledgeLink
+
+        with pytest.raises(ValueError, match="pledge principle"):
+            PolicyPledgeLink(principle="cheap_power", quote="q", section="Sec. 1")
+        import json as _json
+
+        home = _json.loads((ROOT / "docs" / "data" / "home.json").read_text())
+        assert home["pledge_law"], "BAAJA's sec. 2107 quotes should reach the Pledge tab"
+        assert {q["principle"] for q in home["pledge_law"]} <= set(PLEDGE_PRINCIPLES)
+
+    def test_no_record_carries_a_compliance_grade(self) -> None:
+        # SPEC_BAAJA.md: compliance is a legal judgment; no site, tariff or
+        # rate case is tagged as covered or compliant.
+        for f in (ROOT / "data" / "seed").glob("*.json"):
+            text = f.read_text(encoding="utf-8")
+            for word in ("baaja_compliant", "covered_by_law", "compliance_status"):
+                assert f'"{word}"' not in text, (f.name, word)
+
+    def test_home_federal_line_matches_the_pane_rule(self) -> None:
+        import json as _json
+
+        data = ROOT / "docs" / "data"
+        home = _json.loads((data / "home.json").read_text())
+        pols = _json.loads((data / "policies.json").read_text())["policies"]
+        steps = [d for p in pols if p["scope"] == "federal" for d in (p.get("deadlines") or [])]
+        fed = home["toplines"]["federal"]
+        assert fed["required"] == len(steps) > 0
+        assert fed["taken"] == sum(bool(d.get("action")) for d in steps)
