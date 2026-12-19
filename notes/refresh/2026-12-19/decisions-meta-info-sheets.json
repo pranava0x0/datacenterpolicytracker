@@ -8,7 +8,11 @@
   "quote": "$800M+ Data center investment in South Carolina",
   "value_as_stated": "$800M+",
   "scope": "Meta Aiken data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$800M+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-aiken-sc",
@@ -19,7 +23,11 @@
   "quote": "~100 Operational jobs supported",
   "value_as_stated": "~100",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Aiken data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Aiken data center, per its info sheet",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-altoona-ia",
@@ -30,7 +38,11 @@
   "quote": "$2.5B+ Data center investment in Iowa",
   "value_as_stated": "$2.5B+",
   "scope": "Meta Altoona data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$2.5B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-altoona-ia",
@@ -41,7 +53,11 @@
   "quote": "400+ Operational jobs supported",
   "value_as_stated": "400+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Altoona data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Altoona data center, per its info sheet",
+  "verify_parts": [
+   "400+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-bowling-green-oh",
@@ -52,7 +68,11 @@
   "quote": "$800M+ Data center investment in Bowling Green, Ohio",
   "value_as_stated": "$800M+",
   "scope": "Meta Bowling Green data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$800M+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-bowling-green-oh",
@@ -63,7 +83,11 @@
   "quote": "~100 Operational jobs supported",
   "value_as_stated": "~100",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Bowling Green data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Bowling Green data center, per its info sheet",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-cheyenne-wy",
@@ -74,7 +98,11 @@
   "quote": "$1.2B Data center investment in Wyoming",
   "value_as_stated": "$1.2B",
   "scope": "Meta Cheyenne data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1.2B",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-cheyenne-wy",
@@ -85,7 +113,11 @@
   "quote": "~100 Operational jobs supported",
   "value_as_stated": "~100",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Cheyenne data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Cheyenne data center, per its info sheet",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-dekalb-il",
@@ -96,7 +128,11 @@
   "quote": "$1B+ Data center investment in Illinois",
   "value_as_stated": "$1B+",
   "scope": "Meta Dekalb data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-dekalb-il",
@@ -107,7 +143,11 @@
   "quote": "200+ Operational jobs supported",
   "value_as_stated": "200+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Dekalb data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Dekalb data center, per its info sheet",
+  "verify_parts": [
+   "200+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-forest-city-nc",
@@ -118,7 +158,11 @@
   "quote": "$750M+ Data center investment in North Carolina",
   "value_as_stated": "$750M+",
   "scope": "Meta Forest City data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$750M+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-forest-city-nc",
@@ -129,7 +173,11 @@
   "quote": "275+ Operational jobs supported",
   "value_as_stated": "275+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Forest City data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Forest City data center, per its info sheet",
+  "verify_parts": [
+   "275+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-fort-worth-tx",
@@ -140,7 +188,11 @@
   "quote": "$1.5B+ Data center investment in Fort Worth, Texas",
   "value_as_stated": "$1.5B+",
   "scope": "Meta Fort Worth data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1.5B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-fort-worth-tx",
@@ -151,7 +203,11 @@
   "quote": "200+ Operational jobs supported",
   "value_as_stated": "200+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Fort Worth data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Fort Worth data center, per its info sheet",
+  "verify_parts": [
+   "200+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-gallatin-tn",
@@ -162,7 +218,11 @@
   "quote": "$1.5B+ Data center investment in Tennessee",
   "value_as_stated": "$1.5B+",
   "scope": "Meta Gallatin data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1.5B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-gallatin-tn",
@@ -173,7 +233,11 @@
   "quote": "100+ Operational jobs supported",
   "value_as_stated": "100+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Gallatin data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Gallatin data center, per its info sheet",
+  "verify_parts": [
+   "100+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-henrico-va",
@@ -184,7 +248,11 @@
   "quote": "$1B+ Data center investment in Virginia",
   "value_as_stated": "$1B+",
   "scope": "Meta Henrico data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-henrico-va",
@@ -195,7 +263,11 @@
   "quote": "200+ Operational jobs supported",
   "value_as_stated": "200+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Henrico data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Henrico data center, per its info sheet",
+  "verify_parts": [
+   "200+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-huntsville-al",
@@ -206,7 +278,11 @@
   "quote": "$1.5B+ Data center investment in Huntsville, Alabama",
   "value_as_stated": "$1.5B+",
   "scope": "Meta Huntsville data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1.5B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-huntsville-al",
@@ -217,7 +293,11 @@
   "quote": "300+ Operational jobs supported",
   "value_as_stated": "300+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Huntsville data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Huntsville data center, per its info sheet",
+  "verify_parts": [
+   "300+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-jeffersonville-in",
@@ -228,7 +308,11 @@
   "quote": "$800M+ Data center investment in Jeffersonville, Indiana",
   "value_as_stated": "$800M+",
   "scope": "Meta Jeffersonville data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$800M+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-jeffersonville-in",
@@ -239,7 +323,11 @@
   "quote": "~100 Operational jobs supported",
   "value_as_stated": "~100",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Jeffersonville data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Jeffersonville data center, per its info sheet",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-kansas-city-mo",
@@ -250,7 +338,11 @@
   "quote": "$1.2B Data center investment in Missouri",
   "value_as_stated": "$1.2B",
   "scope": "Meta Kansas City data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1.2B",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-kansas-city-mo",
@@ -261,7 +353,11 @@
   "quote": "100+ Operational jobs supported",
   "value_as_stated": "100+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Kansas City data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Kansas City data center, per its info sheet",
+  "verify_parts": [
+   "100+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-mesa-az",
@@ -273,7 +369,11 @@
   "value_as_stated": "$1.2B",
   "scope": "Meta Mesa data center, per its own info sheet",
   "event_date": null,
-  "limitation": "Corrected from $1B to the info sheet's $1.2B."
+  "limitation": "Corrected from $1B to the info sheet's $1.2B.",
+  "verify_parts": [
+   "$1.2B",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-mesa-az",
@@ -284,7 +384,11 @@
   "quote": "200+ Operational jobs supported",
   "value_as_stated": "200+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Mesa data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Mesa data center, per its info sheet",
+  "verify_parts": [
+   "200+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-new-albany-oh",
@@ -295,7 +399,11 @@
   "quote": "$1.5B+ Data center investment in New Albany, Ohio",
   "value_as_stated": "$1.5B+",
   "scope": "Meta New Albany data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$1.5B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-new-albany-oh",
@@ -306,7 +414,11 @@
   "quote": "300+ Operational jobs supported",
   "value_as_stated": "300+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta New Albany data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta New Albany data center, per its info sheet",
+  "verify_parts": [
+   "300+",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-rosemount-mn",
@@ -317,7 +429,11 @@
   "quote": "$800M+ Data center investment in Minnesota",
   "value_as_stated": "$800M+",
   "scope": "Meta Rosemount data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$800M+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-rosemount-mn",
@@ -328,7 +444,11 @@
   "quote": "~100 Operational jobs supported",
   "value_as_stated": "~100",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Rosemount data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Rosemount data center, per its info sheet",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ]
  },
  {
   "id": "meta-sarpy-ne",
@@ -339,7 +459,11 @@
   "quote": "$2.5B+ Data center investment in Nebraska",
   "value_as_stated": "$2.5B+",
   "scope": "Meta Sarpy data center, per its own info sheet",
-  "event_date": null
+  "event_date": null,
+  "verify_parts": [
+   "$2.5B+",
+   "Data center investment"
+  ]
  },
  {
   "id": "meta-sarpy-ne",
@@ -350,6 +474,10 @@
   "quote": "300+ Operational jobs supported",
   "value_as_stated": "300+",
   "job_category": "operational",
-  "scope": "Operational jobs supported once completed at the Meta Sarpy data center, per its info sheet"
+  "scope": "Operational jobs supported once completed at the Meta Sarpy data center, per its info sheet",
+  "verify_parts": [
+   "300+",
+   "Operational jobs supported"
+  ]
  }
 ]
