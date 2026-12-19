@@ -363,7 +363,10 @@ def test_federal_units_come_from_the_watch_config() -> None:
             assert s["url"].startswith("https://"), s
     for dl in watch["deadlines"]:
         assert dl["unit"] in watch["units"] and dl["from"] in watch["events"], dl
-        assert dl["what"] and ("days" in dl["plus"]) != ("months" in dl["plus"]), dl
+        if "before_next" in dl:
+            assert dl["what"] and "plus" not in dl and {"month", "day", "days"} <= dl["before_next"].keys(), dl
+        else:
+            assert dl["what"] and ("days" in dl["plus"]) != ("months" in dl["plus"]), dl
 
 
 def test_federal_deadlines_are_computed_from_enactment() -> None:
@@ -372,6 +375,8 @@ def test_federal_deadlines_are_computed_from_enactment() -> None:
     assert dates["baaja-doe-program"] == date(2027, 6, 1)     # 180 days
     assert dates["baaja-ferc-ai-rule"] == date(2027, 12, 3)   # 1 year
     assert dates["baaja-ferc-interconnection"] == date(2028, 6, 3)  # 18 months
+    assert dates["baaja-to-planning-filings"] == date(2028, 12, 3)  # 2 years
+    assert dates["baaja-eia-861"] == date(2027, 1, 1)  # 90 days before 2027-04-01
 
 
 def test_federal_deadline_follow_ups_come_due_and_clear(tmp_ledger) -> None:
@@ -392,8 +397,9 @@ def test_a_due_federal_deadline_is_planned_first(tmp_ledger, monkeypatch) -> Non
                         lambda: {k: v for k, v in real().items() if k.startswith("federal:")})
     units = rq.merged_units()
     plan = rq.run_plan(units, date(2027, 3, 5), n=3)
-    assert plan[0][0].key == "federal:ferc"
-    assert "deadline" in plan[0][1]
+    # EIA's 2027-01-01 clock is the oldest overdue; FERC's 2027-03-03 follows.
+    assert [u.key for u, _ in plan[:2]] == ["federal:eia", "federal:ferc"]
+    assert all("deadline" in why for _, why in plan[:2])
 
 
 def test_run_plan_includes_a_federal_unit_in_a_normal_run(tmp_ledger, monkeypatch) -> None:

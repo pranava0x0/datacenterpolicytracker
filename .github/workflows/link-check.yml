@@ -1,9 +1,10 @@
 # Weekly link check of every source_url in data/seed. Report only: it never
 # commits or edits seed data (no --fix; the report stays in the runner); the daily refresh decides what to do with a dead
 # link. First-party actions only (checkout, setup-python, upload-artifact).
-# Advisory-feed scan (AGENTS.md) was not reachable when this was written;
-# re-check https://pranava0x0.github.io/vibe-coding-security/llms-ctx.txt
-# before bumping a version here.
+# Advisory-feed scan (AGENTS.md) 2026-12-18: no entry for actions/checkout,
+# setup-python or upload-artifact. Re-check
+# https://pranava0x0.github.io/vibe-coding-security/llms-ctx.txt before
+# bumping a version here.
 name: Link check
 
 on:

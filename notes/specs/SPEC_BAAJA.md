@@ -40,26 +40,29 @@ Verified from first-party or CRS pages:
   governments, a six-part Data Center Community Toolkit, and, on request, an
   independent DOE assessment of information developers provide.
 
-Reported by law firms, not yet checked against the statute:
+Checked against the enrolled bill (govinfo BILLS-119hr2347enr, read
+2026-12-18; corrections from the BAAJA record PR):
 
-- Signed 2026-12-03 (Akin Gump; Data Center Knowledge).
+- Signed 2026-12-03.
 - No MW threshold; the earlier 20 MW floor was dropped (Akin Gump).
 - Owners/operators "should bear the full cost of the electric service they
   require"; utilities "must ... require reasonable financial assurances";
   existing state-approved arrangements "generally remain effective" (Akin).
 - FERC: revise the 1994 transmission pricing policy statement and issue a
-  NOPR within 90 days (2027-03-03). DOE program within 180 days
-  (2027-06-01). EIA to revise Form EIA-861 (no deadline).
-- Applicability: Baker Hostetler's "BAAJA Is Law" alert says the cost rule
-  covers sites "interconnecting on or after December 3, 2026", and that
-  FERC's final rule is due one year after its proposal. CRS and Akin Gump
-  don't say either. One law-firm source; unconfirmed until sec. 2107 is read.
-- Not found anywhere: a "consolidated interconnection process in 18
-  months". Sec. 2110's one-year
-  FERC rulemaking is about computing tools for generator interconnection
-  studies, not data-center costs (CRS).
+  NOPR within 90 days (2027-03-03); final rule one year after the NOPR.
+  DOE program and toolkit within 180 days (2027-06-01). EIA to revise Form
+  EIA-861 "not later than 90 days before the first April 1 after the date of
+  enactment" (sec. 2114(b): 2027-01-01).
+- Applicability confirmed: new FPA sec. 229(f)(1), "Subsections (b) and (c)
+  apply to any computational load site that interconnects on or after the
+  date of enactment of this section."
+- The 18-month item is real and separate from sec. 2110's one-year AI
+  rulemaking: sec. 2106 (new FPA sec. 228) has FERC "issue a rule requiring
+  each Transmission Organization to file a consolidated interconnection and
+  regional transmission planning process" within 18 months (2028-06-03), with
+  filings due within 2 years (2028-12-03).
 
-Consequence for design: even if the boundary holds, nothing below depends
+Consequence for design: the boundary holds, but nothing below depends
 on it (sites have no interconnection date; section 2), and every BAAJA sentence on the site is a quotation of the
 enacted text with its section number.
 
@@ -105,7 +108,7 @@ Not derivable, and not curated for now.
   interconnection or energization date, and announcement is not
   interconnection (Pecos County's notes: Amazon "did not disclose ... whether
   it has submitted an ERCOT large-load interconnection request").
-- The applicability boundary itself is unconfirmed (section 0).
+- The boundary is the interconnection date (sec. 229(f)(1), section 0), which sites don't record.
 - Coverage is a legal conclusion about each site's utility, state
   arrangement and service date. A curator can't source it from a press
   release, and the tracker doesn't classify.

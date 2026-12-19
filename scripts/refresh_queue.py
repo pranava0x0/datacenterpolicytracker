@@ -234,8 +234,15 @@ def federal_deadlines() -> list[dict]:
     for d in watch["deadlines"]:
         ev = watch["events"][d["from"]]
         start = date.fromisoformat(ev["date"])
-        plus = d["plus"]
-        end = _add_months(start, plus["months"]) if "months" in plus else start + timedelta(days=plus["days"])
+        if "before_next" in d:  # "N days before the first <month>/<day> after" the event
+            b = d["before_next"]
+            anchor = date(start.year, b["month"], b["day"])
+            if anchor <= start:
+                anchor = date(start.year + 1, b["month"], b["day"])
+            end = anchor - timedelta(days=b["days"])
+        else:
+            plus = d["plus"]
+            end = _add_months(start, plus["months"]) if "months" in plus else start + timedelta(days=plus["days"])
         out.append({**d, "date": end, "verified": ev["verified"]})
     return out
 
