@@ -114,11 +114,21 @@ def _snapshot(resp_json: dict) -> Optional[tuple[str, str]]:
 
 def lookup(row: dict, session: requests.Session, do_save: bool, today: str) -> None:
     ts = row["first_cited_at"].replace("-", "")
-    try:
-        r = session.get(AVAILABLE, params={"url": row["url"], "timestamp": ts}, timeout=60)
-        found = _snapshot(r.json()) if r.ok else None
-    except (requests.RequestException, ValueError) as exc:
-        row.update(checked_at=today, note=f"Archive lookup failed: {type(exc).__name__}.")
+    for attempt in range(4):
+        try:
+            r = session.get(AVAILABLE, params={"url": row["url"], "timestamp": ts}, timeout=60)
+            if r.status_code == 429:
+                time.sleep(30 * (attempt + 1))  # the archive rate-limits bursts
+                continue
+            r.raise_for_status()
+            found = _snapshot(r.json())
+            break
+        except (requests.RequestException, ValueError) as exc:
+            row.update(checked_at=today, note=f"Archive lookup failed: {type(exc).__name__}.")
+            return
+    else:
+        # Never record "no snapshot" when the archive did not answer.
+        row.update(checked_at=today, note="Archive lookup rate-limited; retry later.")
         return
     if not found and do_save:
         try:
