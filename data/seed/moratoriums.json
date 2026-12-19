@@ -9387,6 +9387,36 @@
       "summary": "After resisting public demands for a moratorium for most of 2026 (in April the council voted 6-3 to postpone considering one until August), the Fayetteville City Council voted 7-3 on Monday, December 7, 2026 to ban new data centers for 180 days. The moratorium prohibits new data centers and expansion of existing ones. The vote followed a public hearing in which 14 people spoke in favor of a moratorium and none spoke against. The council will appoint a nine-person Data Center Community and Environmental Impact Task Force. Voting in favor: Brenda McNair, Deno Hondros, Lynne Greene, Malik Davis, Stephon Ferguson, Shaun McMillan and Antonio Jones.",
       "source_url": "https://www.cityviewnc.com/stories/fayetteville-reverses-course-enacts-180-day-data-center-moratorium/",
       "source_title": "CityView — Fayetteville Reverses Course, Enacts 180-Day Data Center Moratorium (Dec 9, 2026)"
+    },
+    {
+      "id": "cherokee-nation-2026-08",
+      "jurisdiction": "Cherokee Nation",
+      "jurisdiction_type": "tribal",
+      "state_code": "OK",
+      "status": "enacted",
+      "enacted_date": "2026-08-07",
+      "effective_date": null,
+      "duration_months": null,
+      "duration_description": "Indefinite; no end date stated",
+      "key_reasons": [
+        "energy",
+        "water",
+        "air_quality",
+        "noise"
+      ],
+      "summary": "\"Based on the task force's findings, Chief Hoskin is implementing a ban on hyperscale data center development on tribally owned and trust lands.\" Principal Chief Chuck Hoskin Jr. announced it with the Data Center Task Force report. It covers Nation-owned and trust land only. Hoskin: \"we will not support any hyperscale data centers on our reservation without proper consultation.\" Announced by the Principal Chief; no Tribal Council vote is reported.",
+      "source_url": "https://www.cherokeephoenix.org/news/cherokee-nation-issues-data-center-task-force-report-new-policy-actions/article_9fe8dc40-2907-4c00-8606-33d735ffc51f.html",
+      "source_title": "Cherokee Phoenix (Cherokee Nation) — Cherokee Nation issues Data Center Task Force Report, new policy actions, 2026-08-07",
+      "captured_at": "2026-12-19",
+      "formality": "administrative",
+      "enacted_by": "Principal Chief Chuck Hoskin Jr.",
+      "policy_type": "Principal Chief's land-use policy (tribally owned and trust land only)",
+      "resources": [
+        {
+          "url": "https://www.cherokee.gov/media/qpwnx21l/data-center-task-force.pdf",
+          "title": "Cherokee Nation — Report on the Impact of Data Centers on the Economy and Natural Environment of the Cherokee Nation Reservation (June 30, 2026)"
+        }
+      ]
     }
   ]
 }
