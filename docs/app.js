@@ -94,9 +94,14 @@ const CONSTITUENCY_LABELS = {
 const MORATORIUM_STATUSES = ["enacted", "proposed", "failed"];
 // Display statuses add "lifted": an enacted record with a lifted_date has
 // ended, so it must not be counted, coloured or exported as enacted.
-const MOR_DISPLAY_STATUSES = [...MORATORIUM_STATUSES, "lifted"];
+// "expired": an enacted pause whose curated ends_on has passed (mirrors
+// refresh.py::moratorium_in_force).
+const MOR_DISPLAY_STATUSES = [...MORATORIUM_STATUSES, "lifted", "expired"];
 function effectiveStatus(m) {
-  return m && m.lifted_date ? "lifted" : m.status;
+  if (!m) return m;
+  if (m.lifted_date) return "lifted";
+  if (m.status === "enacted" && m.ends_on && m.ends_on < new Date().toISOString().slice(0, 10)) return "expired";
+  return m.status;
 }
 const MORATORIUM_REASON_TYPES = [
   "energy",
@@ -469,7 +474,8 @@ const STATUS_LABELS = {
 };
 
 // A withdrawn site stays on the record but is no longer a live project: it
-// leaves the pledge scorecard and the investment / jobs / MW totals (#78).
+// leaves the investment / jobs / MW totals (#78). It stays in the Pledge
+// ratepayer cohort, labelled Withdrawn (owner, 2026-12-18).
 function isLiveProject(p) {
   return p.status !== "withdrawn";
 }
@@ -910,7 +916,7 @@ const DEFAULT_VIEW =
 const STATE_DEEP_LINK = /^#state\/[A-Za-z]{2}$/;
 const ELECTION_DEEP_LINK = /^#elections\/([a-z0-9-]+)$/;
 // #country/IE opens a country page inside the International view.
-const COUNTRY_DEEP_LINK = /^#country\/[A-Za-z]{2}$/;
+const COUNTRY_DEEP_LINK = /^#country\/[A-Za-z]{2}(\/[A-Za-z0-9._-]+)?$/;
 
 // Scroll a tab button into the visible portion of the tabbar. Called both
 // synchronously (on tab click) and deferred (on page-load) so the active tab
@@ -1126,19 +1132,21 @@ async function openRecordRoute(prefix, rawId) {
   };
   // A non-US site or policy lives in international.json; its home is the
   // country page, not the US Sites or Policy tab (Codex review of #137).
-  if (prefix === "site" || prefix === "policy") {
+  if (["site", "policy", "moratorium", "ratecase"].includes(prefix)) {
     const gen0 = state.navGen;
     try {
-      const usList = prefix === "site"
-        ? (await loadProjectData(), state.projects)
-        : (await loadPoliciesData(), state.policies);
+      const usList = prefix === "site" ? (await loadProjectData(), state.projects)
+        : prefix === "policy" ? (await loadPoliciesData(), state.policies)
+        : prefix === "moratorium" ? (await loadMoratoriumsData(), state.moratoriums)
+        : (await loadTariffsData(), state.rateCases);
       if (!(usList || []).some((x) => x.id === id)) {
         const intl = await loadInternationalData();
-        const rec = (prefix === "site" ? intl.projects : intl.policies || []).find((x) => x.id === id);
+        const pool = { site: intl.projects, policy: intl.policies, moratorium: intl.moratoriums, ratecase: intl.rate_cases }[prefix];
+        const rec = (pool || []).find((x) => x.id === id);
         if (rec && state.navGen === gen0) {
           setActiveSubtab("world", "countries");
           activateRoute("world");
-          openCountry(rec.country);
+          openCountry(rec.country, { focusId: id });
           return;
         }
       }
@@ -1241,10 +1249,10 @@ function _routeFromLocation(boot) {
     activateView("explorer");
   } else if (COUNTRY_DEEP_LINK.test(window.location.hash)) {
     // Read the code BEFORE activating: activateView rewrites the hash.
-    const code = window.location.hash.slice("#country/".length).toUpperCase();
+    const [code, focusId] = window.location.hash.slice("#country/".length).split("/");
     setActiveSubtab("world", "countries");
     activateView("world");
-    openCountry(code);
+    openCountry(code.toUpperCase(), { focusId: focusId ? decodeURIComponent(focusId) : null });
   } else if (ELECTION_DEEP_LINK.test(window.location.hash)) {
     const id = ELECTION_DEEP_LINK.exec(window.location.hash)[1];
     _pendingElectionId = id;
@@ -1681,7 +1689,7 @@ function claimSiteLinks(claim) {
   const projects = [...state.projects, ...(state.intl?.projects || [])];
   return claimProjectIds(claim).map(id => {
     const project = projects.find(p => p.id === id);
-    const href = project?.country && project.country !== "US" ? `#country/${project.country}` : `#site/${encodeURIComponent(id)}`;
+    const href = `#site/${encodeURIComponent(id)}`;
     return `<a href="${href}">${escapeHtml(project?.name || id)}</a>`;
   }).join(" · ");
 }
@@ -2237,7 +2245,7 @@ function renderMoratoriumStats(moratoriums) {
   const enacted = moratoriums.filter((m) => effectiveStatus(m) === "enacted");
   const proposed = moratoriums.filter((m) => effectiveStatus(m) === "proposed");
   const failed = moratoriums.filter((m) => effectiveStatus(m) === "failed");
-  const lifted = moratoriums.filter((m) => effectiveStatus(m) === "lifted");
+  const lifted = moratoriums.filter((m) => effectiveStatus(m) === "lifted" || effectiveStatus(m) === "expired");
 
   const statsList = document.getElementById("moratorium-stats");
   if (!statsList) return;
@@ -2264,7 +2272,7 @@ function renderMoratoriumStats(moratoriums) {
     ${lifted.length > 0 ? `
     <li class="rp-stat">
       <span class="rp-stat-value">${lifted.length}</span>
-      <span class="rp-stat-label">Lifted</span>
+      <span class="rp-stat-label">Lifted or expired</span>
     </li>
     ` : ""}
   `;
@@ -2275,7 +2283,7 @@ function renderMoratoriumStats(moratoriums) {
 // light/dark swap without JS and carry no chart-library weight (DESIGN.md §10).
 // Every interpolated value below is a numeric count, a hardcoded label
 // constant, or escapeHtml()'d — no untrusted content reaches innerHTML.
-const MOR_STATUS_LABELS = { enacted: "Enacted", proposed: "Proposed", failed: "Failed", lifted: "Lifted" };
+const MOR_STATUS_LABELS = { enacted: "Enacted", proposed: "Proposed", failed: "Failed", lifted: "Lifted", expired: "Expired" };
 
 function _morRefDate(m) {
   // Best available date for placing a record on the activity timeline.
@@ -2353,7 +2361,7 @@ function _morTimelineChart(moratoriums) {
       const d = _morRefDate(m);
       if (!d) return;
       const k = _morQuarterKey(d);
-      if (!buckets.has(k)) buckets.set(k, { enacted: 0, proposed: 0, failed: 0, lifted: 0 });
+      if (!buckets.has(k)) buckets.set(k, { enacted: 0, proposed: 0, failed: 0, lifted: 0, expired: 0 });
       const b = buckets.get(k);
       const es = effectiveStatus(m);
       if (b[es] !== undefined) b[es] += 1;
@@ -2362,7 +2370,7 @@ function _morTimelineChart(moratoriums) {
   const PLOT_H = 150; // px
   const cols = [];
   for (let k = min; k <= max; k++) {
-    const b = buckets.get(k) || { enacted: 0, proposed: 0, failed: 0, lifted: 0 };
+    const b = buckets.get(k) || { enacted: 0, proposed: 0, failed: 0, lifted: 0, expired: 0 };
     cols.push({
       key: k,
       b,
@@ -2678,7 +2686,7 @@ function showMoratoriumDetail(m) {
 
   // Status badge
   const statusEl = document.getElementById("md-status");
-  statusEl.textContent = m.lifted_date ? `lifted ${formatAsOf(m.lifted_date)}` : m.status;
+  statusEl.textContent = m.lifted_date ? `lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `expired ${formatAsOf(m.ends_on)}` : m.status;
   statusEl.className = `badge badge-moratorium-status-${effectiveStatus(m)}`;
 
   document.getElementById("md-duration").textContent = m.duration_description;
@@ -2886,7 +2894,13 @@ function renderRateCases() {
   const cases = all.filter((rc) => (!statusF || rc.status === statusF) && govLevelMatch("rate_case", rc));
   const rcMeta = document.getElementById("rc-meta");
   if (rcMeta) rcMeta.textContent = `${cases.length} of ${all.length} proceedings`;
-  for (const rc of cases) {
+  // Phones page the list (it ran ~12 screens); a case a reader was sent to
+  // always renders, so a deep link never lands on a "Show more" button.
+  const rcKey = `${statusF}|${state.govLevel || ""}`;
+  let rcShown = phonePageSize("ratecases", cases.length, RATE_CASE_PHONE_PAGE, rcKey);
+  const rcTargetAt = state.rcTarget ? cases.findIndex((rc) => rc.id === state.rcTarget) : -1;
+  if (rcTargetAt >= rcShown) rcShown = rcTargetAt + 1;
+  for (const rc of cases.slice(0, rcShown)) {
     const li = el("li", "rc-item");
     li.id = `rc-${rc.id}`;
     // A re-render must keep the case a reader was sent to flagged (the list
@@ -2981,6 +2995,15 @@ function renderRateCases() {
   if (!cases.length) {
     list.append(el("li", "rc-item rc-item--empty", "No proceedings loaded."));
   }
+  if (rcShown < cases.length) {
+    list.append(
+      showMoreControl("li", cases.length - rcShown, RATE_CASE_PHONE_PAGE, () => {
+        phonePageMore("ratecases", RATE_CASE_PHONE_PAGE);
+        renderRateCases();
+        focusNth(document.getElementById("rate-cases-list"), rcShown);
+      })
+    );
+  }
 }
 
 // Number of LBL design elements a tariff addresses (included OR partial).
@@ -3009,9 +3032,9 @@ function renderTariffsView() {
   }
 
   // Stats + LBL coverage use the FULL set (not the filtered table).
-  renderTariffStats(state.tariffs);
+  renderTariffStats(statTariffs());
   renderPowerBrief(state.powerBrief);
-  renderTariffCoverage(state.tariffs);
+  renderTariffCoverage(statTariffs());
   renderTariffsTable();
   renderRateCases();
 }
@@ -3246,7 +3269,7 @@ function renderTariffsTable() {
   const tbody = document.getElementById("tariffs-tbody");
   if (!tbody) return;
   const rows = filteredTariffs();
-  setSubtabCount("tariffs-count", state.tariffs.length);
+  setSubtabCount("tariffs-count", statTariffs().length);
   const tmeta = document.getElementById("tariffs-meta");
   if (tmeta) tmeta.textContent = `${rows.length} of ${state.tariffs.length} tariffs`;
   tbody.innerHTML = "";
@@ -3256,7 +3279,11 @@ function renderTariffsTable() {
     return;
   }
 
-  for (const t of rows) {
+  const tKey = ["tariff-status-filter", "tariff-state-filter", "tariff-element-filter"]
+    .map((id) => document.getElementById(id)?.value || "")
+    .join("|") + `|${state.govLevel || ""}`;
+  const tShown = phonePageSize("tariffs", rows.length, TARIFF_PHONE_PAGE, tKey);
+  for (const t of rows.slice(0, tShown)) {
     const tr = document.createElement("tr");
     tr.className = `tariff-status-${t.status}`;
     const minLoad = t.min_load_mw != null ? `${t.min_load_mw.toLocaleString()} MW` : "—";
@@ -3292,6 +3319,15 @@ function renderTariffsTable() {
       }
     });
     tbody.appendChild(tr);
+  }
+  if (tShown < rows.length) {
+    tbody.appendChild(
+      showMoreControl("tr", rows.length - tShown, TARIFF_PHONE_PAGE, () => {
+        phonePageMore("tariffs", TARIFF_PHONE_PAGE);
+        renderTariffsTable();
+        focusNth(tbody, tShown);
+      }, 6)
+    );
   }
 }
 
@@ -3659,7 +3695,7 @@ const DIRECTORY_INSTRUMENTS = [...POLICY_INSTRUMENTS, "moratorium"];
 const DIRECTORY_INSTRUMENT_LABELS = { ...POLICY_INSTRUMENT_LABELS, moratorium: "Moratorium" };
 
 function moratoriumAsPolicyRow(m) {
-  const lifted = Boolean(m.lifted_date);
+  const lifted = effectiveStatus(m) === "lifted" || effectiveStatus(m) === "expired";
   return {
     id: m.id,
     _kind: "moratorium",
@@ -3667,7 +3703,7 @@ function moratoriumAsPolicyRow(m) {
     title: m.bill_number ? `${moratoriumPlace(m)} moratorium (${m.bill_number})` : `${moratoriumPlace(m)} moratorium`,
     instrument: "moratorium",
     // Lifted pauses match no status filter: they are neither in effect nor failed.
-    status: lifted ? "lifted" : MORATORIUM_POLICY_STATUS[m.status] || m.status,
+    status: lifted ? effectiveStatus(m) : MORATORIUM_POLICY_STATUS[m.status] || m.status,
     scope: m.jurisdiction_type,
     jurisdiction: m.jurisdiction,
     state_code: m.state_code,
@@ -3691,7 +3727,7 @@ function directoryMoratoriumRows() {
 }
 
 function directoryStatusLabel(row) {
-  if (row._kind === "moratorium") return row.status === "lifted" ? "Lifted" : MORATORIUM_STATUS_LABEL[row._m.status] || row._m.status;
+  if (row._kind === "moratorium") return row.status === "lifted" ? "Lifted" : row.status === "expired" ? "Expired" : MORATORIUM_STATUS_LABEL[row._m.status] || row._m.status;
   return POLICY_STATUS_LABELS[row.status] || row.status;
 }
 const MORATORIUM_STATUS_LABEL = { enacted: "Enacted", proposed: "Proposed", failed: "Failed" };
@@ -3912,6 +3948,7 @@ function renderMoratoriumCallout() {
     `${count("enacted")} enacted`, `${count("proposed")} proposed`, `${count("failed")} failed`,
   ];
   if (count("lifted")) parts.push(`${count("lifted")} lifted`);
+  if (count("expired")) parts.push(`${count("expired")} expired`);
   document.getElementById("pmc-counts").textContent = `${list.length} moratoriums: ${parts.join(", ")}.`;
   const ul = document.getElementById("pmc-latest");
   ul.replaceChildren(...latest.map((m) => {
@@ -4527,6 +4564,20 @@ function showPolicyDetail(p) {
   const terms = document.getElementById("pd-terms");
   terms.replaceChildren(...(p.key_terms || []).map((t) => el("li", null, t)));
 
+
+  // A deadline the text sets, not a date the agency has announced.
+  const dl = document.getElementById("pd-deadlines");
+  if (dl) {
+    const items = (p.deadlines || []).map((d) => {
+      const li = el("li");
+      const t = el("time", null, formatAsOf(d.date));
+      t.setAttribute("datetime", d.date);
+      li.append(t, ` · ${d.authority}: ${d.title}. `, el("q", null, d.quote), d.section ? ` (${d.section})` : "");
+      return li;
+    });
+    document.getElementById("pd-deadlines-list").replaceChildren(...items);
+    dl.hidden = !items.length;
+  }
 
   const res = document.getElementById("pd-resources-list");
   res.replaceChildren(_linkLi(p.source_url, p.source_title));
@@ -7445,6 +7496,7 @@ const MPDF_STATUS = {
   proposed: { ink: "#b07024", soft: "#f6edda", label: "Proposed" },
   failed: { ink: "#a3372f", soft: "#f6e1de", label: "Failed" },
   lifted: { ink: "#4b5563", soft: "#e5e7eb", label: "Lifted" },
+  expired: { ink: "#4b5563", soft: "#e5e7eb", label: "Expired" },
 };
 
 function _mpdfPill(status) {
@@ -7496,7 +7548,7 @@ async function exportMoratoriumsToPDF() {
 
   // Sort: enacted (date desc) → proposed → failed, matching the on-screen table.
   filtered.sort((a, b) => {
-    const order = { enacted: 0, proposed: 1, failed: 2, lifted: 3 };
+    const order = { enacted: 0, proposed: 1, failed: 2, lifted: 3, expired: 4 };
     if (order[effectiveStatus(a)] !== order[effectiveStatus(b)]) return order[effectiveStatus(a)] - order[effectiveStatus(b)];
     if (a.enacted_date && b.enacted_date) return new Date(b.enacted_date) - new Date(a.enacted_date);
     return a.jurisdiction.localeCompare(b.jurisdiction);
@@ -7639,6 +7691,7 @@ async function exportMoratoriumsToPDF() {
       <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.proposed.ink}"><span class="n">${count((m) => effectiveStatus(m) === "proposed")}</span><span class="l">Proposed</span></div>
       <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.failed.ink}"><span class="n">${count((m) => effectiveStatus(m) === "failed")}</span><span class="l">Failed</span></div>
       <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.lifted.ink}"><span class="n">${count((m) => effectiveStatus(m) === "lifted")}</span><span class="l">Lifted</span></div>
+      <div class="mpdf-stat" style="border-top-color:${MPDF_STATUS.expired.ink}"><span class="n">${count((m) => effectiveStatus(m) === "expired")}</span><span class="l">Expired</span></div>
     </div>
 
     <div class="mpdf-summary">
@@ -7836,6 +7889,8 @@ function sortProjects(items, sortKey) {
 }
 
 const SITES_PAGE = 20;
+const RATE_CASE_PHONE_PAGE = 10;
+const TARIFF_PHONE_PAGE = 15;
 const SITES_PAGED_QUERY = "(max-width: 700px)";
 
 // Phone paging (#79): how many of `total` rows to render for list `key`.
@@ -7877,6 +7932,8 @@ if (window.matchMedia) {
     if (state.explorerLoaded) renderProjectList();
     if (state.moratoriums && state.moratoriums.length) renderMoratoriumsView();
     if (document.getElementById("rp-scorecard")?.children.length) renderRatepayerScorecard();
+    if (state.tariffs && state.tariffs.length && document.getElementById("tariffs-tbody")?.children.length) renderTariffsTable();
+    if (state.rateCases && state.rateCases.length && document.getElementById("rate-cases-list")?.children.length) renderRateCases();
     if (state.activeView === "benefits" && benefitsPane() === "agreements" && state.policies.length) renderAgreementsView();
   });
 }
@@ -8394,7 +8451,7 @@ function coverageStates() {
       const entry = touch(p.state);
       if (entry) entry.projects += 1;
     }
-    for (const t of state.tariffs || []) {
+    for (const t of statTariffs()) {
       const entry = touch(t.state);
       if (entry) entry.tariffs += 1;
     }
@@ -8459,6 +8516,12 @@ function moratoriumStateCode(m) {
 
 // Utility signatories operating in a state, resolved through the curated alias
 // map on the tariffs filed there. Exact joins only — no name fuzzing.
+// Tariffs counted in tiles and coverage: excluded_from_stats records (a state
+// excise tax) stay in the directory but not in the numbers.
+function statTariffs() {
+  return (state.tariffs || []).filter((t) => !t.excluded_from_stats);
+}
+
 function stateUtilitySignatories(code) {
   const found = new Map();
   for (const t of state.tariffs || []) {
@@ -9023,7 +9086,7 @@ function ratepayerSignatories() {
 // Projects that carry a curated ratepayer assessment (the post-pledge cohort).
 function ratepayerAssessedProjects() {
   return state.projects
-    .filter((p) => p.ratepayer && isLiveProject(p))
+    .filter((p) => p.ratepayer) // a withdrawn site stays, labelled by its status
     .sort((a, b) => {
       // affirmed first, then by company, then name — stable, scannable order.
       const rank = (s) => RATEPAYER_STATUSES.indexOf(s);
@@ -9926,7 +9989,7 @@ function buildUtilityRollups() {
     return r;
   };
 
-  for (const t of state.tariffs || []) {
+  for (const t of statTariffs()) {
     const sig = state.signatoryByUtilityAlias.get(t.utility) || null;
     const r = touch(t.utility, sig);
     r.tariffs += 1;
@@ -10713,6 +10776,8 @@ const COUNTRY_NAMES = {
   KE: "Kenya",
   BR: "Brazil",
   UY: "Uruguay",
+  CN: "China",
+  TW: "Taiwan",
 };
 const SUPRANATIONAL_NAMES = { EU: "European Union" };
 const EU_MEMBERS = [
@@ -10789,7 +10854,7 @@ const LANGUAGE_NAMES = {
   en: "English", fr: "French", sv: "Swedish", fi: "Finnish", el: "Greek", ga: "Irish", es: "Spanish",
   ja: "Japanese", ko: "Korean", hi: "Hindi", nl: "Dutch",
   nb: "Norwegian Bokmål", nn: "Norwegian Nynorsk", ms: "Malay", da: "Danish",
-  pt: "Portuguese",
+  pt: "Portuguese", zh: "Chinese",
 };
 const TRANSLATION_SOURCE_LABELS = {
   official: "Official English version",
@@ -10822,6 +10887,21 @@ const FX_SOURCE_NOTE = "Federal Reserve G.5A, 2025 annual average";
 
 function countryName(code) {
   return COUNTRY_NAMES[code] || SUPRANATIONAL_NAMES[code] || code;
+}
+
+// Level of government, one vocabulary across records that name it three ways
+// (policy.scope, rate_case.jurisdiction_level, moratorium.jurisdiction_type).
+const INTL_LEVEL_LABELS = { national: "National", regional: "State or province", local: "Local", supranational: "EU-wide" };
+function intlLevel(r) {
+  const v = r.scope || r.jurisdiction_level || r.jurisdiction_type || "";
+  if (v === "supranational") return "supranational";
+  if (v === "state" || v === "province" || v === "regional") return "regional";
+  if (v === "city" || v === "county" || v === "local" || v === "municipal") return "local";
+  return v === "national" || v === "federal" ? "national" : "";
+}
+function intlLevelChip(r) {
+  const lv = intlLevel(r);
+  return lv ? el("span", `cba-kind intl-level intl-level--${lv}`, INTL_LEVEL_LABELS[lv]) : null;
 }
 
 function intlPlace(r) {
@@ -10934,6 +11014,7 @@ function intlPolicyCard(p, hTag = "h3") {
   head.append(
     el("span", `badge ${POLICY_STATUS_BADGE_CLASS[p.status] || ""}`, POLICY_STATUS_LABELS[p.status] || p.status),
     el("span", "cba-kind", POLICY_INSTRUMENT_LABELS[p.instrument] || p.instrument),
+    ...[intlLevelChip(p)].filter(Boolean),
     el(hTag, "cba-title", p.title),
     el("p", "cba-facts", [intlPlace(p), p.date ? formatAsOf(p.date) : "Date not stated", p.identifier].filter(Boolean).join(" · "))
   );
@@ -10958,11 +11039,12 @@ function intlPolicyCard(p, hTag = "h3") {
 function intlPauseCard(m, hTag = "h3") {
   const li = el("li", "cba-card world-record");
   li.dataset.id = m.id;
-  const status = m.lifted_date ? `Lifted ${formatAsOf(m.lifted_date)}` : m.status;
+  const status = m.lifted_date ? `Lifted ${formatAsOf(m.lifted_date)}` : effectiveStatus(m) === "expired" ? `Expired ${formatAsOf(m.ends_on)}` : m.status;
   const head = el("header", "cba-head");
   head.append(
     el("span", `badge badge-moratorium-status-${effectiveStatus(m)}`, status),
     el("span", `cba-kind world-formality world-formality-${m.formality || "formal"}`, MORATORIUM_FORMALITY_LABELS[m.formality || "formal"]),
+    ...[intlLevelChip(m)].filter(Boolean),
     el(hTag, "cba-title", `${m.jurisdiction}: data center pause`),
     el("p", "cba-facts", [intlPlace(m), m.enacted_date ? formatAsOf(m.enacted_date) : "Date not stated", m.duration_description].filter(Boolean).join(" · "))
   );
@@ -11042,6 +11124,7 @@ function intlRateCaseCard(rc, hTag = "h3") {
   head.append(
     el("span", "badge " + (RATE_CASE_BADGE_CLASS[rc.status] || ""), RATE_CASE_STATUS_LABELS[rc.status] || rc.status),
     el("span", "cba-kind", RATE_CASE_TYPE_LABELS[rc.case_type] || rc.case_type),
+    ...[intlLevelChip(rc)].filter(Boolean),
     el(hTag, "cba-title", rc.title),
     el("p", "cba-facts", [intlPlace(rc), rc.regulator, rc.docket_number, rc.filed_date ? `filed ${formatAsOf(rc.filed_date)}` : null].filter(Boolean).join(" · "))
   );
@@ -11062,7 +11145,7 @@ function worldInstruments() {
 
 function worldStatusOf(x) {
   const s = x.r.status;
-  if (x.kind === "pause") return x.r.lifted_date || s === "failed" ? "ended" : s === "enacted" ? "in_effect" : s;
+  if (x.kind === "pause") return x.r.lifted_date || s === "failed" || effectiveStatus(x.r) === "expired" ? "ended" : s === "enacted" ? "in_effect" : s;
   if (x.kind === "ratecase") return s === "pending" ? "proposed" : s === "approved" ? "in_effect" : "ended";
   return s === "failed" ? "ended" : s;
 }
@@ -11200,22 +11283,52 @@ function openWorldPrinciple(key) {
 }
 
 // The country page: a panel inside #view-world (deep link #country/XX).
-function openCountry(code, { push = false } = {}) {
+function openCountry(code, { push = false, focusId = null, refilter = false } = {}) {
   const d = state.intl;
   if (!d) {
     state.pendingCountry = code;
+    state.pendingFocusId = focusId;
     return;
   }
+  if (focusId == null && !refilter && state.pendingFocusId) focusId = state.pendingFocusId;
+  state.pendingFocusId = null;
   const c = d.countries.find((x) => x.code === code);
   if (!c) return;
-  const url = window.location.pathname + `#country/${code}`;
+  const hash = `#country/${code}` + (focusId ? `/${encodeURIComponent(focusId)}` : "");
+  const url = window.location.pathname + hash;
   if (push && !state._routing) history.pushState(null, "", url);
   // While routing, activateView has just rewritten the entry to #world;
   // put the country back (replace, never push).
-  else if (window.location.hash !== `#country/${code}`) history.replaceState(null, "", url);
+  else if (window.location.hash !== hash) history.replaceState(null, "", url);
   const rs = intlRecordsFor(code);
   const body = document.getElementById("world-country-body");
   const parts = [el("h3", "acc-title world-country-name", countryName(code)), el("p", "muted", countWords(rs))];
+  // Level filter (National / State or province / Local / EU-wide) for the
+  // three record kinds that carry a level; only when a country has more than
+  // one level, since a lone level filters nothing. A record a link points at
+  // always shows, whatever the filter.
+  const levelsPresent = [...new Set([...rs.policies, ...rs.moratoriums, ...rs.rateCases, ...rs.eu].map(intlLevel).filter(Boolean))];
+  if (state.intlLevelCountry !== code) { state.intlLevel = ""; state.intlLevelCountry = code; }
+  if (!levelsPresent.includes(state.intlLevel)) state.intlLevel = "";
+  const keep = (r) => !state.intlLevel || intlLevel(r) === state.intlLevel || r.id === focusId;
+  if (levelsPresent.length > 1) {
+    const bar = el("div", "mor-toggle intl-level-filter");
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Filter records by level of government");
+    for (const lv of ["", "national", "regional", "local", "supranational"]) {
+      if (lv && !levelsPresent.includes(lv)) continue;
+      const on = (state.intlLevel || "") === lv;
+      const b = el("button", "mor-toggle-btn" + (on ? " is-active" : ""), lv ? INTL_LEVEL_LABELS[lv] : "All");
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(on));
+      b.addEventListener("click", () => {
+        state.intlLevel = lv;
+        openCountry(code, { refilter: true });
+      });
+      bar.append(b);
+    }
+    parts.push(bar);
+  }
   // Every section renders, empty or not: "nothing recorded" is an answer,
   // and a missing heading reads as a coverage gap (spec: honest absence).
   const section = (title, items, render) => {
@@ -11230,12 +11343,12 @@ function openCountry(code, { push = false } = {}) {
     ol.append(...items.map((r) => render(r, "h5")));
     parts.push(ol);
   };
-  section("Rules and programmes", rs.policies, intlPolicyCard);
-  section("Pauses", rs.moratoriums, intlPauseCard);
-  section("Electricity rate cases", rs.rateCases, intlRateCaseCard);
+  section("Rules and programmes", rs.policies.filter(keep), intlPolicyCard);
+  section("Pauses", rs.moratoriums.filter(keep), intlPauseCard);
+  section("Electricity rate cases", rs.rateCases.filter(keep), intlRateCaseCard);
   section("Sites", rs.projects, intlSiteCard);
   section("Company statements", rs.statements, intlStatementCard);
-  if (EU_MEMBERS.includes(code)) section("EU rules that apply here", rs.eu, intlPolicyCard);
+  if (EU_MEMBERS.includes(code)) section("EU rules that apply here", rs.eu.filter(keep), intlPolicyCard);
   // Background after the records: readers come for the rules and sites.
   if (c.summary || c.context?.length) {
     const ul = el("ul", "world-context");
@@ -11269,6 +11382,19 @@ function openCountry(code, { push = false } = {}) {
   document.getElementById("world-panes").hidden = true;
   state.openCountry = code;
   state._countryPushed = push && !state._routing;
+  if (refilter) return;
+  // A record link lands on the record: open its fold, mark it, move focus.
+  const target = focusId && body.querySelector(`[data-id="${CSS.escape(focusId)}"]`);
+  if (target) {
+    const fold = target.querySelector("details");
+    if (fold) fold.open = true;
+    target.classList.add("is-target");
+    const head = target.querySelector("summary") || target;
+    if (!head.hasAttribute("tabindex") && head === target) target.tabIndex = -1;
+    head.focus({ preventScroll: true });
+    target.scrollIntoView({ block: "start" });
+    return;
+  }
   document.getElementById("world-country-back")?.focus({ preventScroll: true });
   document.getElementById("world-country").scrollIntoView({ block: "start" });
 }
@@ -11363,7 +11489,6 @@ function civicLink(text, href) {
   const a = el('a', '', text); a.href = href; return a;
 }
 function civicHref(r) {
-  if (r.country !== 'US' && r.kind !== 'company') return `#country/${r.country}`;
   return r.kind === 'election' ? `#elections/${r.id}` : recordHref(r.kind === 'agreement' ? 'policy' : r.kind, r.id);
 }
 function civicNormalize() {
@@ -11376,7 +11501,7 @@ function civicNormalize() {
       const source = raw.source_url || raw.dedicated_page_url || raw.result?.evidence?.source_url || '';
       const title = raw.title || raw.name || raw.tariff_name || [raw.jurisdiction, raw.office].filter(Boolean).join(' · ') || raw.jurisdiction;
       const r = { kind: actualKind, id: raw.id || raw.slug, country, region, source, title,
-        status: raw.lifted_date ? 'Lifted' : raw.status || raw.result?.status || '',
+        status: raw.lifted_date ? 'Lifted' : effectiveStatus(raw) === 'expired' ? 'Expired' : raw.status || raw.result?.status || '',
         place: [raw.city || raw.jurisdiction || raw.locality, STATE_NAMES[region] || region, country !== 'US' ? country : ''].filter(Boolean).join(' · '),
         date: raw.effective_date || raw.decided_date || raw.decision_date || raw.enacted_date || raw.date || raw.election_date || '', raw };
       r.key = `${r.kind}:${r.id}`;

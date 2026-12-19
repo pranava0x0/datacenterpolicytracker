@@ -556,7 +556,7 @@ def _build_coverage(projects, tariffs, moratoriums, rate_cases=None, policies=No
         b = bucket(p.state)
         if b is not None:
             b["projects"] += 1
-    for t in tariffs.tariffs:
+    for t in (t for t in tariffs.tariffs if not t.excluded_from_stats):
         b = bucket(t.state)
         if b is not None:
             b["tariffs"] += 1
@@ -583,7 +583,7 @@ def _build_coverage(projects, tariffs, moratoriums, rate_cases=None, policies=No
     # undercounts. len() of each payload is the honest total.
     totals = {
         "projects": len(projects.projects),
-        "tariffs": len(tariffs.tariffs),
+        "tariffs": sum(not t.excluded_from_stats for t in tariffs.tariffs),
         "moratoriums": len(moratoriums.moratoriums),
         "rate_cases": len(rate_cases.rate_cases) if rate_cases is not None else 0,
         "policies": len(policies.policies) if policies is not None else 0,
@@ -619,6 +619,13 @@ def _write_coverage(payloads, *, pretty: bool) -> int:
 
 HOME_LATEST_MAX = 12
 HOME_LATEST_PER_TYPE = 4  # so a burst of one record type can't fill the feed
+def moratorium_in_force(m, today: date) -> bool:
+    """Mirror of effectiveStatus() in docs/app.js: enacted, not lifted, and
+    not past its curated ends_on (expired)."""
+    return (m.status == "enacted" and not m.lifted_date
+            and not (m.ends_on and m.ends_on < today))
+
+
 HOME_UPCOMING_MAX = 8
 HOME_UPCOMING_PER_TYPE = 3
 
@@ -695,7 +702,7 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
         "companies": sum(not c.international_only for c in payloads["companies"].companies),
         "moratoriums": len(morats),
         # mirrors effectiveStatus() in app.js: a lifted record is not enacted
-        "moratoriums_enacted": sum(m.status == "enacted" and not m.lifted_date for m in morats),
+        "moratoriums_enacted": sum(moratorium_in_force(m, today) for m in morats),
         # Laws and orders: company-wide plans are Company actions.
         "policies": sum(p.scope != "company" for p in policies),
         "policies_in_effect": sum(p.status == "in_effect" and p.scope != "company" for p in policies),
@@ -709,7 +716,7 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
             and p.status == "in_effect"
             for p in policies
         ),
-        "tariffs": len(tariffs),
+        "tariffs": sum(not t.excluded_from_stats for t in tariffs),
         "rate_cases": len(rate_cases),
         "rate_cases_pending": sum(r.status == "pending" for r in rate_cases),
         # v6: International tab card. Records, never money (no cross-currency sums).
@@ -839,6 +846,15 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
                     "date": u.date.isoformat(), "type": "Site", "subtype": u.kind, "title": u.title,
                     "place": _place(p.city, p.state), "target": {"kind": "site", "id": p.id},
                 })
+    # A law's own deadlines (BAAJA, 2026-12-18): due by, not announced for.
+    for pol in policies:
+        for d in pol.deadlines or []:
+            if d.date >= today:
+                upcoming.append({
+                    "date": d.date.isoformat(), "date_kind": "deadline", "type": "Deadline",
+                    "title": f"{d.authority}: {d.title}",
+                    "place": "", "target": {"kind": "policy", "id": pol.id},
+                })
     # Moratorium end dates are NOT listed: duration_months is often a
     # rounded "45 days" or "through Oct 16", so start + N months invents a
     # deadline (Codex on #63: Cleveland, Vance County). They return when the
@@ -881,11 +897,11 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
     sig = payloads["signatories"]
 
     # The Pledge: ratepayerAssessedProjects() in app.js.
-    assessed = [p for p in projects if p.ratepayer and p.status != "withdrawn"]
+    assessed = [p for p in projects if p.ratepayer]
     by_status = {s: sum(p.ratepayer.status == s for p in assessed) for s in RATEPAYER_STATUSES}
 
     # Moratoriums: effectiveStatus() — a lifted record is no longer enacted.
-    in_force = [m for m in morats if m.status == "enacted" and not m.lifted_date]
+    in_force = [m for m in morats if moratorium_in_force(m, today)]
     dated = sorted((m for m in in_force if m.enacted_date and m.enacted_date <= today),
                    key=lambda m: m.enacted_date, reverse=True)
     months: list[dict] = []
@@ -950,7 +966,7 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
         "power": {
             "rate_cases": len(rate_cases),
             "pending": sum(r.status == "pending" for r in rate_cases),
-            "tariffs": len(payloads["tariffs"].tariffs),
+            "tariffs": sum(not t.excluded_from_stats for t in payloads["tariffs"].tariffs),
             "next": ({"kind": "ratecase", "id": nxt["target"]["id"], "title": nxt["title"],
                       "date": nxt["date"], "place": nxt["place"]} if nxt else None),
         },

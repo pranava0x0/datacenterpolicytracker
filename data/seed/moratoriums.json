@@ -1114,6 +1114,7 @@
     },
     {
       "id": "indio-ca-2026-06",
+      "ends_on": "2027-10-16",
       "jurisdiction": "Indio",
       "jurisdiction_type": "city",
       "status": "enacted",
@@ -3266,6 +3267,7 @@
     },
     {
       "id": "larimer-county-co-2026-01",
+      "ends_on": "2027-02-25",
       "jurisdiction": "Larimer County",
       "jurisdiction_type": "county",
       "state_code": "CO",

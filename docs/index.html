@@ -26,7 +26,7 @@
         "description": "Data-center moratoriums, policies, benefit agreements, utility tariffs, rate cases, elections, operators' published commitments to host communities and community responses, each linked to its primary source.",
         "url": "https://pranava0x0.github.io/datacenterpolicytracker/",
         "isAccessibleForFree": true,
-        "dateModified": "2026-12-18",
+        "dateModified": "2026-12-19",
         "creator": { "@type": "Person", "name": "pranava0x0", "url": "https://github.com/pranava0x0" },
         "spatialCoverage": "United States and selected countries",
         "distribution": [
@@ -35,10 +35,10 @@
       }
     </script>
     <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261130-intl1" />
+    <link rel="stylesheet" href="styles.css?v=20261218-h1" />
     <!-- html2pdf is lazy-loaded on demand by the moratorium PDF export (see
          loadHtml2Pdf in app.js) so it doesn't block first paint or tests. -->
-    <script defer src="app.js?v=20261130-intl1"></script>
+    <script defer src="app.js?v=20261218-h1"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -1483,6 +1483,7 @@
                 <option value="proposed">Proposed</option>
                 <option value="failed">Failed</option>
                 <option value="lifted">Lifted</option>
+                <option value="expired">Expired</option>
               </select>
             </label>
             <label class="filter"><span class="filter-name">Level</span>
@@ -1492,6 +1493,7 @@
                 <option value="state">State</option>
                 <option value="county">County</option>
                 <option value="city">City</option>
+                <option value="tribal">Tribal</option>
               </select>
             </label>
             <span class="export-btns">
@@ -1710,6 +1712,10 @@
             <section class="tariff-additional" aria-labelledby="pd-terms-heading">
               <h4 id="pd-terms-heading">Key terms</h4>
               <ul id="pd-terms" class="tariff-additional-list"></ul>
+            </section>
+            <section id="pd-deadlines" class="tariff-legislation" aria-labelledby="pd-deadlines-heading" hidden>
+              <h4 id="pd-deadlines-heading">Deadlines in the text</h4>
+              <ul id="pd-deadlines-list" class="tariff-legislation-list"></ul>
             </section>
             <section id="pd-related" class="tariff-legislation" aria-labelledby="pd-related-heading" hidden>
               <h4 id="pd-related-heading">Related records</h4>

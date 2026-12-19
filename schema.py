@@ -157,7 +157,8 @@ CompanySlug = Literal[
     "pampa-energia",
 ]
 # withdrawn (#78): the operator abandoned the site. The record stays, as
-# history, but leaves the pledge scorecard and the investment/jobs totals.
+# history, but leaves the investment/jobs totals. It stays in the Pledge
+# ratepayer cohort, labelled withdrawn (owner, 2026-12-18).
 ProjectStatus = Literal["announced", "construction", "operational", "withdrawn"]
 Stance = Literal["positive", "mixed", "negative"]
 Constituency = Literal[
@@ -471,6 +472,8 @@ COUNTRIES: dict[str, str] = {
     "KE": "Kenya",
     "BR": "Brazil",
     "UY": "Uruguay",
+    "CN": "China",
+    "TW": "Taiwan",
 }
 # ISO 3166-1 "exceptionally reserved" code; supranational policies only.
 SUPRANATIONAL: dict[str, str] = {"EU": "European Union"}
@@ -561,7 +564,7 @@ LANGUAGES: dict[str, str] = {
     "en": "English", "fr": "French", "sv": "Swedish", "fi": "Finnish", "el": "Greek",
     "ga": "Irish", "es": "Spanish", "ja": "Japanese", "ko": "Korean", "hi": "Hindi", "nl": "Dutch",
     "nb": "Norwegian Bokmål", "nn": "Norwegian Nynorsk", "ms": "Malay", "da": "Danish",
-    "pt": "Portuguese",
+    "pt": "Portuguese", "zh": "Chinese",
 }
 TRANSLATION_SOURCES: tuple[str, ...] = ("official", "human", "machine")
 TranslationSource = Literal["official", "human", "machine"]
@@ -1235,9 +1238,10 @@ class Moratorium(_StrictBase):
         min_length=1,
         description="City, County, State, or 'Federal' — the level at which the moratorium is set.",
     )
-    jurisdiction_type: Literal["city", "county", "state", "federal", "national"] = Field(
+    jurisdiction_type: Literal["city", "county", "state", "federal", "national", "tribal"] = Field(
         description="Geographic scope. 'federal' is the US government only; "
-        "'national' is another country's government (v6).",
+        "'national' is another country's government (v6); 'tribal' is a "
+        "federally recognised tribal government (owner decision 2026-12-18).",
     )
     country: str = Field(default="US", description="ISO 3166-1 alpha-2 (v6).")
     subdivision: Optional[str] = Field(default=None, description="ISO 3166-2, non-US (v6).")
@@ -1250,6 +1254,14 @@ class Moratorium(_StrictBase):
     )
     lifted_date: Optional[Date] = Field(
         default=None, description="Date an enacted pause ended (v6)."
+    )
+    ends_on: Optional[Date] = Field(
+        default=None,
+        description=(
+            "Last day an enacted pause runs, as its own source states it (curated, never "
+            "computed from duration_months). Once it passes, the pause is displayed as "
+            "'expired' and no longer counts as in force (owner decision 2026-12-18)."
+        ),
     )
     state_code: Optional[str] = Field(
         default=None,
@@ -1403,6 +1415,12 @@ class Moratorium(_StrictBase):
                 raise ValueError(f"moratorium {self.id!r}: only an enacted pause can be lifted")
             if self.enacted_date and self.lifted_date < self.enacted_date:
                 raise ValueError(f"moratorium {self.id!r}: lifted before it was enacted")
+        if self.ends_on is not None:
+            if self.status != "enacted":
+                raise ValueError(f"moratorium {self.id!r}: only an enacted pause has ends_on")
+            start = self.effective_date or self.enacted_date
+            if start and self.ends_on < start:
+                raise ValueError(f"moratorium {self.id!r}: ends_on is before it started")
         if self.formality == "de_facto" and not self.resources:
             raise ValueError(
                 f"moratorium {self.id!r}: an unofficial pause needs a second source in resources"
@@ -1836,6 +1854,14 @@ class Tariff(_EvidenceRecord):
     """A state-regulated large-load / data-center electricity tariff or rate design."""
 
     id: str = Field(min_length=1)
+    excluded_from_stats: bool = Field(
+        default=False,
+        description=(
+            "True for an instrument that is listed here but is not a utility rate design (a "
+            "state excise tax). It stays in the directory and is left out of tariff tiles, "
+            "coverage and counts (owner decision 2026-12-18)."
+        ),
+    )
     utility: str = Field(min_length=1, description="Utility filing / holding the tariff.")
     state: str = Field(
         min_length=2,
@@ -2278,6 +2304,23 @@ PolicyScope = Literal[
 ]
 
 
+class PolicyDeadline(_StrictBase):
+    """A date the instrument itself sets for a later step (2026-12-18, BAAJA).
+
+    It is a deadline in the text, not an announced date: the agency may act
+    earlier, late, or not at all. `date` is computed from the record's own
+    `date` and `quote`; `quote` is verbatim from the policy's `source_url`.
+    A step whose deadline runs from an undated event ("one year after the
+    proposed rule") gets no entry until that event is on the record.
+    """
+
+    date: Date
+    title: str = Field(min_length=1, max_length=120, description="The step that is due, plain English.")
+    authority: str = Field(min_length=1, description="The body the text directs (FERC, DOE).")
+    quote: str = Field(min_length=1, description="The deadline language, verbatim from source_url.")
+    section: Optional[str] = Field(default=None, description="Section of the instrument ('Sec. 2107').")
+
+
 class Policy(_EvidenceRecord):
     """A policy, agreement or plan that sets terms for data-center development.
 
@@ -2368,6 +2411,10 @@ class Policy(_EvidenceRecord):
         "benefits were actually paid / awarded / built. Same rules as "
         "Claim.delivered: absent = not yet assessed, never implied delivery.",
     )
+    deadlines: Optional[list[PolicyDeadline]] = Field(
+        default=None,
+        description="Dates the instrument sets for later steps; shown under Home's Coming up as deadlines.",
+    )
     related: list[RecordRef] = Field(
         default_factory=list,
         description="Typed links to other records (v7). Store one direction only; links.json derives the reverse.",
@@ -2452,6 +2499,9 @@ class Policy(_EvidenceRecord):
         # way it is the company's own words, so it must name the company.
         # Delivery is assessable only for something that promised a benefit
         # and is in force — a failed or proposed deal has nothing to deliver.
+        for d in self.deadlines or []:
+            if self.date is None or d.date <= self.date:
+                raise ValueError(f"policy {self.id!r}: a deadline falls after the policy's own date")
         if self.delivered is not None and self.status != "in_effect":
             raise ValueError(f"policy {self.id!r}: only an in-effect record can carry `delivered`")
         if self.agreement_features is not None:

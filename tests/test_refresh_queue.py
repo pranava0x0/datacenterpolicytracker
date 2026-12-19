@@ -121,11 +121,11 @@ def test_rhythm_gives_states_and_companies_alternate_days(tmp_ledger, monkeypatc
     units = rq.merged_units()
     odd, even = date(2026, 9, 25), date(2026, 9, 26)
     assert odd.toordinal() % 2 != even.toordinal() % 2
-    kinds_odd = [u.kind for u, _ in rq.run_plan(units, odd, 4)]
-    kinds_even = [u.kind for u, _ in rq.run_plan(units, even, 4)]
+    kinds_odd = [u.kind for u, _ in rq.run_plan(units, odd, 5)]
+    kinds_even = [u.kind for u, _ in rq.run_plan(units, even, 5)]
     assert kinds_odd[0] == kinds_even[0] == "site"
     assert {kinds_odd[1], kinds_even[1]} == {"state", "company"}
-    assert sorted(kinds_odd) == sorted(kinds_even) == ["company", "site", "site", "state"]
+    assert sorted(kinds_odd) == sorted(kinds_even) == ["company", "federal", "site", "site", "state"]
 
 
 def test_a_fresh_review_moves_a_unit_down(tmp_ledger, monkeypatch) -> None:
@@ -221,7 +221,8 @@ def test_rate_case_milestone_is_due_the_day_after(monkeypatch) -> None:
     monkeypatch.setattr(rq, "_load", _fake_loader([], [rc]))
     assert rq.derived_follow_ups()["state:NC"][0]["due"] == "2026-10-01"
     rc["status"] = "approved"
-    assert rq.derived_follow_ups() == {}
+    # federal deadlines are derived from data/federal_watch.json, not from these records
+    assert {k for k in rq.derived_follow_ups() if not k.startswith("federal:")} == set()
 
 
 # --- the generated backlog block ---------------------------------------------------
@@ -346,3 +347,62 @@ def test_international_rate_case_milestones_come_due_on_their_country(monkeypatc
     assert [f["due"] for f in out["country:CA"]] == ["2026-12-08"]
     rc["captured_at"] = "2026-12-08"  # re-checked after the hearing: no longer due
     assert "country:CA" not in rq.derived_follow_ups()
+
+
+# --- federal units (data/federal_watch.json) -------------------------------------
+
+
+def test_federal_units_come_from_the_watch_config() -> None:
+    units = rq.derive_units()
+    watch = rq.load_federal_watch()
+    federal = {k for k, u in units.items() if u.kind == "federal"}
+    assert federal == set(watch["units"]) and federal
+    for key, w in watch["units"].items():
+        assert w["sources"] and w["look_for"], key
+        for s in w["sources"]:
+            assert s["url"].startswith("https://"), s
+    for dl in watch["deadlines"]:
+        assert dl["unit"] in watch["units"] and dl["from"] in watch["events"], dl
+        if "before_next" in dl:
+            assert dl["what"] and "plus" not in dl and {"month", "day", "days"} <= dl["before_next"].keys(), dl
+        else:
+            assert dl["what"] and ("days" in dl["plus"]) != ("months" in dl["plus"]), dl
+
+
+def test_federal_deadlines_are_computed_from_enactment() -> None:
+    dates = {d["id"]: d["date"] for d in rq.federal_deadlines()}
+    assert dates["baaja-ferc-nopr"] == date(2027, 3, 3)       # 90 days after 2026-12-03
+    assert dates["baaja-doe-program"] == date(2027, 6, 1)     # 180 days
+    assert dates["baaja-ferc-ai-rule"] == date(2027, 12, 3)   # 1 year
+    assert dates["baaja-ferc-interconnection"] == date(2028, 6, 3)  # 18 months
+    assert dates["baaja-to-planning-filings"] == date(2028, 12, 3)  # 2 years
+    assert dates["baaja-eia-861"] == date(2027, 1, 1)  # 90 days before 2027-04-01
+
+
+def test_federal_deadline_follow_ups_come_due_and_clear(tmp_ledger) -> None:
+    due = rq.derived_follow_ups()["federal:ferc"]
+    assert any(f["due"] == "2027-02-17" for f in due)  # 14 days before the 90-day clock
+    assert any(f["due"] == "2027-03-04" for f in due)  # the day after
+    assert all("not an announced date" in f["what"] or "has passed" in f["what"] for f in due)
+    # A review on 2027-03-10 clears everything due by then, not later clocks.
+    rq.mark("federal:ferc", "NOPR checked", [], date(2027, 3, 10), False, None)
+    left = {f["due"] for f in rq.derived_follow_ups()["federal:ferc"]}
+    assert "2027-02-17" not in left and "2027-03-04" not in left
+    assert "2027-11-19" in left  # the 1-year clock's lead is still ahead
+
+
+def test_a_due_federal_deadline_is_planned_first(tmp_ledger, monkeypatch) -> None:
+    real = rq.derived_follow_ups
+    monkeypatch.setattr(rq, "derived_follow_ups",
+                        lambda: {k: v for k, v in real().items() if k.startswith("federal:")})
+    units = rq.merged_units()
+    plan = rq.run_plan(units, date(2027, 3, 5), n=3)
+    # EIA's 2027-01-01 clock is the oldest overdue; FERC's 2027-03-03 follows.
+    assert [u.key for u, _ in plan[:2]] == ["federal:eia", "federal:ferc"]
+    assert all("deadline" in why for _, why in plan[:2])
+
+
+def test_run_plan_includes_a_federal_unit_in_a_normal_run(tmp_ledger, monkeypatch) -> None:
+    monkeypatch.setattr(rq, "derived_follow_ups", lambda: {})
+    plan = rq.run_plan(rq.merged_units(), date(2026, 12, 18), n=4)
+    assert any(u.kind == "federal" for u, _ in plan)

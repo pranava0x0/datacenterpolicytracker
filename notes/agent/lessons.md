@@ -415,3 +415,21 @@ and pass an absolute `--directory` path.
 Opening a sub-area hid the row that held keyboard focus, leaving focus on an
 invisible button. An e2e test for any view switch that hides its own trigger
 should assert `document.activeElement` is visible afterwards.
+
+## Touch targets, phone paging and observed requests (2026-12-18)
+
+- **24px floor is measured, not eyeballed.** `tools/target_audit.py` lists every
+  visible control under 24x24 CSS px (inline links in a sentence are exempt per
+  WCAG 2.2 SC 2.5.8); `tests/e2e/test_target_size.py` gates all ten views at
+  390px using the same JS. A blanket `min-height` rule appended late in
+  styles.css **overrides earlier coarse-pointer 44px rules** (it broke
+  `test_summary_touch_targets`); leave out any selector that already has a
+  44px rule.
+- **Several BACKLOG entries were already done** (W3C ceiling 0, moratorium
+  search and its interaction-cost task). Grep the code and tests before
+  starting a backlog item.
+- **Phone paging** reuses `phonePageSize` / `showMoreControl` / `focusNth`
+  (rate cases 10, tariffs 15). A deep-linked record must render even past the
+  page, so compute its index first and widen the page to it.
+- **Playwright pin:** this container's Chromium is build 1243, which matches
+  `playwright==1.63.0`; a newer pip install fails to launch.
