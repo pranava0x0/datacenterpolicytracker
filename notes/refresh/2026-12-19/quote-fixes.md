@@ -21,6 +21,6 @@ Follow-up to [quote-recheck.md](quote-recheck.md). All 69 quote misses on the 36
 
 ## Still worth a curator's look
 
-- Six claims quote news reportage rather than company words (Lima x2, Anthropic Colossus 1, Meta LevelUp, Linn County, Van Buren affordability). They match their pages now, but data-rules.md prefers first-party wording or skipping.
+- **First-party rule applied (Pranava, 2026-12-19).** Six claims quoted reporters, not companies. Two now quote the company itself: Anthropic's Colossus 1 announcement (anthropic.com) and Meta's LevelUp release (about.fb.com). Four were removed because no company wording could be found: Google Lima infrastructure and Elida schools (only AEDG's and DCD's wording), Google Linn County $1M per building (only KCRG's account of county documents), and Google Van Buren "$1.7 billion" affordability (DTE's figure, not Google's).
 - Oklahoma HB 2992's status page needed `&Session=2600`; without it the site shows another session.
 - The Internet Archive was offline from this container today, so no Wayback copies were checked for the changed pages.

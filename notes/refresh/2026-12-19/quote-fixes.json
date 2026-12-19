@@ -369,5 +369,21 @@
   "id": "ok-governor-2026",
   "path": "outgoing.statements[1].statement",
   "action": "restamp"
+ },
+ {
+  "id": "anthropic-colossus-1-infrastructure-2026",
+  "path": "statement",
+  "url": "https://www.anthropic.com/news/higher-limits-spacex",
+  "title": "Anthropic — Higher usage limits and a SpaceX compute deal (May 6, 2026)",
+  "source_url_change": true,
+  "new": "We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month. This additional capacity will directly improve capacity for Claude Pro and Claude Max subscribers."
+ },
+ {
+  "id": "meta-levelup-education-cbre-2026",
+  "path": "statement",
+  "url": "https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+  "title": "Meta Newsroom — Meta and CBRE Invest in American Jobs Through New Fiber Technician Training Program (Apr 20, 2026)",
+  "source_url_change": true,
+  "new": "Today, we're announcing the LevelUp Fiber Technician Pathway: a free, four-week training program designed to prepare people to fill fiber technician jobs across the country. We're launching this multi-year initiative in partnership with global real estate and critical infrastructure services firm CBRE, which will operate the program."
  }
 ]

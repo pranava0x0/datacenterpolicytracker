@@ -3542,45 +3542,6 @@
       }
     },
     {
-      "id": "google-van-buren-mi-customer-affordability",
-      "company_slug": "google",
-      "theme": "tax_revenue",
-      "statement": "The contract with Google is expected to have nearly $1.7 billion in \"positive affordability benefits\" for existing customers, according to DTE.",
-      "source_url": "https://planetdetroit.org/2026/03/google-dte-data-center-van-buren/",
-      "source_title": "Google, DTE plan 1 gigawatt Michigan data center, eye Van Buren Township site",
-      "captured_at": "2026-05-14",
-      "project_id": "google-van-buren-mi",
-      "metric": {
-        "value": 1700000000.0,
-        "unit": "usd",
-        "kind": "ratepayer_benefit"
-      },
-      "field_evidence": {
-        "statement": {
-          "value": "The contract with Google is expected to have nearly $1.7 billion in \"positive affordability benefits\" for existing customers, according to DTE.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-19",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://planetdetroit.org/2026/03/google-dte-data-center-van-buren/",
-              "title": "Google, DTE plan 1 gigawatt Michigan data center, eye Van Buren Township site",
-              "quote": "The contract with Google is expected to have nearly $1.7 billion in \"positive affordability benefits\" for existing customers, according to DTE.",
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "microsoft-cheyenne-wy-tax-base",
       "company_slug": "microsoft",
       "theme": "tax_revenue",
@@ -7082,132 +7043,12 @@
       }
     },
     {
-      "id": "google-linn-county-community-grants-2026",
-      "company_slug": "google",
-      "theme": "community_grants",
-      "statement": "The documents also show Google offered the county $1 million per building per year three weeks earlier.",
-      "source_url": "https://www.kcrg.com/2026/04/17/i9-investigation-linn-county-discusses-googles-shift-palo-data-center-project/",
-      "source_title": "KCRG — i9 investigation: Linn County discusses Google's shift to Palo for data center project",
-      "captured_at": "2026-05-16",
-      "published_at": "2026-04-30",
-      "project_id": "google-linn-county-ia",
-      "metric": {
-        "value": 1000000.0,
-        "unit": "usd_per_building_per_year",
-        "kind": "community_betterment"
-      },
-      "field_evidence": {
-        "statement": {
-          "value": "The documents also show Google offered the county $1 million per building per year three weeks earlier.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-19",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://www.kcrg.com/2026/04/17/i9-investigation-linn-county-discusses-googles-shift-palo-data-center-project/",
-              "title": "KCRG — i9 investigation: Linn County discusses Google's shift to Palo for data center project",
-              "quote": "The documents also show Google offered the county $1 million per building per year three weeks earlier.",
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-lima-infrastructure-2026",
-      "company_slug": "google",
-      "theme": "infrastructure",
-      "statement": "Of the planned $500 million investment from Google, $50 million will be used to upgrade local infrastructure, including roundabouts at Bluelick Road and North Cole Street, and State Route 115 and North Cole Street. Other infrastructure improvements include a $13.6m investment in the local water infrastructure.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-      "source_title": "Data Center Dynamics — Google Lima OH infrastructure commitment",
-      "captured_at": "2026-05-16",
-      "published_at": "2026-05-01",
-      "project_id": "google-lima-oh",
-      "metric": {
-        "value": 63600000.0,
-        "unit": "usd",
-        "kind": "infrastructure_total"
-      },
-      "field_evidence": {
-        "statement": {
-          "value": "Of the planned $500 million investment from Google, $50 million will be used to upgrade local infrastructure, including roundabouts at Bluelick Road and North Cole Street, and State Route 115 and North Cole Street. Other infrastructure improvements include a $13.6m investment in the local water infrastructure.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-19",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-              "title": "Data Center Dynamics — Google Lima OH infrastructure commitment",
-              "quote": "Of the planned $500 million investment from Google, $50 million will be used to upgrade local infrastructure, including roundabouts at Bluelick Road and North Cole Street, and State Route 115 and North Cole Street. Other infrastructure improvements include a $13.6m investment in the local water infrastructure.",
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "google-lima-education-2026",
-      "company_slug": "google",
-      "theme": "education",
-      "statement": "Google will also provide $250,000 in annual funding to Elida Local Schools as a result of a 15-year tax abatement offset agreement.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-      "source_title": "Data Center Dynamics — Google Lima OH Elida Schools commitment",
-      "captured_at": "2026-05-16",
-      "published_at": "2026-05-01",
-      "project_id": "google-lima-oh",
-      "metric": {
-        "value": 250000.0,
-        "unit": "usd_per_year",
-        "kind": "school_funding"
-      },
-      "field_evidence": {
-        "statement": {
-          "value": "Google will also provide $250,000 in annual funding to Elida Local Schools as a result of a 15-year tax abatement offset agreement.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-19",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://www.datacenterdynamics.com/en/news/google-confirmed-as-company-behind-500m-data-center-in-lima-ohio/",
-              "title": "Data Center Dynamics — Google Lima OH Elida Schools commitment",
-              "quote": "Google will also provide $250,000 in annual funding to Elida Local Schools as a result of a 15-year tax abatement offset agreement.",
-              "published_at": null
-            }
-          ]
-        }
-      }
-    },
-    {
       "id": "anthropic-colossus-1-infrastructure-2026",
       "company_slug": "anthropic",
       "theme": "infrastructure",
-      "statement": "The deal gives Anthropic access to more than 300MW of capacity across more than 220,000 Nvidia GPUs within the month. The generative AI company said that the new data center will directly improve capacity for Claude Pro and Claude Max subscribers.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
-      "source_title": "Data Center Dynamics — Anthropic to use all of SpaceX-xAI's Colossus 1 compute (May 6 2026)",
+      "statement": "We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month. This additional capacity will directly improve capacity for Claude Pro and Claude Max subscribers.",
+      "source_url": "https://www.anthropic.com/news/higher-limits-spacex",
+      "source_title": "Anthropic — Higher usage limits and a SpaceX compute deal (May 6, 2026)",
       "captured_at": "2026-05-16",
       "published_at": "2026-05-06",
       "project_id": "xai-memphis-tn",
@@ -7218,7 +7059,7 @@
       },
       "field_evidence": {
         "statement": {
-          "value": "The deal gives Anthropic access to more than 300MW of capacity across more than 220,000 Nvidia GPUs within the month. The generative AI company said that the new data center will directly improve capacity for Claude Pro and Claude Max subscribers.",
+          "value": "We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month. This additional capacity will directly improve capacity for Claude Pro and Claude Max subscribers.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -7232,9 +7073,9 @@
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
-              "title": "Data Center Dynamics — Anthropic to use all of SpaceX-xAI's Colossus 1 compute (May 6 2026)",
-              "quote": "The deal gives Anthropic access to more than 300MW of capacity across more than 220,000 Nvidia GPUs within the month. The generative AI company said that the new data center will directly improve capacity for Claude Pro and Claude Max subscribers.",
+              "url": "https://www.anthropic.com/news/higher-limits-spacex",
+              "title": "Anthropic — Higher usage limits and a SpaceX compute deal (May 6, 2026)",
+              "quote": "We've signed an agreement with SpaceX to use all of the compute capacity at their Colossus 1 data center. This gives us access to more than 300 megawatts of new capacity (over 220,000 NVIDIA GPUs) within the month. This additional capacity will directly improve capacity for Claude Pro and Claude Max subscribers.",
               "published_at": null
             }
           ]
@@ -7285,14 +7126,14 @@
       "id": "meta-levelup-education-cbre-2026",
       "company_slug": "meta",
       "theme": "education",
-      "statement": "Hyperscale giant Meta and real estate firm CBRE have launched an initiative called LevelUp to train data center technicians in the US. No prior experience is required and participants will be paid an hourly wage, though the amount is unspecified, says LevelUp's own website. Relocation costs will also be covered.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
-      "source_title": "Data Center Dynamics — Meta and CBRE LevelUp Fiber Technician Pathway",
+      "statement": "Today, we're announcing the LevelUp Fiber Technician Pathway: a free, four-week training program designed to prepare people to fill fiber technician jobs across the country. We're launching this multi-year initiative in partnership with global real estate and critical infrastructure services firm CBRE, which will operate the program.",
+      "source_url": "https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+      "source_title": "Meta Newsroom — Meta and CBRE Invest in American Jobs Through New Fiber Technician Training Program (Apr 20, 2026)",
       "captured_at": "2026-05-16",
       "published_at": "2026-04-20",
       "field_evidence": {
         "statement": {
-          "value": "Hyperscale giant Meta and real estate firm CBRE have launched an initiative called LevelUp to train data center technicians in the US. No prior experience is required and participants will be paid an hourly wage, though the amount is unspecified, says LevelUp's own website. Relocation costs will also be covered.",
+          "value": "Today, we're announcing the LevelUp Fiber Technician Pathway: a free, four-week training program designed to prepare people to fill fiber technician jobs across the country. We're launching this multi-year initiative in partnership with global real estate and critical infrastructure services firm CBRE, which will operate the program.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -7306,9 +7147,9 @@
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
-              "title": "Data Center Dynamics — Meta and CBRE LevelUp Fiber Technician Pathway",
-              "quote": "Hyperscale giant Meta and real estate firm CBRE have launched an initiative called LevelUp to train data center technicians in the US. No prior experience is required and participants will be paid an hourly wage, though the amount is unspecified, says LevelUp's own website. Relocation costs will also be covered.",
+              "url": "https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+              "title": "Meta Newsroom — Meta and CBRE Invest in American Jobs Through New Fiber Technician Training Program (Apr 20, 2026)",
+              "quote": "Today, we're announcing the LevelUp Fiber Technician Pathway: a free, four-week training program designed to prepare people to fill fiber technician jobs across the country. We're launching this multi-year initiative in partnership with global real estate and critical infrastructure services firm CBRE, which will operate the program.",
               "published_at": null
             }
           ]

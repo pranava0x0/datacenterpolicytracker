@@ -146,6 +146,14 @@
       "snapshot_at": "2026-11-20T22:13:57Z"
     },
     {
+      "url": "https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+      "first_cited_at": "2026-05-16",
+      "status": "archived",
+      "checked_at": "2026-12-19",
+      "wayback_url": "https://web.archive.org/web/20260520080032/https://about.fb.com/news/2026/04/meta-cbre-invest-in-american-jobs-new-fiber-technician-training-program/",
+      "snapshot_at": "2026-05-20T08:00:32Z"
+    },
+    {
       "url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
       "first_cited_at": "2026-12-05",
       "status": "archived",
@@ -1528,9 +1536,9 @@
     {
       "url": "https://datacenterbans.com/",
       "first_cited_at": "2026-01-15",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-19",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://datacenters.atmeta.com/",
@@ -7848,6 +7856,14 @@
       "snapshot_at": "2026-05-14T13:46:52Z"
     },
     {
+      "url": "https://www.anthropic.com/news/higher-limits-spacex",
+      "first_cited_at": "2026-05-16",
+      "status": "archived",
+      "checked_at": "2026-12-19",
+      "wayback_url": "https://web.archive.org/web/20260517181649/https://www.anthropic.com/news/higher-limits-spacex",
+      "snapshot_at": "2026-05-17T18:16:49Z"
+    },
+    {
       "url": "https://www.anthropic.com/policy/infrastructure",
       "first_cited_at": "2026-10-21",
       "status": "archived",
@@ -9124,9 +9140,10 @@
     {
       "url": "https://www.datacenterbans.com/",
       "first_cited_at": "2026-04-05",
-      "status": "failed",
+      "status": "archived",
       "checked_at": "2026-12-19",
-      "note": "Save failed: ConnectionError."
+      "wayback_url": "https://web.archive.org/web/20260409234213/https://www.datacenterbans.com/",
+      "snapshot_at": "2026-04-09T23:42:13Z"
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/amazon-breaks-ground-on-10bn-data-center-complex-in-richmond-county-north-carolina/",
@@ -9150,13 +9167,6 @@
       "status": "pending",
       "checked_at": "2026-12-19",
       "note": "No snapshot found. Not yet saved."
-    },
-    {
-      "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
-      "first_cited_at": "2026-05-16",
-      "status": "failed",
-      "checked_at": "2026-12-19",
-      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/aws-data-center-project-tabled-in-wilmington-ohio/",
@@ -9268,14 +9278,6 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260420134955/https://www.datacenterdynamics.com/en/news/google-takes-over-project-maize-data-center-campus-in-michigan-city-indiana/",
       "snapshot_at": "2026-04-20T13:49:55Z"
-    },
-    {
-      "url": "https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
-      "first_cited_at": "2026-05-16",
-      "status": "archived",
-      "checked_at": "2026-12-19",
-      "wayback_url": "https://web.archive.org/web/20260421180657/https://www.datacenterdynamics.com/en/news/meta-partners-with-cbre-to-train-data-center-technicians-in-the-us-for-free/",
-      "snapshot_at": "2026-04-21T18:06:57Z"
     },
     {
       "url": "https://www.datacenterdynamics.com/en/news/microsoft-backs-away-from-1bn-data-center-plans-in-licking-county-ohio/",
@@ -11238,14 +11240,6 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260415094448/https://www.kcrg.com/2026/04/14/i9-investigation-new-documents-detail-palo-annexation-timeline/",
       "snapshot_at": "2026-04-15T09:44:48Z"
-    },
-    {
-      "url": "https://www.kcrg.com/2026/04/17/i9-investigation-linn-county-discusses-googles-shift-palo-data-center-project/",
-      "first_cited_at": "2026-05-16",
-      "status": "archived",
-      "checked_at": "2026-12-19",
-      "wayback_url": "https://web.archive.org/web/20260418075142/https://www.kcrg.com/2026/04/17/i9-investigation-linn-county-discusses-googles-shift-palo-data-center-project/",
-      "snapshot_at": "2026-04-18T07:51:42Z"
     },
     {
       "url": "https://www.kcrg.com/2026/04/24/us-energy-secretary-tours-qts-data-center-addresses-utility-water-concerns/",
@@ -16844,9 +16838,9 @@
     {
       "url": "https://x.ai/colossus",
       "first_cited_at": "2026-05-14",
-      "status": "failed",
+      "status": "pending",
       "checked_at": "2026-12-19",
-      "note": "Save failed: ConnectionError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://x.ai/memphis/our-commitment",
