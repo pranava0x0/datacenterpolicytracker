@@ -2351,6 +2351,22 @@
           ]
         }
       }
+    },
+    {
+      "code": "CN",
+      "summary": "China's national plan for green data-centre development was issued jointly by the NDRC, the Ministry of Industry and Information Technology and two central bureaus in July 2024, with efficiency and renewable-energy targets. Only English-language government and wire sources are used here.",
+      "primary_languages": [
+        "zh"
+      ],
+      "last_reviewed": "2026-12-18"
+    },
+    {
+      "code": "TW",
+      "summary": "Taiwan's state utility, Taipower, suspended new data-centre applications above 5 MW north of Taoyuan in September 2023. In July 2026 the Economics Minister said the central government is willing to relax the limit.",
+      "primary_languages": [
+        "zh"
+      ],
+      "last_reviewed": "2026-12-18"
     }
   ],
   "policies": [
@@ -2802,47 +2818,24 @@
         "new_power"
       ],
       "key_terms": [
-        "The pilot DC-CFA application will close on 21 November 2022.",
         "achieve at least a Power Usage Effectiveness (PUE) of 1.3 (at 100% IT load) or better"
       ],
-      "summary": "EDB and IMDA launched a pilot Call for Application for new data-centre capacity in 2022. Trade press reports the application window closed on 21 November 2022. The EDB and IMDA joint release of 20 July 2022 (linked under resources) sets a best-in-class efficiency criterion: a PUE of 1.3 (at 100% IT load) or better.",
-      "source_url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
-      "source_title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (DC-CFA)",
-      "captured_at": "2026-10-19",
+      "summary": "EDB and IMDA launched a pilot Call for Application for new data-centre capacity on 20 July 2022. Their joint release says the application closes on 21 November 2022 and sets a best-in-class efficiency criterion: a PUE of 1.3 (at 100% IT load) or better.",
+      "source_url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-and-imda-launch-pilot-data-centre-call-for-application-to-support-sustainable-growth-of-data-centres/Press%20Release%20-%20EDB%20and%20IMDA%20launch%20pilot%20data%20centre%20-%20Call%20for%20Application%20to%20support%20sustainable%20growth%20of%20Data%20Centres.pdf",
+      "source_title": "EDB and IMDA joint release — Launch of pilot Data Centre Call for Application (20 July 2022)",
+      "captured_at": "2026-12-18",
       "country": "SG",
       "source_lang": "en",
       "community_benefits_framework": false,
       "identifier": "DC-CFA (pilot)",
       "resources": [
         {
-          "url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-and-imda-launch-pilot-data-centre-call-for-application-to-support-sustainable-growth-of-data-centres/Press%20Release%20-%20EDB%20and%20IMDA%20launch%20pilot%20data%20centre%20-%20Call%20for%20Application%20to%20support%20sustainable%20growth%20of%20Data%20Centres.pdf",
-          "title": "EDB and IMDA joint release — Launch of pilot Data Centre Call for Application (20 July 2022)"
+          "url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
+          "title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (trade press)"
         }
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The pilot DC-CFA application will close on 21 November 2022.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
-              "title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (DC-CFA)",
-              "quote": "The pilot DC-CFA application will close on 21 November 2022.",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[1]": {
           "value": "achieve at least a Power Usage Effectiveness (PUE) of 1.3 (at 100% IT load) or better",
           "status": "unverified",
           "basis": "text_match",
@@ -2853,12 +2846,12 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://w.media/edb-imda-to-launch-a-pilot-data-centre-call-for-application-dc-cfa-for-building-sustainable-dc/",
-              "title": "W.Media — EDB, IMDA to launch a pilot data centre call for application (DC-CFA)",
+              "url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/edb-and-imda-launch-pilot-data-centre-call-for-application-to-support-sustainable-growth-of-data-centres/Press%20Release%20-%20EDB%20and%20IMDA%20launch%20pilot%20data%20centre%20-%20Call%20for%20Application%20to%20support%20sustainable%20growth%20of%20Data%20Centres.pdf",
+              "title": "EDB and IMDA joint release — Launch of pilot Data Centre Call for Application (20 July 2022)",
               "quote": "achieve at least a Power Usage Effectiveness (PUE) of 1.3 (at 100% IT load) or better",
               "published_at": null
             }
@@ -3508,13 +3501,12 @@
       ],
       "key_terms": [
         "Mensaje 181/2026",
-        "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión",
-        "La primera obliga a las empresas que instalen centros de datos a construir sus propias subestaciones eléctricas"
+        "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión"
       ],
-      "summary": "An executive bill sent to the Chamber of Deputies as Mensaje 181/2026, proposing a special regime for new or experimental economic activities, with data centres among the sectors named by the source. It would set a minimum of US$1,000 million in qualifying assets per project and require at least 20% to be committed within two years of joining. It is a bill, not law; later stages were not verified. On 2 September 2026 a Senate-stage report said the government accepted changes, including a requirement that companies installing data centres build their own electrical substations and a local-supplier plan; Senate passage was not confirmed. Source check, November 28, 2026: a term is supported by a separate resource, rather than the primary citation. Original wording retained pending evidence review.",
+      "summary": "An executive bill sent to the Chamber of Deputies as Mensaje 181/2026, proposing a special regime for new or experimental economic activities, with data centres among the sectors named by the source. It would set a minimum of US$1,000 million in qualifying assets per project and require at least 20% to be committed within two years of joining. On 24-25 June 2026 the Chamber of Deputies gave it half-sanction, 130 votes for, 106 against and 7 abstentions, according to Diario Uno; it then passes to the Senate committees. It is a bill, not law; no Senate vote was found. On 2 September 2026 a Senate-stage report said the government accepted changes, including a requirement that companies installing data centres build their own electrical substations and a local-supplier plan; Senate passage was not confirmed. Source check, November 28, 2026: a term is supported by a separate resource, rather than the primary citation. Original wording retained pending evidence review.",
       "source_url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
       "source_title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-18",
       "country": "AR",
       "source_lang": "es",
       "community_benefits_framework": false,
@@ -3522,8 +3514,7 @@
       "key_terms_translation": {
         "items": [
           "Message 181/2026",
-          "commit at least 20% of that amount within the first two years from joining",
-          "The first requires companies installing data centers to build their own electrical substations."
+          "commit at least 20% of that amount within the first two years from joining"
         ],
         "by": "machine",
         "reviewed_at": "2026-10-19"
@@ -3532,6 +3523,10 @@
         {
           "url": "https://www.eldiarioar.com/politica/gobierno-acepto-cambios-super-rigi-lograr-apoyo-bloques-aliados-senado_1_13482555.html",
           "title": "elDiarioAR (NA) — Gobierno aceptó cambios al Súper RIGI para lograr apoyo en el Senado (2 Sep 2026)"
+        },
+        {
+          "url": "https://www.diariouno.com.ar/politica/diputados-aprobo-el-super-rigi-el-proyecto-atraer-megainversiones-tecnologicas-n1569247",
+          "title": "Diario Uno — Diputados aprobó el Súper RIGI (25 Jun 2026): 130 votos a favor, 106 en contra y siete abstenciones"
         }
       ],
       "field_evidence": {
@@ -3546,7 +3541,7 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
@@ -3568,35 +3563,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://dplnews.com/super-rigi-argentina-busca-atraer-inversiones-1000-mdd-en-ia-centros-de-datos-y-semiconductores/",
               "title": "DPL News — El “Súper RIGI” de Argentina busca atraer inversiones de 1,000 mdd en IA, Centros de Datos y semiconductores",
               "quote": "comprometer al menos 20% de ese monto dentro de los primeros dos años desde su adhesión",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[2]": {
-          "value": "La primera obliga a las empresas que instalen centros de datos a construir sus propias subestaciones eléctricas",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "This quotation is from a news report. The law’s wording and scope remain unverified.",
-          "sources": [
-            {
-              "url": "https://www.eldiarioar.com/politica/gobierno-acepto-cambios-super-rigi-lograr-apoyo-bloques-aliados-senado_1_13482555.html",
-              "title": null,
-              "quote": "La primera obliga a las empresas que instalen centros de datos a construir sus propias subestaciones eléctricas",
               "published_at": null
             }
           ]
@@ -4120,7 +4093,7 @@
       }
     },
     {
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-18",
       "community_benefits_framework": false,
       "source_lang": "en",
       "id": "ca-ab-data-centre-regulation-2026",
@@ -4136,19 +4109,19 @@
         "new_power"
       ],
       "key_terms": [
-        "The Data Centre Regulation (June 2026) directs the AESO to prioritize projects tethered to dedicated new generation or storage."
+        "In the case of a grid emergency, data centres—not Albertans and essential services—will be required to reduce their load first, under the Data Centre Regulation."
       ],
-      "summary": "The Government of Alberta states that its Data Centre Regulation (June 2026) directs the Alberta Electric System Operator to prioritize projects tethered to dedicated new generation or storage. The regulation's own text and citation number were not consulted; this record rests on the government's explainer page. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
-      "source_url": "https://www.alberta.ca/datacentres/grid",
-      "source_title": "Government of Alberta — Is Alberta's grid ready?",
+      "summary": "The Government of Alberta says that in a grid emergency data centres, not Albertans and essential services, must reduce their load first under the Data Centre Regulation. The regulation's own text and citation number were not consulted; this record rests on the government's page. An earlier version of this record described the regulation as directing the AESO to prioritize projects with dedicated new generation; the page no longer says that.",
+      "source_url": "https://www.alberta.ca/datacentres/index",
+      "source_title": "Government of Alberta — AI Data Centres in Alberta",
       "country": "CA",
       "subdivision": "CA-AB",
       "locality": "Alberta",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The Data Centre Regulation (June 2026) directs the AESO to prioritize projects tethered to dedicated new generation or storage.",
+          "value": "In the case of a grid emergency, data centres—not Albertans and essential services—will be required to reduce their load first, under the Data Centre Regulation.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4156,13 +4129,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.alberta.ca/datacentres/grid",
-              "title": "Government of Alberta — Is Alberta's grid ready?",
-              "quote": "Electricity Protections Data centres must show they will not put grid reliability at risk before the Alberta Electric System Operator (AESO) approves a connection.",
+              "url": "https://www.alberta.ca/datacentres/index",
+              "title": "Government of Alberta — AI Data Centres in Alberta",
+              "quote": "In the case of a grid emergency, data centres—not Albertans and essential services—will be required to reduce their load first, under the Data Centre Regulation.",
               "published_at": null
             }
           ]
@@ -4170,7 +4143,7 @@
       }
     },
     {
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-18",
       "community_benefits_framework": false,
       "source_lang": "en",
       "id": "ca-ab-aeso-interim-allocation",
@@ -4186,20 +4159,19 @@
         "new_power"
       ],
       "key_terms": [
-        "set an interim limit of 1,200 megawatts",
-        "now fully allocated"
+        "All 1,200 MW of the interim connection limit was successfully allocated"
       ],
-      "summary": "The Alberta Electric System Operator set a one-time interim limit of 1,200 megawatts for new large data-centre load as the first stage of Alberta's large-load connection rules. The Government of Alberta's page says the amount is now fully allocated and that companies have asked to connect roughly 19,565 MW of new load. This is the government's own messaging page; the AESO publication was not cross-checked. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
-      "source_url": "https://www.alberta.ca/datacentres/grid",
-      "source_title": "Government of Alberta — Is Alberta's grid ready?",
+      "summary": "The Alberta Electric System Operator says it concluded Phase 1 of its Large Load Integration program in June 2025 and that all 1,200 MW of the interim connection limit was allocated. Its page lists two projects with executed load contracts: Greenlight Data Centre Phase 1.1 (970 MW) and Keephills Data Centre Phase I (230 MW). The earlier figure of about 19,565 MW of requested load is not on an AESO page and was removed.",
+      "source_url": "https://www.aeso.ca/grid/connecting-to-the-grid/large-load-projects/",
+      "source_title": "AESO — Large Load Projects (Data Centres)",
       "country": "CA",
       "subdivision": "CA-AB",
       "locality": "Alberta",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "set an interim limit of 1,200 megawatts",
+          "value": "All 1,200 MW of the interim connection limit was successfully allocated",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4207,35 +4179,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.alberta.ca/datacentres/grid",
-              "title": "Government of Alberta — Is Alberta's grid ready?",
-              "quote": null,
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[1]": {
-          "value": "now fully allocated",
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
-          "sources": [
-            {
-              "url": "https://www.alberta.ca/datacentres/grid",
-              "title": "Government of Alberta — Is Alberta's grid ready?",
-              "quote": null,
+              "url": "https://www.aeso.ca/grid/connecting-to-the-grid/large-load-projects/",
+              "title": "AESO — Large Load Projects (Data Centres)",
+              "quote": "All 1,200 MW of the interim connection limit was successfully allocated",
               "published_at": null
             }
           ]
@@ -5102,11 +5052,11 @@
       "status": "proposed",
       "scope": "city",
       "jurisdiction": "Seoul district heads (association of district heads)",
-      "date": "2026-08-15",
+      "date": "2026-08-12",
       "country": "KR",
       "subdivision": "KR-11",
       "locality": "Seoul",
-      "source_lang": "ko",
+      "source_lang": "en",
       "benefit_themes": [
         "engagement"
       ],
@@ -5114,25 +5064,16 @@
         "local_control"
       ],
       "key_terms": [
-        "이 안건은 참석 구청장들의 만장일치로 의결됐다",
-        "제2·3종 일반주거지역 데이터센터 건립 제한해야"
+        "This institutional reform was presented as an agenda item at the 203rd regular meeting of the Association of District Mayors of Seoul on August 12 and was unanimously approved."
       ],
-      "key_terms_translation": {
-        "items": [
-          "This agenda item was approved unanimously by the attending district heads.",
-          "Data-centre construction should be restricted in Type 2 and Type 3 general residential zones"
-        ],
-        "by": "machine",
-        "reviewed_at": "2026-10-19"
-      },
-      "summary": "Herald Economy (15 August 2026) reports that the attending Seoul district heads unanimously approved an agenda item to restrict data-centre construction in Type 2 and Type 3 general residential zones. It is a resolution of the district heads, not a rule; taking effect would need a Seoul city ordinance and related legal changes.",
-      "source_url": "https://www.heraldk.com/article/2026081502522403795",
-      "source_title": "Herald Economy — Seoul district heads' resolution on data centres in residential zones (15 Aug 2026)",
-      "captured_at": "2026-10-19",
+      "summary": "Asia Economy (13 August 2026) reports that the Association of District Mayors of Seoul unanimously approved, at its 203rd regular meeting on 12 August, an agenda item making architectural review mandatory for data-centre construction and restricting data centres in residential areas. The same report describes a Yeongdeungpo District plan to amend the Seoul Urban Planning Ordinance to restrict construction in second and third-class general residential zones. It is a resolution of the district heads, not a rule: it would apply citywide only if the Seoul Metropolitan Government amends the ordinance and the Architectural Committee's operating standards.",
+      "source_url": "https://view.asiae.co.kr/en/article/2026081307284684694",
+      "source_title": "Asia Economy — No More Data Centers in Seoul? District Mayors Move to Restrict Construction (13 Aug 2026)",
+      "captured_at": "2026-12-18",
       "community_benefits_framework": false,
       "field_evidence": {
         "key_terms[0]": {
-          "value": "이 안건은 참석 구청장들의 만장일치로 의결됐다",
+          "value": "This institutional reform was presented as an agenda item at the 203rd regular meeting of the Association of District Mayors of Seoul on August 12 and was unanimously approved.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -5142,35 +5083,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-18",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.heraldk.com/article/2026081502522403795",
-              "title": "Herald Economy — Seoul district heads' resolution on data centres in residential zones (15 Aug 2026)",
-              "quote": "이 안건은 참석 구청장들의 만장일치로 의결됐다",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[1]": {
-          "value": "제2·3종 일반주거지역 데이터센터 건립 제한해야",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
-            {
-              "url": "https://www.heraldk.com/article/2026081502522403795",
-              "title": "Herald Economy — Seoul district heads' resolution on data centres in residential zones (15 Aug 2026)",
-              "quote": "제2·3종 일반주거지역 데이터센터 건립 제한해야",
+              "url": "https://view.asiae.co.kr/en/article/2026081307284684694",
+              "title": "Asia Economy — No More Data Centers in Seoul? District Mayors Move to Restrict Construction (13 Aug 2026)",
+              "quote": "This institutional reform was presented as an agenda item at the 203rd regular meeting of the Association of District Mayors of Seoul on August 12 and was unanimously approved.",
               "published_at": null
             }
           ]
@@ -6308,6 +6227,182 @@
               "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ce/noticias/mpf-e-dpu-pedem-adequacoes-em-licenciamento-ambiental-de-data-center-no-ceara-antes-do-inicio-da-operacao",
               "title": "Ministério Público Federal — joint recommendation for Pecém licensing (20 May 2026)",
               "quote": "programa de monitoramento hidrogeológico",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cn-green-dc-action-plan-2024",
+      "title": "Action Plan for Green Development of Data Centers",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "China (national)",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power"
+      ],
+      "country": "CN",
+      "date": "2024-07-23",
+      "key_terms": [
+        "By 2025, the average power usage effectiveness (PUE) of data centers, a metric for energy efficiency, will be lowered to less than 1.5",
+        "tighten the energy and water efficiency requirements for new projects"
+      ],
+      "summary": "Xinhua, published on the Chinese government's English portal, reports that the National Development and Reform Commission, the Ministry of Industry and Information Technology and two central bureaus jointly issued the plan on Tuesday 23 July 2024. Its targets are an average PUE below 1.5 by 2025 and a 10 percent annual rise in the renewable share of data-centre energy. The plan is a set of national targets, not a cap on any site. The English report does not give the plan's own text or document number.",
+      "source_url": "https://english.www.gov.cn/news/202407/24/content_WS66a0b167c6d0868f4e8e96ba.html",
+      "source_title": "Xinhua via english.www.gov.cn — China sets green targets for data centers",
+      "community_benefits_framework": false,
+      "source_lang": "en",
+      "captured_at": "2026-12-18",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "By 2025, the average power usage effectiveness (PUE) of data centers, a metric for energy efficiency, will be lowered to less than 1.5",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://english.www.gov.cn/news/202407/24/content_WS66a0b167c6d0868f4e8e96ba.html",
+              "title": "Xinhua via english.www.gov.cn — China sets green targets for data centers",
+              "quote": "By 2025, the average power usage effectiveness (PUE) of data centers, a metric for energy efficiency, will be lowered to less than 1.5",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "tighten the energy and water efficiency requirements for new projects",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://english.www.gov.cn/news/202407/24/content_WS66a0b167c6d0868f4e8e96ba.html",
+              "title": "Xinhua via english.www.gov.cn — China sets green targets for data centers",
+              "quote": "tighten the energy and water efficiency requirements for new projects",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gb-data-centres-critical-national-infrastructure-2024",
+      "title": "Data centres designated Critical National Infrastructure",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "United Kingdom (national)",
+      "benefit_themes": [
+        "infrastructure"
+      ],
+      "principles": [
+        "transparency"
+      ],
+      "country": "GB",
+      "date": "2024-09-12",
+      "key_terms": [
+        "Data centres powering the economy will be designated as Critical National Infrastructure"
+      ],
+      "summary": "A Department for Science, Innovation and Technology press release of 12 September 2024 says UK data centres will be classed as Critical National Infrastructure alongside energy and water systems, so the government can support the sector in critical incidents. The release is about security and resilience; it sets no siting, power or community terms.",
+      "source_url": "https://www.gov.uk/government/news/data-centres-to-be-given-massive-boost-and-protections-from-cyber-criminals-and-it-blackouts",
+      "source_title": "GOV.UK — Data centres to be given massive boost and protections from cyber criminals and IT blackouts",
+      "community_benefits_framework": false,
+      "source_lang": "en",
+      "captured_at": "2026-12-18",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Data centres powering the economy will be designated as Critical National Infrastructure",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.gov.uk/government/news/data-centres-to-be-given-massive-boost-and-protections-from-cyber-criminals-and-it-blackouts",
+              "title": "GOV.UK — Data centres to be given massive boost and protections from cyber criminals and IT blackouts",
+              "quote": "Data centres powering the economy will be designated as Critical National Infrastructure",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tw-taipower-5mw-north-suspension-2023",
+      "title": "Taipower suspension of new data-centre applications above 5 MW north of Taoyuan",
+      "instrument": "government_framework",
+      "status": "in_effect",
+      "scope": "national",
+      "jurisdiction": "Taiwan (national)",
+      "benefit_themes": [
+        "energy"
+      ],
+      "principles": [
+        "new_power"
+      ],
+      "country": "TW",
+      "date": "2023-09-01",
+      "key_terms": [
+        "Taipower in September 2023 suspended new applications for data centers with electricity demand exceeding 5 megawatts (MW) north of Taoyuan"
+      ],
+      "summary": "Taipei Times reported on 16 July 2026 that state-run Taiwan Power Co suspended new applications for data centres above 5 MW north of Taoyuan in September 2023, fearing a transmission bottleneck. The paper calls it a ban and reports that the Minister of Economic Affairs said the central government is willing to relax it, with new data centres preferably near power plants. This is a utility measure reported by the press; no Taipower notice was found, and the exact day in September 2023 is not given.",
+      "source_url": "https://www.taipeitimes.com/News/biz/archives/2026/07/16/2003860797",
+      "source_title": "Taipei Times — Taipower backs AI data center plans (16 July 2026)",
+      "resources": [
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2024/08/18/2003822409",
+          "title": "Taipei Times (18 August 2024): Taipower chairman says new northern data centres above 5 MW would not be provided with power"
+        }
+      ],
+      "community_benefits_framework": false,
+      "source_lang": "en",
+      "captured_at": "2026-12-18",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Taipower in September 2023 suspended new applications for data centers with electricity demand exceeding 5 megawatts (MW) north of Taoyuan",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-18",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.taipeitimes.com/News/biz/archives/2026/07/16/2003860797",
+              "title": "Taipei Times — Taipower backs AI data center plans (16 July 2026)",
+              "quote": "Taipower in September 2023 suspended new applications for data centers with electricity demand exceeding 5 megawatts (MW) north of Taoyuan",
               "published_at": null
             }
           ]
@@ -9585,8 +9680,8 @@
       "id": "cl-resp-huechuraba-tribunal",
       "project_id": "cl-aws-huechuraba",
       "date": "2026-03-31",
-      "stance": "negative",
-      "constituency": "residents",
+      "stance": "mixed",
+      "constituency": "regulator",
       "summary": "The Segundo Tribunal Ambiental dismissed, in a ruling of 31 March 2026, a claim that the storage centre was linked to construction of the Huechuraba high-voltage line. The claim was an objection to the approval; the court's dismissal is the outcome.",
       "source_url": "https://forbes.cl/ia/2026-04-06/justicia-ambiental-da-luz-verde-al-proyecto-de-data-center-de-amazon-en-huechuraba/",
       "source_title": "Forbes Chile — Justicia ambiental da luz verde al proyecto de data center de Amazon en Huechuraba (6 Apr 2026)",
@@ -9692,7 +9787,7 @@
       "date": "2026-09-26",
       "stance": "negative",
       "constituency": "journalist",
-      "summary": "The Next Web, reporting the Guardian's investigation, says the site's state environmental clearance covers 2.51 GW, more than double the 1 GW announced, that the state approved it in nine days with no public hearing, and that 520 families in Tarluvada recently had land taken back that the government had given them about 20 years earlier.",
+      "summary": "The Next Web, reporting the Guardian's investigation, says the site's state environmental clearance covers 2.51 GW, more than double the 1 GW announced, that the state approved it in nine days with no public hearing, and that 520 families in Tarluvada recently had land taken back that the government had given them about 20 years earlier. One farmer, P Venkat Rao, told the Guardian: \"I am a farmer, without my land I am nothing.\"",
       "source_url": "https://thenextweb.com/news/google-india-ai-datacentre-andhra-pradesh-land",
       "source_title": "The Next Web — Google's India AI hub cleared for 2.51GW, not 1GW, the Guardian reports",
       "source_lang": "en",
@@ -9750,7 +9845,7 @@
       "id": "in-resp-vizag-moratorium-demand-2026-10",
       "project_id": "in-google-visakhapatnam",
       "date": "2026-10-11",
-      "stance": "negative",
+      "stance": "mixed",
       "constituency": "ngo",
       "summary": "Activists in Andhra Pradesh are demanding a moratorium on new data centres across the state until independent environmental and social impact evaluations are published. The demand is reported in an AFP-sourced feature on resident fears over water, power and jobs at the Google Visakhapatnam hub.",
       "source_url": "https://www.malaymail.com/news/world/2026/10/11/why-here-india-activists-demand-moratorium-as-googles-ai-hub-scars-land-and-sparks-water-fears/238662",

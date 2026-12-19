@@ -10776,6 +10776,8 @@ const COUNTRY_NAMES = {
   KE: "Kenya",
   BR: "Brazil",
   UY: "Uruguay",
+  CN: "China",
+  TW: "Taiwan",
 };
 const SUPRANATIONAL_NAMES = { EU: "European Union" };
 const EU_MEMBERS = [
@@ -10852,7 +10854,7 @@ const LANGUAGE_NAMES = {
   en: "English", fr: "French", sv: "Swedish", fi: "Finnish", el: "Greek", ga: "Irish", es: "Spanish",
   ja: "Japanese", ko: "Korean", hi: "Hindi", nl: "Dutch",
   nb: "Norwegian Bokmål", nn: "Norwegian Nynorsk", ms: "Malay", da: "Danish",
-  pt: "Portuguese",
+  pt: "Portuguese", zh: "Chinese",
 };
 const TRANSLATION_SOURCE_LABELS = {
   official: "Official English version",
