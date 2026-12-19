@@ -1,0 +1,212 @@
+[
+ {
+  "id": "qts-van-wert-oh",
+  "field": "claimed_investment_usd",
+  "value": 10000000000,
+  "url": "https://q.com/data-centers/van-wert/",
+  "title": "QTS — Van Wert data center page",
+  "quote": "QTS is investing up to $10 billion in Van Wert",
+  "value_as_stated": "up to $10 billion",
+  "scope": "Van Wert campus (seven buildings)"
+ },
+ {
+  "id": "qts-van-wert-oh",
+  "field": "acreage",
+  "value": 902,
+  "url": "https://q.com/data-centers/van-wert/",
+  "title": "QTS — Van Wert data center page",
+  "quote": "seven data center buildings across approximately 902 acres",
+  "value_as_stated": "approximately 902 acres",
+  "scope": "Van Wert campus"
+ },
+ {
+  "id": "qts-van-wert-oh",
+  "field": "construction_jobs",
+  "value": 1500,
+  "url": "https://q.com/data-centers/van-wert/",
+  "title": "QTS — Van Wert data center page",
+  "quote": "more than 1,500 construction jobs during the 5-6 year building phase",
+  "value_as_stated": "more than 1,500",
+  "job_category": "construction",
+  "scope": "Van Wert campus"
+ },
+ {
+  "id": "qts-van-wert-oh",
+  "field": "operational_jobs",
+  "value": 200,
+  "url": "https://q.com/data-centers/van-wert/",
+  "title": "QTS — Van Wert data center page",
+  "quote": "up to 200 full-time QTS positions",
+  "value_as_stated": "up to 200 full-time QTS positions",
+  "job_category": "operational",
+  "scope": "Van Wert campus",
+  "limitation": "Stated as 'up to', depending on final design."
+ },
+ {
+  "id": "qts-van-wert-oh",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://q.com/data-centers/van-wert/",
+  "title": "QTS — Van Wert data center page",
+  "scope": "Van Wert campus",
+  "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs."
+ },
+ {
+  "id": "qts-eagle-mountain-ut",
+  "field": "claimed_investment_usd",
+  "value": 6000000000,
+  "url": "https://q.com/data-centers/eagle-mountain/",
+  "title": "QTS — Eagle Mountain data center page",
+  "quote": "This project represents a $6 billion QTS investment",
+  "value_as_stated": "$6 billion",
+  "scope": "Eagle Mountain campus"
+ },
+ {
+  "id": "qts-eagle-mountain-ut",
+  "field": "acreage",
+  "value": 193,
+  "url": "https://q.com/data-centers/eagle-mountain/",
+  "title": "QTS — Eagle Mountain data center page",
+  "quote": "five data center buildings across approximately 193 acres",
+  "value_as_stated": "approximately 193 acres",
+  "scope": "Eagle Mountain campus, first phase",
+  "limitation": "First phase only; the page plans expansion over the next 5 years."
+ },
+ {
+  "id": "qts-eagle-mountain-ut",
+  "field": "construction_jobs",
+  "value": 2000,
+  "url": "https://q.com/data-centers/eagle-mountain/",
+  "title": "QTS — Eagle Mountain data center page",
+  "quote": "more than 2,000 construction jobs",
+  "value_as_stated": "more than 2,000",
+  "job_category": "construction",
+  "scope": "Eagle Mountain campus"
+ },
+ {
+  "id": "qts-eagle-mountain-ut",
+  "field": "operational_jobs",
+  "value": 100,
+  "url": "https://q.com/data-centers/eagle-mountain/",
+  "title": "QTS — Eagle Mountain data center page",
+  "quote": "around 100 permanent positions",
+  "value_as_stated": "around 100 permanent positions",
+  "job_category": "operational",
+  "scope": "Eagle Mountain campus",
+  "limitation": "Includes QTS, tenant and contractor roles."
+ },
+ {
+  "id": "qts-eagle-mountain-ut",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://q.com/data-centers/eagle-mountain/",
+  "title": "QTS — Eagle Mountain data center page",
+  "scope": "Eagle Mountain campus",
+  "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs."
+ },
+ {
+  "id": "qts-york-county-sc",
+  "field": "claimed_investment_usd",
+  "value": 8000000000,
+  "url": "https://q.com/data-centers/york/",
+  "title": "QTS — York County data center page",
+  "quote": "a QTS investment of $8 billion",
+  "value_as_stated": "$8 billion",
+  "scope": "York County currently approved campus (9 buildings)"
+ },
+ {
+  "id": "qts-york-county-sc",
+  "field": "construction_jobs",
+  "value": 1000,
+  "url": "https://q.com/data-centers/york/",
+  "title": "QTS — York County data center page",
+  "quote": "around 1,000 construction jobs",
+  "value_as_stated": "around 1,000",
+  "job_category": "construction",
+  "scope": "York County campus"
+ },
+ {
+  "id": "qts-york-county-sc",
+  "field": "operational_jobs",
+  "value": 100,
+  "url": "https://q.com/data-centers/york/",
+  "title": "QTS — York County data center page",
+  "quote": "around 100 permanent jobs",
+  "value_as_stated": "around 100 permanent jobs",
+  "job_category": "operational",
+  "scope": "York County campus",
+  "limitation": "The same page's summary table lists Permanent Jobs 200; the text says 100 QTS roles only."
+ },
+ {
+  "id": "qts-york-county-sc",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://q.com/data-centers/york/",
+  "title": "QTS — York County data center page",
+  "scope": "York County campus",
+  "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs."
+ },
+ {
+  "id": "qts-salem-twp-pa",
+  "field": "claimed_investment_usd",
+  "value": 10000000000,
+  "url": "https://q.com/data-centers/salem-township/",
+  "title": "QTS — Salem Township data center page",
+  "quote": "This project represents a $10 billion QTS investment",
+  "value_as_stated": "$10 billion",
+  "scope": "Salem Township campus (12 buildings)"
+ },
+ {
+  "id": "qts-salem-twp-pa",
+  "field": "acreage",
+  "value": 1700,
+  "url": "https://q.com/data-centers/salem-township/",
+  "title": "QTS — Salem Township data center page",
+  "quote": "12 data center buildings across approximately 1,700 acres",
+  "value_as_stated": "approximately 1,700 acres",
+  "scope": "Salem Township campus"
+ },
+ {
+  "id": "qts-salem-twp-pa",
+  "field": "operational_jobs",
+  "value": 100,
+  "url": "https://q.com/data-centers/salem-township/",
+  "title": "QTS — Salem Township data center page",
+  "quote": "nearly 100 permanent jobs",
+  "value_as_stated": "nearly 100",
+  "job_category": "operational",
+  "scope": "Salem Township campus"
+ },
+ {
+  "id": "qts-cedar-rapids-ia",
+  "field": "claimed_investment_usd",
+  "value": 10000000000,
+  "url": "https://q.com/data-centers/cedar-rapids/",
+  "title": "QTS — Cedar Rapids data center page",
+  "quote": "With a planned $10 billion investment",
+  "value_as_stated": "planned $10 billion",
+  "scope": "Cedar Rapids campus (up to seven buildings)",
+  "limitation": "Replaces $1.75B (April 2026 reporting, kept in the record notes). QTS's own page now states a planned $10 billion for the campus; a plan, not spend to date."
+ },
+ {
+  "id": "qts-cedar-rapids-ia",
+  "field": "acreage",
+  "value": 612,
+  "url": "https://q.com/data-centers/cedar-rapids/",
+  "title": "QTS — Cedar Rapids data center page",
+  "quote": "The campus will span 612 acres",
+  "value_as_stated": "612 acres",
+  "scope": "Cedar Rapids campus"
+ },
+ {
+  "id": "qts-cedar-rapids-ia",
+  "field": "claimed_jobs",
+  "value": 2000,
+  "url": "https://q.com/data-centers/cedar-rapids/",
+  "title": "QTS — Cedar Rapids data center page",
+  "quote": "expected to support over 2,000 high-quality construction and permanent jobs",
+  "value_as_stated": "over 2,000 construction and permanent jobs",
+  "scope": "Cedar Rapids campus",
+  "limitation": "QTS states one combined figure for construction and permanent jobs; it gives no split."
+ }
+]

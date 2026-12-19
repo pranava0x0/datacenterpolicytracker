@@ -1,0 +1,419 @@
+[
+ {
+  "id": "meta-eagle-mountain-ut",
+  "field": "claimed_investment_usd",
+  "value": 1500000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+  "title": "Meta — Eagle Mountain Data Center info sheet",
+  "quote": "$1.5B+ Data center investment",
+  "verify_parts": [
+   "$1.5B+",
+   "Data center investment"
+  ],
+  "value_as_stated": "$1.5B+",
+  "scope": "Meta Eagle Mountain data center, per its own info sheet"
+ },
+ {
+  "id": "meta-eagle-mountain-ut",
+  "field": "operational_jobs",
+  "value": 300,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+  "title": "Meta — Eagle Mountain Data Center info sheet",
+  "quote": "300+ Operational jobs supported",
+  "verify_parts": [
+   "300+",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "300+",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Eagle Mountain data center, per its info sheet"
+ },
+ {
+  "id": "meta-eagle-mountain-ut",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+  "title": "Meta — Eagle Mountain Data Center info sheet",
+  "scope": "Meta Eagle Mountain data center",
+  "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs."
+ },
+ {
+  "id": "meta-los-lunas-nm",
+  "field": "claimed_investment_usd",
+  "value": 2500000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+  "title": "Meta — Los Lunas Data Center info sheet",
+  "quote": "$2.5B+ Data center investment",
+  "verify_parts": [
+   "$2.5B+",
+   "Data center investment"
+  ],
+  "value_as_stated": "$2.5B+",
+  "scope": "Meta Los Lunas data center, per its own info sheet"
+ },
+ {
+  "id": "meta-los-lunas-nm",
+  "field": "operational_jobs",
+  "value": 400,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+  "title": "Meta — Los Lunas Data Center info sheet",
+  "quote": "400+ Operational jobs supported",
+  "verify_parts": [
+   "400+",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "400+",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Los Lunas data center, per its info sheet"
+ },
+ {
+  "id": "meta-los-lunas-nm",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+  "title": "Meta — Los Lunas Data Center info sheet",
+  "scope": "Meta Los Lunas data center",
+  "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs."
+ },
+ {
+  "id": "meta-kuna-id",
+  "field": "claimed_investment_usd",
+  "value": 1200000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+  "title": "Meta — Kuna Data Center info sheet",
+  "quote": "$1.2B+ Data center investment",
+  "verify_parts": [
+   "$1.2B+",
+   "Data center investment"
+  ],
+  "value_as_stated": "$1.2B+",
+  "scope": "Meta Kuna data center, per its own info sheet"
+ },
+ {
+  "id": "meta-kuna-id",
+  "field": "operational_jobs",
+  "value": 100,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+  "title": "Meta — Kuna Data Center info sheet",
+  "quote": "~100 Operational jobs supported",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "~100",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Kuna data center, per its info sheet"
+ },
+ {
+  "id": "meta-kuna-id",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+  "title": "Meta — Kuna Data Center info sheet",
+  "scope": "Meta Kuna data center",
+  "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs."
+ },
+ {
+  "id": "meta-newton-ga",
+  "field": "claimed_investment_usd",
+  "value": 2000000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+  "title": "Meta — Stanton Springs Data Center info sheet",
+  "quote": "$2B+ Data center investment",
+  "verify_parts": [
+   "$2B+",
+   "Data center investment"
+  ],
+  "value_as_stated": "$2B+",
+  "scope": "Meta Stanton Springs data center, per its own info sheet"
+ },
+ {
+  "id": "meta-newton-ga",
+  "field": "claimed_jobs",
+  "value": 400,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+  "title": "Meta — Stanton Springs Data Center info sheet",
+  "quote": "400 Operational jobs supported",
+  "verify_parts": [
+   "400",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "400",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Stanton Springs data center, per its info sheet"
+ },
+ {
+  "id": "meta-temple-tx",
+  "field": "claimed_investment_usd",
+  "value": 1200000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf",
+  "title": "Meta — Temple Data Center info sheet",
+  "quote": "$1.2B Data center investment",
+  "verify_parts": [
+   "$1.2B",
+   "Data center investment"
+  ],
+  "value_as_stated": "$1.2B",
+  "scope": "Meta Temple data center, per its own info sheet"
+ },
+ {
+  "id": "meta-temple-tx",
+  "field": "claimed_jobs",
+  "value": 100,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf",
+  "title": "Meta — Temple Data Center info sheet",
+  "quote": "~100 Operational jobs supported",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "~100",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Temple data center, per its info sheet"
+ },
+ {
+  "id": "meta-prineville-or",
+  "field": "claimed_investment_usd",
+  "value": 2000000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf",
+  "title": "Meta — Prineville Data Center info sheet",
+  "quote": "$2B+ Data center investment",
+  "verify_parts": [
+   "$2B+",
+   "Data center investment"
+  ],
+  "value_as_stated": "$2B+",
+  "scope": "Meta Prineville data center, per its own info sheet"
+ },
+ {
+  "id": "meta-prineville-or",
+  "field": "claimed_jobs",
+  "value": 350,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf",
+  "title": "Meta — Prineville Data Center info sheet",
+  "quote": "350+ Operational jobs supported",
+  "verify_parts": [
+   "350+",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "350+",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Prineville data center, per its info sheet"
+ },
+ {
+  "id": "meta-tulsa-ok",
+  "field": "claimed_investment_usd",
+  "value": 1000000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Tulsa-Data-Center.pdf",
+  "title": "Meta — Tulsa Data Center info sheet",
+  "quote": "$1B+ Data center investment",
+  "verify_parts": [
+   "$1B+",
+   "Data center investment"
+  ],
+  "value_as_stated": "$1B+",
+  "scope": "Meta Tulsa data center, per its own info sheet"
+ },
+ {
+  "id": "meta-tulsa-ok",
+  "field": "operational_jobs",
+  "value": 100,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Tulsa-Data-Center.pdf",
+  "title": "Meta — Tulsa Data Center info sheet",
+  "quote": "~100 Operational jobs supported",
+  "verify_parts": [
+   "~100",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "~100",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Tulsa data center, per its info sheet"
+ },
+ {
+  "id": "meta-tulsa-ok",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Tulsa-Data-Center.pdf",
+  "title": "Meta — Tulsa Data Center info sheet",
+  "scope": "Meta Tulsa data center",
+  "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs."
+ },
+ {
+  "id": "meta-beaver-dam-wi",
+  "field": "claimed_investment_usd",
+  "value": 1000000000,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Beaver-Dam-Data-Center.pdf",
+  "title": "Meta — Beaver Dam Data Center info sheet",
+  "quote": "$1B+ Data center investment",
+  "verify_parts": [
+   "$1B+",
+   "Data center investment"
+  ],
+  "value_as_stated": "$1B+",
+  "scope": "Meta Beaver Dam data center, per its own info sheet"
+ },
+ {
+  "id": "meta-beaver-dam-wi",
+  "field": "operational_jobs",
+  "value": 100,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Beaver-Dam-Data-Center.pdf",
+  "title": "Meta — Beaver Dam Data Center info sheet",
+  "quote": "100+ Operational jobs supported",
+  "verify_parts": [
+   "100+",
+   "Operational jobs supported"
+  ],
+  "value_as_stated": "100+",
+  "job_category": "operational",
+  "scope": "Operational jobs once completed at the Meta Beaver Dam data center, per its info sheet"
+ },
+ {
+  "id": "meta-beaver-dam-wi",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Beaver-Dam-Data-Center.pdf",
+  "title": "Meta — Beaver Dam Data Center info sheet",
+  "scope": "Meta Beaver Dam data center",
+  "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs."
+ },
+ {
+  "id": "meta-beaver-dam-wi",
+  "field": "construction_jobs",
+  "value": 1000,
+  "url": "https://datacenters.atmeta.com/2025/11/hello-beaver-dam/",
+  "title": "Meta — Hello, Beaver Dam (Nov 2025)",
+  "quote": "approximately 1,000 construction jobs",
+  "value_as_stated": "approximately 1,000 construction jobs",
+  "job_category": "construction",
+  "scope": "Beaver Dam Data Center"
+ },
+ {
+  "id": "meta-lebanon-in",
+  "field": "claimed_investment_usd",
+  "value": 10000000000,
+  "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+  "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+  "quote": "an investment of over $10 billion in data center infrastructure and the surrounding community",
+  "value_as_stated": "over $10 billion",
+  "scope": "Lebanon, Indiana campus plus surrounding community",
+  "limitation": "Meta's wording includes investment in the surrounding community."
+ },
+ {
+  "id": "meta-lebanon-in",
+  "field": "power_mw",
+  "value": 1000,
+  "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+  "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+  "quote": "designed to deliver 1GW of capacity once operational",
+  "value_as_stated": "1GW",
+  "scope": "Lebanon campus",
+  "limitation": "Capacity type not stated."
+ },
+ {
+  "id": "meta-lebanon-in",
+  "field": "construction_jobs",
+  "value": 4000,
+  "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+  "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+  "quote": "more than 4,000 construction jobs",
+  "value_as_stated": "more than 4,000 construction jobs at the peak of construction",
+  "job_category": "construction",
+  "scope": "Lebanon campus at peak of construction"
+ },
+ {
+  "id": "meta-lebanon-in",
+  "field": "operational_jobs",
+  "value": 300,
+  "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+  "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+  "quote": "approximately 300 operational jobs",
+  "value_as_stated": "approximately 300 operational jobs",
+  "job_category": "operational",
+  "scope": "Lebanon campus"
+ },
+ {
+  "id": "meta-lebanon-in",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+  "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+  "scope": "Lebanon campus",
+  "limitation": "Removed 4,300: it added 4,000+ peak construction jobs to ~300 operational jobs. The source gives them separately; recorded in construction_jobs and operational_jobs."
+ },
+ {
+  "id": "meta-montgomery-al",
+  "field": "claimed_investment_usd",
+  "value": 800000000,
+  "url": "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
+  "title": "Alabama Governor — Meta plans $800 million data center in Montgomery (May 2024)",
+  "quote": "Meta Platforms plans to open an $800 million data center in Alabama's capital city",
+  "value_as_stated": "$800 million",
+  "scope": "Montgomery data center",
+  "event_date": "2024-05-01",
+  "limitation": "Corrected from $1.5B, which the same release gives for Meta's separate Huntsville campus."
+ },
+ {
+  "id": "meta-montgomery-al",
+  "field": "operational_jobs",
+  "value": 100,
+  "url": "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
+  "title": "Alabama Governor — Meta plans $800 million data center in Montgomery (May 2024)",
+  "quote": "will support 100 operational jobs",
+  "value_as_stated": "100 operational jobs",
+  "job_category": "operational",
+  "scope": "Montgomery data center"
+ },
+ {
+  "id": "meta-montgomery-al",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
+  "title": "Alabama Governor — Meta plans $800 million data center in Montgomery (May 2024)",
+  "scope": "Montgomery data center",
+  "limitation": "Removed 1,100: the release gives 100 operational jobs; no source for a larger total was found. Recorded in operational_jobs."
+ },
+ {
+  "id": "meta-mason-county-ky",
+  "field": "claimed_investment_usd",
+  "value": 15000000000,
+  "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
+  "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
+  "quote": "Initial investment will be $15 billion",
+  "value_as_stated": "Initial investment will be $15 billion",
+  "scope": "Mason County data center, initial investment",
+  "limitation": "Stated by Mason County Judge Executive Owen McNeill at the fiscal court vote, as reported by WVXU; not found on a Meta page."
+ },
+ {
+  "id": "meta-mason-county-ky",
+  "field": "construction_jobs",
+  "value": 2000,
+  "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
+  "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
+  "quote": "2,000 construction and trades jobs",
+  "value_as_stated": "2,000 construction and trades jobs",
+  "job_category": "construction",
+  "scope": "Mason County data center",
+  "limitation": "Stated by Mason County Judge Executive Owen McNeill at the fiscal court vote, as reported by WVXU; not found on a Meta page."
+ },
+ {
+  "id": "meta-mason-county-ky",
+  "field": "operational_jobs",
+  "value": 400,
+  "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
+  "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
+  "quote": "guaranteed minimum of 400 high-paying, career making, youth-retaining jobs",
+  "value_as_stated": "guaranteed minimum of 400",
+  "job_category": "operational",
+  "scope": "Mason County data center",
+  "limitation": "Stated by Mason County Judge Executive Owen McNeill at the fiscal court vote, as reported by WVXU; not found on a Meta page. A guaranteed minimum, not a projection."
+ },
+ {
+  "id": "meta-mason-county-ky",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
+  "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
+  "scope": "Mason County data center",
+  "limitation": "Removed 2,400: it added 2,000 construction and 400 minimum permanent jobs. Recorded separately."
+ }
+]
