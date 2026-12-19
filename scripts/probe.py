@@ -65,7 +65,12 @@ def norm(s: str) -> str:
 def html_text(raw: str) -> str:
     raw = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", raw)
     raw = re.sub(r"(?s)<[^>]+>", " ", raw)
-    return norm(html.unescape(raw))
+    text = html.unescape(raw)
+    # openai.com appends a screen-reader label to every outbound link
+    # ("includes \u2060 (opens in a new window) up to 1,000 megawatts"),
+    # which splits the sentence a reader sees.
+    text = re.sub(r"\s*\u2060?\s*\(opens in a new window\)", "", text)
+    return norm(text)
 
 
 def pdf_text(data: bytes) -> str:
