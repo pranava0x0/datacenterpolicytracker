@@ -13,6 +13,7 @@ fails fast at refresh time, not at runtime in the browser.
 from __future__ import annotations
 
 from datetime import date as Date
+from datetime import datetime
 from typing import Literal, Optional
 import re
 
@@ -3377,3 +3378,55 @@ __all__ = [
     "Signatory",
     "SignatoriesPayload",
 ]
+
+
+# ---------------------------------------------------------------------------
+# Source archive (2026-12-19, owner: "save articles in dataset with date (and
+# wayback link if possible) since they may change"). One row per cited URL,
+# kept beside the seed payloads rather than on every record model, so adding
+# a snapshot never touches a curated record. Built by scripts/archive_sources.py.
+# ---------------------------------------------------------------------------
+
+SOURCE_ARCHIVE_STATUSES: tuple[str, ...] = ("archived", "pending", "failed", "excluded")
+
+
+class SourceArchive(_StrictBase):
+    # Kept as the exact string records cite (HttpUrl would normalise it and
+    # break the join back to source_url).
+    url: str = Field(pattern=r"^https?://\S+$")
+    first_cited_at: Date = Field(
+        description="Earliest captured_at among the records citing this URL: the day the project read it.",
+    )
+    status: Literal["archived", "pending", "failed", "excluded"]
+    wayback_url: Optional[HttpUrl] = Field(
+        default=None,
+        description="A web.archive.org snapshot of the page. Never a fabricated URL: only one the archive returned.",
+    )
+    snapshot_at: Optional[datetime] = Field(
+        default=None, description="When the Internet Archive took the snapshot (its 14-digit timestamp, UTC).",
+    )
+    checked_at: Optional[Date] = None
+    note: Optional[str] = None
+
+    @model_validator(mode="after")
+    def _archived_has_snapshot(self) -> "SourceArchive":
+        if self.status == "archived":
+            if not self.wayback_url or not self.snapshot_at:
+                raise ValueError("archived sources need a wayback_url and snapshot_at")
+            if not str(self.wayback_url).startswith("https://web.archive.org/web/"):
+                raise ValueError("wayback_url must be a web.archive.org snapshot")
+        elif self.wayback_url:
+            raise ValueError("only archived sources carry a wayback_url")
+        return self
+
+
+class SourceArchivePayload(_StrictBase):
+    generated_at: Date
+    sources: list[SourceArchive] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def _unique_urls(self) -> "SourceArchivePayload":
+        urls = [str(s.url) for s in self.sources]
+        if len(urls) != len(set(urls)):
+            raise ValueError("source_archive: duplicate URL")
+        return self
