@@ -32,7 +32,8 @@
     "topline_policy": 0,
     "place_search": 2,
     "plans_rural": 3,
-    "topline_government": 0
+    "topline_government": 0,
+    "federal_compliance": 2
   },
   "tablet": {
     "home_latest": 0,
@@ -66,7 +67,8 @@
     "topline_policy": 0,
     "place_search": 2,
     "plans_rural": 3,
-    "topline_government": 0
+    "topline_government": 0,
+    "federal_compliance": 2
   },
   "desktop": {
     "home_latest": 1,
@@ -100,6 +102,7 @@
     "topline_policy": 0,
     "place_search": 2,
     "plans_rural": 3,
-    "topline_government": 0
+    "topline_government": 0,
+    "federal_compliance": 2
   }
 }

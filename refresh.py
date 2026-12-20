@@ -849,7 +849,7 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
     # A law's own deadlines (BAAJA, 2026-12-18): due by, not announced for.
     for pol in policies:
         for d in pol.deadlines or []:
-            if d.date >= today:
+            if d.date >= today and d.action is None:
                 upcoming.append({
                     "date": d.date.isoformat(), "date_kind": "deadline", "type": "Deadline",
                     "title": f"{d.authority}: {d.title}",
@@ -875,6 +875,13 @@ def _build_home(payloads, today: date, *, full: bool = False) -> dict:
         "toplines": _build_toplines(payloads, today, upcoming),
         "latest": latest if full else picked,
         "upcoming": soon,
+        # Statute text quoted under a Pledge commitment (owner, 2026-12-18).
+        # Carried here so the Pledge tab needn't load policies.json for it.
+        "pledge_law": [
+            {"principle": c.principle, "quote": c.quote, "section": c.section,
+             "policy_id": pol.id, "source_url": str(pol.source_url)}
+            for pol in policies for c in (pol.pledge_counterparts or [])
+        ],
     }
 
 
@@ -937,7 +944,22 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
          and not _is_agreement(p) and p.instrument != "company_plan"),
         key=lambda p: p.date, default=None,
     )
+    # Federal compliance: what a federal law directs agencies to do by a
+    # date, and how many of those steps the agencies have recorded taking.
+    # Same rule as the Federal compliance pane (federalLaws() in app.js).
+    fed_laws = sorted((p for p in policies if p.scope == "federal" and p.deadlines),
+                      key=lambda p: p.date or date.min, reverse=True)
+    fed_steps = [d for p in fed_laws for d in p.deadlines]
+    fed_next = min((d for d in fed_steps if d.action is None and d.date >= today),
+                   key=lambda d: d.date, default=None)
     return {
+        "federal": {
+            "laws": len(fed_laws),
+            "required": len(fed_steps),
+            "taken": sum(d.action is not None for d in fed_steps),
+            "next": ({"date": fed_next.date.isoformat(),
+                      "title": f"{fed_next.authority}: {fed_next.title}"} if fed_next else None),
+        },
         "pledge": {
             "signers": len(sig.signatories),
             "as_of": sig.roster_as_of.isoformat() if sig.roster_as_of else None,
@@ -1151,7 +1173,7 @@ VIEW_GUIDE = {
     "benefits": ("Community agreements", "Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs."),
     "updates": ("Updates", "Dated actions and material changes to published records."),
     "elections": ("Elections", "Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures."),
-    "ratepayer": ("Ratepayer Pledge", "The White House Ratepayer Protection Pledge: its five commitments (quoted), every signatory, and a per-site scorecard."),
+    "ratepayer": ("Ratepayer protection", "The White House Ratepayer Protection Pledge (its five commitments, quoted; every signatory; a per-site scorecard) beside federal law: the actions BAAJA requires of FERC, DOE, EIA and utilities, and which have been taken."),
     "policies": ("Laws and orders", "Federal, state and local laws, bills, executive orders, regulations and rules, by topic."),
     "moratoriums": ("Moratoriums", "Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends."),
     "tariffs": ("Tariffs and rate cases", "Large-load electricity tariff terms, source documents and related rate cases."),
