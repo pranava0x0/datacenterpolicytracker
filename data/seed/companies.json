@@ -62,7 +62,7 @@
       "hq": "San Francisco, CA",
       "dedicated_page_url": "https://www.anthropic.com/news/covering-electricity-price-increases",
       "summary": "Anthropic published its first significant data-center community-impact framework on February 11, 2026 — four standalone commitments covering electricity impacts at the sites where its compute capacity runs: cover 100% of grid-upgrade costs to interconnect Anthropic data centers, procure net-new power generation to match its electricity needs, invest in curtailment systems that cut peak-demand draw, and invest in local communities through jobs creation, water-efficient cooling, and partnerships with local leaders. The framework has no umbrella program name and does not specify dollar amounts, named utility partners, or affected communities. As of May 2026 the framework applies to AWS Project Rainier (New Carlisle IN), an expanded Google Cloud footprint (April 7 2026 Google/Broadcom 3.5 GW expansion), and — newly — xAI's Colossus 1 in Memphis (May 6 2026: Anthropic rented 100% of its ~300 MW / 220K+ GPU capacity), which adds a contested host site (NAACP / SELC notice of intent to sue; on-site gas turbines; paused water-recycling plant) as the immediate first test of the framework's local-community commitments.",
-      "last_reviewed": "2026-05-16",
+      "last_reviewed": "2026-12-20",
       "ratepayer_pledge_signatory": false
     },
     {

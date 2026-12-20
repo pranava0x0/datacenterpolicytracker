@@ -10,8 +10,8 @@
         "date": "2026-11-18",
         "summary": "Fluidstack TX/NY campuses: still no town named in first-party or primary sources (re-checked 2026-11-18); only speculative third-party site guesses (Abernathy TX, Colorado City TX, Somerset NY), not recorded."
       },
-      "last_reviewed": "2026-10-26",
-      "summary": "Infrastructure policy and newsroom checked; four company-wide verbatim commitments added. No new site or delivery evidence."
+      "last_reviewed": "2026-12-20",
+      "summary": "Re-read dedicated page (Feb 11 commitments unchanged) and newsroom (no Nov/Dec infrastructure posts); bumped last_reviewed; Sydney IC3 SuperWest lease lead added."
     },
     "company:brookfield": {
       "last_reviewed": "2026-11-26",
@@ -81,8 +81,8 @@
         "reason": "Dec 8: Régie R-4333-2026 docket (French only) shows the second hearing block under way (Dec 7 transcript A-0059; calendar Dec 7-18, maintained Dec 4); no decision. Held under the English-only rule; unblocks with an English source or a curated session, or once a decision issues after Dec 18."
       },
       "last_check": {
-        "date": "2026-12-19",
-        "summary": "2026-12-19: Régie R-4333-2026 docket (French) lists hearing transcripts through Dec 17 (A-0074) and no decision on the rate; record unchanged (English-only rule); lead updated."
+        "date": "2026-12-20",
+        "summary": "2026-12-20: BNN/CP Dec 15: closing arguments in the hearing's last week; no Régie decision or decision date reported. Unchanged."
       },
       "follow_ups": [
         {
@@ -284,12 +284,18 @@
       "summary": "source_url/project_page_url (datacenters.google/locations/oregon/) live again (200). Page dates the first data center to 2006 (\"Google opens our first data center\"), an opening, not an announcement, so announced_year 2005 left. $7B+ is Oregon-wide; $1.8B/200 jobs left as unverified. Added Claim: $10M Columbia Gorge Energy Impact Fund (Google blog, Nov 19 2026). No new council/water action found since Jan 2026 OPB."
     },
     "site:google-van-buren-mi": {
-      "last_reviewed": "2026-09-30",
-      "summary": "Confirmed May 19, 2026 township tax exemption (50%/15yr + 36-mo construction, $15.4M community payment) via Belleville Area Independent; added to notes. Found but could not directly verify (paywalled/blocked): Wayne Co. Exec Evans' Sept 25 veto of that tax break + expected Oct 1 override vote, and MPSC docket U-22058's Sept 10 decision status (still pending, no order found) -- filed as backlog leads. captured_at bumped.",
+      "last_reviewed": "2026-12-20",
+      "summary": "Re-fetched source_url (200); WXYZ reports the site already under construction (status announced→construction, note added); no new local votes found since Oct 14; Augusta Twp Panattoni lead added.",
       "last_check": {
         "date": "2026-10-15",
         "summary": "Planning Commission approved final site plan 5-1 on Oct 14 (Detroit News via Yahoo); update + response added."
-      }
+      },
+      "follow_ups": [
+        {
+          "due": "2027-03-31",
+          "what": "Google Van Buren: WXYZ says final construction phases affecting Haggerty Road are scheduled for March 2027; check progress"
+        }
+      ]
     },
     "site:google-wilbarger-tx": {
       "last_reviewed": "2026-12-01",
@@ -618,8 +624,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-17",
-        "summary": "2026-12-17: Archuleta: Resolution 2026-47 ran to Dec 15 2026 per a search snippet of the June 16 proceedings; an extension (reported Resolution 26-12-01754, Dec 8, to June 16 2027) appears only in a newsletter aggregator. archuletacounty.gov PDFs sit behind a bot check; no Pagosa Sun story found. Not recorded."
+        "date": "2026-12-20",
+        "summary": "2026-12-20: Archuleta: no source found confirming an extension past Dec 15; Pagosa Sun search page 404. Unresolved."
       },
       "blocked": {
         "date": "2026-12-19",
@@ -802,10 +808,6 @@
     "state:NC": {
       "follow_ups": [
         {
-          "due": "2026-12-19",
-          "what": "nc-ncuc-duke-settlement-2026: fetch NCUC E-7 Sub 1329 order (manual download) and flip to approved"
-        },
-        {
           "due": "2026-12-22",
           "what": "Vance County (vance-county-nc-2026-09): extended again, lapsed or replaced by the UDO amendment after Dec 13? Check WIZS and the commissioners' Dec agenda/minutes."
         },
@@ -823,8 +825,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-17",
-        "summary": "2026-12-17: Vance County: no report after WIZS Nov 16 (30-day extension to Dec 13); WIZS search shows no December story on a further extension, lapse or UDO adoption. Unresolved."
+        "date": "2026-12-20",
+        "summary": "2026-12-20: Vance County: search shows no December report of an extension, lapse or UDO amendment after the Dec 13 expiry; NCUC order still not downloadable. Unresolved."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
