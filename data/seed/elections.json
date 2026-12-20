@@ -4666,7 +4666,7 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Reported race call; certification has not been verified. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
+      "notes": "Reported race call; certification has not been verified. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Kevin Stitt",
         "party": "Republican",
@@ -4685,7 +4685,7 @@
           },
           {
             "statement": "Approved by Governor 05/11/2026",
-            "source_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB2992",
+            "source_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB2992&Session=2600",
             "source_title": "Oklahoma HB2992 — governor approval",
             "captured_at": "2026-11-05"
           }
@@ -4815,7 +4815,7 @@
         "outgoing.statements[1].statement": {
           "value": "Approved by Governor 05/11/2026",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4823,13 +4823,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB2992",
+              "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB2992&Session=2600",
               "title": null,
-              "quote": "Bill Information Home Legislature Home Senate Home House Home LOFT Home Photo Home Legislators Senate Members House Members Find My Legislator Legislation Basic Bill Search Advanced Bill Search Track Bills (LENS) Text of Measures Search Text of Measures Browse",
+              "quote": "Approved by Governor 05/11/2026",
               "published_at": null
             }
           ]

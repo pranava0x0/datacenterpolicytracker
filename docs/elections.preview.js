@@ -338,7 +338,16 @@ function mount(root, data, hooks) {
     if (record.kind === "race") return ["governor", "utility_regulator"].includes(record.level) ? "state" : "local";
     return record.jurisdiction === hooks.stateNames[record.state_code] ? "state" : "local";
   }
-  function render() {
+  // Phones page the directory (it ran ~13 screens at 390px): 10 records,
+  // then "Show more". Resets when the filters change; a record a reader was
+  // sent to always renders.
+  const PHONE_PAGE = 10;
+  const phone = window.matchMedia("(max-width: 700px)");
+  let shown = PHONE_PAGE;
+  let shownKey = "";
+  let forceId = "";
+  phone.addEventListener("change", () => render());
+  function render(focusFrom) {
     const query = search.value.trim().toLocaleLowerCase();
     const filtered = records.filter((record) => {
       if (level && levelOf(record) !== level) return false;
@@ -365,7 +374,29 @@ function mount(root, data, hooks) {
     overview.hidden = Boolean(query || state.value || kind.value || status.value) && !summaryFilter;
     for (const button of totals.querySelectorAll("button")) button.setAttribute("aria-pressed", String(button.dataset.summaryFilter === summaryFilter));
     count.textContent = `${proposals ? proposals + " pause proposals · " : ""}${filtered.length} ${kind.value === "measure" ? "ballot measures" : "records"}`;
-    body.replaceChildren(...filtered.flatMap(summaryRow));
+    const key = [query, state.value, kind.value, status.value, summaryFilter, level].join("|");
+    if (key !== shownKey) { shownKey = key; shown = PHONE_PAGE; }
+    let visible = phone.matches ? Math.min(filtered.length, shown) : filtered.length;
+    const forced = forceId ? filtered.findIndex((record) => record.id === forceId) : -1;
+    if (forced >= visible) visible = forced + 1;
+    const rows = filtered.slice(0, visible).flatMap(summaryRow);
+    if (visible < filtered.length) {
+      const left = filtered.length - visible;
+      const more = el("tr", "election-more");
+      const cell = el("td");
+      cell.colSpan = 2;
+      const btn = el("button", "btn-ghost", `Show ${Math.min(PHONE_PAGE, left)} more of ${left}`);
+      btn.type = "button";
+      btn.addEventListener("click", () => {
+        shown = visible + PHONE_PAGE;
+        render();
+        body.querySelectorAll(".election-row")[visible]?.querySelector(".election-toggle")?.focus();
+      });
+      cell.append(btn);
+      more.append(cell);
+      rows.push(more);
+    }
+    body.replaceChildren(...rows);
     list.replaceChildren(filtered.length ? table : el("p", "election-empty", records.length ? "No matching policies." : "No policy records available."));
   }
   function clear() {
@@ -394,9 +425,11 @@ function mount(root, data, hooks) {
         count.textContent = "Policy record unavailable.";
         return false;
       }
+      forceId = id;
       clear();
       level = "";
       render();
+      forceId = "";
       const row = document.getElementById(`election-${id}`);
       const toggle = row.querySelector(".election-toggle");
       toggle.click();

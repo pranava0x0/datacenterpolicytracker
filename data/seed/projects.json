@@ -631,91 +631,95 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 600000000,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "East Windsor expansion project, on top of the existing campus",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
-              "title": "Data Center Dynamics — QTS East Windsor expansion vote postponed (Apr 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/east-windsor/",
+              "title": "QTS — East Windsor data center page",
+              "quote": "additional $600 million QTS investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "an additional $600 million"
         },
         "claimed_jobs": {
           "value": 400,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "East Windsor expansion project",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "construction",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Construction jobs only; the page gives 5-8 permanent positions separately.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
-              "title": "Data Center Dynamics — QTS East Windsor expansion vote postponed (Apr 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/east-windsor/",
+              "title": "QTS — East Windsor data center page",
+              "quote": "It will support an additional 400 construction jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "an additional 400 construction jobs"
         },
         "power_mw": {
           "value": 70,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "East Windsor campus building specifications",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
-              "title": "Data Center Dynamics — QTS East Windsor expansion vote postponed (Apr 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/east-windsor/",
+              "title": "QTS — East Windsor data center page",
+              "quote": "70 MW+ critical power capacity",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "70 MW+"
         },
         "acreage": {
           "value": 52,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "East Windsor campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/decision-on-qts-planned-expansion-of-data-center-in-east-windsor-new-jersey-postponed/",
-              "title": "Data Center Dynamics — QTS East Windsor expansion vote postponed (Apr 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/east-windsor/",
+              "title": "QTS — East Windsor data center page",
+              "quote": "52-acre campus",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "52-acre campus"
         }
       }
     },
@@ -886,55 +890,75 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Salem Township campus (12 buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://q.com/data-centers/qts-pennsylvania/",
-              "title": null,
-              "quote": null,
+              "url": "https://q.com/data-centers/salem-township/",
+              "title": "QTS — Salem Township data center page",
+              "quote": "This project represents a $10 billion QTS investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$10 billion"
         },
         "acreage": {
           "value": 1700,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Salem Township campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.timesleader.com/news/1736785/salem-twp-planning-commission-tables-data-center-plan-solar-facility-application",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://q.com/data-centers/qts-pennsylvania/",
-              "title": null,
-              "quote": null,
+              "url": "https://q.com/data-centers/salem-township/",
+              "title": "QTS — Salem Township data center page",
+              "quote": "12 data center buildings across approximately 1,700 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 1,700 acres"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Salem Township campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/salem-township/",
+              "title": "QTS — Salem Township data center page",
+              "quote": "nearly 100 permanent jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "nearly 100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "qts-van-wert-oh",
@@ -949,7 +973,7 @@
       "announced_year": 2026,
       "announced_date": "2026-05-29",
       "claimed_investment_usd": 10000000000,
-      "claimed_jobs": 1700,
+      "claimed_jobs": null,
       "notes": "902-acre campus in Van Wert County, northwest Ohio (bordered by Mendon Rd, US-224, and US-30). Up to seven buildings; 500 MW total capacity. AEP partnership for energy supply. First groundbreaking targeted Q4 2026; first building operational Q1 2029. Closed-loop cooling with zero water consumption. QTS funds 100% of energy infrastructure at no cost to existing ratepayers. Community betterment fund covering education, workforce, public safety, and community amenities. $100K donated to Vantage Career Center at announcement. Projected $200M in local tax revenue over 20 years; 1,500+ construction workers and 200 permanent QTS positions. Oct 28 2026: Construction Review Online reported ground broken on Phase 1 with excavation underway; building construction expected to begin in spring 2027. QTS's own Van Wert page does not disclose a power capacity. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.datacenterdynamics.com/en/news/qts-behind-van-wert-ohio-mega-site-acquisition-announces-10-billion-data-center-campus/",
       "source_title": "Data Center Dynamics — QTS announces $10B Van Wert, Ohio data center campus (May 2026)",
@@ -984,43 +1008,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus (seven buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://q.com/data-centers/van-wert/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Van Wert data center page",
+              "quote": "QTS is investing up to $10 billion in Van Wert",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "up to $10 billion"
         },
         "claimed_jobs": {
-          "value": 1700,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Van Wert campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/qts-behind-van-wert-ohio-mega-site-acquisition-announces-10-billion-data-center-campus/",
-              "title": "Data Center Dynamics — QTS announces $10B Van Wert, Ohio data center campus (May 2026)",
+              "url": "https://q.com/data-centers/van-wert/",
+              "title": "QTS — Van Wert data center page",
               "quote": null,
               "published_at": null
             }
@@ -1050,27 +1075,76 @@
         },
         "acreage": {
           "value": 902,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://q.com/data-centers/van-wert/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Van Wert data center page",
+              "quote": "seven data center buildings across approximately 902 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 902 acres"
+        },
+        "construction_jobs": {
+          "value": 1500,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/van-wert/",
+              "title": "QTS — Van Wert data center page",
+              "quote": "more than 1,500 construction jobs during the 5-6 year building phase",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "more than 1,500"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Van Wert campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Stated as 'up to', depending on final design.",
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/van-wert/",
+              "title": "QTS — Van Wert data center page",
+              "quote": "up to 200 full-time QTS positions",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "up to 200 full-time QTS positions"
         }
-      }
+      },
+      "construction_jobs": 1500,
+      "operational_jobs": 200
     },
     {
       "id": "crusoe-cheyenne-wy",
@@ -1425,25 +1499,26 @@
       "field_evidence": {
         "claimed_jobs": {
           "value": 600,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "First phase of the La Porte datacenter",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/microsoft-expands-plans-for-la-porte-indiana-data-center-campus/",
-              "title": "Data Center Dynamics — Microsoft expands La Porte, Indiana data center plans (2026)",
-              "quote": null,
+              "url": "https://local.microsoft.com/blog/microsoft-breaks-ground-on-la-porte-datacenter-project/",
+              "title": "Microsoft — breaks ground on La Porte datacenter project",
+              "quote": "the first phase of the new datacenter is expected to create more than 600 permanent Microsoft jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "more than 600 permanent Microsoft jobs"
         },
         "acreage": {
           "value": 1000.0,
@@ -1519,24 +1594,25 @@
         "claimed_investment_usd": {
           "value": 7000000000,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Microsoft's total investment in Wisconsin (two datacenters)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The source's figure is Microsoft's Wisconsin total across the first datacenter and a second 'of similar size and scale'; it does not say both are in Mount Pleasant.",
           "sources": [
             {
-              "url": "https://news.microsoft.com/source/2024/05/08/microsoft-announces-3-3-billion-investment-in-wisconsin-to-spur-artificial-intelligence-innovation-and-economic-growth/",
-              "title": "Microsoft — Announces $3.3 billion investment in Wisconsin (May 2024; link updated 2026-07-14, original blogs.microsoft.com/on-the-issues URL now 404s)",
-              "quote": null,
+              "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+              "title": "Microsoft — Made in Wisconsin (Sep 18 2025)",
+              "quote": "bringing our total investment in Wisconsin to more than $7 billion",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "more than $7 billion"
         },
         "claimed_jobs": {
           "value": 2300,
@@ -1597,7 +1673,7 @@
       "announced_year": 2026,
       "announced_date": "2026-06-22",
       "claimed_investment_usd": null,
-      "power_mw": 2000.0,
+      "power_mw": 2000,
       "offtaker": "Microsoft",
       "notes": "2 GW AI campus powered by a co-located, behind-the-meter natural gas plant (Chevron's Project Kilby, first power expected 2028, scaling to ~2.67 GW), with Microsoft funding the generation and supporting infrastructure itself. Additional detail (Microsoft's own June 22, 2026 blog post): 6,000+ construction jobs at peak, hundreds of permanent operational jobs; Selective Catalytic Reduction emissions controls; closed-loop cooling to minimize water use; workforce development modeled on the existing San Antonio Datacenter Academy. Microsoft's Noelle Walsh (President, Cloud Operations and Innovation): 'we build where our customers need us, and we build for the long term.' Microsoft's broader Texas giving: $11M cash + $103.3M software/cloud donations to Texas nonprofits (FY2024). Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Oct 1 2026: The Next Web, citing Semafor, reported that a final investment decision on Project Kilby \"could slip from the end of this year to 2027 because of state politics\", after Gov. Abbott's order to stop new environmental permits for data centres; first power is still planned for 2028 (https://thenextweb.com/news/texas-politics-delay-chevron-microsoft-data-centre).",
       "source_url": "https://www.theenergymag.com/news/2026-06-22/microsoft-2-gigawatt-ai-data-center-west-texas-onsite-gas",
@@ -1648,26 +1724,27 @@
           ]
         },
         "power_mw": {
-          "value": 2000.0,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "value": 2000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "New Pecos campus",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Capacity type not stated.",
           "sources": [
             {
-              "url": "https://www.theenergymag.com/news/2026-06-22/microsoft-2-gigawatt-ai-data-center-west-texas-onsite-gas",
-              "title": "TheEnergyMag — Microsoft to build 2GW AI data center in West Texas with onsite gas",
-              "quote": null,
+              "url": "https://blogs.microsoft.com/blog/2026/06/22/powering-the-next-wave-of-ai-expanding-capacity-with-our-new-datacenter-in-pecos/",
+              "title": "Microsoft — expanding capacity with our new datacenter in Pecos (Jun 22 2026)",
+              "quote": "expanding our global datacenter capacity by approximately 2 gigawatts",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 2 gigawatts"
         }
       }
     },
@@ -1883,53 +1960,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 2000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Prineville data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
-              "title": "Meta — Facebook's Prineville data center is growing again (Mar 2021)",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://www.bendsource.com/news/localnews/prineville-wants-more-out-of-its-next-data-center-deal/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf",
+              "title": "Meta — Prineville Data Center info sheet",
+              "quote": "$2B+ Data center investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$2B+"
         },
         "claimed_jobs": {
           "value": 350,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Prineville data center, per its info sheet",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2021/03/facebooks-prineville-data-center-is-growing-again/",
-              "title": "Meta — Facebook's Prineville data center is growing again (Mar 2021)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Prineville-Data-Center.pdf",
+              "title": "Meta — Prineville Data Center info sheet",
+              "quote": "350+ Operational jobs supported",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "350+"
         },
         "acreage": {
           "value": 470,
@@ -2004,48 +2077,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 2000000000,
-          "value_as_stated": "$2B+",
           "status": "supported",
           "basis": "source_review",
-          "scope": "Meta data center investment in Georgia, per the Stanton Springs info sheet",
+          "scope": "Meta Stanton Springs data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
-          "job_category": null,
-          "as_of": "2026-09",
-          "event_date": null,
-          "checked_at": "2026-12-06",
-          "limitation": "Stated as a floor (\"$2B+\") for Georgia; not broken out by building.",
-          "sources": [
-            {
-              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
-              "title": "Meta — Meta Stanton Springs Data Center (info sheet, Sept 2026)",
-              "quote": "$2B+ Data center investment in Georgia",
-              "published_at": null
-            }
-          ]
-        },
-        "claimed_jobs": {
-          "value": 400,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
-          "unit": "jobs",
-          "source_unit": null,
-          "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.myheraldreview.com/free_access/their-water-taps-ran-dry-when-meta-built-next-door/article_977dc88a-b171-4a91-8043-8770ec35d1c5.html",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+              "title": "Meta — Stanton Springs Data Center info sheet",
+              "quote": "$2B+ Data center investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$2B+"
+        },
+        "claimed_jobs": {
+          "value": 400,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Stanton Springs data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Stanton-Springs-Data-Center.pdf",
+              "title": "Meta — Stanton Springs Data Center info sheet",
+              "quote": "400 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "400"
         },
         "power_mw": {
           "value": null,
@@ -3560,7 +3634,7 @@
       "lon": -91.748,
       "status": "construction",
       "announced_year": 2025,
-      "claimed_investment_usd": 1750000000,
+      "claimed_investment_usd": 10000000000,
       "claimed_jobs": 2000,
       "notes": "612-acre campus at Big Cedar Industrial Center (6200 76th Ave SW), southwest Cedar Rapids near the airport. Up to seven data center buildings totaling ~1.4M sq ft; first phase targeting late-2028 commissioning. Reported 1.05 GW total planned capacity. Lead utility partner: Alliant Energy. Canonical reference for QTS's 'ratepayer protection pledge' commitment — QTS pledged to pay 100% of its own energy costs and Alliant CEO Lisa Barton publicly committed to a five-year, zero-percent rate freeze for existing Iowa customers. Investment grew from $750M (Feb 2025) to $1.75B (April 2026). ~8,500 construction workers on-site daily as of April 2026. Nov 1 2026: Epoch AI's directory reports that \"A QTS spokesperson said in July [2025] that the first phase of the project was expected to be completed in late 2026,\" which differs from the late-2028 first-phase target above; Epoch lists buildings 1-3 as externally complete with commissioning ongoing and none yet counted operational.",
       "source_url": "https://www.alliantenergy.com/news/news-center/2025/02/021225-qtsannouncementcr",
@@ -3580,48 +3654,50 @@
       "serving_utility_signatory_id": "alliant-energy",
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 1750000000,
+          "value": 10000000000,
           "status": "supported",
           "basis": "source_review",
-          "scope": "QTS Cedar Rapids campus; anticipated private investment",
+          "scope": "Cedar Rapids campus (up to seven buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The exact cited passage supports this field at the stated site scope.",
+          "checked_at": "2026-12-19",
+          "limitation": "Replaces $1.75B (April 2026 reporting, kept in the record notes). QTS's own page now states a planned $10 billion for the campus; a plan, not spend to date.",
           "sources": [
             {
-              "url": "https://www.thegazette.com/news/data-center-project-pitched-as-win-for-jobs-rates-in-iowa/article_6ba03ef8-81a2-4215-ba6c-d92188174b31.html",
-              "title": null,
-              "quote": "“anticipated private investment has risen to $1.75 billion”",
+              "url": "https://q.com/data-centers/cedar-rapids/",
+              "title": "QTS — Cedar Rapids data center page",
+              "quote": "With a planned $10 billion investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "planned $10 billion"
         },
         "claimed_jobs": {
           "value": 2000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Cedar Rapids campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "QTS states one combined figure for construction and permanent jobs; it gives no split.",
           "sources": [
             {
               "url": "https://q.com/data-centers/cedar-rapids/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Cedar Rapids data center page",
+              "quote": "expected to support over 2,000 high-quality construction and permanent jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "over 2,000 construction and permanent jobs"
         },
         "power_mw": {
           "value": 1050,
@@ -3647,31 +3723,26 @@
         },
         "acreage": {
           "value": 612,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Cedar Rapids campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.alliantenergy.com/news/news-center/2025/02/021225-qtsannouncementcr",
-              "title": "City of Cedar Rapids, Alliant Energy, and QTS Collaborate on New Data Center Campus in Cedar Rapids",
-              "quote": null,
-              "published_at": null
-            },
-            {
               "url": "https://q.com/data-centers/cedar-rapids/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Cedar Rapids data center page",
+              "quote": "The campus will span 612 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "612 acres"
         }
       }
     },
@@ -4391,25 +4462,26 @@
         },
         "power_mw": {
           "value": 1200,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Crusoe's original Abilene campus after its second phase (expected complete end of 2026); the new 900 MW campus is separate",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Capacity type not stated.",
           "sources": [
             {
-              "url": "https://www.crusoe.ai/resources/blog/an-inside-look-at-the-abilene-ai-data-center",
-              "title": "Crusoe — An inside look at the Abilene AI data center (Aug 2025)",
-              "quote": null,
+              "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+              "title": "Crusoe — new 900 MW AI factory campus in Abilene",
+              "quote": "bring total campus capacity to 1.2 GW",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "1.2 GW"
         }
       }
     },
@@ -4582,7 +4654,7 @@
       "status": "construction",
       "announced_year": 2026,
       "claimed_investment_usd": 1000000000,
-      "claimed_jobs": 1000,
+      "claimed_jobs": null,
       "notes": "340-acre site at Fair Oaks Innovation Park in east Tulsa. Meta's first Oklahoma data center / 28th US site. ~1,000 peak construction workers, ~100 operational FTEs. $62.5M PILOT over 25 years (85% property-tax abatement). $25M+ committed for local road/water infrastructure; $3M in community grants. Apr 2026 (Oklahoma Department of Commerce): Meta worked with the Public Service Company of Oklahoma (PSO) on its energy needs and will make an annual contribution to PSO's Light a Life bill-assistance program.",
       "source_url": "https://datacenters.atmeta.com/2026/04/hello-tulsa/",
       "source_title": "Meta Data Centers — Hello, Tulsa! (Apr 2026)",
@@ -4638,43 +4710,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Tulsa data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2026/04/hello-tulsa/",
-              "title": "Meta Data Centers — Hello, Tulsa! (Apr 2026)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Tulsa-Data-Center.pdf",
+              "title": "Meta — Tulsa Data Center info sheet",
+              "quote": "$1B+ Data center investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1B+"
         },
         "claimed_jobs": {
-          "value": 1000,
+          "value": null,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Meta Tulsa data center",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs.",
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2026/04/hello-tulsa/",
-              "title": "Meta Data Centers — Hello, Tulsa! (Apr 2026)",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Tulsa-Data-Center.pdf",
+              "title": "Meta — Tulsa Data Center info sheet",
               "quote": null,
               "published_at": null
             }
@@ -4701,8 +4774,32 @@
               "published_at": null
             }
           ]
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Tulsa data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Tulsa-Data-Center.pdf",
+              "title": "Meta — Tulsa Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-beaver-dam-wi",
@@ -4716,7 +4813,7 @@
       "status": "construction",
       "announced_year": 2025,
       "claimed_investment_usd": 1000000000,
-      "claimed_jobs": 1000,
+      "claimed_jobs": null,
       "notes": "700,000 sq ft AI-optimized campus in Alliant Energy's Beaver Dam Commerce Park. Up to 220 MW per Alliant service contract; Meta is underwriting ~$200M in energy infrastructure (substations, network upgrades). Wisconsin PSC approved rates in April 2026 with criticism that future ratepayers may be exposed. Dry-cooled; commits to restoring 570 acres of adjacent wetland/prairie habitat. Meta's announcement page also cites over 100 operational jobs and says Meta planned to launch its Data Center Community Action Grants program in Beaver Dam in fall 2026. Numeric source check, November 28, 2026: power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://datacenters.atmeta.com/2025/11/hello-beaver-dam/",
       "source_title": "Meta Data Centers — Hello, Beaver Dam! (Nov 2025)",
@@ -4732,43 +4829,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Beaver Dam data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2025/11/hello-beaver-dam/",
-              "title": "Meta Data Centers — Hello, Beaver Dam! (Nov 2025)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Beaver-Dam-Data-Center.pdf",
+              "title": "Meta — Beaver Dam Data Center info sheet",
+              "quote": "$1B+ Data center investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1B+"
         },
         "claimed_jobs": {
-          "value": 1000,
+          "value": null,
           "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Meta Beaver Dam data center",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs.",
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2025/11/hello-beaver-dam/",
-              "title": "Meta Data Centers — Hello, Beaver Dam! (Nov 2025)",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Beaver-Dam-Data-Center.pdf",
+              "title": "Meta — Beaver Dam Data Center info sheet",
               "quote": null,
               "published_at": null
             }
@@ -4795,8 +4893,56 @@
               "published_at": null
             }
           ]
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Beaver Dam data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Beaver-Dam-Data-Center.pdf",
+              "title": "Meta — Beaver Dam Data Center info sheet",
+              "quote": "100+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "100+"
+        },
+        "construction_jobs": {
+          "value": 1000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Beaver Dam Data Center",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/2025/11/hello-beaver-dam/",
+              "title": "Meta — Hello, Beaver Dam (Nov 2025)",
+              "quote": "approximately 1,000 construction jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "approximately 1,000 construction jobs"
         }
-      }
+      },
+      "operational_jobs": 100,
+      "construction_jobs": 1000
     },
     {
       "id": "google-lagrange-ga",
@@ -5512,7 +5658,7 @@
       "status": "construction",
       "announced_year": 2025,
       "claimed_investment_usd": 6000000000,
-      "claimed_jobs": 2100,
+      "claimed_jobs": null,
       "notes": "193-acre QTS campus; QTS's project page says it expects to build five data center buildings, with first-phase buildings of 579K–592K sq ft and Buildings 1–3 under construction (page checked 2026-11-16). Topping-out ceremony April 18, 2026 with ~2,000 peak construction workers; ~100 permanent operational FTEs. Closed-loop zero-water cooling. QTS publicly commits no impact on local utility rates per its Ratepayer Protection Pledge. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.utahbusiness.com/press-releases/2026/04/20/layton-construction-qts-data-centers-campus-eagle-mountain/",
       "source_title": "Utah Business — QTS Eagle Mountain topping out (Apr 20 2026)",
@@ -5528,43 +5674,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 6000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://q.com/data-centers/eagle-mountain/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "This project represents a $6 billion QTS investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$6 billion"
         },
         "claimed_jobs": {
-          "value": 2100,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs.",
           "sources": [
             {
-              "url": "https://www.utahbusiness.com/press-releases/2026/04/20/layton-construction-qts-data-centers-campus-eagle-mountain/",
-              "title": "Utah Business — QTS Eagle Mountain topping out (Apr 20 2026)",
+              "url": "https://q.com/data-centers/eagle-mountain/",
+              "title": "QTS — Eagle Mountain data center page",
               "quote": null,
               "published_at": null
             }
@@ -5572,27 +5719,76 @@
         },
         "acreage": {
           "value": 193,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus, first phase",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "First phase only; the page plans expansion over the next 5 years.",
           "sources": [
             {
               "url": "https://q.com/data-centers/eagle-mountain/",
-              "title": null,
-              "quote": null,
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "five data center buildings across approximately 193 acres",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "approximately 193 acres"
+        },
+        "construction_jobs": {
+          "value": 2000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/eagle-mountain/",
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "more than 2,000 construction jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "more than 2,000"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Eagle Mountain campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Includes QTS, tenant and contractor roles.",
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/eagle-mountain/",
+              "title": "QTS — Eagle Mountain data center page",
+              "quote": "around 100 permanent positions",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "around 100 permanent positions"
         }
-      }
+      },
+      "construction_jobs": 2000,
+      "operational_jobs": 100
     },
     {
       "id": "qts-york-county-sc",
@@ -5606,7 +5802,7 @@
       "status": "construction",
       "announced_year": 2023,
       "claimed_investment_usd": 8000000000,
-      "claimed_jobs": 1100,
+      "claimed_jobs": null,
       "notes": "$8B QTS campus on Hands Mill Hwy / Campbell Rd. ~9 buildings approved with future expansion under evaluation. ~200 permanent jobs / ~1,000 peak construction. $40M in projected tax revenue earmarked for local schools, $16M for York County. May 12, 2026 community Q&A at Oakridge Elementary School amid growing residential opposition. Nov 16 2026: QTS's York County page says the current project is 9 buildings, 2 of them under construction and none completed or operational, and estimates around 1,000 construction jobs and around 100 permanent jobs (the ~200 permanent figure above is from earlier coverage). Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://www.postandcourier.com/york-county/news/qts-data-centers-clover-york-utilities-noise/article_b786fc3b-6416-4e0d-9414-a8f0add5facb.html",
       "source_title": "Post and Courier — QTS meets with York County residents about $8B plant (May 2026)",
@@ -5629,61 +5825,98 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 8000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "York County currently approved campus (9 buildings)",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.postandcourier.com/york-county/news/qts-data-centers-clover-york-utilities-noise/article_b786fc3b-6416-4e0d-9414-a8f0add5facb.html",
-              "title": "Post and Courier — QTS meets with York County residents about $8B plant (May 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/york/",
+              "title": "QTS — York County data center page",
+              "quote": "a QTS investment of $8 billion",
               "published_at": null
-            },
+            }
+          ],
+          "value_as_stated": "$8 billion"
+        },
+        "claimed_jobs": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "York County campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the page's construction jobs to its permanent jobs. The source gives them separately; recorded in construction_jobs and operational_jobs.",
+          "sources": [
             {
               "url": "https://q.com/data-centers/york/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://www.postandcourier.com/york-county/news/qts-data-center-york-county-community-meeting/article_fb2c12f3-d1a8-41eb-bd58-d89d8dfb92d5.html",
-              "title": null,
+              "title": "QTS — York County data center page",
               "quote": null,
               "published_at": null
             }
           ]
         },
-        "claimed_jobs": {
-          "value": 1100,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+        "construction_jobs": {
+          "value": 1000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "York County campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "construction",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.postandcourier.com/york-county/news/qts-data-centers-clover-york-utilities-noise/article_b786fc3b-6416-4e0d-9414-a8f0add5facb.html",
-              "title": "Post and Courier — QTS meets with York County residents about $8B plant (May 2026)",
-              "quote": null,
+              "url": "https://q.com/data-centers/york/",
+              "title": "QTS — York County data center page",
+              "quote": "around 1,000 construction jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "around 1,000"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "York County campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "The same page's summary table lists Permanent Jobs 200; the text says 100 QTS roles only.",
+          "sources": [
+            {
+              "url": "https://q.com/data-centers/york/",
+              "title": "QTS — York County data center page",
+              "quote": "around 100 permanent jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "around 100 permanent jobs"
         }
-      }
+      },
+      "construction_jobs": 1000,
+      "operational_jobs": 100
     },
     {
       "id": "crusoe-sweetwater-tx",
@@ -6561,25 +6794,26 @@
         },
         "power_mw": {
           "value": 1200,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Stargate data center, Milam County",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Capacity type not stated.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/openai-stargates-milam-texas-freebird-data-center-to-span-548950-sq-ft-in-first-phase/",
-              "title": "Data Center Dynamics — OpenAI Stargate's Milam, Texas, 'Freebird' data center to span 548,950 sq ft in first phase",
-              "quote": null,
+              "url": "https://sbenergy.com/sb-energy-openai-stargate-data-center-texas/",
+              "title": "SB Energy — partnership with OpenAI on Stargate Milam County",
+              "quote": "the previously announced 1.2 GW Stargate data center in Milam County, Texas",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "1.2 GW"
         }
       }
     },
@@ -6595,7 +6829,7 @@
       "status": "construction",
       "announced_year": 2026,
       "claimed_investment_usd": 10000000000,
-      "claimed_jobs": 4300,
+      "claimed_jobs": null,
       "notes": "Broke ground Feb 11, 2026; Meta's second Indiana site (after New Carlisle is AWS, not Meta — Lebanon is Meta's first solo IN campus). $10B+ AI-optimized site, online late 2027 / early 2028. ~4,000 peak construction + 300 operational FTEs. Meta committed $120M for local water infrastructure and $45M for public roads. Meta's announcement also commits $1 million each year for 20 years to the Boone REMC Community Fund for energy bill assistance. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
       "source_title": "Meta — Lebanon Indiana data center marks milestone AI investment (Feb 11 2026)",
@@ -6612,43 +6846,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Lebanon, Indiana campus plus surrounding community",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "Meta's wording includes investment in the surrounding community.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
-              "title": "Meta — Lebanon Indiana data center marks milestone AI investment (Feb 11 2026)",
-              "quote": null,
+              "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+              "quote": "an investment of over $10 billion in data center infrastructure and the surrounding community",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "over $10 billion"
         },
         "claimed_jobs": {
-          "value": 4300,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Lebanon campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed 4,300: it added 4,000+ peak construction jobs to ~300 operational jobs. The source gives them separately; recorded in construction_jobs and operational_jobs.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
-              "title": "Meta — Lebanon Indiana data center marks milestone AI investment (Feb 11 2026)",
+              "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
               "quote": null,
               "published_at": null
             }
@@ -6656,28 +6891,76 @@
         },
         "power_mw": {
           "value": 1000,
-          "status": "unverified",
+          "status": "supported",
           "basis": "source_review",
-          "scope": "Meta Lebanon site; published capacity; converted GW to MW",
+          "scope": "Lebanon campus",
           "unit": "MW",
-          "source_unit": "GW",
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-29",
-          "limitation": "Meta newsroom page fetched; no exact capacity excerpt captured for the saved 1,000 MW. Unresolved pending primary-context evidence.",
+          "checked_at": "2026-12-19",
+          "limitation": "Capacity type not stated.",
           "sources": [
             {
               "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
-              "title": "Meta — Lebanon Indiana data center marks milestone AI investment (Feb 11 2026)",
-              "quote": "“designed to deliver 1GW of capacity”",
+              "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+              "quote": "designed to deliver 1GW of capacity once operational",
               "published_at": null
             }
           ],
-          "value_as_stated": null
+          "value_as_stated": "1GW"
+        },
+        "construction_jobs": {
+          "value": 4000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Lebanon campus at peak of construction",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+              "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+              "quote": "more than 4,000 construction jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "more than 4,000 construction jobs at the peak of construction"
+        },
+        "operational_jobs": {
+          "value": 300,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Lebanon campus",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+              "title": "Meta — new data center in Lebanon, Indiana (Feb 2026)",
+              "quote": "approximately 300 operational jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "approximately 300 operational jobs"
         }
-      }
+      },
+      "construction_jobs": 4000,
+      "operational_jobs": 300
     },
     {
       "id": "meta-el-paso-tx",
@@ -6691,7 +6974,7 @@
       "status": "construction",
       "announced_year": 2024,
       "claimed_investment_usd": 10000000000,
-      "claimed_jobs": 4300,
+      "claimed_jobs": null,
       "notes": "Originally announced 2024 at $1.5B; expanded March 26 2026 to a $10B / 1 GW AI-optimized campus. Liquid-cooled closed-loop; Meta to restore 200% of water consumed. ~366 MW backup via 813 small gas-fired generators (controversial — emits CO/NOx). Online 2028. On July 28, 2026 Meta announced a ~$14B joint-venture FINANCING structure with BlackRock for this same site (BlackRock funds hold 80%, contributing ~$4.9B cash; Meta holds 20%, contributing ~$2.3B in land/construction-in-progress assets and receiving a ~$1B one-time distribution; $12.5B in debt financing funded by BlackRock's investment) — kept out of claimed_investment_usd since it describes deal/financing structure, not a revised campus capex figure; the $10B campus estimate stands until a source revises the build cost itself. 4,000+ construction jobs at peak, 300 operational jobs, 2,300+ workers already onsite as of the JV announcement. Numeric source check, November 28, 2026: jobs, power capacity not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
       "source_title": "Meta Newsroom — Meta Announces New Venture With BlackRock To Develop Data Center in El Paso (Jul 28 2026)",
@@ -6719,78 +7002,97 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "El Paso Data Center",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
-              "title": "Meta Newsroom — Meta Announces New Venture With BlackRock To Develop Data Center in El Paso (Jul 28 2026)",
-              "quote": null,
-              "published_at": null
-            },
-            {
               "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
-              "title": null,
-              "quote": null,
+              "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+              "quote": "We are increasing our investment in El Paso to more than $10 billion",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "more than $10 billion"
         },
         "claimed_jobs": {
-          "value": 4300,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "El Paso Data Center",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed 4,300: it added 'over 4,000 construction workers ... onsite at the peak of construction' to 'more than 300 jobs at the data center once completed'. The source gives the two separately; peak headcount is not a job total. Operational figure recorded in operational_jobs.",
           "sources": [
             {
-              "url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
-              "title": "Meta Newsroom — Meta Announces New Venture With BlackRock To Develop Data Center in El Paso (Jul 28 2026)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+              "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+              "quote": "will now support more than 300 jobs at the data center once completed",
               "published_at": null
             }
           ]
         },
         "power_mw": {
           "value": 1000,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "El Paso Data Center; Meta's other release calls it 1 gigawatt of compute capacity",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-29",
-          "limitation": "Meta newsroom page fetched; no exact capacity excerpt captured for the saved 1,000 MW. Unresolved pending primary-context evidence.",
+          "checked_at": "2026-12-19",
+          "limitation": "Capacity type not stated on this page (Meta's 2026-07 release says compute capacity).",
           "sources": [
             {
-              "url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
-              "title": "Meta Newsroom — Meta Announces New Venture With BlackRock To Develop Data Center in El Paso (Jul 28 2026)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+              "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+              "quote": "the El Paso Data Center will grow to 1 gigawatt",
               "published_at": null
             }
           ],
-          "value_as_stated": null
+          "value_as_stated": "1 gigawatt"
+        },
+        "operational_jobs": {
+          "value": 300,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "El Paso Data Center once completed",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+              "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+              "quote": "will now support more than 300 jobs at the data center once completed",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "more than 300"
         }
-      }
+      },
+      "operational_jobs": 300
     },
     {
       "id": "google-chesterfield-va",
@@ -7177,47 +7479,48 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 10000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Richmond County campus",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "event_date": "2025-06-04",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.wunc.org/environment/2026-09-16/richmond-county-amazon-data-center-air-pollution",
-              "title": null,
-              "quote": null,
+              "url": "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
+              "title": "NC Governor — Amazon plans to invest $10 billion (Jun 4 2025)",
+              "quote": "Amazon is planning to invest $10 billion to launch a new high-tech cloud computing and artificial intelligence (AI) innovation campus in Richmond County",
               "published_at": null
             }
           ]
         },
         "claimed_jobs": {
           "value": 500,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Richmond County campus",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "event_date": "2025-06-04",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/amazon-breaks-ground-on-10bn-data-center-complex-in-richmond-county-north-carolina/",
-              "title": "Data Center Dynamics — Amazon breaks ground on $10bn Richmond County NC complex",
-              "quote": null,
+              "url": "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
+              "title": "NC Governor — Amazon plans to invest $10 billion (Jun 4 2025)",
+              "quote": "creating at least 500 new high-paying, high-tech jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "at least 500"
         },
         "acreage": {
           "value": 800,
@@ -9265,8 +9568,8 @@
       "lon": -86.2594,
       "status": "construction",
       "announced_year": 2024,
-      "claimed_investment_usd": 1500000000,
-      "claimed_jobs": 1100,
+      "claimed_investment_usd": 800000000,
+      "claimed_jobs": null,
       "notes": "715,000 sq ft initial building off I-65, across from Hyundai's Alabama plant. Investment expanded from $800M (May 2024 announcement) to $1.5B (September 2025) when Meta added two more buildings, targeting 1.3M sq ft total. AI-optimized campus powered by 100% Alabama renewable energy (227 MW PPA). 100+ operational jobs; 1,000+ peak construction workers. First phase targeted for commissioning late 2026. Expansion source (2026-11-19): Alabama Reporter (Sept 24, 2025) reports Meta plans to invest in two new buildings, bringing its total Montgomery-area investment to more than $1.5 billion and the footprint to nearly 1.3 million square feet; the Montgomery Chamber of Commerce cited more than 1,500 skilled trade workers at peak construction, and the Department of Commerce and Meta expect more than 100 jobs once constructed (https://www.alreporter.com/2025/09/24/meta-to-expand-montgomery-data-center-upping-local-investments-to-1-5-billion). Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
       "source_title": "Governor Ivey Announces Meta Plans to Build $800 Million Data Center in Montgomery (May 2024)",
@@ -9281,50 +9584,75 @@
       },
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "value": 800000000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Montgomery data center",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "event_date": "2024-05-01",
+          "checked_at": "2026-12-19",
+          "limitation": "Corrected from $1.5B, which the same release gives for Meta's separate Huntsville campus.",
           "sources": [
             {
               "url": "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
-              "title": "Governor Ivey Announces Meta Plans to Build $800 Million Data Center in Montgomery (May 2024)",
+              "title": "Alabama Governor — Meta plans $800 million data center in Montgomery (May 2024)",
+              "quote": "Meta Platforms plans to open an $800 million data center in Alabama's capital city",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "$800 million"
+        },
+        "claimed_jobs": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Montgomery data center",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Removed 1,100: the release gives 100 operational jobs; no source for a larger total was found. Recorded in operational_jobs.",
+          "sources": [
+            {
+              "url": "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
+              "title": "Alabama Governor — Meta plans $800 million data center in Montgomery (May 2024)",
               "quote": null,
               "published_at": null
             }
           ]
         },
-        "claimed_jobs": {
-          "value": 1100,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Montgomery data center",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://governor.alabama.gov/newsroom/2024/05/governor-ivey-announces-meta-plans-to-build-800-million-next-generation-data-center-in-montgomery/",
-              "title": "Governor Ivey Announces Meta Plans to Build $800 Million Data Center in Montgomery (May 2024)",
-              "quote": null,
+              "title": "Alabama Governor — Meta plans $800 million data center in Montgomery (May 2024)",
+              "quote": "will support 100 operational jobs",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "100 operational jobs"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "google-botetourt-va",
@@ -9935,59 +10263,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Huntsville data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/us-locations/",
-              "title": "Meta Data Centers — United States",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/huntsville-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf",
+              "title": "Meta — Huntsville Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in Huntsville, Alabama",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
         },
         "claimed_jobs": {
           "value": 300,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Huntsville data center, per its info sheet",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/us-locations/",
-              "title": "Meta Data Centers — United States",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/huntsville-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Huntsville-Data-Center.pdf",
+              "title": "Meta — Huntsville Data Center info sheet",
+              "quote": "300+ Operational jobs supported",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "300+"
         }
       }
     },
@@ -10195,7 +10513,7 @@
       "announced_year": 2022,
       "announced_date": "2022-02-16",
       "claimed_investment_usd": 1200000000,
-      "claimed_jobs": 1700,
+      "claimed_jobs": null,
       "notes": "Meta's 15th US data center (19th globally). 960,000 sq ft; ~100 operational + 1,200 peak construction jobs. Powered via a new Idaho Power green tariff for 100% renewable energy; designed to be 80%+ more water efficient with outside-air cooling ~50% of the year. Meta also funded a ~$50M city-owned water and sewer system for Kuna. Broke ground Sept 2022. Sept 3 2026: Meta announced the Kuna Data Center is 'online and operational'; investment now 'more than $1.2 billion' with 1,600 skilled-trade workers at peak construction (operational headcount not restated, so claimed_jobs = 1,600 construction + the ~100 ops figure from the 2022 announcement). Meta now says it invested more than $100M (earlier reporting: ~$50M) in the new Kuna water and wastewater system, built with capacity for future growth; the campus uses closed-loop liquid cooling with zero water for the majority of the year; three Meta-supported projects are adding 645 MW of new renewable energy in Ada County (supply, not site load); a new $200K grant to the Kuna School District, $1.5M+ to date to Ada County schools and nonprofits, and the Alta Harris Creek Boise River side-channel project expected to return ~149M gal/yr to the watershed. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
       "source_title": "Meta Data Centers — Kuna, we are online (Sept 2026)",
@@ -10215,47 +10533,72 @@
           "value": 1200000000,
           "status": "supported",
           "basis": "source_review",
-          "scope": "Meta Kuna site; USD; lower bound",
+          "scope": "Meta Kuna data center, per its own info sheet",
           "unit": "USD",
           "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The exact cited passage supports this field at the stated site scope.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2026/09/kuna-we-are-online/",
-              "title": null,
-              "quote": "“investment of more than $1.2 billion in Kuna”",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+              "title": "Meta — Kuna Data Center info sheet",
+              "quote": "$1.2B+ Data center investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B+"
         },
         "claimed_jobs": {
-          "value": 1700,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Meta Kuna data center",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs.",
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2022/02/hello-kuna/",
-              "title": "Meta Data Centers — Hello Kuna! (Feb 16 2022)",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+              "title": "Meta — Kuna Data Center info sheet",
               "quote": null,
               "published_at": null
             }
           ]
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Kuna data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Kuna-Data-Center.pdf",
+              "title": "Meta — Kuna Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-eagle-mountain-ut",
@@ -10268,8 +10611,8 @@
       "lon": -112.0069,
       "status": "operational",
       "announced_year": 2018,
-      "claimed_investment_usd": 3000000000,
-      "claimed_jobs": 1500,
+      "claimed_investment_usd": 1500000000,
+      "claimed_jobs": null,
       "notes": "Cedar Valley campus, ~2.4M sq ft, online since 2021. $1B+ Utah investment; 200+ operational jobs and 1,250 peak daily construction workers. Powered by 100% renewable energy via 800MW+ of new Rocky Mountain Power solar across nine projects; 2020 Provo River water restoration partnership with Trout Unlimited. ~$2M in community investment since 2018, including ~$1M COVID-19 relief. Sept 14 2026: Meta announced the campus 'is growing' — investment in Utah (Eagle Mountain is Meta's only Utah data center) rising to more than $3B, with 1,200+ construction workers at peak and 300+ jobs at the data center once completed (claimed_jobs = 1,500 combined); new buildings will use closed-loop liquid cooling with dry cooling (no operational cooling water). Announced alongside: a $450K grant for the Walden Park Astronomy Park (total city contribution $700K), $600K to buy three acres for a future Lake Mountain School District elementary school, $1.5M to the Lake Mountain Education Foundation plus $50K/yr, $4.85M to date to the city's Affordable Housing Fund (66 families), $50M+ in local road/water infrastructure, $6.2M+ to local schools and organizations, Hobble Creek + Provo River restoration (726M+ gal/yr), and 1.7 GW+ of Meta-supported clean energy across 13 Utah sites (a supply figure, not site load). Meta states it pays 'the full costs of our data centers' energy use so other consumers aren't negatively impacted' — no ratepayer assessment attached because the site predates the pledge. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://datacenters.atmeta.com/2021/07/utah-county-we-are-online/",
       "source_title": "Meta Data Centers — Utah County, We Are Online! (Jul 2021)",
@@ -10296,50 +10639,75 @@
       ],
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 3000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "value": 1500000000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Eagle Mountain data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.utahbusiness.com/industry/2026/09/14/meta-boosts-eagle-mountain-investment-3-billion-utah-data-center/",
-              "title": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+              "title": "Meta — Eagle Mountain Data Center info sheet",
+              "quote": "$1.5B+ Data center investment",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "$1.5B+"
+        },
+        "claimed_jobs": {
+          "value": null,
+          "status": "unverified",
+          "basis": "source_review",
+          "scope": "Meta Eagle Mountain data center",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs.",
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+              "title": "Meta — Eagle Mountain Data Center info sheet",
               "quote": null,
               "published_at": null
             }
           ]
         },
-        "claimed_jobs": {
-          "value": 1500,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+        "operational_jobs": {
+          "value": 300,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Eagle Mountain data center, per its info sheet",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2021/07/utah-county-we-are-online/",
-              "title": "Meta Data Centers — Utah County, We Are Online! (Jul 2021)",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Eagle-Mountain-Data-Center.pdf",
+              "title": "Meta — Eagle Mountain Data Center info sheet",
+              "quote": "300+ Operational jobs supported",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "300+"
         }
-      }
+      },
+      "operational_jobs": 300
     },
     {
       "id": "meta-los-lunas-nm",
@@ -10352,8 +10720,8 @@
       "lon": -106.7334,
       "status": "operational",
       "announced_year": 2016,
-      "claimed_investment_usd": 2000000000,
-      "claimed_jobs": 1500,
+      "claimed_investment_usd": 2500000000,
+      "claimed_jobs": null,
       "notes": "Broke ground in 2016 and went online in 2018. Meta’s October 2021 expansion announcement described nearly $2B in campus investment, more than 400 operational jobs and 1,100 workers at peak construction. The 1,500 combined job count comprises those different job categories, not 1,500 permanent roles. That announcement also set a goal to restore 200% of site water consumption into New Mexico watersheds, named 190MW and 50MW solar projects, and reported over $2.3M in grants and donations since 2017. The current Los Lunas fact sheet, retrieved November 28, 2026, reports $2.5B+ in data center investment across New Mexico, 400+ operational jobs, 1,100 skilled trade workers at peak construction, 250+ local grants and sponsorships since 2019, and $6.2M+ in funding to Valencia County-area schools and nonprofits. The statewide investment total is not assigned as campus capex. Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
       "source_title": "Meta — Los Lunas Data Center fact sheet",
@@ -10368,51 +10736,75 @@
       },
       "field_evidence": {
         "claimed_jobs": {
-          "value": 1500,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Meta Los Lunas data center",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed a combined figure: it added the info sheet's skilled trade workers on site at peak construction to its operational jobs. The source gives them separately; operational jobs are recorded in operational_jobs.",
           "sources": [
             {
               "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
-              "title": "Meta — Los Lunas Data Center fact sheet",
+              "title": "Meta — Los Lunas Data Center info sheet",
               "quote": null,
               "published_at": null
             }
           ]
         },
         "claimed_investment_usd": {
-          "value": 2000000000,
+          "value": 2500000000,
           "status": "supported",
           "basis": "source_review",
-          "scope": "Los Lunas Data Center once the two-building expansion is completed",
+          "scope": "Meta Los Lunas data center, per its own info sheet",
           "unit": "USD",
           "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "Stated as \"nearly $2 billion\"; rounded to $2 billion and is a planned total, not spend to date.",
-          "value_as_stated": "nearly $2 billion",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2021/10/hello-again-los-lunas/",
-              "title": "Meta — Hello again, Los Lunas",
-              "quote": "the nearly 3.8 million-square-foot data center will represent an investment of nearly $2 billion",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+              "title": "Meta — Los Lunas Data Center info sheet",
+              "quote": "$2.5B+ Data center investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$2.5B+"
+        },
+        "operational_jobs": {
+          "value": 400,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Los Lunas data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Los-Lunas-Data-Center.pdf",
+              "title": "Meta — Los Lunas Data Center info sheet",
+              "quote": "400+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "400+"
         }
-      }
+      },
+      "operational_jobs": 400
     },
     {
       "id": "meta-sarpy-ne",
@@ -10441,47 +10833,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 2500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Sarpy data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf",
               "title": "Meta — Sarpy Data Center info sheet",
-              "quote": null,
+              "quote": "$2.5B+ Data center investment in Nebraska",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$2.5B+"
         },
         "claimed_jobs": {
           "value": 300,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Sarpy data center, per its info sheet",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/sarpy-data-center-info-sheet/",
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Sarpy-Data-Center.pdf",
               "title": "Meta — Sarpy Data Center info sheet",
-              "quote": null,
+              "quote": "300+ Operational jobs supported",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "300+"
         }
       }
     },
@@ -11445,25 +11839,26 @@
         },
         "claimed_jobs": {
           "value": 300,
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Campus outside Boling, Wharton County",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This figure remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/aws-files-for-12bn-data-center-campus-outside-houston-texas/",
-              "title": "Data Center Dynamics — AWS files for $1.2bn data center campus outside Houston, Texas",
-              "quote": null,
+              "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
+              "title": "Amazon — how we're building responsibly in Wharton County, Texas",
+              "quote": "expected to support at least 300 full-time positions",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "at least 300 full-time positions"
         },
         "acreage": {
           "value": 2700,
@@ -11625,47 +12020,49 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1200000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Temple data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://kdhnews.com/news/region/first-ai-optimized-meta-data-center-in-nation-opens-in-temple-tx/article_fd6cd4ad-d6a5-52cf-bf85-86199550c88d.html",
-              "title": "Killeen Daily Herald -- First AI-optimized Meta data center in nation opens in Temple TX",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf",
+              "title": "Meta — Temple Data Center info sheet",
+              "quote": "$1.2B Data center investment",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B"
         },
         "claimed_jobs": {
           "value": 100,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs once completed at the Meta Temple data center, per its info sheet",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
-          "job_category": null,
+          "job_category": "operational",
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units, job category and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://kdhnews.com/news/region/first-ai-optimized-meta-data-center-in-nation-opens-in-temple-tx/article_fd6cd4ad-d6a5-52cf-bf85-86199550c88d.html",
-              "title": "Killeen Daily Herald -- First AI-optimized Meta data center in nation opens in Temple TX",
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Temple-Data-Center.pdf",
+              "title": "Meta — Temple Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "~100"
         },
         "power_mw": {
           "value": 198,
@@ -13296,7 +13693,7 @@
       "announced_year": 2026,
       "announced_date": "2026-10-13",
       "claimed_investment_usd": 15000000000,
-      "claimed_jobs": 2400,
+      "claimed_jobs": null,
       "acreage": 2900.0,
       "offtaker": "Meta",
       "notes": "Meta subsidiary Chrisham LLC is purchasing roughly 2,900 acres in unincorporated Mason County, near Maysville, for a hyperscale data center campus. On Oct 13, 2026 the Mason County Fiscal Court approved the development agreement. County Judge-Executive Owen McNeill cited an initial $15 billion investment, 2,000 construction and trades jobs and a guaranteed minimum of 400 long-term jobs; the county attorney described about $10 billion per phase. Coordinates are Maysville's, not the parcel's (WVXU, WKYT). Numeric source check, November 28, 2026: jobs not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
@@ -13318,49 +13715,44 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 15000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Mason County data center, initial investment",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "Stated by Mason County Judge Executive Owen McNeill at the fiscal court vote, as reported by WVXU; not found on a Meta page.",
           "sources": [
             {
               "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
-              "title": "WVXU — Meta to build data center outside Maysville, Kentucky",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://www.wkyt.com/2026/10/14/mason-county-approves-hyperscale-data-center-deal-with-meta/",
-              "title": null,
-              "quote": null,
+              "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
+              "quote": "Initial investment will be $15 billion",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "Initial investment will be $15 billion"
         },
         "claimed_jobs": {
-          "value": 2400,
+          "value": null,
           "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "basis": "source_review",
+          "scope": "Mason County data center",
           "unit": "jobs",
-          "source_unit": null,
+          "source_unit": "jobs",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number was not found in the source text checked. Scope, units and date remain unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "Removed 2,400: it added 2,000 construction and 400 minimum permanent jobs. Recorded separately.",
           "sources": [
             {
               "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
-              "title": "WVXU — Meta to build data center outside Maysville, Kentucky",
+              "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
               "quote": null,
               "published_at": null
             }
@@ -13387,8 +13779,56 @@
               "published_at": null
             }
           ]
+        },
+        "construction_jobs": {
+          "value": 2000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Mason County data center",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "construction",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Stated by Mason County Judge Executive Owen McNeill at the fiscal court vote, as reported by WVXU; not found on a Meta page.",
+          "sources": [
+            {
+              "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
+              "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
+              "quote": "2,000 construction and trades jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "2,000 construction and trades jobs"
+        },
+        "operational_jobs": {
+          "value": 400,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Mason County data center",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": "Stated by Mason County Judge Executive Owen McNeill at the fiscal court vote, as reported by WVXU; not found on a Meta page. A guaranteed minimum, not a projection.",
+          "sources": [
+            {
+              "url": "https://www.wvxu.org/local-news/2026-10-15/meta-facebook-data-center-maysville-mason-county-kentucky",
+              "title": "WVXU — Meta data center, Maysville, Mason County (Oct 15 2026)",
+              "quote": "guaranteed minimum of 400 high-paying, career making, youth-retaining jobs",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "guaranteed minimum of 400"
         }
-      }
+      },
+      "construction_jobs": 2000,
+      "operational_jobs": 400
     },
     {
       "id": "aws-homer-city-pa",
@@ -14059,7 +14499,7 @@
       "project_page_url": "https://datacenters.atmeta.com/asset/mesa-data-center-info-sheet/",
       "source_title": "Meta — Hello, Mesa!",
       "captured_at": "2026-11-07",
-      "claimed_investment_usd": 1000000000,
+      "claimed_investment_usd": 1200000000,
       "status": "operational",
       "announced_year": 2021,
       "announced_date": "2021-08-12",
@@ -14082,28 +14522,53 @@
       ],
       "field_evidence": {
         "claimed_investment_usd": {
-          "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "value": 1200000000,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Mesa data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": "Corrected from $1B to the info sheet's $1.2B.",
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2025/01/mesa-we-are-online/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf",
+              "title": "Meta — Mesa Data Center info sheet",
+              "quote": "$1.2B Data center investment in Arizona",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Mesa data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Mesa-Data-Center.pdf",
+              "title": "Meta — Mesa Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-dekalb-il",
@@ -14139,39 +14604,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Dekalb data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2022/04/good-news-from-dekalb/",
-              "title": "Meta — Good news from DeKalb!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/dekalb-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/2023/11/dekalb-we-are-online/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf",
+              "title": "Meta — Dekalb Data Center info sheet",
+              "quote": "$1B+ Data center investment in Illinois",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1B+"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Dekalb data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-DeKalb-Data-Center.pdf",
+              "title": "Meta — Dekalb Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-jeffersonville-in",
@@ -14201,33 +14679,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Jeffersonville data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2024/01/hello-jeffersonville/",
-              "title": "Meta — Hello, Jeffersonville!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/jeffersonville-data-center/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Jeffersonville-Data-Center.pdf",
+              "title": "Meta — Jeffersonville Data Center info sheet",
+              "quote": "$800M+ Data center investment in Jeffersonville, Indiana",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Jeffersonville data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Jeffersonville-Data-Center.pdf",
+              "title": "Meta — Jeffersonville Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-altoona-ia",
@@ -14257,33 +14754,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 2500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Altoona data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/altoona-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf",
+              "title": "Meta — Altoona Data Center info sheet",
+              "quote": "$2.5B+ Data center investment in Iowa",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$2.5B+"
+        },
+        "operational_jobs": {
+          "value": 400,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Altoona data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Altoona-Data-Center.pdf",
+              "title": "Meta — Altoona Data Center info sheet",
+              "quote": "400+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "400+"
         }
-      }
+      },
+      "operational_jobs": 400
     },
     {
       "id": "meta-rosemount-mn",
@@ -14313,33 +14829,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Rosemount data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2024/03/hello-rosemount/",
-              "title": "Meta — Hello, Rosemount!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/rosemount-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Rosemount-Data-Center.pdf",
+              "title": "Meta — Rosemount Data Center info sheet",
+              "quote": "$800M+ Data center investment in Minnesota",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Rosemount data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Rosemount-Data-Center.pdf",
+              "title": "Meta — Rosemount Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-kansas-city-mo",
@@ -14376,27 +14911,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1200000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Kansas City data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/kansas-city-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf",
+              "title": "Meta — Kansas City Data Center info sheet",
+              "quote": "$1.2B Data center investment in Missouri",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Kansas City data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Kansas-City-Data-Center.pdf",
+              "title": "Meta — Kansas City Data Center info sheet",
+              "quote": "100+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "100+"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-forest-city-nc",
@@ -14425,27 +14985,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 750000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Forest City data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/forest-city-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf",
+              "title": "Meta — Forest City Data Center info sheet",
+              "quote": "$750M+ Data center investment in North Carolina",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$750M+"
+        },
+        "operational_jobs": {
+          "value": 275,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Forest City data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Forest-City-Data-Center.pdf",
+              "title": "Meta — Forest City Data Center info sheet",
+              "quote": "275+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "275+"
         }
-      }
+      },
+      "operational_jobs": 275
     },
     {
       "id": "meta-bowling-green-oh",
@@ -14475,33 +15060,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Bowling Green data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2025/04/hello-bowling-green/",
-              "title": "Meta — Hello, Bowling Green!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/bowling-green-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Bowling-Green-Data-Center.pdf",
+              "title": "Meta — Bowling Green Data Center info sheet",
+              "quote": "$800M+ Data center investment in Bowling Green, Ohio",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Bowling Green data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Bowling-Green-Data-Center.pdf",
+              "title": "Meta — Bowling Green Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-new-albany-oh",
@@ -14530,33 +15134,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta New Albany data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2026/10/new-albany-where-ohios-community-spirit-meets-the-frontier-of-ai/",
-              "title": "Meta — New Albany: where Ohio’s community spirit meets the frontier of AI",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/new-albany-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf",
+              "title": "Meta — New Albany Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in New Albany, Ohio",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
+        },
+        "operational_jobs": {
+          "value": 300,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta New Albany data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-New-Albany-Data-Center.pdf",
+              "title": "Meta — New Albany Data Center info sheet",
+              "quote": "300+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "300+"
         }
-      }
+      },
+      "operational_jobs": 300
     },
     {
       "id": "meta-aiken-sc",
@@ -14578,33 +15201,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 800000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Aiken data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://governor.sc.gov/news/2024-08/meta-selects-aiken-county-first-south-carolina-data-center",
-              "title": "SouthCarolinaGovernor — Meta selects Aiken County for first South Carolina data center",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/aiken-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Aiken-Data-Center.pdf",
+              "title": "Meta — Aiken Data Center info sheet",
+              "quote": "$800M+ Data center investment in South Carolina",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$800M+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Aiken data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Aiken-Data-Center.pdf",
+              "title": "Meta — Aiken Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-gallatin-tn",
@@ -14641,33 +15283,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Gallatin data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/gallatin-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/2024/11/gallatin-we-are-online/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf",
+              "title": "Meta — Gallatin Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in Tennessee",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Gallatin data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Gallatin-Data-Center.pdf",
+              "title": "Meta — Gallatin Data Center info sheet",
+              "quote": "100+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "100+"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "meta-fort-worth-tx",
@@ -14696,33 +15357,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1500000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Fort Worth data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2020/12/expanding-facebooks-fort-worth-data-center-by-approximately-170000-square-feet/",
-              "title": "Meta — Expanding our Fort Worth Data Center by approximately 170,000 square feet",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/fort-worth-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf",
+              "title": "Meta — Fort Worth Data Center info sheet",
+              "quote": "$1.5B+ Data center investment in Fort Worth, Texas",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.5B+"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Fort Worth data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Metas-Fort-Worth-Data-Center.pdf",
+              "title": "Meta — Fort Worth Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-henrico-va",
@@ -14752,33 +15432,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1000000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Henrico data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/2020/08/henrico-county-we-are-online/",
-              "title": "Meta — Henrico County, We Are Online!",
-              "quote": null,
-              "published_at": null
-            },
-            {
-              "url": "https://datacenters.atmeta.com/asset/henrico-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf",
+              "title": "Meta — Henrico Data Center info sheet",
+              "quote": "$1B+ Data center investment in Virginia",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1B+"
+        },
+        "operational_jobs": {
+          "value": 200,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Henrico data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Henrico-Data-Center.pdf",
+              "title": "Meta — Henrico Data Center info sheet",
+              "quote": "200+ Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "200+"
         }
-      }
+      },
+      "operational_jobs": 200
     },
     {
       "id": "meta-cheyenne-wy",
@@ -14808,27 +15507,52 @@
       "field_evidence": {
         "claimed_investment_usd": {
           "value": 1200000000,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Meta Cheyenne data center, per its own info sheet",
           "unit": "USD",
-          "source_unit": null,
+          "source_unit": "USD",
           "currency": "USD",
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://datacenters.atmeta.com/asset/cheyenne-data-center-info-sheet/",
-              "title": null,
-              "quote": null,
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Cheyenne-Data-Center.pdf",
+              "title": "Meta — Cheyenne Data Center info sheet",
+              "quote": "$1.2B Data center investment in Wyoming",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "$1.2B"
+        },
+        "operational_jobs": {
+          "value": 100,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Operational jobs supported once completed at the Meta Cheyenne data center, per its info sheet",
+          "unit": "jobs",
+          "source_unit": "jobs",
+          "currency": null,
+          "job_category": "operational",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-19",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://datacenters.atmeta.com/wp-content/uploads/2026/09/Meta_s-Cheyenne-Data-Center.pdf",
+              "title": "Meta — Cheyenne Data Center info sheet",
+              "quote": "~100 Operational jobs supported",
+              "published_at": null
+            }
+          ],
+          "value_as_stated": "~100"
         }
-      }
+      },
+      "operational_jobs": 100
     },
     {
       "id": "nscale-ward-county-tx",
@@ -16241,48 +16965,49 @@
       "field_evidence": {
         "power_mw": {
           "value": 1000,
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Childress campus",
           "unit": "MW",
-          "source_unit": null,
+          "source_unit": "MW",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-29",
-          "limitation": "Crusoe primary release calls this a 1 GW data-center campus, but that label alone does not distinguish electrical demand, IT/compute or generation capacity.",
+          "checked_at": "2026-12-19",
+          "limitation": "Capacity type not stated.",
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
-              "title": "Crusoe — Crusoe and Lancium Announce 1.0 Gigawatt AI Data Center Campus in Childress, Texas",
-              "quote": null,
+              "title": "Crusoe — Crusoe and Lancium announce 1.0 GW AI data center campus in Childress (Jul 15 2026)",
+              "quote": "a 270-acre, 1 GW AI data center in Childress, TX",
               "published_at": null
             }
           ],
-          "value_as_stated": null
+          "value_as_stated": "1 GW"
         },
         "acreage": {
           "value": 270,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Childress campus",
           "unit": "acres",
-          "source_unit": null,
+          "source_unit": "acres",
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-19",
+          "limitation": null,
           "sources": [
             {
               "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
-              "title": "Crusoe — Crusoe and Lancium Announce 1.0 Gigawatt AI Data Center Campus in Childress, Texas",
-              "quote": null,
+              "title": "Crusoe — Crusoe and Lancium announce 1.0 GW AI data center campus in Childress (Jul 15 2026)",
+              "quote": "a 270-acre, 1 GW AI data center in Childress, TX",
               "published_at": null
             }
-          ]
+          ],
+          "value_as_stated": "270-acre"
         }
       }
     },
@@ -16451,6 +17176,76 @@
         }
       },
       "claimed_investment_usd": null
+    },
+    {
+      "id": "qts-prince-william-digital-gateway-va",
+      "company_slug": "qts",
+      "name": "QTS Prince William Digital Gateway",
+      "city": "Manassas",
+      "state": "VA",
+      "country": "US",
+      "lat": 38.79,
+      "lon": -77.6,
+      "status": "withdrawn",
+      "announced_year": 2022,
+      "claimed_investment_usd": null,
+      "claimed_jobs": null,
+      "notes": "Roughly 2,100 acres along Pageland Lane in Prince William County near Manassas National Battlefield Park, co-developed with Compass Datacenters; supervisors approved the rezoning Dec. 13, 2023. Courts voided the rezoning for defective public notice and QTS withdrew its remaining Virginia Supreme Court appeal on July 2, 2026. Virginia Business (July 6, 2026): QTS said in its filing it made the decision to terminate the project \"after careful consideration.\" Company statement: \"As proposed, the project would have delivered significant infrastructure investment to Prince William County, including tens of billions of dollars in capital investment, substantial annual local tax revenues to support public services\". Investment and jobs are not stated as figures; the \"tens of billions\" is QTS's characterisation. The QTS and county pages were not fetchable, so this record rests on press reports of the filing and statement; replace with the Virginia Supreme Court docket or QTS release when reachable.",
+      "source_url": "https://virginiabusiness.com/prince-william-digital-gateway-data-center-project-officially-dies/",
+      "source_title": "Virginia Business — Prince William Digital Gateway data center project officially dies, 2026-07-06",
+      "captured_at": "2026-12-19",
+      "project_page_url": null,
+      "acreage": 2100,
+      "power_mw": null,
+      "gpu_count": null,
+      "offtaker": null,
+      "updates": [
+        {
+          "date": "2026-07-02",
+          "kind": "filing",
+          "title": "QTS withdraws its Virginia Supreme Court petitions, ending the project",
+          "summary": "QTS's affiliate GW Acquisition Co. withdrew its petitions to overturn the ruling that voided the rezoning.",
+          "authority": "Supreme Court of Virginia",
+          "upcoming": false,
+          "source_url": "https://virginiabusiness.com/prince-william-digital-gateway-data-center-project-officially-dies/",
+          "source_title": "Virginia Business — Prince William Digital Gateway data center project officially dies"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-caledonia-wi",
+      "company_slug": "microsoft",
+      "name": "Microsoft Caledonia data center campus (Project Nova)",
+      "city": "Caledonia",
+      "state": "WI",
+      "country": "US",
+      "lat": 42.8,
+      "lon": -87.9,
+      "status": "withdrawn",
+      "announced_year": 2025,
+      "claimed_investment_usd": null,
+      "claimed_jobs": null,
+      "notes": "Proposed three data center buildings and a 15-acre substation on 244 acres west of the Oak Creek power plant, needing rezoning from agriculture to light manufacturing and office. Microsoft statement, Oct. 8, 2025: \"Based on the community feedback we heard, we have chosen not to move forward with this site.\" It added that it would look for a site in Southeast Wisconsin and that its Mount Pleasant and Kenosha developments continue. The village board vote had been set for Oct. 14, 2025. No first-party Microsoft or village page was found; the statement is quoted by WPR and DCD.",
+      "source_url": "https://www.wpr.org/news/microsoft-caledonia-data-center-site-ozaukee-county",
+      "source_title": "WPR — Microsoft scraps plans for Caledonia data center site, 2025-10-08",
+      "captured_at": "2026-12-19",
+      "project_page_url": null,
+      "acreage": 244,
+      "power_mw": null,
+      "gpu_count": null,
+      "offtaker": null,
+      "updates": [
+        {
+          "date": "2025-10-08",
+          "kind": "news",
+          "title": "Microsoft withdraws Caledonia rezoning request",
+          "summary": "Microsoft said it would not move forward with the Caledonia site.",
+          "authority": "Microsoft",
+          "upcoming": false,
+          "source_url": "https://www.wpr.org/news/microsoft-caledonia-data-center-site-ozaukee-county",
+          "source_title": "WPR — Microsoft scraps plans for Caledonia data center site"
+        }
+      ]
     }
   ]
 }

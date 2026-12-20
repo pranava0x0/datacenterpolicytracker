@@ -6387,9 +6387,10 @@ button.depth-chip:focus-visible {
 /* #78: an abandoned site stays on the record, visibly inactive. */
 .status-pill.status-withdrawn { color: var(--text-muted); background: var(--surface-2, var(--surface)); text-decoration: line-through; }
 .project-list-more { list-style: none; padding: 0.75rem 0; text-align: center; }
+.election-more td { padding: 0.75rem 0; text-align: center; }
 /* Paging controls are the only way to reach hidden rows: full touch target. */
 @media (pointer: coarse) {
-  .project-list-more .btn-ghost { min-height: 44px; padding-left: 1rem; padding-right: 1rem; }
+  .project-list-more .btn-ghost, .election-more .btn-ghost { min-height: 44px; padding-left: 1rem; padding-right: 1rem; }
 }
 
 /* ===================== International view (v6) ===================== */
@@ -7393,3 +7394,63 @@ details > summary {
 }
 .world-record.is-target { outline: 2px solid var(--accent); outline-offset: 2px; }
 .intl-level-filter { margin: 8px 0 12px; flex-wrap: wrap; }
+
+/* Federal compliance (Laws and orders > Federal compliance, 2026-12-19).
+   The Pledge's commitments list in miniature: a dated step per row, the
+   statute's words under it. Status colour only where it carries meaning:
+   taken (green), deadline passed with nothing recorded (amber). */
+.fc-law { margin: 0 0 32px; }
+.fc-status { margin: 4px 0 18px; font-size: var(--fs-md); line-height: 1.5; color: var(--text); }
+.fc-status-num { font-size: var(--fs-3xl); font-variant-numeric: tabular-nums; font-weight: 600; margin-right: 8px; }
+.fc-law-title { margin: 0; font-size: var(--fs-lg); font-weight: 600; text-transform: none; letter-spacing: 0; }
+.fc-law-title a { color: inherit; }
+.fc-meta { margin: 2px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
+.fc-sub {
+  margin: 24px 0 0;
+  padding-top: 10px;
+  border-top: 2px solid var(--text);
+  font-size: var(--fs-base);
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--text);
+}
+.fc-steps, .fc-duties, .fc-filings { list-style: none; margin: 0; padding: 0; }
+.fc-step {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+.fc-step-date { font-variant-numeric: tabular-nums; font-size: var(--fs-sm); font-weight: 600; color: var(--text); }
+.fc-step-title { margin: 0; font-size: var(--fs-base); font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--text); }
+.fc-chip { display: inline-block; margin: 6px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
+.fc-chip.is-taken { color: var(--stance-positive); font-weight: 600; }
+.fc-chip.is-lapsed { color: var(--stance-mixed); font-weight: 600; }
+.fc-quote {
+  margin: 8px 0 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--border);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--text-muted);
+  max-width: 70ch;
+}
+.fc-duty { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.fc-filings li { padding: 10px 0; font-size: var(--fs-sm); }
+@media (max-width: 600px) {
+  .fc-step { grid-template-columns: 1fr; gap: 4px; }
+}
+
+/* Pledge commitments: the law's words under a promise (owner, 2026-12-18). */
+.rp-commit-law { margin: 14px 0 0; max-width: 62ch; }
+.rp-commit-law blockquote {
+  margin: 0;
+  padding-left: 12px;
+  border-left: 2px solid var(--band-hairline);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--band-text);
+}
+.rp-commit-law-cite { margin: 4px 0 0 14px; font-size: var(--fs-xs); color: var(--band-text-muted); }

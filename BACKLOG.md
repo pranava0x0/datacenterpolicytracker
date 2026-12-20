@@ -44,8 +44,8 @@ behind it unblocks.
    and the review ledger moving. PR-only is safer editorially, but unmerged
    runs repeat each other's units, because the ledger lives on `main`. **high**
 3. **Moratorium lifecycle.** DECIDED 2026-12-18 (owner): add curated `ends_on` plus an `expired` status, each end date taken from the record's own source, so lapsed pauses stop counting as enacted. Implemented 2026-12-18 (PR 194): `ends_on` backfilled where the record states an end date (Indio CA 2027-10-16, Larimer County CO 2027-02-25); none has expired yet, so the "four already past" was stale. **medium**
-4. **Cancelled projects.** DECIDED 2026-12-18 (owner): add a `withdrawn`/`cancelled` Project status and keep such sites in the Pledge ratepayer cohort, labelled withdrawn. Implemented 2026-12-18 (PR 194) with the existing `withdrawn` status. Still to curate with first-party sources: QTS Prince William Digital Gateway, Microsoft Caledonia WI. **low**
-5. **Tribal jurisdictions.** DECIDED 2026-12-18 (owner): add a `tribal` jurisdiction_type and curate Cherokee Nation (2026-08-10), Seminole Nation (Mar 2026) and Kickapoo Tribe (Jul 2026), each only with a first-party tribal source. Vocabulary implemented 2026-12-18 (PR 194); the three records still need curating. **medium**
+4. **Cancelled projects.** DECIDED 2026-12-18 (owner): add a `withdrawn`/`cancelled` Project status and keep such sites in the Pledge ratepayer cohort, labelled withdrawn. Implemented 2026-12-18 (PR 194) with the existing `withdrawn` status. Done 2026-12-19: `qts-prince-william-digital-gateway-va` and `microsoft-caledonia-wi` added as withdrawn, on press sources quoting the company statements (the QTS, county and Microsoft/village pages were not fetchable); swap in the Virginia Supreme Court docket or a first-party release when reachable. **low**
+5. **Tribal jurisdictions.** DECIDED 2026-12-18 (owner): add a `tribal` jurisdiction_type and curate Cherokee Nation (2026-08-10), Seminole Nation (Mar 2026) and Kickapoo Tribe (Jul 2026), each only with a first-party tribal source. Vocabulary implemented 2026-12-18 (PR 194). Done 2026-12-19: `cherokee-nation-2026-08` (administrative; Cherokee Phoenix, the Nation's newspaper, plus the Nation's task-force report PDF on cherokee.gov; the anadisgoi.com release resets scripted fetches). Still held, no first-party text reachable: Seminole Nation (TR 2026-38, 24-0 on 2026-03-07; resolution quoted only by Red Lake Nation News/Native News Online; sno-nsn.gov has no posting) and Kickapoo Tribe of Oklahoma (Business Committee statement of July 2026 was posted on Facebook; kickapootribeofoklahoma.com/announcements lists no such notice; press calls it opposition, not a ban, so it may not be a moratorium at all). Needs a browser read of the tribes' Facebook pages or a records request. **medium**
 6. **Executive-order "conditions" regimes.** DECIDED 2026-12-18 (owner): file MA EO 658 as a Policy `executive_order`, like VA EO 22. Already filed as `ma-eo658-2026`; nothing to change. **medium**
 7. **Nebius.** It has a 1.2 GW Pennsylvania campus, which clears gate 1.
    Does it publish its own community-impact framing (gate 2)? Onboarding a
@@ -1681,6 +1681,7 @@ come first, then locations, companies and sites.
 
 ## 4. Product and UX
 
+- **Show the archived copy beside each source (2026-12-19).** `docs/data/source_archive.json` now carries every cited URL with its first-cited date and, where one exists, a Wayback snapshot. The views don't read it yet: add an "Archived copy" link (with the snapshot date) next to source links, lazy-loaded with the evidence companions, and save the remaining pending pages in `--save` batches.
 - **Field-level evidence model (2026-11-28).** Compact Community benefits
   and clearer plan names are implemented. C remains an owner decision:
   (1) evidence metadata beside existing fields, (2) typed figures/quoted terms,
@@ -2044,9 +2045,7 @@ of site notes, country rules newest first, "Date not stated", stat row first.
 
 - **New records (English sources):** done 2026-12-18: CN Green DC Action
   Plan, GB data centres as Critical National Infrastructure, TW Taipower 5 MW
-  suspension (CN, TW and `zh` added to the registries). Still to add once the
-  primary text is fetched: DE Energy Efficiency Act duties, BR Redata, TH BOI
-  rules. Leads: NL, ES, IT, KE, AU, NO, MY (see gaps.md).
+  suspension (CN, TW and `zh` added to the registries). Done 2026-12-19: DE EnEfG section 11 (gesetze-im-internet.de, machine translation) and BR Redata (Law 15.504/2026, Ministry of Finance page; `DE` and `de` added to the registries). Still to add: TH BOI rules (June 2026 Royal Gazette notification; only law-firm summaries found, and they disagree on the renewable requirement and the approval pause). Leads: NL, ES, IT, KE, AU, NO, MY (see gaps.md).
 - **Held, non-English evidence only:** KR grid impact assessment in force
   16 Nov 2026 (75-point capital-region pass mark); BR Pecém public civil
   action 10 Sep 2026. (AR Super RIGI half-sanction done 2026-12-18, Spanish
@@ -2055,9 +2054,8 @@ of site notes, country rules newest first, "Date not stated", stat row first.
   alberta.ca/datacentres/index (load-reduction sentence); the allocation
   record cites the AESO Large Load Projects page.
 - **Weak sources:** SG DC-CFA pilot (EDB/IMDA release) and Seoul district heads
-  (English) swapped 2026-12-18. Still on press or non-government pages:
-  `sg-green-data-centre-roadmap-2024` (IMDA page has no usable text),
-  `se-stockholm-data-parks`, the `in-*` state records, `kr-*` MOUs.
+  (English) swapped 2026-12-18. `sg-green-data-centre-roadmap-2024` moved 2026-12-19 to IMDA's own roadmap PDF (probe.py cannot read that PDF; quotes checked with pdftotext). Still on press or non-government pages:
+  `se-stockholm-data-parks` (the initiative's own site; Stockholm Exergi's heat-recovery page does not name it), the `in-*` state records, `kr-*` MOUs.
 - **Stances:** resolved 2026-12-18: Guardian record names the farmer,
   moratorium-demand and Huechuraba tribunal records set to mixed.
 - **UI (2026-12-18: record deep links, `#ratecase/` and `#moratorium/` routes and the level chip + filter shipped; the rest stays open):** one line for sparse countries in

@@ -2500,13 +2500,12 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Would have ended Georgia's sales tax exemption for NEW data centers while preserving it for existing/already-certified facilities",
-        "Sponsored by Sen. Matt Brass",
-        "Passed the Senate March 6, 2026"
+        "Senate Bill 410, which would have ended the tax break for new data centers, also failed to advance after crossing over to the House.",
+        "Senate Bill 410 By: Senators Brass of the 6th"
       ],
-      "summary": "Georgia's SB 410 would have repealed the state sales tax exemption for new (but not existing) data centers. It passed the Senate on March 6, 2026 but, per Inside Climate News, 'failed to advance after crossing over to the House', leaving Georgia's data center tax exemption fully in force; Gov. Kemp has been a vocal supporter of keeping the incentive. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/georgia-senate-passes-bill-to-suspend-data-center-tax-exemptions/",
-      "source_title": "Data Center Dynamics — Georgia Senate passes bill to suspend data center tax exemptions",
+      "summary": "Georgia's SB 410 would have repealed the state sales tax exemption for new (but not existing) data centers. It passed the Senate on March 6, 2026 but, per Inside Climate News, 'failed to advance after crossing over to the House', leaving Georgia's data center tax exemption fully in force; Gov. Kemp has been a vocal supporter of keeping the incentive.",
+      "source_url": "https://www.legis.ga.gov/api/legislation/document/20252026/239999",
+      "source_title": "Georgia General Assembly — SB 410 (LC 59 0263), bill text",
       "resources": [
         {
           "url": "https://www.ajc.com/business/2026/03/georgia-senate-votes-to-claw-back-data-center-tax-breaks/",
@@ -2523,9 +2522,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Would have ended Georgia's sales tax exemption for NEW data centers while preserving it for existing/already-certified facilities",
+          "value": "Senate Bill 410, which would have ended the tax break for new data centers, also failed to advance after crossing over to the House.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2533,21 +2532,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/georgia-senate-passes-bill-to-suspend-data-center-tax-exemptions/",
-              "title": "Data Center Dynamics — Georgia Senate passes bill to suspend data center tax exemptions",
-              "quote": null,
+              "url": "https://insideclimatenews.org/news/09042026/georgia-legislature-data-center-bills-fail/",
+              "title": "Inside Climate News — Georgia legislature data center bills fail",
+              "quote": "Senate Bill 410, which would have ended the tax break for new data centers, also failed to advance after crossing over to the House.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Sponsored by Sen. Matt Brass",
+          "value": "Senate Bill 410 By: Senators Brass of the 6th",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2555,35 +2554,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/georgia-senate-passes-bill-to-suspend-data-center-tax-exemptions/",
-              "title": "Data Center Dynamics — Georgia Senate passes bill to suspend data center tax exemptions",
-              "quote": null,
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[2]": {
-          "value": "Passed the Senate March 6, 2026",
-          "status": "unverified",
-          "basis": "unreadable",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
-          "sources": [
-            {
-              "url": "https://www.datacenterdynamics.com/en/news/georgia-senate-passes-bill-to-suspend-data-center-tax-exemptions/",
-              "title": "Data Center Dynamics — Georgia Senate passes bill to suspend data center tax exemptions",
-              "quote": null,
+              "url": "https://www.legis.ga.gov/api/legislation/document/20252026/239999",
+              "title": "Georgia General Assembly — SB 410 (LC 59 0263), bill text",
+              "quote": "Senate Bill 410 By: Senators Brass of the 6th",
               "published_at": null
             }
           ]
@@ -4634,15 +4611,19 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "separate rate class for data centers",
-        "large-load customers pay for grid infrastructure upgrades",
-        "PSC registration requirement",
-        "cost-shift protection for residential ratepayers"
+        "each investor-owned electric company and each electric cooperative shall submit to the Commission for approval a specific rate schedule for large load customers that accomplishes the intent of subsection (b) of this section.",
+        "requires a large load customer to cover the just and reasonable costs associated with any electric transmission or distribution system buildout required to: (i) interconnect the large load customer to the electric system serving the State; or (ii) serve the large load customer",
+        "A LARGE LOAD CUSTOMER SHALL REGISTER WITH THE COMMISSION IN ACCORDANCE WITH THIS SECTION",
+        "It is the intent of the General Assembly that residential retail electric customers in the State should not bear the financial risks associated with large load customers interconnecting to the electric system serving the State."
       ],
-      "summary": "Maryland's Utility RELIEF Act, signed by Governor Moore on May 12, 2026 (Chapter 353), is the omnibus vehicle the 2026 General Assembly used to carry its energy and data-center policy. Reporting on the signed law states it requires large-load customers such as data centers to register with the Public Service Commission and to pay for the grid infrastructure upgrades needed to connect and serve them — through a separate data-center rate class, long-term contracts, or direct payment — rather than shifting those costs onto residential ratepayers. The bill's formal legislative synopsis foregrounds its broader utility-assistance and renewable-energy titles (transferring the electric universal service program, a nonprofit renewable-energy loan program, solar interconnection changes); the data-center cost-shift provisions are documented in Maryland news coverage of the signed law. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
-      "source_url": "https://thedailyrecord.com/2026/06/15/maryland-energy-law-data-centers-grid-upgrades/",
-      "source_title": "The Daily Record — Maryland's new energy law intertwines with data center boom",
+      "summary": "Maryland's Utility RELIEF Act, signed by Governor Moore on May 12, 2026 (Chapter 353), is the omnibus vehicle the 2026 General Assembly used to carry its energy and data-center policy. Reporting on the signed law states it requires large-load customers such as data centers to register with the Public Service Commission and to pay for the grid infrastructure upgrades needed to connect and serve them — through a separate data-center rate class, long-term contracts, or direct payment — rather than shifting those costs onto residential ratepayers. The bill's formal legislative synopsis foregrounds its broader utility-assistance and renewable-energy titles (transferring the electric universal service program, a nonprofit renewable-energy loan program, solar interconnection changes); its large-load provisions require a specific rate schedule for large load customers, registration with the Commission, and cost allocation that protects residential customers.",
+      "source_url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf",
+      "source_title": "Maryland General Assembly — Chapter 353 of 2026 (HB 1532), enrolled text",
       "resources": [
+        {
+          "url": "https://thedailyrecord.com/2026/06/15/maryland-energy-law-data-centers-grid-upgrades/",
+          "title": "The Daily Record — Maryland's new energy law intertwines with data center boom"
+        },
         {
           "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/HB1532?ys=2026RS",
           "title": "Maryland General Assembly — HB1532 (2026) bill page"
@@ -4654,7 +4635,7 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "separate rate class for data centers",
+          "value": "each investor-owned electric company and each electric cooperative shall submit to the Commission for approval a specific rate schedule for large load customers that accomplishes the intent of subsection (b) of this section.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -4664,21 +4645,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-19",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://thedailyrecord.com/2026/06/15/maryland-energy-law-data-centers-grid-upgrades/",
-              "title": "The Daily Record — Maryland's new energy law intertwines with data center boom",
-              "quote": "separate rate class for data centers",
+              "url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf",
+              "title": "Maryland General Assembly — Chapter 353 of 2026 (HB 1532), enrolled text",
+              "quote": "each investor-owned electric company and each electric cooperative shall submit to the Commission for approval a specific rate schedule for large load customers that accomplishes the intent of subsection (b) of this section.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "large-load customers pay for grid infrastructure upgrades",
+          "value": "requires a large load customer to cover the just and reasonable costs associated with any electric transmission or distribution system buildout required to: (i) interconnect the large load customer to the electric system serving the State; or (ii) serve the large load customer",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4686,21 +4667,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://thedailyrecord.com/2026/06/15/maryland-energy-law-data-centers-grid-upgrades/",
-              "title": "The Daily Record — Maryland's new energy law intertwines with data center boom",
-              "quote": "The Utility RELIEF Act also holds other provisions, most notably making Maryland among the first states in the nation to require large load customers, like data centers, to pay for infrastructure upgrades needed to connect to the electric grid and the first to",
+              "url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf",
+              "title": "Maryland General Assembly — Chapter 353 of 2026 (HB 1532), enrolled text",
+              "quote": "requires a large load customer to cover the just and reasonable costs associated with any electric transmission or distribution system buildout required to: (i) interconnect the large load customer to the electric system serving the State; or (ii) serve the large load customer",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "PSC registration requirement",
+          "value": "A LARGE LOAD CUSTOMER SHALL REGISTER WITH THE COMMISSION IN ACCORDANCE WITH THIS SECTION",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4708,21 +4689,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://thedailyrecord.com/2026/06/15/maryland-energy-law-data-centers-grid-upgrades/",
-              "title": "The Daily Record — Maryland's new energy law intertwines with data center boom",
-              "quote": "The Utility RELIEF Act also holds other provisions, most notably making Maryland among the first states in the nation to require large load customers, like data centers, to pay for infrastructure upgrades needed to connect to the electric grid and the first to",
+              "url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf",
+              "title": "Maryland General Assembly — Chapter 353 of 2026 (HB 1532), enrolled text",
+              "quote": "A LARGE LOAD CUSTOMER SHALL REGISTER WITH THE COMMISSION IN ACCORDANCE WITH THIS SECTION",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "cost-shift protection for residential ratepayers",
+          "value": "It is the intent of the General Assembly that residential retail electric customers in the State should not bear the financial risks associated with large load customers interconnecting to the electric system serving the State.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4730,13 +4711,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://thedailyrecord.com/2026/06/15/maryland-energy-law-data-centers-grid-upgrades/",
-              "title": "The Daily Record — Maryland's new energy law intertwines with data center boom",
-              "quote": "Smith // June 15, 2026 // Listen to this article Key takeaways: Maryland Utility RELIEF Act passed in 2026 session Data centers must pay for infrastructure upgrades Harford County is first in Maryland to ban data centers Maryland Tech Council CEO Kelly Schulz ",
+              "url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_353_hb1532e.pdf",
+              "title": "Maryland General Assembly — Chapter 353 of 2026 (HB 1532), enrolled text",
+              "quote": "It is the intent of the General Assembly that residential retail electric customers in the State should not bear the financial risks associated with large load customers interconnecting to the electric system serving the State.",
               "published_at": null
             }
           ]
@@ -7108,11 +7089,11 @@
       "community_benefits_framework": false,
       "key_terms": [
         "\"we commit to paying our own way on energy, so that our operations don't increase your electricity prices\"",
-        "Minimizing water use and protecting local ecosystems via closed-loop/low-water cooling; example given: Abilene's annual site water use equals half of what the city uses in a single day",
-        "OpenAI Academies established as \"the backbone of regional workforce development,\" first academy launched in Abilene",
-        "In Wisconsin specifically, partners commit to invest a minimum of $175 million in local infrastructure upgrades and water restoration projects"
+        "Minimizing water use and protecting local ecosystems by prioritizing closed-loop or low-water cooling systems. As Mayor Weldon Hurt of Abilene, Texas noted, the water use at the Abilene site in a year will be half as much as Abilene uses in a single day.",
+        "Investing early in local jobs and workforce pathways by establishing OpenAI Academies as the backbone of regional workforce development in Stargate communities.",
+        "For example, in Wisconsin our partners will invest a minimum of $175M in local infrastructure upgrades and water restoration projects."
       ],
-      "summary": "OpenAI's Stargate Community plan is a locally-tailored, company-wide framework announced in the year following the January 2025 Stargate Project launch, anchored on paying its own way on energy costs, low-water-use cooling (illustrated at the Abilene, TX site), and OpenAI Academies for regional workforce development (first launched in Abilene). A Wisconsin-specific commitment names a $175 million minimum infrastructure/water-restoration investment by project partners. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "OpenAI's Stargate Community plan is a locally-tailored, company-wide framework announced in the year following the January 2025 Stargate Project launch, anchored on paying its own way on energy costs, low-water-use cooling (illustrated at the Abilene, TX site), and OpenAI Academies for regional workforce development (first launched in Abilene). A Wisconsin-specific commitment names a $175 million minimum infrastructure/water-restoration investment by project partners.",
       "source_url": "https://openai.com/index/stargate-community/",
       "source_title": "OpenAI — Stargate Community",
       "captured_at": "2026-09-23",
@@ -7144,9 +7125,9 @@
           ]
         },
         "key_terms[1]": {
-          "value": "Minimizing water use and protecting local ecosystems via closed-loop/low-water cooling; example given: Abilene's annual site water use equals half of what the city uses in a single day",
+          "value": "Minimizing water use and protecting local ecosystems by prioritizing closed-loop or low-water cooling systems. As Mayor Weldon Hurt of Abilene, Texas noted, the water use at the Abilene site in a year will be half as much as Abilene uses in a single day.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7154,21 +7135,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
               "title": "OpenAI — Stargate Community",
-              "quote": "These are early examples, and we'll continue to find meaningful ways to benefit local communities including: Minimizing water use and protecting local ecosystems by prioritizing closed-loop or low-water cooling systems.",
+              "quote": "Minimizing water use and protecting local ecosystems by prioritizing closed-loop or low-water cooling systems. As Mayor Weldon Hurt of Abilene, Texas noted, the water use at the Abilene site in a year will be half as much as Abilene uses in a single day.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "OpenAI Academies established as \"the backbone of regional workforce development,\" first academy launched in Abilene",
+          "value": "Investing early in local jobs and workforce pathways by establishing OpenAI Academies as the backbone of regional workforce development in Stargate communities.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7176,21 +7157,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
               "title": "OpenAI — Stargate Community",
-              "quote": "⁠ (opens in a new window) Investing early in local jobs and workforce pathways by establishing OpenAI Academies as the backbone of regional workforce development in Stargate communities.",
+              "quote": "Investing early in local jobs and workforce pathways by establishing OpenAI Academies as the backbone of regional workforce development in Stargate communities.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "In Wisconsin specifically, partners commit to invest a minimum of $175 million in local infrastructure upgrades and water restoration projects",
+          "value": "For example, in Wisconsin our partners will invest a minimum of $175M in local infrastructure upgrades and water restoration projects.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7198,8 +7179,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/stargate-community/",
@@ -8245,16 +8226,16 @@
       "community_benefits_framework": true,
       "value_usd": null,
       "key_terms": [
-        "Consent judgment approved October 1, 2025, after Related Digital sued over the township's September 4/10, 2025 rezoning denial (exclusionary zoning claim)",
-        "$4 million farmland preservation trust fund",
-        "$2 million community investment fund",
+        "Landowners and project developer Related Digital sued the township in Washtenaw County Circuit Court days later, alleging the township's refusal constituted exclusionary zoning barred by the Michigan Constitution.",
+        "$4 million for a township farmland preservation trust fund",
+        "$2 million for a community investment fund",
         "$8 million for area fire services",
-        "A facility decommissioning fund",
-        "About 200 acres preserved; 47.5 acres of wetlands under a conservation easement are excepted from agricultural use",
-        "A 55-decibel noise cap and on-site well and waste treatment. The developer describes closed-loop cooling with no evaporative cooling.",
-        "$7 billion data center project (Oracle/OpenAI)"
+        "a decommissioning fund for the facility",
+        "Approximately 200 acres of wetlands, open space, and agricultural land on the data center site will be preserved for agricultural use, with the exception of 47.5 acres of wetlands that will be protected with a conservation easement.",
+        "Water at the site will not be used for cooling, and the facility will have its own well and waste treatment system. The settlement imposes a noise limit of 55 decibels on the data center development.",
+        "A Saline Township resident is asking a court to unwind the legal settlement that allowed a $7 billion Oracle and Open AI data center to move forward."
       ],
-      "summary": "After Saline Township denied rezoning, Related Digital sued. An October 2025 consent judgment provided for $4 million for farmland preservation, $2 million for community investment, $8 million for fire services and a separate decommissioning fund. Of roughly 200 preserved acres, 47.5 are wetlands protected by an easement rather than reserved for agriculture. Initial reporting said site water would not be used for cooling; the developer later described a closed-loop system without evaporative cooling. In February 2026 a judge denied a resident’s motion to intervene; that ruling did not decide the open-meetings challenge on its merits. Source check, November 28, 2026: 8 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "After Saline Township denied rezoning, Related Digital sued. An October 2025 consent judgment provided for $4 million for farmland preservation, $2 million for community investment, $8 million for fire services and a separate decommissioning fund. Of roughly 200 preserved acres, 47.5 are wetlands protected by an easement rather than reserved for agriculture. Initial reporting said site water would not be used for cooling; the developer later described a closed-loop system without evaporative cooling. In February 2026 a judge denied a resident’s motion to intervene; that ruling did not decide the open-meetings challenge on its merits.",
       "source_url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
       "source_title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
       "resources": [
@@ -8280,9 +8261,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Consent judgment approved October 1, 2025, after Related Digital sued over the township's September 4/10, 2025 rezoning denial (exclusionary zoning claim)",
+          "value": "Landowners and project developer Related Digital sued the township in Washtenaw County Circuit Court days later, alleging the township's refusal constituted exclusionary zoning barred by the Michigan Constitution.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8290,21 +8271,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "Landowners and project developer Related Digital sued the township in Washtenaw County Circuit Court days later, alleging the township's refusal constituted exclusionary zoning barred by the Michigan Constitution.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "$4 million farmland preservation trust fund",
+          "value": "$4 million for a township farmland preservation trust fund",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8312,21 +8293,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "$4 million for a township farmland preservation trust fund",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "$2 million community investment fund",
+          "value": "$2 million for a community investment fund",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8334,13 +8315,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "$2 million for a community investment fund",
               "published_at": null
             }
           ]
@@ -8348,7 +8329,7 @@
         "key_terms[3]": {
           "value": "$8 million for area fire services",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8356,21 +8337,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "$8 million for area fire services",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "A facility decommissioning fund",
+          "value": "a decommissioning fund for the facility",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8378,21 +8359,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "a decommissioning fund for the facility",
               "published_at": null
             }
           ]
         },
         "key_terms[5]": {
-          "value": "About 200 acres preserved; 47.5 acres of wetlands under a conservation easement are excepted from agricultural use",
+          "value": "Approximately 200 acres of wetlands, open space, and agricultural land on the data center site will be preserved for agricultural use, with the exception of 47.5 acres of wetlands that will be protected with a conservation easement.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8400,21 +8381,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "Approximately 200 acres of wetlands, open space, and agricultural land on the data center site will be preserved for agricultural use, with the exception of 47.5 acres of wetlands that will be protected with a conservation easement.",
               "published_at": null
             }
           ]
         },
         "key_terms[6]": {
-          "value": "A 55-decibel noise cap and on-site well and waste treatment. The developer describes closed-loop cooling with no evaporative cooling.",
+          "value": "Water at the site will not be used for cooling, and the facility will have its own well and waste treatment system. The settlement imposes a noise limit of 55 decibels on the data center development.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8422,21 +8403,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "Water at the site will not be used for cooling, and the facility will have its own well and waste treatment system. The settlement imposes a noise limit of 55 decibels on the data center development.",
               "published_at": null
             }
           ]
         },
         "key_terms[7]": {
-          "value": "$7 billion data center project (Oracle/OpenAI)",
+          "value": "A Saline Township resident is asking a court to unwind the legal settlement that allowed a $7 billion Oracle and Open AI data center to move forward.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8444,13 +8425,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://planetdetroit.org/2025/12/saline-data-center-settlement-challenge/",
               "title": "Planet Detroit — Saline Township resident alleges data center settlement was improper: Township attorney says 'everybody saw them vote'",
-              "quote": null,
+              "quote": "A Saline Township resident is asking a court to unwind the legal settlement that allowed a $7 billion Oracle and Open AI data center to move forward.",
               "published_at": null
             }
           ]
@@ -14157,20 +14138,20 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "The September 21 directive instructs TCEQ to withhold data-center permits while ERCOT and TWDB complete their audits.",
-        "The governor directs projects to bear electrical infrastructure costs, avoid using water needed by communities and report electricity and water use.",
-        "The announcement calls for TCEQ to report compliance by October 19 and states an intention to seek legislative removal of data-center financial incentives."
+        "Governor Greg Abbott today directed the Texas Commission on Environmental Quality (TCEQ) to halt all permits sought by data centers until the Electric Reliability Council of Texas (ERCOT) completes its audit.",
+        "Data center projects must cover all electrical infrastructure costs, result in lower residential electrical bills, and complete the ERCOT audit. Data centers must not use water needed by local communities, must report electricity and water usage, and must abide by setback requirements that will protect the communities in which they operate.",
+        "TCEQ shall provide an update to the Office of the Governor on its compliance with this directive by Monday, October 19, 2026. Next session, Governor Abbott will work with the Legislature to eliminate any financial incentives for data centers."
       ],
-      "summary": "The September 21 directive conditions TCEQ permits and state regulatory approvals on electricity and water audits. It requires cost responsibility, reporting and protection of community water supplies. Ending financial incentives was proposed for future legislation. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "The September 21 directive conditions TCEQ permits and state regulatory approvals on electricity and water audits. It requires cost responsibility, reporting and protection of community water supplies. Ending financial incentives was proposed for future legislation.",
       "source_url": "https://gov.texas.gov/news/post/governor-abbott-directs-tceq-to-halt-data-center-permits",
       "source_title": "Texas Governor — Governor Abbott Directs TCEQ To Halt Data Center Permits (September 21, 2026)",
       "captured_at": "2026-11-06",
       "related_moratorium_id": "texas-state-2026-08",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The September 21 directive instructs TCEQ to withhold data-center permits while ERCOT and TWDB complete their audits.",
+          "value": "Governor Greg Abbott today directed the Texas Commission on Environmental Quality (TCEQ) to halt all permits sought by data centers until the Electric Reliability Council of Texas (ERCOT) completes its audit.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14178,21 +14159,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://gov.texas.gov/news/post/governor-abbott-directs-tceq-to-halt-data-center-permits",
               "title": "Texas Governor — Governor Abbott Directs TCEQ To Halt Data Center Permits (September 21, 2026)",
-              "quote": "Governor Abbott Directs TCEQ To Halt Data Center Permits | Office of the Texas Governor | Greg Abbott Skip to main content Flag Status Full-Staff Facebook Twitter Español Contact Office of the Texas Governor | Greg Abbott Facebook Twitter Toggle Menu Menu Offi",
+              "quote": "Governor Greg Abbott today directed the Texas Commission on Environmental Quality (TCEQ) to halt all permits sought by data centers until the Electric Reliability Council of Texas (ERCOT) completes its audit.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The governor directs projects to bear electrical infrastructure costs, avoid using water needed by communities and report electricity and water use.",
+          "value": "Data center projects must cover all electrical infrastructure costs, result in lower residential electrical bills, and complete the ERCOT audit. Data centers must not use water needed by local communities, must report electricity and water usage, and must abide by setback requirements that will protect the communities in which they operate.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14200,21 +14181,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://gov.texas.gov/news/post/governor-abbott-directs-tceq-to-halt-data-center-permits",
               "title": "Texas Governor — Governor Abbott Directs TCEQ To Halt Data Center Permits (September 21, 2026)",
-              "quote": "Data centers must not use water needed by local communities, must report electricity and water usage, and must abide by setback requirements that will protect the communities in which they operate.",
+              "quote": "Data center projects must cover all electrical infrastructure costs, result in lower residential electrical bills, and complete the ERCOT audit. Data centers must not use water needed by local communities, must report electricity and water usage, and must abide by setback requirements that will protect the communities in which they operate.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "The announcement calls for TCEQ to report compliance by October 19 and states an intention to seek legislative removal of data-center financial incentives.",
+          "value": "TCEQ shall provide an update to the Office of the Governor on its compliance with this directive by Monday, October 19, 2026. Next session, Governor Abbott will work with the Legislature to eliminate any financial incentives for data centers.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14222,13 +14203,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://gov.texas.gov/news/post/governor-abbott-directs-tceq-to-halt-data-center-permits",
               "title": "Texas Governor — Governor Abbott Directs TCEQ To Halt Data Center Permits (September 21, 2026)",
-              "quote": "Governor Abbott Directs TCEQ To Halt Data Center Permits | Office of the Texas Governor | Greg Abbott Skip to main content Flag Status Full-Staff Facebook Twitter Español Contact Office of the Texas Governor | Greg Abbott Facebook Twitter Toggle Menu Menu Offi",
+              "quote": "TCEQ shall provide an update to the Office of the Governor on its compliance with this directive by Monday, October 19, 2026. Next session, Governor Abbott will work with the Legislature to eliminate any financial incentives for data centers.",
               "published_at": null
             }
           ]
@@ -14325,11 +14306,11 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Board approval on March 18, 2025 amended the Comprehensive Plan and Zoning Ordinance to replace by-right data-center uses with conditional or special-exception review.",
-        "Special-exception approval applies to data-center uses in the Industrial Park (IP), General Industry (GI), and Mineral Resources–Heavy Industry (MR-HI) zoning districts.",
-        "A separate grandfathering resolution allows certain applications accepted before February 12, 2025 to continue without special-exception approval."
+        "On March 18, 2025, the Loudoun County Board of Supervisors approved the Data Center Standards and Locations Phase 1 Comprehensive Plan Amendment (CPAM-2024-0001) designating data centers a conditional use in the 2019 General Plan",
+        "a Zoning Ordinance Amendment (ZOAM-2024-0001), requiring Special Exception (SPEX) approval for data center uses in the Industrial Park (IP), General Industry (GI), and Mineral Resources–Heavy Industry (MR-HI) zoning districts.",
+        "This resolution outlines rules under which certain data center applications accepted prior to February 12, 2025, may continue to be reviewed and processed without obtaining SPEX approval for a data center use."
       ],
-      "summary": "Loudoun’s Board of Supervisors approved its Phase 1 data-center plan and zoning amendments on March 18, 2025. The amendments require special-exception approval in three industrial districts, with a separate grandfathering resolution for certain earlier applications. This zoning rule is distinct from the county’s proposed pause on legislative applications. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Loudoun’s Board of Supervisors approved its Phase 1 data-center plan and zoning amendments on March 18, 2025. The amendments require special-exception approval in three industrial districts, with a separate grandfathering resolution for certain earlier applications. This zoning rule is distinct from the county’s proposed pause on legislative applications.",
       "source_url": "https://www.loudoun.gov/6221/Phase-1-Project-Plan-for-Data-Center-Sta",
       "source_title": "Loudoun County — Phase 1 Data Center Standards and Locations (CPAM-2024-0001 / ZOAM-2024-0001)",
       "captured_at": "2026-11-06",
@@ -14345,9 +14326,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Board approval on March 18, 2025 amended the Comprehensive Plan and Zoning Ordinance to replace by-right data-center uses with conditional or special-exception review.",
+          "value": "On March 18, 2025, the Loudoun County Board of Supervisors approved the Data Center Standards and Locations Phase 1 Comprehensive Plan Amendment (CPAM-2024-0001) designating data centers a conditional use in the 2019 General Plan",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14355,21 +14336,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.loudoun.gov/6221/Phase-1-Project-Plan-for-Data-Center-Sta",
               "title": "Loudoun County — Phase 1 Data Center Standards and Locations (CPAM-2024-0001 / ZOAM-2024-0001)",
-              "quote": "Phase 1: Project Plan for Data Center Standards & Locations | Loudoun County, VA-Official Website Skip to Main Content Government Residents Services Departments & Offices Business Search Home Departments & Offices Planning & Zoning Planning Data Center Standar",
+              "quote": "On March 18, 2025, the Loudoun County Board of Supervisors approved the Data Center Standards and Locations Phase 1 Comprehensive Plan Amendment (CPAM-2024-0001) designating data centers a conditional use in the 2019 General Plan",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Special-exception approval applies to data-center uses in the Industrial Park (IP), General Industry (GI), and Mineral Resources–Heavy Industry (MR-HI) zoning districts.",
+          "value": "a Zoning Ordinance Amendment (ZOAM-2024-0001), requiring Special Exception (SPEX) approval for data center uses in the Industrial Park (IP), General Industry (GI), and Mineral Resources–Heavy Industry (MR-HI) zoning districts.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14377,21 +14358,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.loudoun.gov/6221/Phase-1-Project-Plan-for-Data-Center-Sta",
               "title": "Loudoun County — Phase 1 Data Center Standards and Locations (CPAM-2024-0001 / ZOAM-2024-0001)",
-              "quote": "Phase 1: Project Plan for Data Center Standards & Locations | Loudoun County, VA-Official Website Skip to Main Content Government Residents Services Departments & Offices Business Search Home Departments & Offices Planning & Zoning Planning Data Center Standar",
+              "quote": "a Zoning Ordinance Amendment (ZOAM-2024-0001), requiring Special Exception (SPEX) approval for data center uses in the Industrial Park (IP), General Industry (GI), and Mineral Resources–Heavy Industry (MR-HI) zoning districts.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "A separate grandfathering resolution allows certain applications accepted before February 12, 2025 to continue without special-exception approval.",
+          "value": "This resolution outlines rules under which certain data center applications accepted prior to February 12, 2025, may continue to be reviewed and processed without obtaining SPEX approval for a data center use.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14399,8 +14380,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.loudoun.gov/6221/Phase-1-Project-Plan-for-Data-Center-Sta",
@@ -15152,10 +15133,10 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "National future-campus demand-flexibility program; local arrangements remain to be finalized.",
-        "Effingham pilot: full infrastructure and electric-service costs paid by OpenAI, with up to 1,000 MW flexible demand response."
+        "Working with utilities, regulators and policymakers, we'll develop arrangements for our future campuses to reduce electricity demand when the grid is under strain. The arrangements will differ by location, and we will share additional commitments as they are finalized.",
+        "For our planned Effingham County campus, we have committed to pay the full infrastructure and electric-service costs required to serve the project. Our agreement with Georgia Power also includes up to 1,000 megawatts of flexible demand response"
       ],
-      "summary": "OpenAI launched a national future-campus flexibility program. Effingham is its pilot; broader site arrangements will vary and remain to be finalized. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "OpenAI launched a national future-campus flexibility program. Effingham is its pilot; broader site arrangements will vary and remain to be finalized.",
       "source_url": "https://openai.com/index/grid-protectors-program/",
       "source_title": "OpenAI — Introducing the Grid Protectors Program",
       "related_project_ids": [
@@ -15164,9 +15145,9 @@
       "captured_at": "2026-11-07",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "National future-campus demand-flexibility program; local arrangements remain to be finalized.",
+          "value": "Working with utilities, regulators and policymakers, we'll develop arrangements for our future campuses to reduce electricity demand when the grid is under strain. The arrangements will differ by location, and we will share additional commitments as they are finalized.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15174,21 +15155,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/grid-protectors-program/",
               "title": "OpenAI — Introducing the Grid Protectors Program",
-              "quote": "Introducing the Grid Protectors Program | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in",
+              "quote": "Working with utilities, regulators and policymakers, we'll develop arrangements for our future campuses to reduce electricity demand when the grid is under strain. The arrangements will differ by location, and we will share additional commitments as they are finalized.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Effingham pilot: full infrastructure and electric-service costs paid by OpenAI, with up to 1,000 MW flexible demand response.",
+          "value": "For our planned Effingham County campus, we have committed to pay the full infrastructure and electric-service costs required to serve the project. Our agreement with Georgia Power also includes up to 1,000 megawatts of flexible demand response",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15196,13 +15177,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://openai.com/index/grid-protectors-program/",
               "title": "OpenAI — Introducing the Grid Protectors Program",
-              "quote": "A model in Georgia For our planned Effingham County campus, we have committed to pay the full infrastructure and electric-service costs required to serve the project.",
+              "quote": "For our planned Effingham County campus, we have committed to pay the full infrastructure and electric-service costs required to serve the project. Our agreement with Georgia Power also includes up to 1,000 megawatts of flexible demand response",
               "published_at": null
             }
           ]
@@ -15236,11 +15217,11 @@
       "community_benefits_framework": true,
       "value_usd": 10500000,
       "key_terms": [
-        "$1.5 million annually through 2032, totaling $10.5 million, for city priorities.",
+        "Annual payments to the City of $1.5 million through 2032, totaling $10.5 million, to support city services, infrastructure and other priorities determined by local leaders in accordance with the agreement.",
         "Up to $5 million in additional infrastructure assistance.",
-        "Separate one-time water-tower/sewer contribution; amount not disclosed."
+        "A one-time water infrastructure contribution to support replacement of the City's aging water tower and sewer system improvements"
       ],
-      "summary": "QTS and Lancium announced an agreement with Turkey for $10.5 million in payments through 2032, up to $5 million in additional infrastructure assistance and a separate water-tower/sewer contribution. The campus is outside city limits. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "QTS and Lancium announced an agreement with Turkey for $10.5 million in payments through 2032, up to $5 million in additional infrastructure assistance and a separate water-tower/sewer contribution. The campus is outside city limits.",
       "source_url": "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/",
       "source_title": "QTS — QTS / Lancium – Turkey infrastructure and community agreement",
       "related_project_ids": [
@@ -15252,9 +15233,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "$1.5 million annually through 2032, totaling $10.5 million, for city priorities.",
+          "value": "Annual payments to the City of $1.5 million through 2032, totaling $10.5 million, to support city services, infrastructure and other priorities determined by local leaders in accordance with the agreement.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15262,13 +15243,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/",
               "title": "QTS — QTS / Lancium – Turkey infrastructure and community agreement",
-              "quote": "The agreement outlines support for locally identified priorities, including: Annual payments to the City of $1.5 million through 2032, totaling $10.5 million, to support city services, infrastructure and other priorities determined by local leaders in accordan",
+              "quote": "Annual payments to the City of $1.5 million through 2032, totaling $10.5 million, to support city services, infrastructure and other priorities determined by local leaders in accordance with the agreement.",
               "published_at": null
             }
           ]
@@ -15296,9 +15277,9 @@
           ]
         },
         "key_terms[2]": {
-          "value": "Separate one-time water-tower/sewer contribution; amount not disclosed.",
+          "value": "A one-time water infrastructure contribution to support replacement of the City's aging water tower and sewer system improvements",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15306,13 +15287,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-and-lancium-announce-agreement-to-support-turkeys-infrastructure-and-community-priorities/",
               "title": "QTS — QTS / Lancium – Turkey infrastructure and community agreement",
-              "quote": "A one-time water infrastructure contribution to support replacement of the City's aging water tower and sewer system improvements, as part of the recently announced commitment to invest $250 million in Texas water infrastructure and stewardship over the next d",
+              "quote": "A one-time water infrastructure contribution to support replacement of the City's aging water tower and sewer system improvements",
               "published_at": null
             }
           ]
@@ -15346,10 +15327,10 @@
       "community_benefits_framework": true,
       "value_usd": 14000000,
       "key_terms": [
-        "$14 million for pre-weatherization repairs serving more than 800 eligible homes.",
-        "Home assessments determine eligibility and improvements; program is not a universal bill credit."
+        "QTS is investing $14 million to support pre-weatherization for more than 800 homes in Fayette County.",
+        "The Fayette County Community Resilience Program is designed to help close that gap, creating a coordinated pathway from customer outreach and home assessment to needed repairs, energy-efficiency improvements and follow-up."
       ],
-      "summary": "QTS announced a household repair and energy-efficiency program with Georgia Power and community partners. It addresses structural, health and safety barriers that can prevent households from accessing weatherization improvements. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "QTS announced a household repair and energy-efficiency program with Georgia Power and community partners. It addresses structural, health and safety barriers that can prevent households from accessing weatherization improvements.",
       "source_url": "https://q.com/news/qts-invests-14-million-in-energy-efficiency-program-to-help-lower-energy-costs-for-fayette-county-households/",
       "source_title": "QTS — QTS Fayette County Community Resilience Program",
       "related_project_ids": [
@@ -15361,9 +15342,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "$14 million for pre-weatherization repairs serving more than 800 eligible homes.",
+          "value": "QTS is investing $14 million to support pre-weatherization for more than 800 homes in Fayette County.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15371,21 +15352,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-invests-14-million-in-energy-efficiency-program-to-help-lower-energy-costs-for-fayette-county-households/",
               "title": "QTS — QTS Fayette County Community Resilience Program",
-              "quote": "Locations Europe Locations Europe Locations All Solutions All Solutions Hyperscale Hyperscale Enterprise Enterprise Federal Federal Innovation Innovation Why QTS Designed to be Different Designed to be Different Our Commitments Our Commitments To Sustainabilit",
+              "quote": "QTS is investing $14 million to support pre-weatherization for more than 800 homes in Fayette County.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Home assessments determine eligibility and improvements; program is not a universal bill credit.",
+          "value": "The Fayette County Community Resilience Program is designed to help close that gap, creating a coordinated pathway from customer outreach and home assessment to needed repairs, energy-efficiency improvements and follow-up.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15393,13 +15374,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/qts-invests-14-million-in-energy-efficiency-program-to-help-lower-energy-costs-for-fayette-county-households/",
               "title": "QTS — QTS Fayette County Community Resilience Program",
-              "quote": "26, 2026)-As part of Energy Efficiency Month, QTS Data Centers today announced the Fayette County Community Resilience Program, an innovative partnership with Georgia Power designed to help eligible customers overcome barriers to energy-efficiency improvements",
+              "quote": "The Fayette County Community Resilience Program is designed to help close that gap, creating a coordinated pathway from customer outreach and home assessment to needed repairs, energy-efficiency improvements and follow-up.",
               "published_at": null
             }
           ]
@@ -15431,10 +15412,10 @@
       "community_benefits_framework": true,
       "value_usd": 11500000,
       "key_terms": [
-        "$11.5 million QTS contribution plus donated land for permanent Station 93.",
-        "Groundbreaking October 13, 2026; completion expected spring 2028."
+        "The new station is being funded by an $11.5 million contribution from QTS, and it will be the first permanent Station 93 facility after more than a decade of using two different houses in the area as temporary fire stations. By donating the land and helping fund the development of this new station, we're proud to support a project that will serve Fayetteville for decades to come",
+        "Construction on Station 93 is expected to be completed in spring 2028."
       ],
-      "summary": "QTS contributes $11.5 million and nine acres for a permanent Fire Station 93 near Veterans Parkway and Highway 54. Construction began October 13, 2026, with completion expected in spring 2028. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "QTS contributes $11.5 million and nine acres for a permanent Fire Station 93 near Veterans Parkway and Highway 54. Construction began October 13, 2026, with completion expected in spring 2028.",
       "source_url": "https://q.com/news/fire-department-breaks-ground-on-new-station-93/",
       "source_title": "QTS — QTS contribution for Fayetteville Fire Station 93",
       "related_project_ids": [
@@ -15446,9 +15427,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "$11.5 million QTS contribution plus donated land for permanent Station 93.",
+          "value": "The new station is being funded by an $11.5 million contribution from QTS, and it will be the first permanent Station 93 facility after more than a decade of using two different houses in the area as temporary fire stations. By donating the land and helping fund the development of this new station, we're proud to support a project that will serve Fayetteville for decades to come",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15456,21 +15437,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/fire-department-breaks-ground-on-new-station-93/",
               "title": "QTS — QTS contribution for Fayetteville Fire Station 93",
-              "quote": "The new station is being funded by an $11.5 million contribution from QTS, and it will be the first permanent Station 93 facility after more than a decade of using two different houses in the area as temporary fire stations.",
+              "quote": "The new station is being funded by an $11.5 million contribution from QTS, and it will be the first permanent Station 93 facility after more than a decade of using two different houses in the area as temporary fire stations. By donating the land and helping fund the development of this new station, we're proud to support a project that will serve Fayetteville for decades to come",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Groundbreaking October 13, 2026; completion expected spring 2028.",
+          "value": "Construction on Station 93 is expected to be completed in spring 2028.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15478,13 +15459,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://q.com/news/fire-department-breaks-ground-on-new-station-93/",
               "title": "QTS — QTS contribution for Fayetteville Fire Station 93",
-              "quote": "\"We are proud to partner with the City of Fayetteville and POH+W Architects to deliver a facility that will serve the community and its first responders for many years to come.\" Construction on Station 93 is expected to be completed in spring 2028.",
+              "quote": "Construction on Station 93 is expected to be completed in spring 2028.",
               "published_at": null
             }
           ]
@@ -15508,10 +15489,10 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Public advisory process addressing reliable energy without burdening ratepayers, water resources, land use and local economic benefits.",
-        "Meetings include opportunities for public comment; the committee recommends state policy actions."
+        "The advisory committee will conduct an open and public process to understand challenges and opportunities in key policy areas related to the siting of data centers in our state",
+        "Ensure data centers have reliable energy without burdening Oregon's ratepayers; Protect Oregon's limited water resources in the face of growing demand from data centers"
       ],
-      "summary": "Governor Kotek convened an advisory committee to recommend data-center siting and development policy addressing electricity costs, water, energy, land use and local economic benefits. It conducts public meetings and develops recommendations. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Governor Kotek convened an advisory committee to recommend data-center siting and development policy addressing electricity costs, water, energy, land use and local economic benefits. It conducts public meetings and develops recommendations.",
       "source_url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-convenes-statewide-data-center-advisory-committee",
       "source_title": "Governor Kotek Convenes Statewide Data Center Advisory Committee",
       "resources": [
@@ -15531,9 +15512,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Public advisory process addressing reliable energy without burdening ratepayers, water resources, land use and local economic benefits.",
+          "value": "The advisory committee will conduct an open and public process to understand challenges and opportunities in key policy areas related to the siting of data centers in our state",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15541,21 +15522,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-convenes-statewide-data-center-advisory-committee",
               "title": "Governor Kotek Convenes Statewide Data Center Advisory Committee",
-              "quote": "\"The Governor has assembled an experienced committee to recommend priorities and actions to chart a path that balances existing priorities and new opportunities.\" The advisory committee will conduct an open and public process to understand challenges and oppor",
+              "quote": "The advisory committee will conduct an open and public process to understand challenges and opportunities in key policy areas related to the siting of data centers in our state",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Meetings include opportunities for public comment; the committee recommends state policy actions.",
+          "value": "Ensure data centers have reliable energy without burdening Oregon's ratepayers; Protect Oregon's limited water resources in the face of growing demand from data centers",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15563,13 +15544,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-19",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-convenes-statewide-data-center-advisory-committee",
               "title": "Governor Kotek Convenes Statewide Data Center Advisory Committee",
-              "quote": "\"The Governor has assembled an experienced committee to recommend priorities and actions to chart a path that balances existing priorities and new opportunities.\" The advisory committee will conduct an open and public process to understand challenges and oppor",
+              "quote": "Ensure data centers have reliable energy without burdening Oregon's ratepayers; Protect Oregon's limited water resources in the face of growing demand from data centers",
               "published_at": null
             }
           ]
@@ -16553,7 +16534,7 @@
           "title": "Revise the 1994 transmission pricing policy and propose a rule on computational load rates",
           "authority": "FERC",
           "section": "Sec. 2107",
-          "quote": "Not later than 90 days after the date of enactment of this Act, the Commission shall--"
+          "quote": "Not later than 90 days after the date of enactment of this Act, the Commission shall-- (i) revise the 1994 transmission pricing policy statement"
         },
         {
           "date": "2027-06-01",
@@ -16589,6 +16570,56 @@
           "authority": "Transmission Organizations",
           "section": "Sec. 2106",
           "quote": "filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026"
+        }
+      ],
+      "duties": [
+        {
+          "who": "Electric utilities",
+          "title": "Require financial assurances before building to serve a data center",
+          "section": "Sec. 2107, FPA sec. 229(b)(4)",
+          "quote": "Before constructing, or making an upgrade to, a generation, transmission, or distribution facility necessary to serve a computational load site, an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site"
+        },
+        {
+          "who": "Utilities and States",
+          "title": "Keep a data center's incremental cost out of other customers' rates",
+          "section": "Sec. 2107, FPA sec. 229(b)(1)",
+          "quote": "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator."
+        },
+        {
+          "who": "Utilities and States",
+          "title": "Keep recovering costs if a data center leaves early",
+          "section": "Sec. 2107, FPA sec. 229(b)(3)",
+          "quote": "A rate, charge, or agreement for service to a computational load site shall be designed to recover from the computational load owner or computational load operator the full retail incremental cost of the electric utility, and such recovery shall continue notwithstanding the termination by the computational load owner or computational load operator of a contract or other agreement pertaining to the sale of electric energy"
+        },
+        {
+          "who": "FERC",
+          "title": "Issue the final transmission pricing rule a year after the proposal",
+          "section": "Sec. 2107(a)(3)(B)",
+          "quote": "Not later than 1 year after the date on which the notice of proposed rulemaking described in subparagraph (A)(ii) is issued, the Commission shall issue a final rule"
+        },
+        {
+          "who": "FERC",
+          "title": "Revisit interconnection-queue computing practices every four years",
+          "section": "Sec. 2110(b)",
+          "quote": "The Federal Energy Regulatory Commission shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
+        },
+        {
+          "who": "DOE",
+          "title": "Stay neutral on whether any site should be approved",
+          "section": "Sec. 2117(e)",
+          "quote": "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized"
+        }
+      ],
+      "pledge_counterparts": [
+        {
+          "principle": "delivery_infra",
+          "section": "Sec. 2107(a)(1)(A)",
+          "quote": "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them"
+        },
+        {
+          "principle": "separate_rate",
+          "section": "Sec. 2107, FPA sec. 229(b)(3)",
+          "quote": "such recovery shall continue notwithstanding the termination by the computational load owner or computational load operator of a contract or other agreement pertaining to the sale of electric energy, or the cessation by the computational load owner or computational load operator of the purchase of electric energy"
         }
       ],
       "captured_at": "2026-12-18",

@@ -1,0 +1,194 @@
+[
+ {
+  "id": "meta-el-paso-tx",
+  "field": "claimed_investment_usd",
+  "value": 10000000000,
+  "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+  "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+  "quote": "We are increasing our investment in El Paso to more than $10 billion",
+  "value_as_stated": "more than $10 billion",
+  "scope": "El Paso Data Center"
+ },
+ {
+  "id": "meta-el-paso-tx",
+  "field": "power_mw",
+  "value": 1000,
+  "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+  "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+  "quote": "the El Paso Data Center will grow to 1 gigawatt",
+  "value_as_stated": "1 gigawatt",
+  "scope": "El Paso Data Center; Meta's other release calls it 1 gigawatt of compute capacity",
+  "limitation": "Capacity type not stated on this page (Meta's 2026-07 release says compute capacity)."
+ },
+ {
+  "id": "meta-el-paso-tx",
+  "field": "claimed_jobs",
+  "value": null,
+  "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+  "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+  "quote": "will now support more than 300 jobs at the data center once completed",
+  "scope": "El Paso Data Center",
+  "limitation": "Removed 4,300: it added 'over 4,000 construction workers ... onsite at the peak of construction' to 'more than 300 jobs at the data center once completed'. The source gives the two separately; peak headcount is not a job total. Operational figure recorded in operational_jobs."
+ },
+ {
+  "id": "meta-el-paso-tx",
+  "field": "operational_jobs",
+  "value": 300,
+  "url": "https://datacenters.atmeta.com/2026/03/big-things-are-happening-el-paso/",
+  "title": "Meta — Big things are happening in El Paso (Mar 2026)",
+  "quote": "will now support more than 300 jobs at the data center once completed",
+  "value_as_stated": "more than 300",
+  "job_category": "operational",
+  "scope": "El Paso Data Center once completed"
+ },
+ {
+  "id": "crusoe-abilene-tx",
+  "field": "power_mw",
+  "value": 1200,
+  "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+  "title": "Crusoe — new 900 MW AI factory campus in Abilene",
+  "quote": "bring total campus capacity to 1.2 GW",
+  "value_as_stated": "1.2 GW",
+  "scope": "Crusoe's original Abilene campus after its second phase (expected complete end of 2026); the new 900 MW campus is separate",
+  "limitation": "Capacity type not stated."
+ },
+ {
+  "id": "amazon-richmond-county-nc",
+  "field": "claimed_investment_usd",
+  "value": 10000000000,
+  "url": "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
+  "title": "NC Governor — Amazon plans to invest $10 billion (Jun 4 2025)",
+  "quote": "Amazon is planning to invest $10 billion to launch a new high-tech cloud computing and artificial intelligence (AI) innovation campus in Richmond County",
+  "scope": "Richmond County campus",
+  "event_date": "2025-06-04"
+ },
+ {
+  "id": "amazon-richmond-county-nc",
+  "field": "claimed_jobs",
+  "value": 500,
+  "url": "https://governor.nc.gov/news/press-releases/2025/06/04/governor-stein-announces-amazon-plans-invest-10-billion-north-carolina-ai-infrastructure",
+  "title": "NC Governor — Amazon plans to invest $10 billion (Jun 4 2025)",
+  "quote": "creating at least 500 new high-paying, high-tech jobs",
+  "value_as_stated": "at least 500",
+  "scope": "Richmond County campus",
+  "event_date": "2025-06-04"
+ },
+ {
+  "id": "aws-boling-tx",
+  "field": "claimed_jobs",
+  "value": 300,
+  "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news?p=how-were-building-responsibly-in-wharton-county-texas",
+  "title": "Amazon — how we're building responsibly in Wharton County, Texas",
+  "quote": "expected to support at least 300 full-time positions",
+  "value_as_stated": "at least 300 full-time positions",
+  "scope": "Campus outside Boling, Wharton County"
+ },
+ {
+  "id": "qts-east-windsor-nj",
+  "field": "claimed_investment_usd",
+  "value": 600000000,
+  "url": "https://q.com/data-centers/east-windsor/",
+  "title": "QTS — East Windsor data center page",
+  "quote": "additional $600 million QTS investment",
+  "value_as_stated": "an additional $600 million",
+  "scope": "East Windsor expansion project, on top of the existing campus"
+ },
+ {
+  "id": "qts-east-windsor-nj",
+  "field": "claimed_jobs",
+  "value": 400,
+  "url": "https://q.com/data-centers/east-windsor/",
+  "title": "QTS — East Windsor data center page",
+  "quote": "It will support an additional 400 construction jobs",
+  "value_as_stated": "an additional 400 construction jobs",
+  "job_category": "construction",
+  "scope": "East Windsor expansion project",
+  "limitation": "Construction jobs only; the page gives 5-8 permanent positions separately."
+ },
+ {
+  "id": "qts-east-windsor-nj",
+  "field": "power_mw",
+  "value": 70,
+  "url": "https://q.com/data-centers/east-windsor/",
+  "title": "QTS — East Windsor data center page",
+  "quote": "70 MW+ critical power capacity",
+  "value_as_stated": "70 MW+",
+  "scope": "East Windsor campus building specifications"
+ },
+ {
+  "id": "qts-east-windsor-nj",
+  "field": "acreage",
+  "value": 52,
+  "url": "https://q.com/data-centers/east-windsor/",
+  "title": "QTS — East Windsor data center page",
+  "quote": "52-acre campus",
+  "value_as_stated": "52-acre campus",
+  "scope": "East Windsor campus"
+ },
+ {
+  "id": "openai-milam-county-tx",
+  "field": "power_mw",
+  "value": 1200,
+  "url": "https://sbenergy.com/sb-energy-openai-stargate-data-center-texas/",
+  "title": "SB Energy — partnership with OpenAI on Stargate Milam County",
+  "quote": "the previously announced 1.2 GW Stargate data center in Milam County, Texas",
+  "value_as_stated": "1.2 GW",
+  "scope": "Stargate data center, Milam County",
+  "limitation": "Capacity type not stated."
+ },
+ {
+  "id": "microsoft-la-porte-in",
+  "field": "claimed_jobs",
+  "value": 600,
+  "url": "https://local.microsoft.com/blog/microsoft-breaks-ground-on-la-porte-datacenter-project/",
+  "title": "Microsoft — breaks ground on La Porte datacenter project",
+  "quote": "the first phase of the new datacenter is expected to create more than 600 permanent Microsoft jobs",
+  "value_as_stated": "more than 600 permanent Microsoft jobs",
+  "job_category": "operational",
+  "scope": "First phase of the La Porte datacenter"
+ },
+ {
+  "id": "microsoft-pecos-tx",
+  "field": "power_mw",
+  "value": 2000,
+  "url": "https://blogs.microsoft.com/blog/2026/06/22/powering-the-next-wave-of-ai-expanding-capacity-with-our-new-datacenter-in-pecos/",
+  "title": "Microsoft — expanding capacity with our new datacenter in Pecos (Jun 22 2026)",
+  "quote": "expanding our global datacenter capacity by approximately 2 gigawatts",
+  "value_as_stated": "approximately 2 gigawatts",
+  "scope": "New Pecos campus",
+  "limitation": "Capacity type not stated."
+ },
+ {
+  "id": "crusoe-childress-tx",
+  "field": "power_mw",
+  "value": 1000,
+  "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+  "title": "Crusoe — Crusoe and Lancium announce 1.0 GW AI data center campus in Childress (Jul 15 2026)",
+  "quote": "a 270-acre, 1 GW AI data center in Childress, TX",
+  "value_as_stated": "1 GW",
+  "scope": "Childress campus",
+  "limitation": "Capacity type not stated."
+ },
+ {
+  "id": "crusoe-childress-tx",
+  "field": "acreage",
+  "value": 270,
+  "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+  "title": "Crusoe — Crusoe and Lancium announce 1.0 GW AI data center campus in Childress (Jul 15 2026)",
+  "quote": "a 270-acre, 1 GW AI data center in Childress, TX",
+  "value_as_stated": "270-acre",
+  "scope": "Childress campus"
+ },
+ {
+  "id": "ms-mt-pleasant-wi",
+  "field": "claimed_investment_usd",
+  "value": 7000000000,
+  "status": "unverified",
+  "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+  "title": "Microsoft — Made in Wisconsin (Sep 18 2025)",
+  "quote": "bringing our total investment in Wisconsin to more than $7 billion",
+  "value_as_stated": "more than $7 billion",
+  "scope": "Microsoft's total investment in Wisconsin (two datacenters)",
+  "limitation": "The source's figure is Microsoft's Wisconsin total across the first datacenter and a second 'of similar size and scale'; it does not say both are in Mount Pleasant."
+ }
+]

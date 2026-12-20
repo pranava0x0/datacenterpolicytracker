@@ -31,7 +31,7 @@ def test_summary_strips_stay_visible_and_headings_keep_ink(page: Page, base_url:
             assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
     expect(page.locator('#subtab-pol-influence')).to_have_count(0)
     page.click("#tab-government"); page.click("#tab-elections")
-    expect(page.locator('.election-row')).to_have_count(election_counts['total'])
+    expect(page.locator('.election-row')).to_have_count(min(election_counts['total'], 10) if page.viewport_size['width'] <= 700 else election_counts['total'])
     expect(page.locator('#elections-stats')).to_have_count(0)
     ink = page.evaluate('getComputedStyle(document.documentElement).getPropertyValue("--text").trim()')
     heading_color = page.locator('#view-elections h2').evaluate('e => getComputedStyle(e).color')
@@ -57,7 +57,7 @@ def test_framework_gaps_are_source_linked_and_latest_does_not_repeat_same_order(
     expect(page.locator('#policies-tbody tr.is-moratorium-row')).to_have_count(2)
     page.locator('#policies-tbody tr').filter(has_text='Loudoun').click()
     expect(page.locator('#pd-date')).to_have_text('2025-03-18')
-    expect(page.locator('#pd-terms')).to_contain_text('special-exception')
+    expect(page.locator('#pd-terms')).to_contain_text('Special Exception')
 
 
 def test_unknown_dates_and_reasons_do_not_look_like_empty_cells(page: Page, base_url: str) -> None:

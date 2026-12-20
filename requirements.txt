@@ -8,3 +8,7 @@ pytest>=7.4,<9.0
 pytest-playwright>=0.4,<1.0
 playwright>=1.40,<2.0
 pytest-xdist>=3.5,<4  # e2e in parallel: pytest tests/e2e -n auto
+
+# PDF text layer for scripts/probe.py off macOS (optional; probe falls back without them)
+pypdf>=4,<7
+pdfminer.six>=20231228

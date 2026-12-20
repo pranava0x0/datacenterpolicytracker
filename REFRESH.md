@@ -76,6 +76,14 @@ python3 refresh.py --audit       # minified + generates ISSUES.md
 - Stamps `generated_at` with today's date
 - Total payload ~710 KB (13 companies, 337 claims, 117 projects, 216 responses, 93 moratoriums, 25 tariffs, as of 2026-07-15)
 
+### 4. **Archive cited pages (Wayback Machine)**
+```bash
+python3 scripts/archive_sources.py --lookup 200          # link existing snapshots for 200 pending URLs
+python3 scripts/archive_sources.py --lookup 50 --save    # ...and ask the archive to save pages it lacks
+```
+- `data/seed/source_archive.json` holds one row per cited URL: the day it was first cited (earliest `captured_at`) and, where the Internet Archive has one, a `wayback_url` closest to that day. `refresh.py` publishes it as `docs/data/source_archive.json` and lists any newly cited URL as `pending`, so the file can't fall behind.
+- A `wayback_url` is only ever one the archive returned (schema-checked). Save Page Now is slow (~6 s a page) and refuses some sites; run `--save` in small batches. When a cited page changes or dies, quote the snapshot rather than swapping the URL.
+
 ---
 
 ## Finding New Announcements (Last 3 Weeks)

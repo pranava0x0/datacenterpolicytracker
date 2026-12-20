@@ -43,11 +43,13 @@ def test_benefits_reaches_first_agreement_without_stacked_navigation(page, base_
 
 
 def test_unverified_claim_keeps_quote_source_and_visible_limitation(page, base_url):
-    page.goto(base_url + '/#site/openai-saline-mi')
+    # PR 203 re-quoted the Saline claim from its source, so it no longer
+    # carries a review note; this Meta claim still does.
+    page.goto(base_url + '/#site/meta-prineville-or')
     expect(page.locator('#project-detail')).to_be_visible()
     page.locator('#dtab-claims').click()
-    claim = page.locator('[data-claim-id="openai-saline-mi-energy-1400mw"]')
-    expect(claim.locator('.claim-quote')).to_contain_text('1,400 megawatts')
+    claim = page.locator('[data-claim-id="meta-prineville-or-community-grants-school-funding"]')
+    expect(claim.locator('.claim-quote')).to_contain_text('$5.3M+')
     expect(claim.locator('.source-review-note')).to_contain_text('not verified')
     expect(claim.locator('.claim-source a')).to_be_visible()
 
@@ -100,7 +102,7 @@ def test_phone_primary_navigation_and_updates(page, base_url):
     # The first top line is readable on the first phone screen.
     expect(page.locator('[data-count-for="pledge"]')).not_to_be_empty()
     assert page.locator('[data-count-for="pledge"]').bounding_box()['y'] < 600
-    for name in ['Overview', 'Ratepayer Pledge', 'Government actions']:
+    for name in ['Overview', 'Ratepayer protection', 'Government actions']:
         expect(page.get_by_role('link', name=name, exact=True)).to_be_in_viewport()
     # Updates has no tab (2026-11-23); Home's Latest links to it.
     page.locator('.home-all-updates').click()

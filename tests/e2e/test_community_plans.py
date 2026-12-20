@@ -153,7 +153,7 @@ def test_blueprint_back_restores_tracker_route(page, base_url, file_preview):
 def test_blueprint_main_navigation_from_shared_draft(page, base_url, width):
     page.set_viewport_size({"width": width, "height": 812})
     page.goto(base_url)
-    dashboard = [["Overview", "#overview"], ["Ratepayer Pledge", "#ratepayer"], ["Government actions", "#benefits"],
+    dashboard = [["Overview", "#overview"], ["Ratepayer protection", "#ratepayer"], ["Government actions", "#benefits"],
                  ["Company actions", "#comparison"], ["Sites", "#explorer"], ["International actions", "#world"]]
     page.goto(base_url + "/community-benefits.html#rural")
     nav = page.get_by_role("navigation", name="Main navigation")
