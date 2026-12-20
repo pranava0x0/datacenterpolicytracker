@@ -16451,6 +16451,76 @@
         }
       },
       "claimed_investment_usd": null
+    },
+    {
+      "id": "qts-prince-william-digital-gateway-va",
+      "company_slug": "qts",
+      "name": "QTS Prince William Digital Gateway",
+      "city": "Manassas",
+      "state": "VA",
+      "country": "US",
+      "lat": 38.79,
+      "lon": -77.6,
+      "status": "withdrawn",
+      "announced_year": 2022,
+      "claimed_investment_usd": null,
+      "claimed_jobs": null,
+      "notes": "Roughly 2,100 acres along Pageland Lane in Prince William County near Manassas National Battlefield Park, co-developed with Compass Datacenters; supervisors approved the rezoning Dec. 13, 2023. Courts voided the rezoning for defective public notice and QTS withdrew its remaining Virginia Supreme Court appeal on July 2, 2026. Virginia Business (July 6, 2026): QTS said in its filing it made the decision to terminate the project \"after careful consideration.\" Company statement: \"As proposed, the project would have delivered significant infrastructure investment to Prince William County, including tens of billions of dollars in capital investment, substantial annual local tax revenues to support public services\". Investment and jobs are not stated as figures; the \"tens of billions\" is QTS's characterisation. The QTS and county pages were not fetchable, so this record rests on press reports of the filing and statement; replace with the Virginia Supreme Court docket or QTS release when reachable.",
+      "source_url": "https://virginiabusiness.com/prince-william-digital-gateway-data-center-project-officially-dies/",
+      "source_title": "Virginia Business — Prince William Digital Gateway data center project officially dies, 2026-07-06",
+      "captured_at": "2026-12-19",
+      "project_page_url": null,
+      "acreage": 2100,
+      "power_mw": null,
+      "gpu_count": null,
+      "offtaker": null,
+      "updates": [
+        {
+          "date": "2026-07-02",
+          "kind": "filing",
+          "title": "QTS withdraws its Virginia Supreme Court petitions, ending the project",
+          "summary": "QTS's affiliate GW Acquisition Co. withdrew its petitions to overturn the ruling that voided the rezoning.",
+          "authority": "Supreme Court of Virginia",
+          "upcoming": false,
+          "source_url": "https://virginiabusiness.com/prince-william-digital-gateway-data-center-project-officially-dies/",
+          "source_title": "Virginia Business — Prince William Digital Gateway data center project officially dies"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-caledonia-wi",
+      "company_slug": "microsoft",
+      "name": "Microsoft Caledonia data center campus (Project Nova)",
+      "city": "Caledonia",
+      "state": "WI",
+      "country": "US",
+      "lat": 42.8,
+      "lon": -87.9,
+      "status": "withdrawn",
+      "announced_year": 2025,
+      "claimed_investment_usd": null,
+      "claimed_jobs": null,
+      "notes": "Proposed three data center buildings and a 15-acre substation on 244 acres west of the Oak Creek power plant, needing rezoning from agriculture to light manufacturing and office. Microsoft statement, Oct. 8, 2025: \"Based on the community feedback we heard, we have chosen not to move forward with this site.\" It added that it would look for a site in Southeast Wisconsin and that its Mount Pleasant and Kenosha developments continue. The village board vote had been set for Oct. 14, 2025. No first-party Microsoft or village page was found; the statement is quoted by WPR and DCD.",
+      "source_url": "https://www.wpr.org/news/microsoft-caledonia-data-center-site-ozaukee-county",
+      "source_title": "WPR — Microsoft scraps plans for Caledonia data center site, 2025-10-08",
+      "captured_at": "2026-12-19",
+      "project_page_url": null,
+      "acreage": 244,
+      "power_mw": null,
+      "gpu_count": null,
+      "offtaker": null,
+      "updates": [
+        {
+          "date": "2025-10-08",
+          "kind": "news",
+          "title": "Microsoft withdraws Caledonia rezoning request",
+          "summary": "Microsoft said it would not move forward with the Caledonia site.",
+          "authority": "Microsoft",
+          "upcoming": false,
+          "source_url": "https://www.wpr.org/news/microsoft-caledonia-data-center-site-ozaukee-county",
+          "source_title": "WPR — Microsoft scraps plans for Caledonia data center site"
+        }
+      ]
     }
   ]
 }
