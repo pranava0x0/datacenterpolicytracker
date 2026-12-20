@@ -57,7 +57,7 @@ def test_framework_gaps_are_source_linked_and_latest_does_not_repeat_same_order(
     expect(page.locator('#policies-tbody tr.is-moratorium-row')).to_have_count(2)
     page.locator('#policies-tbody tr').filter(has_text='Loudoun').click()
     expect(page.locator('#pd-date')).to_have_text('2025-03-18')
-    expect(page.locator('#pd-terms')).to_contain_text('special-exception')
+    expect(page.locator('#pd-terms')).to_contain_text('Special Exception')
 
 
 def test_unknown_dates_and_reasons_do_not_look_like_empty_cells(page: Page, base_url: str) -> None:

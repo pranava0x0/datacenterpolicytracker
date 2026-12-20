@@ -43,11 +43,13 @@ def test_benefits_reaches_first_agreement_without_stacked_navigation(page, base_
 
 
 def test_unverified_claim_keeps_quote_source_and_visible_limitation(page, base_url):
-    page.goto(base_url + '/#site/openai-saline-mi')
+    # PR 203 re-quoted the Saline claim from its source, so it no longer
+    # carries a review note; this Meta claim still does.
+    page.goto(base_url + '/#site/meta-prineville-or')
     expect(page.locator('#project-detail')).to_be_visible()
     page.locator('#dtab-claims').click()
-    claim = page.locator('[data-claim-id="openai-saline-mi-energy-1400mw"]')
-    expect(claim.locator('.claim-quote')).to_contain_text('1,400 megawatts')
+    claim = page.locator('[data-claim-id="meta-prineville-or-community-grants-school-funding"]')
+    expect(claim.locator('.claim-quote')).to_contain_text('$5.3M+')
     expect(claim.locator('.source-review-note')).to_contain_text('not verified')
     expect(claim.locator('.claim-source a')).to_be_visible()
 
