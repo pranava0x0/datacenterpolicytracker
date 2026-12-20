@@ -2046,7 +2046,7 @@ let _pendingElectionId = null;
 function loadElectionsData() {
   if (!_electionsPromise) {
     const root = document.getElementById("elections-content");
-    const modulePath = `./elections.js?v=20261130g${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
+    const modulePath = `./elections.js?v=20261219a${_electionsRetries ? `&retry=${_electionsRetries}` : ""}`;
     _electionsPromise = Promise.all([fetchRecordPayload("elections"), loadViewModule(() => import(modulePath), modulePath, "__ELECTION_VIEW__")])
       .then(([payload, view]) => {
         _electionsView = view.mount(root, payload, {
@@ -6475,7 +6475,12 @@ function renderCompanyCards() {
   });
 
   list.innerHTML = "";
-  for (const co of ordered) {
+  // Phones page the profiles (~10 screens); a company a reader was sent to
+  // (selectedCompanySlug) always renders.
+  let coShown = phonePageSize("cocards", ordered.length, COMPANY_CARD_PHONE_PAGE);
+  const coTarget = state.selectedCompanySlug ? ordered.findIndex((c) => c.slug === state.selectedCompanySlug) : -1;
+  if (coTarget >= coShown) coShown = coTarget + 1;
+  for (const co of ordered.slice(0, coShown)) {
     const r = rollups.get(co.slug);
     const sites = projectsLoaded ? state.projects.filter((p) => p.company_slug === co.slug) : [];
     const contested = sites.filter(isContestedSite).length;
@@ -6564,6 +6569,15 @@ function renderCompanyCards() {
     const conBtn = li.querySelector(".co-contested");
     if (conBtn) conBtn.addEventListener("click", () => openCompanySites(co.slug, "contested"));
     list.appendChild(li);
+  }
+  if (coShown < ordered.length) {
+    list.append(
+      showMoreControl("li", ordered.length - coShown, COMPANY_CARD_PHONE_PAGE, () => {
+        phonePageMore("cocards", COMPANY_CARD_PHONE_PAGE);
+        renderCompanyCards();
+        focusNth(list, coShown);
+      })
+    );
   }
   // Quotes rendered before projects landed say "Company-wide" for every
   // site-tied claim; re-render them in place now the places are known.
@@ -7891,6 +7905,7 @@ function sortProjects(items, sortKey) {
 const SITES_PAGE = 20;
 const RATE_CASE_PHONE_PAGE = 10;
 const TARIFF_PHONE_PAGE = 15;
+const COMPANY_CARD_PHONE_PAGE = 8;
 const SITES_PAGED_QUERY = "(max-width: 700px)";
 
 // Phone paging (#79): how many of `total` rows to render for list `key`.
@@ -7932,6 +7947,7 @@ if (window.matchMedia) {
     if (state.explorerLoaded) renderProjectList();
     if (state.moratoriums && state.moratoriums.length) renderMoratoriumsView();
     if (document.getElementById("rp-scorecard")?.children.length) renderRatepayerScorecard();
+    if (state.companies && state.companies.length && document.getElementById("co-cards")?.children.length) renderCompanyCards();
     if (state.tariffs && state.tariffs.length && document.getElementById("tariffs-tbody")?.children.length) renderTariffsTable();
     if (state.rateCases && state.rateCases.length && document.getElementById("rate-cases-list")?.children.length) renderRateCases();
     if (state.activeView === "benefits" && benefitsPane() === "agreements" && state.policies.length) renderAgreementsView();
