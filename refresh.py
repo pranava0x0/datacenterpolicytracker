@@ -27,6 +27,7 @@ import io
 import json
 import logging
 import re
+import shutil
 import sys
 import os
 import tempfile
@@ -1455,9 +1456,9 @@ def _build_changes(payloads: dict, *, today: date) -> str:
     """Append material changes against the previous published snapshot.
 
     The first run establishes a baseline, not a fabricated historical feed.
-    Computed before canonical outputs are overwritten (it diffs against them)
-    but written last by refresh(), so a crash mid-build leaves the old history
-    and the next run diffs against a consistent snapshot. A second build is a no-op.
+    Diffs against the previous outputs in OUT_DIR. refresh() builds into a
+    staging copy and moves files into place only once everything is built, so
+    a crash mid-build changes nothing. A second build is a no-op.
     """
     path = OUT_DIR / "changes.json"
     history = json.loads(path.read_text()) if path.exists() else {"since": today.isoformat(), "changes": []}
@@ -1586,6 +1587,32 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
         logger.info("--check passed; no outputs written.")
         return 0
 
+    # Build every output into a staging copy of docs/data, then move the files
+    # into place (changes.json last). A crash while building leaves docs/data
+    # and the Updates history exactly as they were, so the next run diffs
+    # against a consistent snapshot and neither loses nor repeats a change.
+    global OUT_DIR
+    final_dir = OUT_DIR
+    final_dir.parent.mkdir(parents=True, exist_ok=True)
+    stage = Path(tempfile.mkdtemp(dir=final_dir.parent, prefix=".data-stage-"))
+    try:
+        if final_dir.exists():
+            shutil.copytree(final_dir, stage, dirs_exist_ok=True)
+        OUT_DIR = stage
+        total = _write_outputs(payloads, today=today, pretty=pretty)
+        final_dir.mkdir(parents=True, exist_ok=True)
+        staged = sorted(stage.iterdir(), key=lambda f: f.name in ("changes.json", "changes.preview.js"))
+        for f in staged:
+            os.replace(f, final_dir / f.name)
+    finally:
+        OUT_DIR = final_dir
+        shutil.rmtree(stage, ignore_errors=True)
+    logger.info("Total payload size: %.1f KB", total / 1024)
+    return 0
+
+
+def _write_outputs(payloads: dict, *, today: date, pretty: bool) -> int:
+    """Write every generated output into OUT_DIR (a staging copy, see refresh)."""
     changes_text = _build_changes(payloads, today=today)
     total = 0
     for name, payload in payloads.items():
@@ -1605,14 +1632,13 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
     nbytes = _write_source_archive(pretty=pretty)
     total += nbytes
     logger.info("Wrote source_archive.json (%d bytes)", nbytes)
-    # After every payload (see _build_changes), before the adapters that embed it.
+    # Before the adapters that embed it; moved into place last (see refresh).
     _write_atomic(OUT_DIR / "changes.json", changes_text)
     _write_preview_adapters()
     _write_agent_files(payloads, today=payloads["projects"].generated_at)
     _stamp_index_date(payloads["projects"].generated_at)
     logger.info("Wrote llms.txt and sitemap.xml")
-    logger.info("Total payload size: %.1f KB", total / 1024)
-    return 0
+    return total
 
 
 def _parse_args(argv: list[str]) -> argparse.Namespace:

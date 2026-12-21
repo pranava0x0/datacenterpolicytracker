@@ -547,6 +547,11 @@ def test_committed_docs_data_matches_a_fresh_build(tmp_path, monkeypatch):
     out = tmp_path / "docs" / "data"
     shutil.copytree(docs, out)
     monkeypatch.setattr(refresh, "OUT_DIR", out)
+    # Build "on" the committed date: home.json's in-force count and Latest /
+    # Coming up depend on the build day, so today's date would flag drift
+    # that no seed edit caused.
+    built_on = date.fromisoformat(json.loads((docs / "home.json").read_text())["generated_at"])
+    monkeypatch.setattr(refresh, "_build_day", lambda: built_on)
     assert refresh.refresh() == 0
 
     def normalise(text: str) -> str:
@@ -562,3 +567,22 @@ def test_committed_docs_data_matches_a_fresh_build(tmp_path, monkeypatch):
         ):
             stale.append(built.name)
     assert not stale, f"docs/data is out of date; run python3 refresh.py: {stale}"
+
+
+def test_a_crash_mid_build_leaves_outputs_untouched(tmp_path, monkeypatch):
+    """Outputs are staged and moved into place only after everything builds,
+    so a failure partway leaves docs/data (and the Updates history) as it was."""
+    out = tmp_path / "docs" / "data"
+    shutil.copytree(ROOT / "docs" / "data", out)
+    before = {f.name: f.read_bytes() for f in out.iterdir()}
+    monkeypatch.setattr(refresh, "OUT_DIR", out)
+
+    def boom(*_a, **_k):
+        raise RuntimeError("crash after payloads were written")
+
+    monkeypatch.setattr(refresh, "_write_home", boom)
+    with pytest.raises(RuntimeError):
+        refresh.refresh()
+    assert {f.name: f.read_bytes() for f in out.iterdir()} == before
+    assert refresh.OUT_DIR == out
+    assert not list((tmp_path / "docs").glob(".data-stage-*"))
