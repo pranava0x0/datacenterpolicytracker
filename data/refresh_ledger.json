@@ -77,8 +77,8 @@
     },
     "country:CA": {
       "blocked": {
-        "date": "2026-12-08",
-        "reason": "Dec 8: Régie R-4333-2026 docket (French only) shows the second hearing block under way (Dec 7 transcript A-0059; calendar Dec 7-18, maintained Dec 4); no decision. Held under the English-only rule; unblocks with an English source or a curated session, or once a decision issues after Dec 18."
+        "date": "2026-12-21",
+        "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
         "date": "2026-12-20",
@@ -414,12 +414,12 @@
       "summary": "Business Record source live (Ruthenium location, >$6B). Jobs/largest/water figures in notes not on source: BACKLOG lead. Jan 2026 zero-water Ginger East approval found, but Axios blocked; lead filed."
     },
     "site:ms-goodyear-az": {
-      "last_reviewed": "2026-10-12",
-      "summary": "Source/project page 403 to scripts; ABC15 (undated) confirms air-cooling + $36M wastewater deal but year unstated, so nothing citable; no change."
+      "last_reviewed": "2026-12-21",
+      "summary": "Re-read source_url/project_page_url via WebFetch (live; script fetch 403): 'We intend to develop our new datacenter campuses in El Mirage and Goodyear, Arizona'; status, jobs unchanged. News: reported ~100-acre $130M Goodyear land purchase (May/June 2026) found only on paywalled/403 pages; filed as lead. captured_at bumped."
     },
     "site:ms-quincy-wa": {
-      "last_reviewed": "2026-10-13",
-      "summary": "Checked Microsoft Quincy news 2026: OPB (2026-01-17) covers Microsoft's Jan 13 community-first commitments; GeekWire 20-year anniversary piece (403, unreadable) mentions $210K grants. Nothing new met the verbatim-quote bar; record unchanged."
+      "last_reviewed": "2026-12-21",
+      "summary": "Re-read source_url/project_page_url via WebFetch (live): 'Microsoft operates datacenters in East Wenatchee and Quincy and is developing new datacenters in Malaga and East Wenatchee.'; employee projection unchanged. No dated Dec 2026 Quincy permit/vote news found; Grant PUD data-center load limit claim seen only on an aggregator (Baxtel), not added. captured_at bumped."
     },
     "site:openai-abilene-tx": {
       "last_reviewed": "2026-10-17",
@@ -628,8 +628,8 @@
         "summary": "2026-12-20: Archuleta: no source found confirming an extension past Dec 15; Pagosa Sun search page 404. Unresolved."
       },
       "blocked": {
-        "date": "2026-12-19",
-        "reason": "2026-12-19: Archuleta County Res. 2026-47 ran to Dec 15; searches find no Pagosa Springs Sun story or fetchable proceedings on the reported Dec 8 extension (Res. 26-12-01754 to June 16 2027). Unblock with the Dec 8 BoCC proceedings PDF or a Pagosa Sun story."
+        "date": "2026-12-21",
+        "reason": "Archuleta County moratorium (Res. 2026-47, Jun 16, 6 months): no December 2026 extension, lapse or permanent rule found in Pagosa Springs Sun or search; pagosasun.com search 404s. Unblock with the BoCC December agenda/minutes (archuletacounty.org) or a Sun story. Lead: Town of Pagosa Springs six-month moratorium (council first reading Aug 4, 2026, Pagosa Springs Sun Aug 5) — check whether tracked."
       }
     },
     "state:DE": {
@@ -649,16 +649,16 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2026-12-21",
-          "what": "Savannah (savannah-ga-2026-08): Dec 10 extension vote outcome; Garden City (garden-city-ga-2026-06): ordinance or lapse Dec 15; Forest Park Nov 16 minutes"
-        },
-        {
           "due": "2026-12-22",
           "what": "Coweta County (coweta-county-ga-2026-06): fetch BOC minutes/resolution for the moratorium extension into 2027 (vote date and new end date; reportedly Feb 2, 2027)."
         },
         {
           "due": "2027-01-01",
           "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
+        },
+        {
+          "due": "2027-01-15",
+          "what": "Savannah: data-center ordinance and the extension's exact end date (60 days max from the Dec 10 vote / Jan 29 sunset); Garden City: was the data-center zoning ordinance adopted before or after the Dec 15 lapse?"
         },
         {
           "due": "2027-02-03",
@@ -668,8 +668,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-18",
-        "summary": "Coweta: Times-Herald (Dec 3) says commissioners voted to extend the moratorium until Feb. 2, 2027; record updated (vote date not stated). Savannah: WTOC Dec 8 preview of a Dec 10 extension vote found, no outcome report. Forest Park, Garden City not reached."
+        "date": "2026-12-21",
+        "summary": "Savannah: council voted Thu Dec 10 2026 to extend the moratorium by no more than 60 days (WSAV Dec 10); no new end date stated. Garden City: WTOC Dec 7 reports the Dec 7 public hearing on data-center rules (moratorium set to expire Dec 15) but no adoption vote found; record unchanged. Forest Park: Nov 16 TA-2026-04 approval already recorded; minutes not fetched."
       },
       "blocked": {
         "date": "2026-12-10",
@@ -825,8 +825,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-20",
-        "summary": "2026-12-20: Vance County: search shows no December report of an extension, lapse or UDO amendment after the Dec 13 expiry; NCUC order still not downloadable. Unresolved."
+        "date": "2026-12-21",
+        "summary": "Vance County: board unanimously adopted UDO Article 5 data-center text amendment Mon Dec 7 2026 (Henderson Daily Dispatch Dec 10), the moratorium's stated end condition; no further extension found. Lead: Civic Action Network filed a Board of Adjustment appeal Dec 17 of the Nov 30 approval / Dec 1 zoning permit for Natelli's Vance County Technology Campus (WIZS Dec 18; page blocks scripts)."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",
@@ -952,8 +952,8 @@
     "state:TX": {
       "follow_ups": [
         {
-          "due": "2026-12-21",
-          "what": "TWDB enforcement update / ERCOT data center audit published?"
+          "due": "2027-01-10",
+          "what": "Texas: did the Governor lift the TCEQ permit / interconnection holds after ERCOT's Dec 10 audit? Dec 17 PUCT open meeting Batch Zero schedule; TWDB enforcement report"
         },
         {
           "due": "2027-01-13",
@@ -965,8 +965,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-07",
-        "summary": "Dec 7: no published TWDB enforcement update or prosecutor referrals found since the Sept 14 directive; ERCOT audit expected mid-December."
+        "date": "2026-12-21",
+        "summary": "ERCOT audit published: Dec 10 2026 market notice M-A121026-01 + Batch Zero Verification and Audit Report (Table 1: 344 qualified / 180,072 MW, 18 disqualified / 11,237 MW of 362), filed in PUCT Project 59142; added to texas-state-2026-08. No TWDB enforcement report found this run. Not checked: Dec 17 PUCT open meeting outcome, whether the Governor's holds were lifted."
       },
       "last_reviewed": "2026-11-15",
       "summary": "Denton moratorium: first reading Oct 27, 90-day hold proposed, vote as early as Dec 1 (Community Impact Oct 28); record updated. Fort Worth already current (Nov 11). Other TX records captured Oct-Nov, not re-checked."
