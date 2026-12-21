@@ -1,69 +1,91 @@
 # SPEC — How BAAJA shows across the tracker
 
-Status: built 2026-12-19. Owner direction, 2026-12-19: "treat baaja like
-RPP, but much smaller. think of it as federal compliance actions." and
-"combine baaja and ratepayer protection"; placement picked on a decision
-card: a section on the Ratepayer Pledge tab, and the tab renamed
-"Ratepayer protection" (Pranava's "Yes", 2026-12-19). That
-supersedes the 2026-12-18 line that BAAJA gets no view of its own and no
-compliance treatment; it keeps the 2026-12-18 decision on the Pledge
-(top line unchanged, sec. 2107 quoted under two commitments). Law record:
-`us-baaja-2026`.
+Status: redesigned 2026-12-21 (first built 2026-12-19). Owner direction,
+2026-12-21: "treat baaja just like the ratepayer pledge. don't over
+emphasize the data center provisions on ratepayers or community benefits."
+Placement, owner's pick: one top-level tab, **Pledge and BAAJA**, with two
+equal sub-tabs, **Ratepayer Pledge** and **BAAJA**. This supersedes the
+2026-12-19 "collapsed Federal compliance band under the Pledge's Five
+commitments" and the 2026-12-18 decision to quote sec. 2107 under two
+Pledge commitments. Law record: `us-baaja-2026`. Plan:
+the 2026-12-21 "BAAJA, treated like the Ratepayer Pledge" plan.
 
-Read with: AGENTS.md (interface direction, editorial rules), DESIGN.md
-(2026-11-21/28 direction), notes/agent/interface.md (Pledge view, tariffs,
-v7 linked records), notes/agent/data-rules.md.
+Read with: AGENTS.md (interface direction, editorial rules), DESIGN.md,
+notes/agent/interface.md, notes/agent/data-rules.md.
 
-## Federal compliance (built 2026-12-19)
+**S. 5848 (technical corrections).** Enrolled, but its signature is not
+confirmed as of 2026-12-21. It narrows "computational load site" in secs.
+2107, 2114 and 2117 and new FPA sec. 229, and it changes no deadline, so
+nothing on the BAAJA sub-tab depends on it. Re-check before quoting any
+definition of "computational load site".
+
+## The BAAJA sub-tab (built 2026-12-21)
 
 "Compliance" here means the law's own directives and whether the directed
-body has acted on them. It never means grading a site, utility or company
-as compliant (sections 2 and 3 still hold).
+body has acted on them. It never means grading a site, utility, agency or
+company (sections 2 and 3 still hold). The whole law is tracked: Division A
+(NEPA, Clean Water Act, Endangered Species Act, project certainty, nuclear
+licensing, other environmental matters), Division B (transmission, onshore
+energy, geothermal, hydropower, hiring, offshore, DOE nuclear transparency,
+historic preservation) and Division C (an unrelated tax provision). The
+data-center sections (2106, 2107, 2110, 2114, 2117) are rows inside
+Division B, Title I like any other: no highlight, no callout, no mention
+on the Pledge sub-tab.
 
-**Where.** Ratepayer protection (the former Ratepayer Pledge tab; hash
-stays `#ratepayer`) > **Federal compliance**: a collapsed band
-(`#rp-federal-section`, `PLEDGE_TARGETS.federal`) right after Five
-commitments, so the promise and the obligation sit together. The bar shows
-"0 of 7 taken" from home.json; the body loads policies.json on first open.
-The Pledge hero is unchanged and the six-tab nav is unchanged. Any federal
-`Policy` with `deadlines` gets a block, newest first; today that is BAAJA
-alone. The law record itself still lists under Laws and orders (Federal).
+**Where.** `#ratepayer` opens the Ratepayer Pledge sub-tab; `#baaja` (also
+`#ratepayer/baaja`) opens BAAJA. Sub-tab group `pb` in `SUBTAB_GROUPS`
+(`["pledge", "baaja"]`), `VIEW_SUBTAB_GROUP.ratepayer = "pb"`; the
+`PLEDGE_TARGETS.federal` route and the new `baaja` target both land on
+BAAJA. Each sub-tab opens on its own status sentence. policies.json loads
+on first open of BAAJA (promise-memoized), not with the tab.
 
-**Shape: the Pledge tab in miniature.**
+**Same anatomy as the Pledge.**
 
-| Pledge tab | Federal compliance |
+| Pledge sub-tab | BAAJA sub-tab |
 |---|---|
-| Status line (signers) | "0 of 7 required federal actions taken. Next due Jan 1, 2027: EIA." |
-| Five commitments, quoted | Seven dated steps (`Policy.deadlines`), each quoted with section and directed body |
-| Per-commitment status chips | Per-step status: Due / Taken {date} + the agency's own record / "Deadline passed. None recorded" |
-| Roster, scorecard | Standing and undated requirements (`Policy.duties`): utilities' financial assurances, no subsidy, continuing recovery (FPA 229(b)), FERC's final rule a year after the NOPR, the four-yearly queue rulemaking, DOE neutrality |
-| Sites showing the pledge | Filings that cite the act: tariffs and rate cases linking `implements` to the law (links.json inverse `authorizes`); "None recorded." until one exists |
+| Status line (signers) | "N of 53 required federal actions taken. Next due {date}: {agency}." N counts the whole law. Never "taken" until `deadlines[].action` is curated. |
+| Five commitments, quoted | What the law does: one row per title or subtitle (`Policy.parts`, 16 rows): heading, "Division B, Title I · Sec. 2101", one verbatim line, and the part's sections (number + heading, verbatim from the table of contents) in a collapsed disclosure |
+| Signatory roster (search, filter) | Required actions: all 53 dated directives by date, search plus an agency filter (options derived from the distinct `authority` values), paged 15 at a time. Each row: date, title, agency · section, a chip, the verbatim quote in a disclosure |
+| Tracked sites | Where it shows up: records whose own text cites the act (`authorizes` edges in links.json); "None recorded." until then. No site or utility is graded |
+| Coverage | Standing rules: the 14 undated duties (`Policy.duties`) |
+
+**Chips.** Due; Taken {date} with the agency's own record linked;
+"Deadline passed. None recorded". Never a failure, a miss or a grade
+(`tests/e2e/test_baaja.py` pins the wording).
 
 **Data.**
 
-- `PolicyDeadline.action` `{date, title, url, captured_at}`: curated from
-  the agency's own page (Federal Register, eLibrary, the published form),
-  never news. Absent = no action recorded, never a failure. Validator: an
-  action can't predate the law. A taken step leaves Home's Coming up.
-- `Policy.duties[]` `{who, title, quote, section}`: verbatim from
-  `source_url`.
-- `Policy.pledge_counterparts[]` `{principle, quote, section}`: the
-  curated Pledge pairing (section 1); `principle` must be a
-  `PLEDGE_PRINCIPLES` key. refresh.py copies them to `home.json`
-  `pledge_law` so the Pledge tab doesn't load policies.json for two quotes.
+- `Policy.parts[]` `{division, title?, heading, section, quote,
+  sections[{number, heading}]}` (`PolicyPart`, `PolicyPartSection`): the
+  quote is verbatim from `source_url`; `title` is absent for Division C;
+  `tests/test_baaja.py` checks the sections of all parts cover the act's
+  table of contents exactly once (83 sections;
+  `notes/refresh/2026-12-21/baaja-toc-sections.json`).
+- `Policy.deadlines[]` (53) and `Policy.duties[]` (14): shapes unchanged
+  from 2026-12-19. `PolicyDeadline.action` `{date, title, url, captured_at}`
+  is curated from the agency's own page, never news; absent means no action
+  recorded, never a failure; an action can't predate the law.
+- Removed: `Policy.pledge_counterparts` and `home.json` `pledge_law`.
+- Statute pass: `notes/refresh/2026-12-21/` holds the probe evidence
+  (`baaja-statute-evidence.jsonl`, all 83 quotes HIT on the govinfo
+  enrolled text) and `build_statute.py` / `build_parts.py`, which
+  regenerate the three JSON files from the enrolled text.
 
-**Home.** The Ratepayer protection line (empty before) reads "0 of 7 BAAJA
-federal actions taken" from `toplines.federal` (`refresh.py::_build_toplines`, same rule
-as the pane: federal policies with deadlines; taken = steps with
-`action`). No new lead figure; Coming up still lists the deadlines.
+**Home.** One top line, **Pledge and BAAJA**: the large figure stays the
+signer count; the supporting line reads "0 of 53 BAAJA required actions
+taken" (`toplines.federal`, `refresh.py::_build_toplines`, the same rule as
+the pane: the newest federal law with deadlines, all its dated actions;
+taken = those with `action`). No ratepayer wording. Coming up lists BAAJA
+deadlines under the existing per-type cap (`HOME_UPCOMING_PER_TYPE`), so 53
+dated actions never flood it. A BAAJA link on that row opens the sub-tab.
 
-**Recording a step** (daily refresh, federal units): see
+**Refresh.** The federal refresh units follow the agencies the act directs
+(`data/federal_watch.json`, each unit's `covers`: CEQ, EPA, Army Corps,
+FWS/NMFS, NRC, FERC, DOE, Interior/BLM and Agriculture, EIA, GAO, White
+House). A test fails if a dated action names an authority no unit covers.
+
+**Recording an action** (daily refresh, federal units): see
 notes/agent/refresh.md "Recording a federal step".
-
-**Verified 2026-12-19.** Every deadline, duty and Pledge quote was matched
-against the govinfo HTML of the enrolled bill. Searches for agency action
-(FERC policy statement or NOPR, EIA-861 revision, DOE program) found none
-as of 2026-12-19, so all seven steps read Due.
 
 ## 0. What is verified, and what is not
 
@@ -122,34 +144,13 @@ Consequence for design: the boundary holds, but nothing below depends
 on it (sites have no interconnection date; section 2), and every BAAJA sentence on the site is a quotation of the
 enacted text with its section number.
 
-## 1. Ratepayer Pledge: a promise beside an obligation
+## 1. Ratepayer Pledge: a promise beside an obligation (revised 2026-12-21)
 
-The Pledge (2026-03-04) is voluntary. BAAJA sec. 2107 is law on part of the
-same subject. That distinction is one of the few that AGENTS.md says earns
-a sentence ("a promise vs an obligation").
-
-**Top line.** Unchanged (owner, 2026-12-18: "Quotes under principles
-only"). `renderPledgeStatus()` keeps its single figure; no sentence about
-the law is added to the hero.
-
-**Commitments section** (`#rp-commitments-section`). Under a principle that
-sec. 2107 addresses, one line: the statute's own words, the section, and
-the source link. Nothing under a principle it doesn't address. The mapping
-is curated (a judgment, so it lives in data, not code):
-
-| Pledge principle | BAAJA counterpart (to confirm in statute text) |
-|---|---|
-| `delivery_infra` — paying for delivery upgrades | sec. 2107 / FPA 229: full cost of service; transmission pricing |
-| `separate_rate` — paying whether they use the power or not | sec. 2107: obligations continue if service isn't taken; financial assurances |
-| `new_generation`, `local_jobs`, `grid_resilience` | none |
-
-Data (built 2026-12-19): `Policy.pledge_counterparts` on the law record,
-carried to `home.json` `pledge_law`. delivery_infra quotes sec.
-2107(a)(1)(A) ("bear the full cost ... of any infrastructure built to serve
-them"); separate_rate quotes FPA 229(b)(3) (recovery continues after a
-site stops buying power). Rendered under the principle as a
-`<blockquote>` with "Federal law, BAAJA sec. ... Source.", the first words
-opening the Federal compliance band.
+The Pledge (2026-03-04) is voluntary; BAAJA is law. They now sit side by
+side as two sub-tabs and nothing of one is quoted inside the other. The
+2026-12-18 "quotes under principles" decision and the 2026-12-19
+`pledge_counterparts` data are gone: the Pledge's Five commitments carry
+no statute text, and the Pledge hero carries no BAAJA sentence.
 
 **What does not change.** The site scorecard (`affirmed`, `pledge_only`,
 `contested`) and the per-principle statuses (`met`, `partial`, `not_met`,
@@ -247,12 +248,12 @@ Rules:
 - An area with no federal records says "No federal records." — no
   explanation, no hidden pane.
 - No separate Federal tab. The level filter is the federal view of
-  records; Federal compliance lives on the Ratepayer protection tab.
+  records; BAAJA's required actions live on the Pledge and BAAJA tab.
 - Laws and orders sorts BAAJA first under Federal by date; nothing pins it.
 - Home's Government actions top line still leads with moratoriums in
   force. BAAJA reaches Home through Latest (its 2026-12-03 date), Coming
-  up (deadlines) and, since 2026-12-19, the Pledge line ("0 of 7 BAAJA
-  federal actions taken").
+  up (deadlines) and, since 2026-12-19, the Pledge and BAAJA line ("0 of 53
+  BAAJA required actions taken").
 - Deadlines on Coming up carry "Deadline, not an announced date." and drop
   off when the agency acts (the federal refresh unit records the action).
 
@@ -260,31 +261,34 @@ Rules:
 
 | Place | Text |
 |---|---|
-| Principle with a counterpart | > "…statute words…" BAAJA, sec. 2107. Source. |
+| BAAJA status | 0 of 53 required federal actions taken. Next due Jan 2, 2027: Every federal agency. |
+| Lapsed action | Deadline passed. None recorded |
+| Where it shows up, empty | None recorded. |
 | Coming up | FERC transmission pricing proposal due. Deadline, not an announced date. |
 | Federal filter, empty area | No federal records. |
 | Agreement templates, toolkit row | DOE Data Center Community Toolkit. Federal guidance for local officials, not an agreement. |
 
 No eyebrows, no subtitles, no "now federal law!" banner.
 
-## 7. Tests (built 2026-12-19: tests/test_refresh.py::TestFederalCompliance)
+## 7. Tests (tests/test_baaja.py, tests/e2e/test_baaja.py, tests/test_refresh.py::TestFederalCompliance)
 
-- Every deadline, duty and pledge-counterpart quote is found on the law's `source_url` (evidence
-  probe), and its `policy_id` exists.
-- Pledge principle map keys ⊆ `PLEDGE_PRINCIPLES` (derive, don't list).
-- No record carries a BAAJA compliance field (schema has none; a guard test
-  greps seed files for `baaja_compliant`/`covered_by_law`).
-- The Pledge hero contains no BAAJA text (owner decision).
-- `test_home_card_numbers_match_their_tab` unchanged (no new lead figure);
-  the supporting figure is checked against policies.json.
-- Interaction-cost task `federal_compliance` (journey `pledge`): Ratepayer
-  Pledge tab > Federal compliance band, 2 taps on every device.
+- Every deadline, duty and part quote is found on the law's `source_url`
+  (evidence probe, 83 of 83 on 2026-12-21).
+- Parts cover every table-of-contents section exactly once.
+- Parts, deadlines and duties have no grading, score or compliance field;
+  the rendered pane, with deadlines forced past due, uses none of the words
+  failed, non-compliant, missed.
+- `#baaja` opens BAAJA, `#ratepayer` the Pledge, the old `federal` route
+  lands on `#baaja`; the Pledge has no band or statute quotes.
+- Home's supporting figure and the pane's status sentence are both taken
+  over all required actions.
+- Interaction-cost tasks `baaja_next_action` and `federal_compliance`
+  (journey `pledge`): one tap from Home's BAAJA link.
 
 ## 8. Out of scope
 
-The law record and its deadlines (separate change); the federal refresh
-unit (separate change); FERC/DOE/EIA follow-ups as they happen; any
-per-site legal coverage.
+Agency follow-ups as they happen; any per-site legal coverage; DOE's
+toolkit row on Community agreements stays deferred until DOE publishes.
 
 ## Sources
 

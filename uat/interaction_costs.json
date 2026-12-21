@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "swipe_fraction": 0.75,
  "devices": {
   "mobile": {
@@ -15,7 +15,7 @@
      "path": [
       "see: [data-count-for=\"pledge\"]"
      ],
-     "elapsed_seconds": 1.101
+     "elapsed_seconds": 1.143
     },
     "expanded": {
      "taps": 0,
@@ -26,7 +26,7 @@
      "path": [
       "see: [data-count-for=\"pledge\"]"
      ],
-     "elapsed_seconds": 1.089
+     "elapsed_seconds": 1.117
     }
    },
    "topline_government": {
@@ -41,7 +41,7 @@
      "path": [
       "see: [data-latest-for=\"government\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.098
+     "elapsed_seconds": 1.132
     },
     "expanded": {
      "taps": 0,
@@ -52,7 +52,7 @@
      "path": [
       "see: [data-latest-for=\"government\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.089
+     "elapsed_seconds": 1.098
     }
    },
    "topline_power": {
@@ -67,7 +67,7 @@
      "path": [
       "see: [data-latest-for=\"tariffs\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.095
+     "elapsed_seconds": 1.102
     },
     "expanded": {
      "taps": 0,
@@ -78,7 +78,7 @@
      "path": [
       "see: [data-latest-for=\"tariffs\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.099
     }
    },
    "topline_policy": {
@@ -93,7 +93,7 @@
      "path": [
       "see: [data-line-for=\"government\"]"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.098
     },
     "expanded": {
      "taps": 0,
@@ -104,7 +104,62 @@
      "path": [
       "see: [data-line-for=\"government\"]"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.101
+    }
+   },
+   "baaja_next_action": {
+    "question": "What is BAAJA's next required action, and who must take it?",
+    "journey": "pledge",
+    "default": {
+     "taps": 0,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 0,
+     "path": [
+      "see: [data-latest-for=\"pledge\"] .ledger-ref"
+     ],
+     "elapsed_seconds": 1.1
+    },
+    "expanded": {
+     "taps": 0,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 0,
+     "path": [
+      "see: [data-latest-for=\"pledge\"] .ledger-ref"
+     ],
+     "elapsed_seconds": 1.116
+    }
+   },
+   "federal_compliance": {
+    "question": "Which federal actions does BAAJA require, and have agencies taken them?",
+    "journey": "pledge",
+    "default": {
+     "taps": 1,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 1,
+     "path": [
+      "tap: [data-latest-for=\"pledge\"] .ledger-ref",
+      "see: #baaja-actions .fc-step"
+     ],
+     "elapsed_seconds": 1.733
+    },
+    "expanded": {
+     "taps": 1,
+     "swipes": 6,
+     "hswipes": 0,
+     "types": 0,
+     "total": 7,
+     "path": [
+      "tap: [data-latest-for=\"pledge\"] .ledger-ref",
+      "swipe x6",
+      "see: #baaja-actions .fc-step"
+     ],
+     "elapsed_seconds": 1.701
     }
    },
    "plans_rural": {
@@ -122,7 +177,7 @@
       "tap: #ben-plans a[data-plan-anchor=\"bp-rural\"]",
       "see: #bp-rural h2"
      ],
-     "elapsed_seconds": 2.833
+     "elapsed_seconds": 2.897
     },
     "expanded": {
      "taps": 3,
@@ -136,7 +191,7 @@
       "tap: #ben-plans a[data-plan-anchor=\"bp-rural\"]",
       "see: #bp-rural h2"
      ],
-     "elapsed_seconds": 2.85
+     "elapsed_seconds": 2.883
     }
    },
    "place_search": {
@@ -152,7 +207,7 @@
       "type: 'Loudoun'",
       "see: #civic-results > li"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.718
     },
     "expanded": {
      "taps": 1,
@@ -164,7 +219,7 @@
       "type: 'Loudoun'",
       "see: #civic-results > li"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.7
     }
    },
    "map_overview": {
@@ -181,7 +236,7 @@
       "tap: #subtab-mor-map",
       "see: #jurisdiction-map-svg"
      ],
-     "elapsed_seconds": 2.232
+     "elapsed_seconds": 2.3
     },
     "expanded": {
      "taps": 2,
@@ -194,7 +249,7 @@
       "tap: #subtab-mor-map",
       "see: #jurisdiction-map-svg"
      ],
-     "elapsed_seconds": 2.234
+     "elapsed_seconds": 2.299
     }
    },
    "map_doe_announcement": {
@@ -213,7 +268,7 @@
       "tap: [data-location-id=\"doe-savannah-river\"]",
       "see: #jurisdiction-map-detail [data-announcement-id=\"doe-srs-amentum-negotiations-2026\"] .muted"
      ],
-     "elapsed_seconds": 3.383
+     "elapsed_seconds": 3.467
     },
     "expanded": {
      "taps": 4,
@@ -228,7 +283,7 @@
       "tap: [data-location-id=\"doe-savannah-river\"]",
       "see: #jurisdiction-map-detail [data-announcement-id=\"doe-srs-amentum-negotiations-2026\"] .muted"
      ],
-     "elapsed_seconds": 3.366
+     "elapsed_seconds": 3.433
     }
    },
    "map_framework": {
@@ -248,7 +303,7 @@
       "tap: .map-record-link[data-record-id=\"tx-sb6-2025\"]",
       "see: #policy-detail #pd-title"
      ],
-     "elapsed_seconds": 3.932
+     "elapsed_seconds": 4.016
     },
     "expanded": {
      "taps": 6,
@@ -264,7 +319,7 @@
       "tap: .map-record-link[data-record-id=\"tx-sb6-2025\"]",
       "see: #policy-detail #pd-title"
      ],
-     "elapsed_seconds": 3.95
+     "elapsed_seconds": 4.05
     }
    },
    "map_moratorium": {
@@ -284,7 +339,7 @@
       "tap: .map-record-link[data-record-id=\"hernando-county-fl-2026-06\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 3.951
+     "elapsed_seconds": 3.999
     },
     "expanded": {
      "taps": 5,
@@ -300,7 +355,7 @@
       "tap: .map-record-link[data-record-id=\"hernando-county-fl-2026-06\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 3.967
+     "elapsed_seconds": 4.032
     }
    },
    "draft_county": {
@@ -316,7 +371,7 @@
       "tap: [data-guide-target=\"drafts\"]",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.701
     },
     "expanded": {
      "taps": 1,
@@ -328,7 +383,7 @@
       "tap: [data-guide-target=\"drafts\"]",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.682
     }
    },
    "draft_state": {
@@ -345,7 +400,7 @@
       "select: 'state' (2 taps)",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 2.234
+     "elapsed_seconds": 2.284
     },
     "expanded": {
      "taps": 3,
@@ -358,7 +413,7 @@
       "select: 'state' (2 taps)",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 2.249
+     "elapsed_seconds": 2.284
     }
    },
    "impact_water": {
@@ -378,7 +433,7 @@
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-status]",
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-limit]"
      ],
-     "elapsed_seconds": 2.916
+     "elapsed_seconds": 2.865
     },
     "expanded": {
      "taps": 2,
@@ -394,7 +449,7 @@
       "swipe x2",
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-limit]"
      ],
-     "elapsed_seconds": 2.834
+     "elapsed_seconds": 2.868
     }
    },
    "home_latest": {
@@ -410,7 +465,7 @@
       "swipe x2",
       "see: #home-latest-list .feed-item"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.133
     },
     "expanded": {
      "taps": 0,
@@ -422,7 +477,7 @@
       "swipe x2",
       "see: #home-latest-list .feed-item"
      ],
-     "elapsed_seconds": 1.082
+     "elapsed_seconds": 1.1
     }
    },
    "home_coming_up": {
@@ -438,7 +493,7 @@
       "swipe x3",
       "see: #whats-next-list .feed-item"
      ],
-     "elapsed_seconds": 1.085
+     "elapsed_seconds": 1.098
     },
     "expanded": {
      "taps": 0,
@@ -450,7 +505,7 @@
       "swipe x3",
       "see: #whats-next-list .feed-item"
      ],
-     "elapsed_seconds": 1.099
+     "elapsed_seconds": 1.118
     }
    },
    "home_sections": {
@@ -466,7 +521,7 @@
       "side-swipe x1",
       "see: #tab-world"
      ],
-     "elapsed_seconds": 1.099
+     "elapsed_seconds": 1.1
     },
     "expanded": {
      "taps": 0,
@@ -478,7 +533,7 @@
       "side-swipe x1",
       "see: #tab-world"
      ],
-     "elapsed_seconds": 1.084
+     "elapsed_seconds": 1.099
     }
    },
    "latest_item_record": {
@@ -495,7 +550,7 @@
       "tap: #home-latest-list .feed-btn[data-kind=\"moratorium\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.683
     },
     "expanded": {
      "taps": 1,
@@ -508,7 +563,7 @@
       "tap: #home-latest-list .feed-btn[data-kind=\"moratorium\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 1.665
+     "elapsed_seconds": 1.683
     }
    },
    "pledge_signatory": {
@@ -526,7 +581,7 @@
       "type: 'entergy'",
       "see: #rp-roster > li"
      ],
-     "elapsed_seconds": 3.016
+     "elapsed_seconds": 3.283
     },
     "expanded": {
      "taps": 2,
@@ -540,7 +595,7 @@
       "type: 'entergy'",
       "see: #rp-roster > li"
      ],
-     "elapsed_seconds": 2.399
+     "elapsed_seconds": 2.649
     }
    },
    "pledge_site_score": {
@@ -557,7 +612,7 @@
       "swipe x2",
       "see: #subpane-rp-sites-assessed .rp-card"
      ],
-     "elapsed_seconds": 1.701
+     "elapsed_seconds": 1.802
     },
     "expanded": {
      "taps": 1,
@@ -570,7 +625,7 @@
       "swipe x65",
       "see: #subpane-rp-sites-assessed .rp-card"
      ],
-     "elapsed_seconds": 1.734
+     "elapsed_seconds": 1.767
     }
    },
    "state_panel": {
@@ -589,7 +644,7 @@
       "tap: .pledge-state-cell[data-state-code=\"VA\"]",
       "see: #sd-body > *"
      ],
-     "elapsed_seconds": 3.332
+     "elapsed_seconds": 3.382
     },
     "expanded": {
      "taps": 2,
@@ -603,7 +658,7 @@
       "tap: .pledge-state-cell[data-state-code=\"VA\"]",
       "see: #sd-body > *"
      ],
-     "elapsed_seconds": 2.467
+     "elapsed_seconds": 2.515
     }
    },
    "policy_cba": {
@@ -620,7 +675,7 @@
       "swipe x2",
       "see: #cba-strongest .cba-card .cba-src"
      ],
-     "elapsed_seconds": 1.717
+     "elapsed_seconds": 1.753
     },
     "expanded": {
      "taps": 1,
@@ -633,7 +688,7 @@
       "swipe x2",
       "see: #cba-strongest .cba-card .cba-src"
      ],
-     "elapsed_seconds": 1.682
+     "elapsed_seconds": 1.734
     }
    },
    "agreement_terms": {
@@ -649,7 +704,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-terms"
      ],
-     "elapsed_seconds": 1.682
+     "elapsed_seconds": 1.713
     },
     "expanded": {
      "taps": 1,
@@ -661,7 +716,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-terms"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.7
     }
    },
    "moratorium_recent": {
@@ -678,7 +733,7 @@
       "tap: #moratoriums-tbody tr:first-child",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.233
+     "elapsed_seconds": 2.301
     },
     "expanded": {
      "taps": 2,
@@ -691,7 +746,7 @@
       "tap: #moratoriums-tbody tr:first-child",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.233
+     "elapsed_seconds": 2.284
     }
    },
    "moratorium_older": {
@@ -709,7 +764,7 @@
       "tap: #moratoriums-tbody tr[data-id=\"hernando-county-fl-2026-06\"]",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.949
+     "elapsed_seconds": 2.869
     },
     "expanded": {
      "taps": 3,
@@ -723,7 +778,7 @@
       "tap: #moratoriums-tbody tr[data-id=\"hernando-county-fl-2026-06\"]",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.817
+     "elapsed_seconds": 2.88
     }
    },
    "election_result": {
@@ -739,7 +794,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"elections\"]",
       "see: #elections-directory .election-row:first-child .election-result strong"
      ],
-     "elapsed_seconds": 1.649
+     "elapsed_seconds": 1.682
     },
     "expanded": {
      "taps": 1,
@@ -751,7 +806,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"elections\"]",
       "see: #elections-directory .election-row:first-child .election-result strong"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.701
     }
    },
    "election_policy": {
@@ -769,7 +824,7 @@
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child",
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child a:first-of-type"
      ],
-     "elapsed_seconds": 2.217
+     "elapsed_seconds": 2.283
     },
     "expanded": {
      "taps": 1,
@@ -783,7 +838,7 @@
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child",
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child a:first-of-type"
      ],
-     "elapsed_seconds": 2.233
+     "elapsed_seconds": 2.284
     }
    },
    "election_legal_record": {
@@ -801,7 +856,7 @@
       "tap: #elections-directory .election-row .election-related button[data-related-record]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 2.8
+     "elapsed_seconds": 2.865
     },
     "expanded": {
      "taps": 3,
@@ -815,7 +870,7 @@
       "tap: #elections-directory .election-row .election-related button[data-related-record]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 2.867
+     "elapsed_seconds": 2.866
     }
    },
    "world_country": {
@@ -833,7 +888,7 @@
       "tap: #world-country-list [data-country=\"IE\"]",
       "see: #world-country-body .world-record"
      ],
-     "elapsed_seconds": 2.283
+     "elapsed_seconds": 2.3
     },
     "expanded": {
      "taps": 2,
@@ -847,7 +902,7 @@
       "tap: #world-country-list [data-country=\"IE\"]",
       "see: #world-country-body .world-record"
      ],
-     "elapsed_seconds": 2.233
+     "elapsed_seconds": 2.268
     }
    },
    "ratecase_milestone": {
@@ -863,7 +918,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"tariffs\"]",
       "see: #rate-cases-list .rc-item .rc-next"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.681
     },
     "expanded": {
      "taps": 1,
@@ -894,7 +949,7 @@
       "tap: #matrix-body td[data-company=\"google\"][data-theme=\"water\"]",
       "see: #theme-quotes-list > li"
      ],
-     "elapsed_seconds": 3.184
+     "elapsed_seconds": 3.284
     },
     "expanded": {
      "taps": 3,
@@ -909,7 +964,7 @@
       "tap: #matrix-body td[data-company=\"google\"][data-theme=\"water\"]",
       "see: #theme-quotes-list > li"
      ],
-     "elapsed_seconds": 3.183
+     "elapsed_seconds": 3.267
     }
    },
    "contested_timeline": {
@@ -941,7 +996,7 @@
       "tap: #subtab-sites-contested",
       "see: #contested-list .contested-card .timeline .tl-item"
      ],
-     "elapsed_seconds": 2.25
+     "elapsed_seconds": 2.348
     }
    },
    "site_comment": {
@@ -961,7 +1016,7 @@
       "tap: #dtab-responses",
       "see: #d-responses .response-card"
      ],
-     "elapsed_seconds": 3.783
+     "elapsed_seconds": 3.901
     },
     "expanded": {
      "taps": 4,
@@ -977,7 +1032,7 @@
       "tap: #dtab-responses",
       "see: #d-responses .response-card"
      ],
-     "elapsed_seconds": 3.818
+     "elapsed_seconds": 4.0
     }
    }
   },
@@ -994,7 +1049,7 @@
      "path": [
       "see: [data-count-for=\"pledge\"]"
      ],
-     "elapsed_seconds": 1.072
+     "elapsed_seconds": 1.104
     },
     "expanded": {
      "taps": 0,
@@ -1005,7 +1060,7 @@
      "path": [
       "see: [data-count-for=\"pledge\"]"
      ],
-     "elapsed_seconds": 1.086
+     "elapsed_seconds": 1.117
     }
    },
    "topline_government": {
@@ -1020,7 +1075,7 @@
      "path": [
       "see: [data-latest-for=\"government\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.08
+     "elapsed_seconds": 1.117
     },
     "expanded": {
      "taps": 0,
@@ -1031,7 +1086,7 @@
      "path": [
       "see: [data-latest-for=\"government\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.084
+     "elapsed_seconds": 1.115
     }
    },
    "topline_power": {
@@ -1046,7 +1101,7 @@
      "path": [
       "see: [data-latest-for=\"tariffs\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.116
     },
     "expanded": {
      "taps": 0,
@@ -1057,7 +1112,7 @@
      "path": [
       "see: [data-latest-for=\"tariffs\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.1
     }
    },
    "topline_policy": {
@@ -1072,7 +1127,7 @@
      "path": [
       "see: [data-line-for=\"government\"]"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.101
     },
     "expanded": {
      "taps": 0,
@@ -1083,7 +1138,62 @@
      "path": [
       "see: [data-line-for=\"government\"]"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.123
+    }
+   },
+   "baaja_next_action": {
+    "question": "What is BAAJA's next required action, and who must take it?",
+    "journey": "pledge",
+    "default": {
+     "taps": 0,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 0,
+     "path": [
+      "see: [data-latest-for=\"pledge\"] .ledger-ref"
+     ],
+     "elapsed_seconds": 1.111
+    },
+    "expanded": {
+     "taps": 0,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 0,
+     "path": [
+      "see: [data-latest-for=\"pledge\"] .ledger-ref"
+     ],
+     "elapsed_seconds": 1.098
+    }
+   },
+   "federal_compliance": {
+    "question": "Which federal actions does BAAJA require, and have agencies taken them?",
+    "journey": "pledge",
+    "default": {
+     "taps": 1,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 1,
+     "path": [
+      "tap: [data-latest-for=\"pledge\"] .ledger-ref",
+      "see: #baaja-actions .fc-step"
+     ],
+     "elapsed_seconds": 1.683
+    },
+    "expanded": {
+     "taps": 1,
+     "swipes": 4,
+     "hswipes": 0,
+     "types": 0,
+     "total": 5,
+     "path": [
+      "tap: [data-latest-for=\"pledge\"] .ledger-ref",
+      "swipe x4",
+      "see: #baaja-actions .fc-step"
+     ],
+     "elapsed_seconds": 1.684
     }
    },
    "plans_rural": {
@@ -1101,7 +1211,7 @@
       "tap: #ben-plans a[data-plan-anchor=\"bp-rural\"]",
       "see: #bp-rural h2"
      ],
-     "elapsed_seconds": 2.816
+     "elapsed_seconds": 2.882
     },
     "expanded": {
      "taps": 3,
@@ -1115,7 +1225,7 @@
       "tap: #ben-plans a[data-plan-anchor=\"bp-rural\"]",
       "see: #bp-rural h2"
      ],
-     "elapsed_seconds": 2.816
+     "elapsed_seconds": 2.884
     }
    },
    "place_search": {
@@ -1131,7 +1241,7 @@
       "type: 'Loudoun'",
       "see: #civic-results > li"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.698
     },
     "expanded": {
      "taps": 1,
@@ -1143,7 +1253,7 @@
       "type: 'Loudoun'",
       "see: #civic-results > li"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.717
     }
    },
    "map_overview": {
@@ -1160,7 +1270,7 @@
       "tap: #subtab-mor-map",
       "see: #jurisdiction-map-svg"
      ],
-     "elapsed_seconds": 2.233
+     "elapsed_seconds": 2.267
     },
     "expanded": {
      "taps": 2,
@@ -1173,7 +1283,7 @@
       "tap: #subtab-mor-map",
       "see: #jurisdiction-map-svg"
      ],
-     "elapsed_seconds": 2.233
+     "elapsed_seconds": 2.301
     }
    },
    "map_doe_announcement": {
@@ -1192,7 +1302,7 @@
       "tap: [data-location-id=\"doe-savannah-river\"]",
       "see: #jurisdiction-map-detail [data-announcement-id=\"doe-srs-amentum-negotiations-2026\"] .muted"
      ],
-     "elapsed_seconds": 3.4
+     "elapsed_seconds": 3.466
     },
     "expanded": {
      "taps": 4,
@@ -1207,7 +1317,7 @@
       "tap: [data-location-id=\"doe-savannah-river\"]",
       "see: #jurisdiction-map-detail [data-announcement-id=\"doe-srs-amentum-negotiations-2026\"] .muted"
      ],
-     "elapsed_seconds": 3.366
+     "elapsed_seconds": 3.449
     }
    },
    "map_framework": {
@@ -1227,7 +1337,7 @@
       "tap: .map-record-link[data-record-id=\"tx-sb6-2025\"]",
       "see: #policy-detail #pd-title"
      ],
-     "elapsed_seconds": 3.967
+     "elapsed_seconds": 4.182
     },
     "expanded": {
      "taps": 6,
@@ -1243,7 +1353,7 @@
       "tap: .map-record-link[data-record-id=\"tx-sb6-2025\"]",
       "see: #policy-detail #pd-title"
      ],
-     "elapsed_seconds": 3.949
+     "elapsed_seconds": 4.051
     }
    },
    "map_moratorium": {
@@ -1263,7 +1373,7 @@
       "tap: .map-record-link[data-record-id=\"hernando-county-fl-2026-06\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 3.968
+     "elapsed_seconds": 4.017
     },
     "expanded": {
      "taps": 5,
@@ -1279,7 +1389,7 @@
       "tap: .map-record-link[data-record-id=\"hernando-county-fl-2026-06\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 3.965
+     "elapsed_seconds": 4.016
     }
    },
    "draft_county": {
@@ -1295,7 +1405,7 @@
       "tap: [data-guide-target=\"drafts\"]",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 1.683
+     "elapsed_seconds": 1.717
     },
     "expanded": {
      "taps": 1,
@@ -1307,7 +1417,7 @@
       "tap: [data-guide-target=\"drafts\"]",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.682
     }
    },
    "draft_state": {
@@ -1324,7 +1434,7 @@
       "select: 'state' (2 taps)",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 2.216
+     "elapsed_seconds": 2.267
     },
     "expanded": {
      "taps": 3,
@@ -1337,7 +1447,7 @@
       "select: 'state' (2 taps)",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 2.249
+     "elapsed_seconds": 2.282
     }
    },
    "impact_water": {
@@ -1356,7 +1466,7 @@
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-status]",
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-limit]"
      ],
-     "elapsed_seconds": 2.834
+     "elapsed_seconds": 3.0
     },
     "expanded": {
      "taps": 2,
@@ -1371,7 +1481,7 @@
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-status]",
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-limit]"
      ],
-     "elapsed_seconds": 2.833
+     "elapsed_seconds": 2.934
     }
    },
    "home_latest": {
@@ -1386,7 +1496,7 @@
      "path": [
       "see: #home-latest-list .feed-item"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.117
     },
     "expanded": {
      "taps": 0,
@@ -1397,7 +1507,7 @@
      "path": [
       "see: #home-latest-list .feed-item"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.118
     }
    },
    "home_coming_up": {
@@ -1413,7 +1523,7 @@
       "swipe x2",
       "see: #whats-next-list .feed-item"
      ],
-     "elapsed_seconds": 1.085
+     "elapsed_seconds": 1.116
     },
     "expanded": {
      "taps": 0,
@@ -1425,7 +1535,7 @@
       "swipe x2",
       "see: #whats-next-list .feed-item"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.099
     }
    },
    "home_sections": {
@@ -1440,7 +1550,7 @@
      "path": [
       "see: #tab-world"
      ],
-     "elapsed_seconds": 1.081
+     "elapsed_seconds": 1.098
     },
     "expanded": {
      "taps": 0,
@@ -1451,7 +1561,7 @@
      "path": [
       "see: #tab-world"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.118
     }
    },
    "latest_item_record": {
@@ -1467,7 +1577,7 @@
       "tap: #home-latest-list .feed-btn[data-kind=\"moratorium\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 1.65
+     "elapsed_seconds": 1.665
     },
     "expanded": {
      "taps": 1,
@@ -1479,7 +1589,7 @@
       "tap: #home-latest-list .feed-btn[data-kind=\"moratorium\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.701
     }
    },
    "pledge_signatory": {
@@ -1497,7 +1607,7 @@
       "type: 'entergy'",
       "see: #rp-roster > li"
      ],
-     "elapsed_seconds": 3.166
+     "elapsed_seconds": 3.5
     },
     "expanded": {
      "taps": 2,
@@ -1511,7 +1621,7 @@
       "type: 'entergy'",
       "see: #rp-roster > li"
      ],
-     "elapsed_seconds": 2.384
+     "elapsed_seconds": 2.649
     }
    },
    "pledge_site_score": {
@@ -1527,7 +1637,7 @@
       "tap: #tab-ratepayer",
       "see: #subpane-rp-sites-assessed .rp-card"
      ],
-     "elapsed_seconds": 1.75
+     "elapsed_seconds": 1.984
     },
     "expanded": {
      "taps": 1,
@@ -1540,7 +1650,7 @@
       "swipe x21",
       "see: #subpane-rp-sites-assessed .rp-card"
      ],
-     "elapsed_seconds": 1.801
+     "elapsed_seconds": 1.951
     }
    },
    "state_panel": {
@@ -1558,7 +1668,7 @@
       "tap: .pledge-state-cell[data-state-code=\"VA\"]",
       "see: #sd-body > *"
      ],
-     "elapsed_seconds": 3.199
+     "elapsed_seconds": 3.502
     },
     "expanded": {
      "taps": 2,
@@ -1572,7 +1682,7 @@
       "tap: .pledge-state-cell[data-state-code=\"VA\"]",
       "see: #sd-body > *"
      ],
-     "elapsed_seconds": 2.483
+     "elapsed_seconds": 2.646
     }
    },
    "policy_cba": {
@@ -1588,7 +1698,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-src"
      ],
-     "elapsed_seconds": 1.716
+     "elapsed_seconds": 1.767
     },
     "expanded": {
      "taps": 1,
@@ -1600,7 +1710,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-src"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.716
     }
    },
    "agreement_terms": {
@@ -1616,7 +1726,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-terms"
      ],
-     "elapsed_seconds": 1.683
+     "elapsed_seconds": 1.719
     },
     "expanded": {
      "taps": 1,
@@ -1628,7 +1738,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-terms"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.846
     }
    },
    "moratorium_recent": {
@@ -1645,7 +1755,7 @@
       "tap: #moratoriums-tbody tr:first-child",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.25
+     "elapsed_seconds": 2.267
     },
     "expanded": {
      "taps": 2,
@@ -1658,7 +1768,7 @@
       "tap: #moratoriums-tbody tr:first-child",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.265
+     "elapsed_seconds": 2.283
     }
    },
    "moratorium_older": {
@@ -1676,7 +1786,7 @@
       "tap: #moratoriums-tbody tr[data-id=\"hernando-county-fl-2026-06\"]",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.834
+     "elapsed_seconds": 2.85
     },
     "expanded": {
      "taps": 3,
@@ -1690,7 +1800,7 @@
       "tap: #moratoriums-tbody tr[data-id=\"hernando-county-fl-2026-06\"]",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.899
+     "elapsed_seconds": 2.85
     }
    },
    "election_result": {
@@ -1706,7 +1816,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"elections\"]",
       "see: #elections-directory .election-row:first-child .election-result strong"
      ],
-     "elapsed_seconds": 1.65
+     "elapsed_seconds": 1.683
     },
     "expanded": {
      "taps": 1,
@@ -1718,7 +1828,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"elections\"]",
       "see: #elections-directory .election-row:first-child .election-result strong"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.7
     }
    },
    "election_policy": {
@@ -1736,7 +1846,7 @@
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child",
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child a:first-of-type"
      ],
-     "elapsed_seconds": 2.234
+     "elapsed_seconds": 2.316
     },
     "expanded": {
      "taps": 1,
@@ -1750,7 +1860,7 @@
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child",
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child a:first-of-type"
      ],
-     "elapsed_seconds": 2.249
+     "elapsed_seconds": 2.334
     }
    },
    "election_legal_record": {
@@ -1768,7 +1878,7 @@
       "tap: #elections-directory .election-row .election-related button[data-related-record]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 2.816
+     "elapsed_seconds": 2.867
     },
     "expanded": {
      "taps": 3,
@@ -1782,7 +1892,7 @@
       "tap: #elections-directory .election-row .election-related button[data-related-record]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 2.833
+     "elapsed_seconds": 2.815
     }
    },
    "world_country": {
@@ -1799,7 +1909,7 @@
       "tap: #world-country-list [data-country=\"IE\"]",
       "see: #world-country-body .world-record"
      ],
-     "elapsed_seconds": 2.232
+     "elapsed_seconds": 2.3
     },
     "expanded": {
      "taps": 2,
@@ -1812,7 +1922,7 @@
       "tap: #world-country-list [data-country=\"IE\"]",
       "see: #world-country-body .world-record"
      ],
-     "elapsed_seconds": 2.25
+     "elapsed_seconds": 2.284
     }
    },
    "ratecase_milestone": {
@@ -1828,7 +1938,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"tariffs\"]",
       "see: #rate-cases-list .rc-item .rc-next"
      ],
-     "elapsed_seconds": 1.665
+     "elapsed_seconds": 1.699
     },
     "expanded": {
      "taps": 1,
@@ -1840,7 +1950,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"tariffs\"]",
       "see: #rate-cases-list .rc-item .rc-next"
      ],
-     "elapsed_seconds": 1.684
+     "elapsed_seconds": 1.701
     }
    },
    "company_water": {
@@ -1858,7 +1968,7 @@
       "tap: #matrix-body td[data-company=\"google\"][data-theme=\"water\"]",
       "see: #theme-quotes-list > li"
      ],
-     "elapsed_seconds": 3.184
+     "elapsed_seconds": 3.301
     },
     "expanded": {
      "taps": 3,
@@ -1872,7 +1982,7 @@
       "tap: #matrix-body td[data-company=\"google\"][data-theme=\"water\"]",
       "see: #theme-quotes-list > li"
      ],
-     "elapsed_seconds": 3.2
+     "elapsed_seconds": 3.297
     }
    },
    "contested_timeline": {
@@ -1889,7 +1999,7 @@
       "tap: #subtab-sites-contested",
       "see: #contested-list .contested-card .timeline .tl-item"
      ],
-     "elapsed_seconds": 2.283
+     "elapsed_seconds": 2.401
     },
     "expanded": {
      "taps": 2,
@@ -1902,7 +2012,7 @@
       "tap: #subtab-sites-contested",
       "see: #contested-list .contested-card .timeline .tl-item"
      ],
-     "elapsed_seconds": 2.3
+     "elapsed_seconds": 2.365
     }
    },
    "site_comment": {
@@ -1921,7 +2031,7 @@
       "tap: #dtab-responses",
       "see: #d-responses .response-card"
      ],
-     "elapsed_seconds": 3.783
+     "elapsed_seconds": 3.948
     },
     "expanded": {
      "taps": 4,
@@ -1936,7 +2046,7 @@
       "tap: #dtab-responses",
       "see: #d-responses .response-card"
      ],
-     "elapsed_seconds": 3.833
+     "elapsed_seconds": 3.934
     }
    }
   },
@@ -1953,7 +2063,7 @@
      "path": [
       "see: [data-count-for=\"pledge\"]"
      ],
-     "elapsed_seconds": 1.082
+     "elapsed_seconds": 1.115
     },
     "expanded": {
      "taps": 0,
@@ -1964,7 +2074,7 @@
      "path": [
       "see: [data-count-for=\"pledge\"]"
      ],
-     "elapsed_seconds": 1.084
+     "elapsed_seconds": 1.1
     }
    },
    "topline_government": {
@@ -1979,7 +2089,7 @@
      "path": [
       "see: [data-latest-for=\"government\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.1
     },
     "expanded": {
      "taps": 0,
@@ -1990,7 +2100,7 @@
      "path": [
       "see: [data-latest-for=\"government\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.082
+     "elapsed_seconds": 1.1
     }
    },
    "topline_power": {
@@ -2005,7 +2115,7 @@
      "path": [
       "see: [data-latest-for=\"tariffs\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.099
     },
     "expanded": {
      "taps": 0,
@@ -2016,7 +2126,7 @@
      "path": [
       "see: [data-latest-for=\"tariffs\"] .ledger-ref"
      ],
-     "elapsed_seconds": 1.084
+     "elapsed_seconds": 1.1
     }
    },
    "topline_policy": {
@@ -2031,7 +2141,7 @@
      "path": [
       "see: [data-line-for=\"government\"]"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.099
     },
     "expanded": {
      "taps": 0,
@@ -2042,7 +2152,62 @@
      "path": [
       "see: [data-line-for=\"government\"]"
      ],
-     "elapsed_seconds": 1.084
+     "elapsed_seconds": 1.118
+    }
+   },
+   "baaja_next_action": {
+    "question": "What is BAAJA's next required action, and who must take it?",
+    "journey": "pledge",
+    "default": {
+     "taps": 0,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 0,
+     "path": [
+      "see: [data-latest-for=\"pledge\"] .ledger-ref"
+     ],
+     "elapsed_seconds": 1.098
+    },
+    "expanded": {
+     "taps": 0,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 0,
+     "path": [
+      "see: [data-latest-for=\"pledge\"] .ledger-ref"
+     ],
+     "elapsed_seconds": 1.118
+    }
+   },
+   "federal_compliance": {
+    "question": "Which federal actions does BAAJA require, and have agencies taken them?",
+    "journey": "pledge",
+    "default": {
+     "taps": 1,
+     "swipes": 0,
+     "hswipes": 0,
+     "types": 0,
+     "total": 1,
+     "path": [
+      "tap: [data-latest-for=\"pledge\"] .ledger-ref",
+      "see: #baaja-actions .fc-step"
+     ],
+     "elapsed_seconds": 1.7
+    },
+    "expanded": {
+     "taps": 1,
+     "swipes": 5,
+     "hswipes": 0,
+     "types": 0,
+     "total": 6,
+     "path": [
+      "tap: [data-latest-for=\"pledge\"] .ledger-ref",
+      "swipe x5",
+      "see: #baaja-actions .fc-step"
+     ],
+     "elapsed_seconds": 1.701
     }
    },
    "plans_rural": {
@@ -2060,7 +2225,7 @@
       "tap: #ben-plans a[data-plan-anchor=\"bp-rural\"]",
       "see: #bp-rural h2"
      ],
-     "elapsed_seconds": 2.798
+     "elapsed_seconds": 2.882
     },
     "expanded": {
      "taps": 3,
@@ -2074,7 +2239,7 @@
       "tap: #ben-plans a[data-plan-anchor=\"bp-rural\"]",
       "see: #bp-rural h2"
      ],
-     "elapsed_seconds": 2.801
+     "elapsed_seconds": 2.881
     }
    },
    "place_search": {
@@ -2090,7 +2255,7 @@
       "type: 'Loudoun'",
       "see: #civic-results > li"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.701
     },
     "expanded": {
      "taps": 1,
@@ -2102,7 +2267,7 @@
       "type: 'Loudoun'",
       "see: #civic-results > li"
      ],
-     "elapsed_seconds": 1.65
+     "elapsed_seconds": 1.702
     }
    },
    "map_overview": {
@@ -2119,7 +2284,7 @@
       "tap: #subtab-mor-map",
       "see: #jurisdiction-map-svg"
      ],
-     "elapsed_seconds": 2.218
+     "elapsed_seconds": 2.282
     },
     "expanded": {
      "taps": 2,
@@ -2132,7 +2297,7 @@
       "tap: #subtab-mor-map",
       "see: #jurisdiction-map-svg"
      ],
-     "elapsed_seconds": 2.215
+     "elapsed_seconds": 2.299
     }
    },
    "map_doe_announcement": {
@@ -2151,7 +2316,7 @@
       "tap: [data-location-id=\"doe-savannah-river\"]",
       "see: #jurisdiction-map-detail [data-announcement-id=\"doe-srs-amentum-negotiations-2026\"] .muted"
      ],
-     "elapsed_seconds": 3.383
+     "elapsed_seconds": 3.45
     },
     "expanded": {
      "taps": 4,
@@ -2166,7 +2331,7 @@
       "tap: [data-location-id=\"doe-savannah-river\"]",
       "see: #jurisdiction-map-detail [data-announcement-id=\"doe-srs-amentum-negotiations-2026\"] .muted"
      ],
-     "elapsed_seconds": 3.366
+     "elapsed_seconds": 3.45
     }
    },
    "map_framework": {
@@ -2186,7 +2351,7 @@
       "tap: .map-record-link[data-record-id=\"tx-sb6-2025\"]",
       "see: #policy-detail #pd-title"
      ],
-     "elapsed_seconds": 3.984
+     "elapsed_seconds": 4.105
     },
     "expanded": {
      "taps": 6,
@@ -2202,7 +2367,7 @@
       "tap: .map-record-link[data-record-id=\"tx-sb6-2025\"]",
       "see: #policy-detail #pd-title"
      ],
-     "elapsed_seconds": 3.949
+     "elapsed_seconds": 4.121
     }
    },
    "map_moratorium": {
@@ -2222,7 +2387,7 @@
       "tap: .map-record-link[data-record-id=\"hernando-county-fl-2026-06\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 3.95
+     "elapsed_seconds": 3.971
     },
     "expanded": {
      "taps": 5,
@@ -2238,7 +2403,7 @@
       "tap: .map-record-link[data-record-id=\"hernando-county-fl-2026-06\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 3.95
+     "elapsed_seconds": 4.017
     }
    },
    "draft_county": {
@@ -2254,7 +2419,7 @@
       "tap: [data-guide-target=\"drafts\"]",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.7
     },
     "expanded": {
      "taps": 1,
@@ -2266,7 +2431,7 @@
       "tap: [data-guide-target=\"drafts\"]",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 1.65
+     "elapsed_seconds": 1.717
     }
    },
    "draft_state": {
@@ -2283,7 +2448,7 @@
       "select: 'state' (2 taps)",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 2.2
+     "elapsed_seconds": 2.282
     },
     "expanded": {
      "taps": 3,
@@ -2296,7 +2461,7 @@
       "select: 'state' (2 taps)",
       "see: #draft-plan-decision"
      ],
-     "elapsed_seconds": 2.25
+     "elapsed_seconds": 2.282
     }
    },
    "impact_water": {
@@ -2315,7 +2480,7 @@
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-status]",
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-limit]"
      ],
-     "elapsed_seconds": 2.833
+     "elapsed_seconds": 2.984
     },
     "expanded": {
      "taps": 2,
@@ -2330,7 +2495,7 @@
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-status]",
       "see: #subpane-cba-evidence .guide-clause:first-of-type [data-evidence-limit]"
      ],
-     "elapsed_seconds": 2.833
+     "elapsed_seconds": 2.916
     }
    },
    "home_latest": {
@@ -2346,7 +2511,7 @@
       "swipe x1",
       "see: #home-latest-list .feed-item"
      ],
-     "elapsed_seconds": 1.084
+     "elapsed_seconds": 1.102
     },
     "expanded": {
      "taps": 0,
@@ -2358,7 +2523,7 @@
       "swipe x1",
       "see: #home-latest-list .feed-item"
      ],
-     "elapsed_seconds": 1.117
+     "elapsed_seconds": 1.099
     }
    },
    "home_coming_up": {
@@ -2374,7 +2539,7 @@
       "swipe x1",
       "see: #whats-next-list .feed-item"
      ],
-     "elapsed_seconds": 1.082
+     "elapsed_seconds": 1.099
     },
     "expanded": {
      "taps": 0,
@@ -2386,7 +2551,7 @@
       "swipe x1",
       "see: #whats-next-list .feed-item"
      ],
-     "elapsed_seconds": 1.086
+     "elapsed_seconds": 1.118
     }
    },
    "home_sections": {
@@ -2401,7 +2566,7 @@
      "path": [
       "see: #tab-world"
      ],
-     "elapsed_seconds": 1.081
+     "elapsed_seconds": 1.114
     },
     "expanded": {
      "taps": 0,
@@ -2412,7 +2577,7 @@
      "path": [
       "see: #tab-world"
      ],
-     "elapsed_seconds": 1.083
+     "elapsed_seconds": 1.117
     }
    },
    "latest_item_record": {
@@ -2429,7 +2594,7 @@
       "tap: #home-latest-list .feed-btn[data-kind=\"moratorium\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 1.651
+     "elapsed_seconds": 1.7
     },
     "expanded": {
      "taps": 1,
@@ -2442,7 +2607,7 @@
       "tap: #home-latest-list .feed-btn[data-kind=\"moratorium\"]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.7
     }
    },
    "pledge_signatory": {
@@ -2460,7 +2625,7 @@
       "type: 'entergy'",
       "see: #rp-roster > li"
      ],
-     "elapsed_seconds": 3.033
+     "elapsed_seconds": 3.283
     },
     "expanded": {
      "taps": 2,
@@ -2474,7 +2639,7 @@
       "type: 'entergy'",
       "see: #rp-roster > li"
      ],
-     "elapsed_seconds": 2.534
+     "elapsed_seconds": 2.533
     }
    },
    "pledge_site_score": {
@@ -2490,7 +2655,7 @@
       "tap: #tab-ratepayer",
       "see: #subpane-rp-sites-assessed .rp-card"
      ],
-     "elapsed_seconds": 1.715
+     "elapsed_seconds": 1.832
     },
     "expanded": {
      "taps": 1,
@@ -2503,7 +2668,7 @@
       "swipe x22",
       "see: #subpane-rp-sites-assessed .rp-card"
      ],
-     "elapsed_seconds": 1.72
+     "elapsed_seconds": 1.969
     }
    },
    "state_panel": {
@@ -2521,7 +2686,7 @@
       "tap: .pledge-state-cell[data-state-code=\"VA\"]",
       "see: #sd-body > *"
      ],
-     "elapsed_seconds": 3.116
+     "elapsed_seconds": 3.681
     },
     "expanded": {
      "taps": 2,
@@ -2535,7 +2700,7 @@
       "tap: .pledge-state-cell[data-state-code=\"VA\"]",
       "see: #sd-body > *"
      ],
-     "elapsed_seconds": 2.566
+     "elapsed_seconds": 2.6
     }
    },
    "policy_cba": {
@@ -2551,7 +2716,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-src"
      ],
-     "elapsed_seconds": 1.683
+     "elapsed_seconds": 1.767
     },
     "expanded": {
      "taps": 1,
@@ -2563,7 +2728,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-src"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.716
     }
    },
    "agreement_terms": {
@@ -2579,7 +2744,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-terms"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.717
     },
     "expanded": {
      "taps": 1,
@@ -2591,7 +2756,7 @@
       "tap: [data-guide-target=\"strongest\"]",
       "see: #cba-strongest .cba-card .cba-terms"
      ],
-     "elapsed_seconds": 1.667
+     "elapsed_seconds": 1.714
     }
    },
    "moratorium_recent": {
@@ -2608,7 +2773,7 @@
       "tap: #moratoriums-tbody tr:first-child",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.215
+     "elapsed_seconds": 2.268
     },
     "expanded": {
      "taps": 2,
@@ -2621,7 +2786,7 @@
       "tap: #moratoriums-tbody tr:first-child",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.217
+     "elapsed_seconds": 2.351
     }
    },
    "moratorium_older": {
@@ -2639,7 +2804,7 @@
       "tap: #moratoriums-tbody tr[data-id=\"hernando-county-fl-2026-06\"]",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.8
+     "elapsed_seconds": 2.849
     },
     "expanded": {
      "taps": 3,
@@ -2653,7 +2818,7 @@
       "tap: #moratoriums-tbody tr[data-id=\"hernando-county-fl-2026-06\"]",
       "see: #md-status"
      ],
-     "elapsed_seconds": 2.817
+     "elapsed_seconds": 2.867
     }
    },
    "election_result": {
@@ -2669,7 +2834,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"elections\"]",
       "see: #elections-directory .election-row:first-child .election-result strong"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.699
     },
     "expanded": {
      "taps": 1,
@@ -2681,7 +2846,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"elections\"]",
       "see: #elections-directory .election-row:first-child .election-result strong"
      ],
-     "elapsed_seconds": 1.666
+     "elapsed_seconds": 1.717
     }
    },
    "election_policy": {
@@ -2699,7 +2864,7 @@
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child",
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child a:first-of-type"
      ],
-     "elapsed_seconds": 2.267
+     "elapsed_seconds": 2.332
     },
     "expanded": {
      "taps": 1,
@@ -2713,7 +2878,7 @@
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child",
       "see: #election-tx-governor-2026 .election-summary .election-topic:first-child a:first-of-type"
      ],
-     "elapsed_seconds": 2.216
+     "elapsed_seconds": 2.308
     }
    },
    "election_legal_record": {
@@ -2731,7 +2896,7 @@
       "tap: #elections-directory .election-row .election-related button[data-related-record]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 2.817
+     "elapsed_seconds": 2.875
     },
     "expanded": {
      "taps": 3,
@@ -2745,7 +2910,7 @@
       "tap: #elections-directory .election-row .election-related button[data-related-record]",
       "see: #moratorium-modal:not([hidden]) #md-status"
      ],
-     "elapsed_seconds": 2.8
+     "elapsed_seconds": 2.9
     }
    },
    "world_country": {
@@ -2762,7 +2927,7 @@
       "tap: #world-country-list [data-country=\"IE\"]",
       "see: #world-country-body .world-record"
      ],
-     "elapsed_seconds": 2.216
+     "elapsed_seconds": 2.282
     },
     "expanded": {
      "taps": 2,
@@ -2775,7 +2940,7 @@
       "tap: #world-country-list [data-country=\"IE\"]",
       "see: #world-country-body .world-record"
      ],
-     "elapsed_seconds": 2.217
+     "elapsed_seconds": 2.267
     }
    },
    "ratecase_milestone": {
@@ -2791,7 +2956,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"tariffs\"]",
       "see: #rate-cases-list .rc-item .rc-next"
      ],
-     "elapsed_seconds": 1.65
+     "elapsed_seconds": 1.717
     },
     "expanded": {
      "taps": 1,
@@ -2803,7 +2968,7 @@
       "tap: [data-topic=\"government\"] .ledger-links [data-path-target=\"tariffs\"]",
       "see: #rate-cases-list .rc-item .rc-next"
      ],
-     "elapsed_seconds": 1.65
+     "elapsed_seconds": 1.733
     }
    },
    "company_water": {
@@ -2821,7 +2986,7 @@
       "tap: #matrix-body td[data-company=\"google\"][data-theme=\"water\"]",
       "see: #theme-quotes-list > li"
      ],
-     "elapsed_seconds": 3.166
+     "elapsed_seconds": 3.152
     },
     "expanded": {
      "taps": 3,
@@ -2835,7 +3000,7 @@
       "tap: #matrix-body td[data-company=\"google\"][data-theme=\"water\"]",
       "see: #theme-quotes-list > li"
      ],
-     "elapsed_seconds": 3.184
+     "elapsed_seconds": 3.148
     }
    },
    "contested_timeline": {
@@ -2852,7 +3017,7 @@
       "tap: #subtab-sites-contested",
       "see: #contested-list .contested-card .timeline .tl-item"
      ],
-     "elapsed_seconds": 2.248
+     "elapsed_seconds": 2.382
     },
     "expanded": {
      "taps": 2,
@@ -2865,7 +3030,7 @@
       "tap: #subtab-sites-contested",
       "see: #contested-list .contested-card .timeline .tl-item"
      ],
-     "elapsed_seconds": 2.267
+     "elapsed_seconds": 2.484
     }
    },
    "site_comment": {
@@ -2884,7 +3049,7 @@
       "tap: #dtab-responses",
       "see: #d-responses .response-card"
      ],
-     "elapsed_seconds": 3.683
+     "elapsed_seconds": 3.782
     },
     "expanded": {
      "taps": 4,
@@ -2899,7 +3064,7 @@
       "tap: #dtab-responses",
       "see: #d-responses .response-card"
      ],
-     "elapsed_seconds": 3.666
+     "elapsed_seconds": 3.784
     }
    }
   }
@@ -2945,7 +3110,7 @@
    "moratoriums": 12,
    "operators": 13,
    "place": 14,
-   "pledge": 7,
+   "pledge": 8,
    "policy": 6,
    "power": 1
   },
@@ -2957,7 +3122,7 @@
    "moratoriums": 12,
    "operators": 10,
    "place": 12,
-   "pledge": 5,
+   "pledge": 6,
    "policy": 6,
    "power": 1
   },
@@ -2969,7 +3134,7 @@
    "moratoriums": 12,
    "operators": 10,
    "place": 12,
-   "pledge": 5,
+   "pledge": 6,
    "policy": 6,
    "power": 1
   }
