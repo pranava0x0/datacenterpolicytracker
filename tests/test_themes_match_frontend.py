@@ -474,3 +474,32 @@ def test_project_status_labels_match() -> None:
 
     js = APP_JS.read_text()
     assert _extract_object_keys(js, "STATUS_LABELS") == set(PROJECT_STATUSES)
+
+
+# Vocabularies that had a Python side but no JS parity test (2026-12-20 code
+# review). One registry instead of one hand-written test each: add a pair here
+# when a new frozen vocabulary is mirrored into app.js.
+import schema as _schema  # noqa: E402
+
+ARRAY_MIRRORS = [
+    ("MORATORIUM_STATUSES", "MORATORIUM_STATUSES"),
+    ("MORATORIUM_REASON_TYPES", "MORATORIUM_REASON_TYPES"),
+    ("PLEDGE_PRINCIPLE_STATUSES", "PLEDGE_PRINCIPLE_STATUSES"),
+]
+LABEL_MIRRORS = [  # every Python value needs a JS label (extra JS keys allowed)
+    ("STANCES", "STANCE_LABELS"),
+    ("CONSTITUENCIES", "CONSTITUENCY_LABELS"),
+    ("MORATORIUM_REASON_TYPES", "MORATORIUM_REASON_LABELS"),
+    ("PLEDGE_PRINCIPLE_STATUSES", "PLEDGE_PRINCIPLE_STATUS_LABELS"),
+]
+
+
+@pytest.mark.parametrize("py_name,js_name", ARRAY_MIRRORS)
+def test_mirrored_arrays_match(js: str, py_name: str, js_name: str) -> None:
+    assert tuple(_extract_array(js, js_name)) == tuple(getattr(_schema, py_name))
+
+
+@pytest.mark.parametrize("py_name,js_name", LABEL_MIRRORS)
+def test_mirrored_labels_cover_python_values(js: str, py_name: str, js_name: str) -> None:
+    missing = set(getattr(_schema, py_name)) - _extract_object_keys(js, js_name)
+    assert not missing, f"{js_name} has no label for {sorted(missing)}"

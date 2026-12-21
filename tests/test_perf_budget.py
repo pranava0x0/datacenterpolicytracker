@@ -89,6 +89,20 @@ def test_deferred_payloads_are_not_in_the_first_paint_set() -> None:
     )
 
 
+def test_every_other_payload_is_lazy() -> None:
+    """Derived from the registry, not the hand lists above: every payload
+    refresh.py writes (and its evidence companion) that is not first paint
+    must stay out of index.html, so a new payload is covered automatically."""
+    import refresh
+
+    index = (DOCS / "index.html").read_text()
+    first = {rel.split("/")[-1] for rel in FIRST_PAINT}
+    names = {f"{n}.json" for n in refresh.PAYLOAD_FILES} | {f"{n}.evidence.json" for n in refresh.PAYLOAD_FILES}
+    names |= {"links.json", "changes.json", "coverage.json", "source_archive.json", "actions.json"}
+    linked = set(re.findall(r'(?:href|src)="data/([^"?]+)', index))
+    assert not linked & (names - first), f"lazy payloads linked from index.html: {sorted(linked & (names - first))}"
+
+
 def test_heavy_tab_payloads_are_not_preloaded() -> None:
     """Moratoriums + tariffs are per-tab; a <link rel=preload> would undo that."""
     index = (DOCS / "index.html").read_text()

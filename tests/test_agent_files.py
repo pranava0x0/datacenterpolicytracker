@@ -56,14 +56,36 @@ def test_index_json_ld_date_matches_the_data() -> None:
     assert f'"dateModified": "{generated}"' in html_text
 
 
-def test_link_check_workflow_is_report_only_and_first_party() -> None:
-    """The scheduled link check must never write seed data and may only use
-    GitHub's own actions (AGENTS.md: scan the advisory feed before adding more)."""
+def test_link_check_workflow_is_report_only() -> None:
+    """The scheduled link check must never write seed data."""
     import re
     from pathlib import Path
 
     text = (Path(__file__).resolve().parent.parent / ".github/workflows/link-check.yml").read_text()
     assert "--fix" not in re.sub(r"#.*", "", text)
     assert "schedule:" in text and "contents: read" in text
-    for action in re.findall(r"uses:\s*([^@\s]+)@", text):
-        assert action.startswith("actions/"), action
+
+
+def test_workflows_use_first_party_actions_pinned_to_commit_shas() -> None:
+    """Every workflow may only use GitHub's own actions (AGENTS.md: scan the
+    advisory feed before adding more), each pinned to a full commit SHA so a
+    moved tag cannot change what runs."""
+    import re
+    from pathlib import Path
+
+    workflows = sorted((Path(__file__).resolve().parent.parent / ".github/workflows").glob("*.yml"))
+    assert workflows
+    for wf in workflows:
+        text = wf.read_text()
+        assert "contents: read" in text, wf.name
+        for action, ref in re.findall(r"uses:\s*([^@\s]+)@(\S+)", text):
+            assert action.startswith("actions/"), (wf.name, action)
+            assert re.fullmatch(r"[0-9a-f]{40}", ref), (wf.name, action, ref)
+
+
+def test_ci_runs_unit_and_e2e_on_pull_requests() -> None:
+    from pathlib import Path
+
+    text = (Path(__file__).resolve().parent.parent / ".github/workflows/ci.yml").read_text()
+    assert "pull_request:" in text
+    assert "--ignore=tests/e2e" in text and "pytest tests/e2e" in text

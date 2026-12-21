@@ -1412,6 +1412,11 @@ class Moratorium(_StrictBase):
             raise ValueError(f"moratorium {self.id!r}: a US national pause is 'federal'")
         if self.country != "US" and self.state_code:
             raise ValueError(f"moratorium {self.id!r}: non-US pauses use subdivision, not state_code")
+        if self.status == "enacted" and self.enacted_date and self.captured_at < self.enacted_date:
+            raise ValueError(
+                f"moratorium {self.id!r}: captured_at {self.captured_at} is before it was enacted "
+                f"({self.enacted_date}); the source cannot show an enactment that had not happened"
+            )
         if self.lifted_date is not None:
             if self.status != "enacted":
                 raise ValueError(f"moratorium {self.id!r}: only an enacted pause can be lifted")
@@ -2733,8 +2738,8 @@ class SignatoriesPayload(_StrictBase):
             "the two drift; the UI shows ours and footnotes theirs."
         ),
     )
-    pledge_url: str
-    pledge_pdf_url: Optional[str] = None
+    pledge_url: HttpUrl  # rendered as an href: a scheme check keeps javascript: out
+    pledge_pdf_url: Optional[HttpUrl] = None
     drift_note: Optional[str] = Field(
         default=None,
         description="Plain-English description of any stated-vs-listed count mismatch.",
@@ -2793,6 +2798,15 @@ class CompaniesPayload(_StrictBase):
     generated_at: Date
     themes: list[str] = Field(default_factory=lambda: list(THEMES))
     companies: list[Company]
+
+    @field_validator("companies")
+    @classmethod
+    def _slugs_unique(cls, v: list[Company]) -> list[Company]:
+        slugs = [c.slug for c in v]
+        if len(slugs) != len(set(slugs)):
+            dup = [s for s in slugs if slugs.count(s) > 1]
+            raise ValueError(f"Duplicate company slugs: {sorted(set(dup))}")
+        return v
 
 
 class ClaimsPayload(_StrictBase):
