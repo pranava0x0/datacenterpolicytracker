@@ -1766,7 +1766,7 @@
       "jurisdiction_type": "city",
       "status": "enacted",
       "enacted_date": "2026-06-02",
-      "effective_date": null,
+      "effective_date": "2026-07-11",
       "duration_months": null,
       "duration_description": "Permanent ban",
       "power_threshold_mw": null,
@@ -1774,11 +1774,15 @@
         "transparency",
         "energy"
       ],
-      "summary": "Voter-approved (90%) ban on data center development in Monterey Park, California, and apparently the first voter-approved data center ban in the US. The council voted unanimously on March 4 to place Measure NDC on the ballot, and voters approved it at the June 2, 2026 special election, per Data Center Knowledge.",
-      "source_url": "https://truthout.org/articles/as-towns-and-cities-fight-off-data-centers-calls-grow-for-a-national-moratorium/",
-      "source_title": "Truthout — Towns and cities fight off data centers",
-      "captured_at": "2026-05-01",
+      "summary": "Voter-approved ban on data centers in Monterey Park, California, believed to be the first in the US enacted by ballot measure. Measure NDC amends the General Plan \"to prohibit data centers citywide\", \"with the prohibition of data centers continuing until ended by voters\". Voters approved it at the June 2, 2026 special election; the council declared the result in Resolution 2026-R56 on July 1, 2026, and the measure takes effect 10 days after certification.",
+      "source_url": "https://www.montereypark.ca.gov/DocumentCenter/View/19275/2026-R56-Certifying-Election-June-2-2026",
+      "source_title": "City of Monterey Park — Resolution 2026-R56 declaring the June 2, 2026 special election results",
+      "captured_at": "2026-12-21",
       "resources": [
+        {
+          "url": "https://truthout.org/articles/as-towns-and-cities-fight-off-data-centers-calls-grow-for-a-national-moratorium/",
+          "title": "Truthout — Towns and cities fight off data centers"
+        },
         {
           "url": "https://datacenterbans.com/",
           "title": "DatacenterBans.com"

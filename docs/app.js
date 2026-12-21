@@ -8340,11 +8340,12 @@ function refreshMapMarkers() {
     });
 
     // Rich tooltip with key metrics
-    let tooltip = `<strong>${p.name}</strong><br>`;
-    tooltip += `<small>${p.city}, ${p.state} · ${p.status}</small>`;
+    // bindTooltip renders HTML: every data value is escaped.
+    let tooltip = `<strong>${escapeHtml(p.name)}</strong><br>`;
+    tooltip += `<small>${escapeHtml(`${p.city}, ${p.state} · ${p.status}`)}</small>`;
     if (projectCapacitySummary(p)) tooltip += `<br>${escapeHtml(projectCapacitySummary(p))}`;
-    if (p.claimed_jobs) tooltip += `<br>👥 ${p.claimed_jobs} jobs`;
-    if (p.claimed_investment_usd) tooltip += `<br>💰 $${(p.claimed_investment_usd / 1e9).toFixed(1)}B`;
+    if (p.claimed_jobs) tooltip += `<br>${escapeHtml(String(p.claimed_jobs))} jobs`;
+    if (p.claimed_investment_usd) tooltip += `<br>$${(p.claimed_investment_usd / 1e9).toFixed(1)}B`;
 
     marker.bindTooltip(tooltip, { direction: "top" });
     marker.on("click", () => selectProject(p.id));

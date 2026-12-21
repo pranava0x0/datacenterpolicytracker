@@ -28,7 +28,9 @@ import json
 import logging
 import re
 import sys
-from datetime import date
+import os
+import tempfile
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from pydantic import ValidationError
@@ -78,6 +80,45 @@ PAYLOAD_FILES: dict[str, type] = {
     "map_geography": MapGeographyPayload,
     "doe_sites": DOESitesPayload,
 }
+
+# The Updates feed (changes.json): (payload, collection, route prefix) per
+# tracked collection. Every PAYLOAD_FILES entry is either here or in
+# CHANGE_FEED_EXEMPT (tests/test_refresh.py checks), so a new payload can't
+# drop out of the feed silently.
+CHANGE_FEED_GROUPS: list[tuple[str, str, str]] = [
+    ("projects", "projects", "site"), ("policies", "policies", "policy"),
+    ("moratoriums", "moratoriums", "moratorium"), ("tariffs", "tariffs", "tariff"),
+    ("rate_cases", "rate_cases", "ratecase"), ("companies", "companies", "company"),
+    ("claims", "claims", "company"), ("responses", "responses", "site"),
+    ("signatories", "signatories", "ratepayer"),
+] + [("international", bucket, "country") for bucket in
+     ["countries", "projects", "policies", "moratoriums", "rate_cases", "claims", "responses"]
+] + [("elections", bucket, "elections") for bucket in ["races", "measures"]]
+CHANGE_FEED_EXEMPT: dict[str, str] = {
+    "map_geography": "census boundary shapes, not records a reader follows",
+    "doe_sites": "federal-site reference list, shown in Sites, not dated actions",
+}
+
+
+
+def _build_day() -> date:
+    """The build's date in UTC, the same clock app.js uses for effectiveStatus,
+    so Home's in-force count and the tab agree whatever machine builds."""
+    return datetime.now(timezone.utc).date()
+
+
+def _write_atomic(path: Path, text: str) -> None:
+    """Write via a temp file in the same directory and os.replace, so a crash
+    never leaves a half-written payload for the site (or the next diff) to read."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as handle:
+            handle.write(text)
+        os.replace(tmp, path)
+    except BaseException:
+        Path(tmp).unlink(missing_ok=True)
+        raise
 
 
 logger = logging.getLogger("refresh")
@@ -415,7 +456,7 @@ def _audit_stale_pending(
     or fail in committee at any time) — unlike an `enacted`/`approved` record,
     which is stable once captured. Don't flag those; only pending ones go stale.
     """
-    today = date.today()
+    today = _build_day()
     stale: list[dict] = []
 
     for m in moratoriums.moratoriums:
@@ -485,7 +526,7 @@ def _write_audit_report(
 
     report_lines = [
         "# ISSUES.md — Data Audit Report\n",
-        f"Generated: {date.today()}\n",
+        f"Generated: {_build_day()}\n",
         f"Total projects needing attention: {len(critical) + len(medium)}\n",
         "\n## Critical Missing Commitment Details\n",
         f"({len(critical)} projects)\n",
@@ -605,7 +646,7 @@ def _write_coverage(payloads, *, pretty: bool) -> int:
     data["generated_at"] = payloads["projects"].generated_at.isoformat()
     out = OUT_DIR / "coverage.json"
     text = json.dumps(data, indent=2) + "\n" if pretty else json.dumps(data, separators=(",", ":"))
-    out.write_text(text, encoding="utf-8")
+    _write_atomic(out, text)
     return len(text.encode("utf-8"))
 
 
@@ -1119,7 +1160,7 @@ def _write_links(payloads, *, pretty: bool) -> int:
     data = {"generated_at": payloads["projects"].generated_at.isoformat(), "links": graph}
     out = OUT_DIR / "links.json"
     text = json.dumps(data, indent=2, ensure_ascii=False) + "\n" if pretty else json.dumps(data, separators=(",", ":"), ensure_ascii=False)
-    out.write_text(text, encoding="utf-8")
+    _write_atomic(out, text)
     return len(text.encode("utf-8"))
 
 
@@ -1129,7 +1170,7 @@ def _write_home(payloads, *, pretty: bool) -> int:
     data["generated_at"] = today.isoformat()
     out = OUT_DIR / "home.json"
     text = json.dumps(data, indent=2, ensure_ascii=False) + "\n" if pretty else json.dumps(data, separators=(",", ":"), ensure_ascii=False)
-    out.write_text(text, encoding="utf-8")
+    _write_atomic(out, text)
     actions = _build_home(payloads, today, full=True)["latest"]
     records = {f"{kind}:{r.id}": r for kind, group in [("site", payloads["projects"].projects), ("moratorium", payloads["moratoriums"].moratoriums), ("policy", payloads["policies"].policies), ("agreement", payloads["policies"].policies), ("ratecase", payloads["rate_cases"].rate_cases)] for r in group}
     for action in actions:
@@ -1159,7 +1200,7 @@ def _write_home(payloads, *, pretty: bool) -> int:
             source = getattr(evidence.evidence, "source_url", None) if evidence else None
             actions.append({"date": record.election_date.isoformat(), "type": "Election", "title": getattr(record, "title", None) or f"{record.jurisdiction} — {record.office}", "place": record.state_code, "href": f"#elections/{record.id}", "source_url": str(source) if source else None})
     actions.sort(key=lambda action: action["date"], reverse=True)
-    (OUT_DIR / "actions.json").write_text(json.dumps({"actions": actions}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    _write_atomic((OUT_DIR / "actions.json"), json.dumps({"actions": actions}, ensure_ascii=False, separators=(",", ":")) + "\n")
     return len(text.encode("utf-8"))
 
 
@@ -1222,12 +1263,12 @@ def _write_agent_files(payloads, *, today: date) -> None:
         "- [Source code and methodology](https://github.com/pranava0x0/datacenterpolicytracker)",
         "",
     ]
-    (docs / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+    _write_atomic((docs / "llms.txt"), "\n".join(lines))
     urls = [SITE_URL, SITE_URL + "llms.txt"] + [f"{SITE_URL}data/{n}" for n in data_files]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{u}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls]
     sm.append("</urlset>")
-    (docs / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
+    _write_atomic((docs / "sitemap.xml"), "\n".join(sm) + "\n")
 
 
 
@@ -1238,7 +1279,7 @@ def _stamp_index_date(today: date) -> None:
         return
     text = index.read_text(encoding="utf-8")
     text = re.sub(r'"dateModified": "[0-9-]+"', f'"dateModified": "{today.isoformat()}"', text)
-    index.write_text(text, encoding="utf-8")
+    _write_atomic(index, text)
 
 
 # v6 fields whose default is the US value. Written out on every US record
@@ -1323,8 +1364,7 @@ def _write_field_sources(payloads: dict) -> int:
                     writer.writerow({key: cell(row.get(key)) for key in FIELD_EVIDENCE_EXPORT_HEADERS})
     text = output.getvalue()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    with (OUT_DIR / "field_sources.csv").open("w", encoding="utf-8", newline="") as handle:
-        handle.write(text)
+    _write_atomic(OUT_DIR / "field_sources.csv", text)
     return len(text.encode("utf-8"))
 
 
@@ -1339,14 +1379,14 @@ def _write_source_archive(*, pretty: bool) -> int:
 
     seed = SEED_DIR / "source_archive.json"
     doc = json.loads(seed.read_text(encoding="utf-8")) if seed.exists() else {
-        "generated_at": date.today().isoformat(), "sources": []}
+        "generated_at": _build_day().isoformat(), "sources": []}
     archive_sources.sync(doc)
     model = SourceArchivePayload.model_validate(doc)
     data = model.model_dump(mode="json", exclude_none=True)
     text = (json.dumps(data, indent=2, ensure_ascii=False) + "\n") if pretty else json.dumps(
         data, separators=(",", ":"), ensure_ascii=False)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    (OUT_DIR / "source_archive.json").write_text(text, encoding="utf-8")
+    _write_atomic((OUT_DIR / "source_archive.json"), text)
     return len(text.encode("utf-8"))
 
 
@@ -1369,13 +1409,12 @@ def _write_payload(name: str, model_obj, *, pretty: bool) -> int:
                 record[path] = None
         record.pop("field_evidence")
     companion = {"generated_at": data["generated_at"], "records": evidence}
-    (OUT_DIR / f"{name}.evidence.json").write_text(
-        json.dumps(companion, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    _write_atomic((OUT_DIR / f"{name}.evidence.json"), json.dumps(companion, ensure_ascii=False, separators=(",", ":")))
     if pretty:
         text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
     else:
         text = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
-    out.write_text(text, encoding="utf-8")
+    _write_atomic(out, text)
     return len(text.encode("utf-8"))
 
 
@@ -1385,7 +1424,7 @@ def _write_preview_adapters() -> None:
         key = f"data/{path.name}"
         script = ("window.__DCB_PREVIEW_DATA__ = window.__DCB_PREVIEW_DATA__ || {};\n"
                   f"window.__DCB_PREVIEW_DATA__[{json.dumps(key)}] = {json.dumps(path.read_text(encoding='utf-8'), ensure_ascii=False)};\n")
-        path.with_suffix(".preview.js").write_text(script, encoding="utf-8")
+        _write_atomic(path.with_suffix(".preview.js"), script)
 
 
 def _material_record(record: dict) -> dict:
@@ -1408,10 +1447,17 @@ def _material_record(record: dict) -> dict:
 
 
 def _write_changes(payloads: dict, *, today: date) -> None:
+    """Build and write changes.json at once (tests and one-off tools)."""
+    _write_atomic(OUT_DIR / "changes.json", _build_changes(payloads, today=today))
+
+
+def _build_changes(payloads: dict, *, today: date) -> str:
     """Append material changes against the previous published snapshot.
 
     The first run establishes a baseline, not a fabricated historical feed.
-    Run before overwriting canonical outputs. A second build is a no-op.
+    Computed before canonical outputs are overwritten (it diffs against them)
+    but written last by refresh(), so a crash mid-build leaves the old history
+    and the next run diffs against a consistent snapshot. A second build is a no-op.
     """
     path = OUT_DIR / "changes.json"
     history = json.loads(path.read_text()) if path.exists() else {"since": today.isoformat(), "changes": []}
@@ -1420,14 +1466,7 @@ def _write_changes(payloads: dict, *, today: date) -> None:
     history["changes"] = [item for item in history["changes"]
                           if not (item.get("action") == "changed" and not item.get("fields"))]
     if path.exists():
-        groups = [(name, name, prefix) for name, prefix in {
-            "projects": "site", "policies": "policy", "moratoriums": "moratorium",
-            "tariffs": "tariff", "rate_cases": "ratecase", "companies": "company",
-            "claims": "company", "responses": "site", "signatories": "ratepayer",
-        }.items()]
-        groups += [("international", bucket, "country") for bucket in ["countries", "projects", "policies", "moratoriums", "rate_cases", "claims", "responses"]]
-        groups += [("elections", bucket, "elections") for bucket in ["races", "measures"]]
-        for name, bucket, prefix in groups:
+        for name, bucket, prefix in CHANGE_FEED_GROUPS:
             if name not in payloads:
                 continue
             previous_path = OUT_DIR / f"{name}.json"
@@ -1459,8 +1498,7 @@ def _write_changes(payloads: dict, *, today: date) -> None:
                     "action": "added" if not before else "removed" if not after else "changed",
                     "fields": fields, "source_url": record.get("source_url") or record.get("dedicated_page_url") or record.get("result", {}).get("evidence", {}).get("source_url"),
                 })
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(history, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    return json.dumps(history, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
 def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = False) -> int:
@@ -1540,7 +1578,7 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
             return 0
 
     # Stamp generated_at on the emitted payloads (always today).
-    today = date.today()
+    today = _build_day()
     for p in payloads.values():
         p.generated_at = today
 
@@ -1548,7 +1586,7 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
         logger.info("--check passed; no outputs written.")
         return 0
 
-    _write_changes(payloads, today=today)
+    changes_text = _build_changes(payloads, today=today)
     total = 0
     for name, payload in payloads.items():
         nbytes = _write_payload(name, payload, pretty=pretty)
@@ -1567,6 +1605,8 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
     nbytes = _write_source_archive(pretty=pretty)
     total += nbytes
     logger.info("Wrote source_archive.json (%d bytes)", nbytes)
+    # After every payload (see _build_changes), before the adapters that embed it.
+    _write_atomic(OUT_DIR / "changes.json", changes_text)
     _write_preview_adapters()
     _write_agent_files(payloads, today=payloads["projects"].generated_at)
     _stamp_index_date(payloads["projects"].generated_at)

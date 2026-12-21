@@ -501,3 +501,62 @@ class TestFederalCompliance:
         fed = home["toplines"]["federal"]
         assert fed["required"] == len(steps) > 0
         assert fed["taken"] == sum(bool(d.get("action")) for d in steps)
+
+
+def test_every_payload_is_in_the_updates_feed_or_explicitly_exempt():
+    import refresh
+
+    fed = {name for name, _bucket, _prefix in refresh.CHANGE_FEED_GROUPS}
+    exempt = set(refresh.CHANGE_FEED_EXEMPT)
+    assert not fed & exempt
+    assert set(refresh.PAYLOAD_FILES) == fed | exempt
+
+
+def test_atomic_write_leaves_no_temp_files(tmp_path):
+    import refresh
+
+    target = tmp_path / "x.json"
+    refresh._write_atomic(target, "one")
+    refresh._write_atomic(target, "two")
+    assert target.read_text() == "two"
+    assert [p.name for p in tmp_path.iterdir()] == ["x.json"]
+
+
+def test_duplicate_company_slugs_are_rejected():
+    import json
+    from pathlib import Path
+
+    import pytest
+    from pydantic import ValidationError
+
+    from schema import CompaniesPayload
+
+    data = json.loads((Path(__file__).resolve().parent.parent / "data/seed/companies.json").read_text())
+    data["companies"].append(data["companies"][0])
+    with pytest.raises(ValidationError, match="Duplicate company slugs"):
+        CompaniesPayload.model_validate(data)
+
+
+def test_committed_docs_data_matches_a_fresh_build(tmp_path, monkeypatch):
+    """Unit and e2e tests read docs/data, the generated output. A PR that edits
+    data/seed without re-running refresh.py would be tested against stale
+    files; this rebuilds into a copy and compares everything but the date."""
+    docs = ROOT / "docs" / "data"
+    out = tmp_path / "docs" / "data"
+    shutil.copytree(docs, out)
+    monkeypatch.setattr(refresh, "OUT_DIR", out)
+    assert refresh.refresh() == 0
+
+    def normalise(text: str) -> str:
+        return refresh.re.sub(r'(generated_at\\?"\s*:\s*\\?")\d{4}-\d{2}-\d{2}', r"\1", text)
+
+    stale = []
+    for built in sorted(out.iterdir()):
+        if built.name == "changes.json":
+            continue  # its rows carry the build date by design
+        committed = docs / built.name
+        if not committed.exists() or normalise(committed.read_text(encoding="utf-8")) != normalise(
+            built.read_text(encoding="utf-8")
+        ):
+            stale.append(built.name)
+    assert not stale, f"docs/data is out of date; run python3 refresh.py: {stale}"
