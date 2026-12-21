@@ -2358,24 +2358,30 @@ class PolicyDuty(_StrictBase):
 PolicyDeadline.model_rebuild()
 
 
-class PolicyPledgeLink(_StrictBase):
-    """The law's own words under a Ratepayer Pledge commitment (owner, 2026-12-18).
+class PolicyPartSection(_StrictBase):
+    """One section in a part of a law, as the act's own table of contents names it."""
 
-    A curated pairing of a voluntary promise with a statute on the same
-    subject. It says nothing about any signer or site. `quote` is verbatim
-    from the policy's source_url.
+    number: str = Field(min_length=1, description="Section number as printed ('2107').")
+    heading: str = Field(min_length=1, description="Heading verbatim from the table of contents.")
+
+
+class PolicyPart(_StrictBase):
+    """One title or subtitle of a law: what it does, in the law's own words (2026-12-21, BAAJA).
+
+    `quote` is one sentence verbatim from the policy's `source_url`. `sections`
+    lists every section of the part, in order, so a reader can see what the
+    law covers without anything being singled out. No part is graded.
     """
 
-    principle: str = Field(description="A PLEDGE_PRINCIPLES key.")
+    division: str = Field(min_length=1, description="'A', 'B' or 'C'.")
+    title: Optional[str] = Field(
+        default=None, min_length=1,
+        description="'Title I' or 'Title II, Subtitle B'; absent for a division with no titles.",
+    )
+    heading: str = Field(min_length=1, description="The part's heading as the act prints it.")
+    section: str = Field(min_length=1, description="Section the quote comes from ('Sec. 1101').")
     quote: str = Field(min_length=1)
-    section: str = Field(min_length=1)
-
-    @field_validator("principle")
-    @classmethod
-    def _known_principle(cls, v: str) -> str:
-        if v not in PLEDGE_PRINCIPLES:
-            raise ValueError(f"unknown pledge principle {v!r}")
-        return v
+    sections: list[PolicyPartSection] = Field(min_length=1)
 
 
 class Policy(_EvidenceRecord):
@@ -2474,11 +2480,11 @@ class Policy(_EvidenceRecord):
     )
     duties: Optional[list[PolicyDuty]] = Field(
         default=None,
-        description="Standing or undated requirements; shown with deadlines on Federal compliance.",
+        description="Standing or undated requirements; shown with deadlines on the BAAJA pane.",
     )
-    pledge_counterparts: Optional[list[PolicyPledgeLink]] = Field(
+    parts: Optional[list[PolicyPart]] = Field(
         default=None,
-        description="Statute text quoted under a Ratepayer Pledge commitment on the same subject.",
+        description="A law's titles and subtitles, each with one quoted line and its sections (BAAJA, 2026-12-21).",
     )
     related: list[RecordRef] = Field(
         default_factory=list,

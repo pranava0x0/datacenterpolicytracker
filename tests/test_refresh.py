@@ -441,8 +441,8 @@ class TestPolicyDeadlines:
 
 
 class TestFederalCompliance:
-    """2026-12-19: BAAJA as federal compliance actions (Ratepayer protection >
-    Federal compliance; Home's Pledge line)."""
+    """2026-12-19: BAAJA's required actions (Pledge and BAAJA > BAAJA since
+    2026-12-21; Home's Pledge and BAAJA line)."""
 
     _law = staticmethod(TestPolicyDeadlines._law)
 
@@ -472,16 +472,14 @@ class TestFederalCompliance:
                         "action": {"date": "2026-11-01", "title": "t", "url": "https://example.gov/a",
                                    "captured_at": "2026-12-18"}}])
 
-    def test_pledge_counterparts_name_real_principles(self) -> None:
-        from schema import PLEDGE_PRINCIPLES, PolicyPledgeLink
-
-        with pytest.raises(ValueError, match="pledge principle"):
-            PolicyPledgeLink(principle="cheap_power", quote="q", section="Sec. 1")
+    def test_the_pledge_commitments_carry_no_statute_quotes(self) -> None:
+        # Owner, 2026-12-21: BAAJA stands on its own sub-tab; nothing of it
+        # sits under the Pledge's commitments (supersedes 2026-12-18).
         import json as _json
 
         home = _json.loads((ROOT / "docs" / "data" / "home.json").read_text())
-        assert home["pledge_law"], "BAAJA's sec. 2107 quotes should reach the Pledge tab"
-        assert {q["principle"] for q in home["pledge_law"]} <= set(PLEDGE_PRINCIPLES)
+        assert "pledge_law" not in home
+        assert "pledge_counterparts" not in Policy.model_fields
 
     def test_no_record_carries_a_compliance_grade(self) -> None:
         # SPEC_BAAJA.md: compliance is a legal judgment; no site, tariff or
@@ -501,3 +499,14 @@ class TestFederalCompliance:
         fed = home["toplines"]["federal"]
         assert fed["required"] == len(steps) > 0
         assert fed["taken"] == sum(bool(d.get("action")) for d in steps)
+
+    def test_baaja_counts_the_whole_law(self) -> None:
+        import json as _json
+
+        data = ROOT / "docs" / "data"
+        home = _json.loads((data / "home.json").read_text())
+        pols = _json.loads((data / "policies.json").read_text())["policies"]
+        law = next(p for p in pols if p["id"] == "us-baaja-2026")
+        fed = home["toplines"]["federal"]
+        assert fed["required"] == len(law["deadlines"]) == 53
+        assert fed["taken"] == sum(bool(d.get("action")) for d in law["deadlines"])
