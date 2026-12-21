@@ -20,10 +20,13 @@ def _m(**kw):
 
 
 def _try(**kw):
-    try:
-        return Moratorium.model_validate(_m(**kw))
-    except ValidationError as e:  # surface the missing-field noise clearly
-        pytest.skip(f"fixture out of date with schema: {e.errors()[0]['loc']}")
+    # A fixture out of date with the schema must fail, not skip: a skip hid
+    # every test here, and a rejection test would pass on the wrong error.
+    return Moratorium.model_validate(_m(**kw))
+
+
+def test_fixture_is_valid():
+    _try()
 
 
 def test_expired_after_ends_on_is_not_in_force():
@@ -33,8 +36,14 @@ def test_expired_after_ends_on_is_not_in_force():
 
 
 def test_ends_on_needs_enacted_status():
-    with pytest.raises(ValidationError):
+    with pytest.raises(ValidationError, match="only an enacted pause has ends_on"):
         Moratorium.model_validate(_m(status="proposed", enacted_date=None, ends_on="2026-06-30"))
+
+
+def test_enacted_record_cannot_be_captured_before_enactment():
+    with pytest.raises(ValidationError, match="before it was enacted"):
+        Moratorium.model_validate(_m(enacted_date="2026-06-02", captured_at="2026-05-01"))
+    assert _try(enacted_date="2026-06-02", captured_at="2026-06-02")
 
 
 def test_tribal_jurisdiction_type_is_accepted():

@@ -223,9 +223,14 @@ def test_bare_benefits_route_resets_the_inner_pane(page: Page, base_url: str):
     default agreements pane, the same as a reload of that URL."""
     page.goto(base_url + "/#benefits/evidence")
     expect(page.locator("#subpane-cba-evidence")).to_be_visible(timeout=E2E_WAIT)
+    # Each step waits for its route to settle: activateView rewrites the hash
+    # and policies.json loads lazily, so back-to-back hash gotos raced (flaky).
     page.goto(base_url + "/#overview")
+    expect(page.locator("#view-overview")).to_be_visible(timeout=E2E_WAIT)
     page.goto(base_url + "/#benefits")
+    expect(page.locator("#subpane-cba-strongest")).to_be_visible(timeout=E2E_WAIT)
     page.go_back()
+    expect(page.locator("#view-overview")).to_be_visible(timeout=E2E_WAIT)
     page.go_forward()
     expect(page.locator("#subpane-cba-strongest")).to_be_visible(timeout=E2E_WAIT)
     expect(page.locator("#subpane-cba-evidence")).to_be_hidden()

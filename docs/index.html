@@ -35,10 +35,10 @@
       }
     </script>
     <link rel="preload" as="fetch" href="data/companies.json" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261218-h1" />
+    <link rel="stylesheet" href="styles.css?v=20261221-r1" />
     <!-- html2pdf is lazy-loaded on demand by the moratorium PDF export (see
          loadHtml2Pdf in app.js) so it doesn't block first paint or tests. -->
-    <script defer src="app.js?v=20261218-h1"></script>
+    <script defer src="app.js?v=20261221-r1"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -449,7 +449,7 @@
         <div class="explorer-layout">
           <div id="map" class="map" aria-label="Project map" role="group"></div>
           <aside class="explorer-list" aria-label="Project list">
-            <p class="list-meta" id="explorer-meta">Loading projects…</p>
+            <p class="list-meta" id="explorer-meta" role="status">Loading projects…</p>
             <ol id="project-list" class="project-list" aria-label="Sites"></ol>
           </aside>
         </div>
