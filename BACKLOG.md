@@ -1777,6 +1777,26 @@ navigation.
 
 ## 5. Performance and engineering
 
+- **From the 2026-12-20 code review, not yet built** (report:
+  project files `reviews/2026-12-20-expert-code-review.md`). **medium**
+  - Evidence rules: `Claim.statement` and `Policy.key_terms` still accept
+    `unmatched`/`unreadable` evidence (34 claims, 136 policy fields), and
+    `Moratorium` has no `field_evidence`. Needs a curator read of each before
+    the schema can require a match; then make Moratorium an `_EvidenceRecord`.
+  - Table rows use `tr role="button"` (moratoriums, tariffs, policies), which
+    hides row/column semantics from screen readers. Put a real link in the
+    first cell; update the e2e selectors that use `tr[role=button]`.
+  - ARIA: view sections are `role="tabpanel"` labelled by links that aren't
+    tabs; `aria-live` on two dialogs; subtabs lack Home/End; four separate
+    document-level Escape listeners. One dispatcher, drop the roles.
+  - Search boxes on Moratoriums, roster and scorecard re-render per
+    keystroke; e2e tests wait fixed times after `fill`, so debounce together
+    with retrying `expect` assertions (49 `wait_for_timeout` in test_views).
+  - Fetch URLs from data with a body-size cap; quote the URL in
+    `check_links.py`'s Wayback query; require https in `HttpUrl` fields.
+  - Hashed lock file for CI dependencies (installed pytest 9 is already
+    outside `pytest<9`).
+  - e2e that iterates `LEGACY_HASHES` and one record per `RECORD_ROUTES` kind.
 - **DONE 2026-12-18 (`tests/e2e/test_first_paint_requests.py`): first-paint test observes real requests.** `test_perf_budget.py`
   sums a hand-written `FIRST_PAINT` list, so pulling a payload back into boot
   fails nothing. Record requests in Playwright up to the first render and

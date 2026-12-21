@@ -209,6 +209,17 @@
   --ratepayer-contested: #d6a44c;
   --ratepayer-contested-soft: #3a2e15;
 
+  /* Moratorium status — dark overrides (mirror --stance dark). */
+  --moratorium-enacted: #6cc18a;
+  --moratorium-enacted-soft: #1d3a28;
+  --moratorium-proposed: #d6a44c;
+  --moratorium-proposed-soft: #3a2e15;
+  --moratorium-failed: #e07a72;
+  --moratorium-failed-soft: #3a1f1c;
+  --moratorium-lifted: #a9b1bd;
+  --moratorium-lifted-soft: #2a2f37;
+  --moratorium-expired: #a9b1bd;
+  --moratorium-expired-soft: #2a2f37;
   /* Tariff status + coverage colors — dark overrides (mirror --stance dark). */
   --tariff-approved: #6cc18a;
   --tariff-approved-soft: #1d3a28;
@@ -3856,20 +3867,20 @@ body.tariff-modal-open {
 
 /* Status badge colors */
 .moratorium-status-enacted {
-  --status-color: #25663f;
+  --status-color: var(--moratorium-enacted);
 }
 
 .moratorium-status-proposed {
-  --status-color: #f59e0b;
+  --status-color: var(--moratorium-proposed);
 }
 
 .moratorium-status-failed {
-  --status-color: #dc2626;
+  --status-color: var(--moratorium-failed);
 }
 
 .badge-moratorium-status-enacted {
-  background-color: #d1fae5;
-  color: #065f46;
+  background-color: var(--moratorium-enacted-soft);
+  color: var(--moratorium-enacted);
   padding: 0.25rem 0.5rem;
   border-radius: 4px;
   font-size: var(--fs-base);
@@ -3877,8 +3888,8 @@ body.tariff-modal-open {
 }
 
 .badge-moratorium-status-proposed {
-  background-color: #fef3c7;
-  color: #78350f;
+  background-color: var(--moratorium-proposed-soft);
+  color: var(--moratorium-proposed);
   padding: 0.25rem 0.5rem;
   border-radius: 4px;
   font-size: var(--fs-base);
@@ -3903,8 +3914,8 @@ body.tariff-modal-open {
 }
 
 .badge-moratorium-status-failed {
-  background-color: #fee2e2;
-  color: #7f1d1d;
+  background-color: var(--moratorium-failed-soft);
+  color: var(--moratorium-failed);
   padding: 0.25rem 0.5rem;
   border-radius: 4px;
   font-size: var(--fs-base);

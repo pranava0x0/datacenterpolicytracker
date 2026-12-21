@@ -129,7 +129,9 @@ class TestValidationErrors:
 
         out = tmp_path / "docs" / "data"
         _redirect_paths(monkeypatch, seed, out)
-        with pytest.raises(Exception):
+        from pydantic import ValidationError
+
+        with pytest.raises(ValidationError, match="theme"):
             refresh.refresh(check_only=True)
 
     def test_missing_seed_file_raises(self, tmp_path, monkeypatch):
