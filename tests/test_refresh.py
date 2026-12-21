@@ -586,3 +586,32 @@ def test_a_crash_mid_build_leaves_outputs_untouched(tmp_path, monkeypatch):
     assert {f.name: f.read_bytes() for f in out.iterdir()} == before
     assert refresh.OUT_DIR == out
     assert not list((tmp_path / "docs").glob(".data-stage-*"))
+
+
+def test_an_interrupted_promotion_is_finished_by_the_next_run(tmp_path, monkeypatch):
+    """Codex on #207: a crash while moving staged files must not leave the
+    payloads ahead of changes.json. The complete stage survives and the next
+    run moves the rest before diffing."""
+    out = tmp_path / "docs" / "data"
+    shutil.copytree(ROOT / "docs" / "data", out)
+    monkeypatch.setattr(refresh, "OUT_DIR", out)
+    real_replace = refresh.os.replace
+    calls = {"n": 0}
+
+    def flaky_replace(src, dst):
+        if Path(dst).parent == out:  # only the promotion step, not staging writes
+            calls["n"] += 1
+        if calls["n"] == 3:
+            raise OSError("disk went away mid-promotion")
+        return real_replace(src, dst)
+
+    monkeypatch.setattr(refresh.os, "replace", flaky_replace)
+    with pytest.raises(OSError):
+        refresh.refresh()
+    stages = list((tmp_path / "docs").glob(refresh.STAGE_PREFIX + "*"))
+    assert len(stages) == 1 and (stages[0] / refresh.STAGE_COMPLETE).exists()
+
+    monkeypatch.setattr(refresh.os, "replace", real_replace)
+    refresh._recover_staged_outputs(out)
+    assert not list((tmp_path / "docs").glob(refresh.STAGE_PREFIX + "*"))
+    assert (out / "changes.json").exists()

@@ -1587,28 +1587,57 @@ def refresh(*, check_only: bool = False, pretty: bool = False, audit: bool = Fal
         logger.info("--check passed; no outputs written.")
         return 0
 
-    # Build every output into a staging copy of docs/data, then move the files
-    # into place (changes.json last). A crash while building leaves docs/data
-    # and the Updates history exactly as they were, so the next run diffs
-    # against a consistent snapshot and neither loses nor repeats a change.
+    # Build every output into a staging copy of docs/data, mark it complete,
+    # then move the files into place. A crash while building leaves docs/data
+    # untouched (the incomplete stage is discarded). A crash while moving
+    # leaves a complete stage behind, and the next run finishes moving it
+    # before it diffs anything, so the payload snapshot and the Updates
+    # history (changes.json) never end up out of step.
     global OUT_DIR
     final_dir = OUT_DIR
     final_dir.parent.mkdir(parents=True, exist_ok=True)
-    stage = Path(tempfile.mkdtemp(dir=final_dir.parent, prefix=".data-stage-"))
+    _recover_staged_outputs(final_dir)
+    stage = Path(tempfile.mkdtemp(dir=final_dir.parent, prefix=STAGE_PREFIX))
+    complete = False
     try:
         if final_dir.exists():
             shutil.copytree(final_dir, stage, dirs_exist_ok=True)
         OUT_DIR = stage
         total = _write_outputs(payloads, today=today, pretty=pretty)
-        final_dir.mkdir(parents=True, exist_ok=True)
-        staged = sorted(stage.iterdir(), key=lambda f: f.name in ("changes.json", "changes.preview.js"))
-        for f in staged:
-            os.replace(f, final_dir / f.name)
+        (stage / STAGE_COMPLETE).write_text(today.isoformat(), encoding="utf-8")
+        complete = True
+        _promote_stage(stage, final_dir)
     finally:
         OUT_DIR = final_dir
-        shutil.rmtree(stage, ignore_errors=True)
+        if not complete:
+            shutil.rmtree(stage, ignore_errors=True)
     logger.info("Total payload size: %.1f KB", total / 1024)
     return 0
+
+
+STAGE_PREFIX = ".data-stage-"
+STAGE_COMPLETE = ".complete"
+
+
+def _promote_stage(stage: Path, final_dir: Path) -> None:
+    """Move a complete stage's files into final_dir, then remove the stage.
+    Safe to repeat: files already moved are simply no longer in the stage."""
+    final_dir.mkdir(parents=True, exist_ok=True)
+    for f in sorted(stage.iterdir()):
+        if f.name != STAGE_COMPLETE:
+            os.replace(f, final_dir / f.name)
+    shutil.rmtree(stage)
+
+
+def _recover_staged_outputs(final_dir: Path) -> None:
+    """Finish a promotion an earlier run started (complete stage), or discard
+    a stage that never finished building."""
+    for stage in sorted(final_dir.parent.glob(STAGE_PREFIX + "*")):
+        if (stage / STAGE_COMPLETE).exists():
+            logger.warning("Finishing an interrupted output promotion from %s", stage.name)
+            _promote_stage(stage, final_dir)
+        else:
+            shutil.rmtree(stage, ignore_errors=True)
 
 
 def _write_outputs(payloads: dict, *, today: date, pretty: bool) -> int:
