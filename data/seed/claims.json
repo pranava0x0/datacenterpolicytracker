@@ -8229,12 +8229,11 @@
       "captured_at": "2026-05-16",
       "published_at": "2025-08-27",
       "project_id": "google-chesterfield-va",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "With today's announcement, Google is deepening our roots in Virginia [and] extending our investments across the state to help position Virginia — and America — for the opportunities technology can deliver. Google's investments in technical infrastructure and AI skills development help to ensure that people across Virginia and across the United States have access to opportunity in this exciting era of American innovation.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8242,13 +8241,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://virginiabusiness.com/google-announces-chesterfield-data-center-as-part-of-9b-investment/",
               "title": "Virginia Business — Ruth Porat (Alphabet/Google President & CIO) on Chesterfield announcement",
-              "quote": null,
+              "quote": "With today's announcement, Google is deepening our roots in Virginia [and] extending our investments across the state to help position Virginia — and America — for the opportunities technology can deliver. Google's investments in technical infrastructure and AI skills development help to ensure that people across Virginia and across the United States have access to opportunity in this exciting era of American innovation.",
               "published_at": null
             }
           ]
@@ -11159,12 +11158,11 @@
       "captured_at": "2026-07-13",
       "project_id": "google-sand-springs-ok",
       "published_at": "2026-02-05",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "Additional safeguards are put in place through the contractual requirements in the electric service agreement with PSO, which include long-term commitments to minimum bills and other financial guarantees that ensure PSO and residents do not incur costs as a result of the new project demand.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -11172,13 +11170,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/",
               "title": "DataCenterDynamics — Google gets greenlight for Sand Springs (Project Spring) data center, Oklahoma",
-              "quote": null,
+              "quote": "Additional safeguards are put in place through the contractual requirements in the electric service agreement with PSO, which include long-term commitments to minimum bills and other financial guarantees that ensure PSO and residents do not incur costs as a result of the new project demand.",
               "published_at": null
             }
           ]
