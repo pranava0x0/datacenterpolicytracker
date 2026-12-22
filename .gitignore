@@ -55,3 +55,6 @@ moratorium_completeness_report.json
 .signatory_cache/
 .revalidate_cache/
 .scan_cache/
+
+# refresh.py staging dir (left behind only by an interrupted promotion; the next run finishes it)
+docs/.data-stage-*/

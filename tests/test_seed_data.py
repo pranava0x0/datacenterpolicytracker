@@ -194,6 +194,28 @@ class TestRecordSanity:
         for p in projects.projects:
             assert p.captured_at <= today, f"Project {p.id} captured_at in the future"
 
+    def test_no_capture_or_check_date_in_any_seed_file_is_in_the_future(self):
+        """Derived over every seed file, not two payloads: a future captured_at
+        or checked_at anywhere is a curator typo (UTC, a day of slack for time zones)."""
+        import json
+        from datetime import datetime, timedelta, timezone
+
+        limit = (datetime.now(timezone.utc) + timedelta(days=1)).date().isoformat()
+        bad = []
+        for f in sorted((Path(__file__).resolve().parent.parent / "data" / "seed").glob("*.json")):
+            stack = [json.loads(f.read_text(encoding="utf-8"))]
+            while stack:
+                x = stack.pop()
+                if isinstance(x, dict):
+                    for k in ("captured_at", "checked_at"):
+                        v = x.get(k)
+                        if isinstance(v, str) and v[:10] > limit:
+                            bad.append((f.name, x.get("id"), k, v))
+                    stack.extend(x.values())
+                elif isinstance(x, list):
+                    stack.extend(x)
+        assert not bad, bad
+
     def test_lat_lon_in_us_or_neighbors(self, projects):
         # v1 is US-only; allow a wide margin for CONUS + AK/HI/PR.
         # v1.18: infrastructure partnerships (virtual) have null lat/lon, skip them.

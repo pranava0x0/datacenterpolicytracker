@@ -695,7 +695,6 @@ const state = {
   rosterAsOf: null,
   rosterCountsStated: {},
   rosterDriftNote: null,
-  pledgePdfUrl: null,
   signatoriesById: new Map(),
   signatoryByCompany: new Map(),
   governorByState: new Map(),
@@ -1404,6 +1403,21 @@ function activateView(name) {
   // Again now the area carries aria-current, so its row can scroll to it.
   syncSectionNavigation();
 
+  // A Home ledger link or cross-link leaves focus inside the view that was
+  // just hidden, so it falls to <body> and a screen reader says nothing. Move
+  // it to the new view's heading. Tab clicks keep focus on the (visible) tab.
+  if (state._booted && !state._routing) {
+    const active = document.activeElement;
+    if (!active || active === document.body || active.closest("[hidden]")) {
+      const section = document.getElementById(target.section);
+      const heading = section?.querySelector("h1, h2");
+      if (heading) {
+        if (!heading.hasAttribute("tabindex")) heading.tabIndex = -1;
+        heading.focus({ preventScroll: true });
+      }
+    }
+  }
+
   // The totals tables (formerly the "By State & Company" tab) live in the
   // views that own their question: per company on Companies, per state on
   // Sites, per signatory category and per utility on The Pledge.
@@ -1477,14 +1491,16 @@ function activateView(name) {
         if (ol) ol.replaceChildren(el("li", "muted", "Couldn't load the latest records."));
       });
   } else if (target.name === "ratepayer") {
-    loadRatepayerView().catch((err) => {
+    loadRatepayerView().then(() => clearViewLoadError("ratepayer")).catch((err) => {
       console.error("Failed to load ratepayer view:", err);
+      showViewLoadError("ratepayer");
     });
   } else if (target.name === "elections") {
     loadElectionsData().catch((err) => console.error("Failed to load elections:", err));
   } else if (target.name === "tariffs") {
-    loadTariffsData().catch((err) => {
+    loadTariffsData().then(() => clearViewLoadError("tariffs")).catch((err) => {
       console.error("Failed to load tariffs data:", err);
+      showViewLoadError("tariffs");
     });
   } else if (target.name === "world") {
     // Cards name operators via companiesBySlug; on a cold #country/XX load
@@ -1525,10 +1541,22 @@ function activateView(name) {
 // rendered -- Home never shows a claim, and carrying it put first paint at
 // 258 KB against the 250 KB budget once the v5 views landed. Same deferred
 // tier responses.json already uses.
+// A memoized loader keeps its promise so callers share one fetch, but a
+// rejected promise must not be kept: one network blip would break the view
+// until reload. Every loader stores retryable(promise, clear).
+// Smooth scrolling unless the reader asked the OS for reduced motion.
+function scrollBehavior() {
+  return window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+}
+
+function retryable(promise, clear) {
+  return promise.catch((error) => { clear(); throw error; });
+}
+
 let _companyDataPromise = null;
 function ensureCompanyData() {
   if (!_companyDataPromise) {
-    _companyDataPromise = (async () => {
+    _companyDataPromise = retryable((async () => {
       const companies = await fetchJson("data/companies.json");
       // Every company resolves by slug; the US views list only US-tracked
       // ones (v6: operators tracked only abroad are international_only).
@@ -1536,7 +1564,7 @@ function ensureCompanyData() {
       state.companies = companies.companies.filter((c) => !c.international_only);
       state.companiesBySlug = new Map(state.allCompanies.map((c) => [c.slug, c]));
       updateDraftBanner(companies.generated_at);
-    })();
+    })(), () => { _companyDataPromise = null; });
   }
   return _companyDataPromise;
 }
@@ -1653,14 +1681,14 @@ document.addEventListener("click", (event) => {
 let _claimsDataPromise = null;
 function ensureClaimsData() {
   if (!_claimsDataPromise) {
-    _claimsDataPromise = (async () => {
+    _claimsDataPromise = retryable((async () => {
       const [, claims] = await Promise.all([
         ensureCompanyData(),
         fetchRecordPayload("claims"),
       ]);
       state.claims = claims.claims;
       indexClaimsByProject();
-    })();
+    })(), () => { _claimsDataPromise = null; });
     // Renders hang off the data promise rather than living inside it, so a
     // render bug can't reject the promise that Explorer and the totals tables
     // also await.
@@ -1717,7 +1745,7 @@ async function loadComparisonData() {
 // empty. Returns the same promise on repeat calls; never double-fetches.
 let _comparisonDataPromise = null;
 function ensureComparisonData() {
-  if (!_comparisonDataPromise) _comparisonDataPromise = loadComparisonData();
+  if (!_comparisonDataPromise) _comparisonDataPromise = retryable(loadComparisonData(), () => { _comparisonDataPromise = null; });
   return _comparisonDataPromise;
 }
 
@@ -1727,7 +1755,7 @@ function ensureComparisonData() {
 let _projectDataPromise = null;
 function loadProjectData() {
   if (!_projectDataPromise) {
-    _projectDataPromise = (async () => {
+    _projectDataPromise = retryable((async () => {
       // Companies only: claims are the deferred tier (see ensureCompanyData).
       // indexClaimsByProject runs here AND when claims land, so whichever
       // payload arrives second builds the index.
@@ -1740,7 +1768,7 @@ function loadProjectData() {
       indexClaimsByProject();
       // Fill in the projects / GW / investment tiles now that the lazy payload
       // is in hand (companies + claims tiles already showed).
-    })();
+    })(), () => { _projectDataPromise = null; });
   }
   return _projectDataPromise;
 }
@@ -1758,7 +1786,7 @@ function loadProjectData() {
 let _responseDataPromise = null;
 function loadResponseData() {
   if (!_responseDataPromise) {
-    _responseDataPromise = (async () => {
+    _responseDataPromise = retryable((async () => {
       const responses = await fetchJson("data/responses.json");
       state.responses = responses.responses;
       state.responsesByProject = new Map();
@@ -1769,7 +1797,7 @@ function loadResponseData() {
         state.responsesByProject.get(r.project_id).push(r);
       }
       state.responsesLoaded = true;
-    })();
+    })(), () => { _responseDataPromise = null; });
   }
   return _responseDataPromise;
 }
@@ -1847,13 +1875,12 @@ async function loadExplorerData() {
 let _signatoryDataPromise = null;
 function loadSignatoryData() {
   if (!_signatoryDataPromise) {
-    _signatoryDataPromise = (async () => {
+    _signatoryDataPromise = retryable((async () => {
       const payload = await fetchJson("data/signatories.json");
       state.signatories = payload.signatories;
       state.rosterAsOf = payload.roster_as_of;
       state.rosterCountsStated = payload.roster_counts_stated || {};
       state.rosterDriftNote = payload.drift_note || null;
-      state.pledgePdfUrl = payload.pledge_pdf_url || null;
 
       state.signatoriesById = new Map(state.signatories.map((s) => [s.id, s]));
       // company slug -> roster record, for signatory-date-aware eligibility.
@@ -1870,7 +1897,7 @@ function loadSignatoryData() {
         }
       }
       state.signatoriesLoaded = true;
-    })();
+    })(), () => { _signatoryDataPromise = null; });
   }
   return _signatoryDataPromise;
 }
@@ -1895,6 +1922,7 @@ function loadCoverageData() {
         // Non-fatal: coverageStates() falls back to whatever live arrays are
         // loaded, which is the pre-v2 behaviour rather than a broken grid.
         console.error("Failed to load coverage rollup:", err);
+        _coverageDataPromise = null; // the next caller tries again
       });
   }
   return _coverageDataPromise;
@@ -2808,8 +2836,17 @@ function closeMoratoriumDetail() {
 // State large-load tariff designs scored against the DOE/LBL rate-design
 // element taxonomy. Lazy-loads its own payload (data/tariffs.json); no Leaflet.
 
-async function loadTariffsData() {
-  if (state.tariffsLoaded) return;
+// Promise-memoized: a #tariff/<id> deep link calls this from activateView and
+// again from the record route; a flag set after the fetch let both fetch.
+let _tariffsPromise = null;
+function loadTariffsData() {
+  if (!_tariffsPromise) {
+    _tariffsPromise = retryable(fetchTariffsData(), () => { _tariffsPromise = null; });
+  }
+  return _tariffsPromise;
+}
+
+async function fetchTariffsData() {
   // Rate cases are secondary to this view (they decorate the rate-cases
   // section, not the tariff directory itself), so their failure is caught
   // here rather than left to reject the whole Promise.all and blank the
@@ -2836,11 +2873,11 @@ async function loadTariffsData() {
 let _rateCaseDataPromise = null;
 function loadRateCasesData() {
   if (!_rateCaseDataPromise) {
-    _rateCaseDataPromise = (async () => {
+    _rateCaseDataPromise = retryable((async () => {
       const payload = await fetchJson("data/rate_cases.json");
       state.rateCases = payload.rate_cases || [];
       state.rateCasesLoaded = true;
-    })();
+    })(), () => { _rateCaseDataPromise = null; });
   }
   return _rateCaseDataPromise;
 }
@@ -4269,7 +4306,7 @@ function openAgreement(id) {
     if (!card) return;
     const more = card.querySelector(".cba-more");
     if (more) more.open = true;
-    card.scrollIntoView({ behavior: "smooth", block: "start" });
+    card.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   });
 }
 
@@ -4369,7 +4406,7 @@ function renderPolicyPrinciples(all) {
       renderPoliciesTable();
       setActiveSubtab("pol", "rules");
       const dir = document.getElementById("policies-directory");
-      if (dir) dir.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (dir) dir.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
     });
     body.append(all_);
   }
@@ -4912,6 +4949,28 @@ function wireMatrixCsvExport() {
   btn.addEventListener("click", downloadMatrixCsv);
 }
 
+// A view whose payload failed to load says so, with a retry, instead of
+// sitting empty with the error only in the console. The line goes at the top
+// of the view and is removed the next time the view loads cleanly.
+function showViewLoadError(name) {
+  const view = document.getElementById(`view-${name}`);
+  if (!view) return;
+  let line = view.querySelector(":scope > .view-load-error");
+  if (!line) {
+    line = el("p", "view-load-error", "Could not load this section. ");
+    line.setAttribute("role", "status");
+    const retry = el("button", "btn-link", "Retry");
+    retry.type = "button";
+    retry.addEventListener("click", () => activateView(name));
+    line.append(retry);
+    view.prepend(line);
+  }
+}
+
+function clearViewLoadError(name) {
+  document.querySelector(`#view-${name} > .view-load-error`)?.remove();
+}
+
 // One-liner to wire a button by id — guards against double-wiring and missing elements.
 function wireBtn(id, handler) {
   const btn = document.getElementById(id);
@@ -5087,10 +5146,10 @@ let _homeDataPromise = null;
 const HOME_LATEST_PHONE = 4;
 function loadHomeData() {
   if (!_homeDataPromise) {
-    _homeDataPromise = fetchJson("data/home.json").then((d) => {
+    _homeDataPromise = retryable(fetchJson("data/home.json").then((d) => {
       state.home = d;
       return d;
-    });
+    }), () => { _homeDataPromise = null; });
   }
   return _homeDataPromise;
 }
@@ -5370,7 +5429,7 @@ function openRateCase(id) {
     if (!li) return;
     li.classList.add("is-target");
     setRecordUrl("rate_case", id);
-    li.scrollIntoView({ behavior: "smooth", block: "start" });
+    li.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   });
 }
 
@@ -5979,7 +6038,7 @@ function goToPledgeTarget(name) {
     if (!anchor) return;
     openAccordionsFor(anchor);
     if (target.subtab) setActiveSubtab(target.subtab.group, target.subtab.key);
-    anchor.scrollIntoView({ behavior: "smooth", block: "start" });
+    anchor.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   });
 }
 
@@ -6583,7 +6642,7 @@ function showThemeQuotes(theme, focusSlug, opts = {}) {
     list.appendChild(back);
   }
   if (opts.scroll !== false) {
-    document.getElementById("theme-quotes").scrollIntoView({ behavior: "smooth", block: "start" });
+    document.getElementById("theme-quotes").scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   }
 }
 
@@ -6907,7 +6966,7 @@ function selectCompany(slug) {
 
   panel.hidden = false;
   document.getElementById("company-detail-close").focus({ preventScroll: true });
-  panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  panel.scrollIntoView({ behavior: scrollBehavior(), block: "nearest" });
 
   refreshActiveCompanyRow();
   setRecordUrl("company", slug);
@@ -7443,7 +7502,7 @@ function renderContestedCard(p) {
     setActiveSubtab("sites", "map");
     selectProject(p.id);
     const d = document.getElementById("project-detail");
-    if (d) d.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (d) d.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   });
   return li;
 }
@@ -7481,7 +7540,7 @@ function wireExplorerFilters() {
 
   document.getElementById("f-q").addEventListener("input", (e) => {
     state.explorerFilters.q = e.target.value.trim();
-    refreshExplorer();
+    refreshExplorer({ deferMap: true });
   });
   document.getElementById("f-company").addEventListener("change", (e) => {
     state.explorerFilters.company = e.target.value;
@@ -7928,11 +7987,17 @@ function updateDetailTabCounts(claimsCount, responsesCount) {
   }
 }
 
-function refreshExplorer() {
+// The list and URL update on every keystroke (cheap, and Back must see the
+// query); the map's markers and fitBounds wait until typing pauses, so the
+// map doesn't rebuild and jump on each letter.
+let _explorerMapTimer = null;
+function refreshExplorer({ deferMap = false } = {}) {
   state.sitesShown = SITES_PAGE;
   renderContestedSites();
   renderProjectList();
-  refreshMapMarkers();
+  clearTimeout(_explorerMapTimer);
+  if (deferMap) _explorerMapTimer = setTimeout(refreshMapMarkers, 200);
+  else refreshMapMarkers();
   writeFiltersToUrl();
 }
 
@@ -8340,11 +8405,12 @@ function refreshMapMarkers() {
     });
 
     // Rich tooltip with key metrics
-    let tooltip = `<strong>${p.name}</strong><br>`;
-    tooltip += `<small>${p.city}, ${p.state} · ${p.status}</small>`;
+    // bindTooltip renders HTML: every data value is escaped.
+    let tooltip = `<strong>${escapeHtml(p.name)}</strong><br>`;
+    tooltip += `<small>${escapeHtml(p.city)}, ${escapeHtml(p.state)} · ${escapeHtml(p.status)}</small>`;
     if (projectCapacitySummary(p)) tooltip += `<br>${escapeHtml(projectCapacitySummary(p))}`;
-    if (p.claimed_jobs) tooltip += `<br>👥 ${p.claimed_jobs} jobs`;
-    if (p.claimed_investment_usd) tooltip += `<br>💰 $${(p.claimed_investment_usd / 1e9).toFixed(1)}B`;
+    if (p.claimed_jobs) tooltip += `<br>${escapeHtml(String(p.claimed_jobs))} jobs`;
+    if (p.claimed_investment_usd) tooltip += `<br>$${(p.claimed_investment_usd / 1e9).toFixed(1)}B`;
 
     marker.bindTooltip(tooltip, { direction: "top" });
     marker.on("click", () => selectProject(p.id));
@@ -10687,7 +10753,7 @@ function selectProject(id) {
   refreshProjectListSelection();
   writeFiltersToUrl();
 
-  detail.scrollIntoView({ behavior: "smooth", block: "start" });
+  detail.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
 }
 
 function refreshProjectListSelection() {

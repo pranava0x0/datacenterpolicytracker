@@ -1766,7 +1766,7 @@
       "jurisdiction_type": "city",
       "status": "enacted",
       "enacted_date": "2026-06-02",
-      "effective_date": null,
+      "effective_date": "2026-07-11",
       "duration_months": null,
       "duration_description": "Permanent ban",
       "power_threshold_mw": null,
@@ -1774,11 +1774,15 @@
         "transparency",
         "energy"
       ],
-      "summary": "Voter-approved (90%) ban on data center development in Monterey Park, California, and apparently the first voter-approved data center ban in the US. The council voted unanimously on March 4 to place Measure NDC on the ballot, and voters approved it at the June 2, 2026 special election, per Data Center Knowledge.",
-      "source_url": "https://truthout.org/articles/as-towns-and-cities-fight-off-data-centers-calls-grow-for-a-national-moratorium/",
-      "source_title": "Truthout — Towns and cities fight off data centers",
-      "captured_at": "2026-05-01",
+      "summary": "Voter-approved ban on data centers in Monterey Park, California, believed to be the first in the US enacted by ballot measure. Measure NDC amends the General Plan \"to prohibit data centers citywide\", \"with the prohibition of data centers continuing until ended by voters\". Voters approved it at the June 2, 2026 special election; the council declared the result in Resolution 2026-R56 on July 1, 2026, and the measure takes effect 10 days after certification.",
+      "source_url": "https://www.montereypark.ca.gov/DocumentCenter/View/19275/2026-R56-Certifying-Election-June-2-2026",
+      "source_title": "City of Monterey Park — Resolution 2026-R56 declaring the June 2, 2026 special election results",
+      "captured_at": "2026-12-21",
       "resources": [
+        {
+          "url": "https://truthout.org/articles/as-towns-and-cities-fight-off-data-centers-calls-grow-for-a-national-moratorium/",
+          "title": "Truthout — Towns and cities fight off data centers"
+        },
         {
           "url": "https://datacenterbans.com/",
           "title": "DatacenterBans.com"
@@ -3973,7 +3977,7 @@
         "energy",
         "water"
       ],
-      "summary": "This is a governor's administrative directive, not a legislative moratorium — recorded separately per this dataset's convention of not force-fitting an executive action into the 'bill' shape (same treatment as ny-state-eo62-2026-07). On August 3, 2026, Governor Greg Abbott directed the Public Utility Commission of Texas (PUCT) and ERCOT to conduct a 'comprehensive verification and audit' of data center projects in ERCOT's interconnection queue — covering power use/generation, water consumption and cooling, community-impact mitigation, facility ownership, and tax incentives — before any additional projects may proceed; Abbott said any project failing to comply 'must be denied connection to the Texas grid.' The queue holds roughly 474 GW of pending interconnection requests (over 5x ERCOT's peak demand), about 90% of it data centers; ERCOT immediately paused its 'Batch Zero' interconnection study process the same day. On September 14, 2026 Abbott issued a second, related directive to the Texas Water Development Board (TWDB), ordering it to compel major water users including data centers to complete legally required water-use surveys and to penalize those that don't: noncompliant users can face a Class C misdemeanor and become ineligible for TCEQ permits, permit amendments or renewals, with the Governor's office citing roughly 28% survey response compliance over the last three years; TWDB must report back to the Governor's office on enforcement progress by October 14, 2026. The directive took effect immediately and is already blocking new interconnections, so it is tracked as 'enacted' per schema.py's status contract (enacted = in effect as of capture date; permanence is a separate axis from whether it is currently in force) — this is a pause pending audit, not a permanent ban, and no project has been permanently barred, but the pause itself is live, not merely proposed. On September 21, 2026 Abbott issued a third directive, ordering the Texas Commission on Environmental Quality (TCEQ) to issue no permits sought by data center projects until the audits are complete, with a TCEQ compliance report due to the Governor's office by October 19, 2026. Update: Inside Climate News reported on October 19, 2026 that TCEQ answered the Governor in an October 19 letter, in which interim executive director Steven Schar wrote that TCEQ staff are screening pending permit applications to determine whether they are subject to the directive and that any subject application has been paused; FracTracker, working with Public Citizen, counted 35 permitting actions by TCEQ for data center projects in the weeks after the directive. The Governor's office has said no permits have been approved; the two accounts are unreconciled and the count is an advocacy tally, not a TCEQ figure. On October 15, 2026, the Texas Attorney General reported sending letters to 156 data center developments requiring up-to-date and accurate water-use information. This is a reporting demand, not a finding that all recipients violated the law or a published TWDB enforcement outcome. Update: Texas Public Radio reported on October 22, 2026 that TCEQ was shutting down its automatic filing system, so that data center applications must be physically provided to TCEQ for staff review. On October 26 it reported that TCEQ had suspended stormwater notices of intent related to data centers; Public Citizen said TCEQ had suspended at least 17 permits issued to data center developers, while other data-center-related reviews appeared unchanged. Governor-elect Gina Hinojosa, elected November 3, 2026, has said she will issue a moratorium on all data center approvals until the Legislature passes protections; that is a stated plan, not an action in effect.",
+      "summary": "This is a governor's administrative directive, not a legislative moratorium — recorded separately per this dataset's convention of not force-fitting an executive action into the 'bill' shape (same treatment as ny-state-eo62-2026-07). On August 3, 2026, Governor Greg Abbott directed the Public Utility Commission of Texas (PUCT) and ERCOT to conduct a 'comprehensive verification and audit' of data center projects in ERCOT's interconnection queue — covering power use/generation, water consumption and cooling, community-impact mitigation, facility ownership, and tax incentives — before any additional projects may proceed; Abbott said any project failing to comply 'must be denied connection to the Texas grid.' The queue holds roughly 474 GW of pending interconnection requests (over 5x ERCOT's peak demand), about 90% of it data centers; ERCOT immediately paused its 'Batch Zero' interconnection study process the same day. On September 14, 2026 Abbott issued a second, related directive to the Texas Water Development Board (TWDB), ordering it to compel major water users including data centers to complete legally required water-use surveys and to penalize those that don't: noncompliant users can face a Class C misdemeanor and become ineligible for TCEQ permits, permit amendments or renewals, with the Governor's office citing roughly 28% survey response compliance over the last three years; TWDB must report back to the Governor's office on enforcement progress by October 14, 2026. The directive took effect immediately and is already blocking new interconnections, so it is tracked as 'enacted' per schema.py's status contract (enacted = in effect as of capture date; permanence is a separate axis from whether it is currently in force) — this is a pause pending audit, not a permanent ban, and no project has been permanently barred, but the pause itself is live, not merely proposed. On September 21, 2026 Abbott issued a third directive, ordering the Texas Commission on Environmental Quality (TCEQ) to issue no permits sought by data center projects until the audits are complete, with a TCEQ compliance report due to the Governor's office by October 19, 2026. Update: Inside Climate News reported on October 19, 2026 that TCEQ answered the Governor in an October 19 letter, in which interim executive director Steven Schar wrote that TCEQ staff are screening pending permit applications to determine whether they are subject to the directive and that any subject application has been paused; FracTracker, working with Public Citizen, counted 35 permitting actions by TCEQ for data center projects in the weeks after the directive. The Governor's office has said no permits have been approved; the two accounts are unreconciled and the count is an advocacy tally, not a TCEQ figure. On October 15, 2026, the Texas Attorney General reported sending letters to 156 data center developments requiring up-to-date and accurate water-use information. This is a reporting demand, not a finding that all recipients violated the law or a published TWDB enforcement outcome. Update: Texas Public Radio reported on October 22, 2026 that TCEQ was shutting down its automatic filing system, so that data center applications must be physically provided to TCEQ for staff review. On October 26 it reported that TCEQ had suspended stormwater notices of intent related to data centers; Public Citizen said TCEQ had suspended at least 17 permits issued to data center developers, while other data-center-related reviews appeared unchanged. Governor-elect Gina Hinojosa, elected November 3, 2026, has said she will issue a moratorium on all data center approvals until the Legislature passes protections; that is a stated plan, not an action in effect. Update: On December 10, 2026 ERCOT issued its Batch Zero Eligibility Verification and Audit Report and a Data Center State and Community Impact Report in response to the Governor's August 3 letter, and filed the audit report in PUCT Project No. 59142. Of 362 Large Loads conditionally classified in Batch Zero, the report's Table 1 lists 344 qualified (180,072 MW) and 18 disqualified (11,237 MW); disqualification is effective upon written notice from ERCOT, which expected to notify all applicable entities by 5 pm on Monday, December 14, 2026, and to begin the Batch Zero study in January 2027. The ERCOT notice does not say whether the Governor's permit and interconnection holds are lifted.",
       "source_url": "https://www.texastribune.org/2026/08/03/texas-data-center-project-audit-greg-abbott/",
       "source_title": "The Texas Tribune — Gov. Greg Abbott orders audit of Texas data center projects amid grid capacity concerns",
       "resources": [
@@ -4008,12 +4012,20 @@
         {
           "url": "https://www.ksat.com/news/texas/2026/11/04/gina-hinojosa-won-the-governors-race-what-happens-to-texas-data-centers-now/",
           "title": "Texas Tribune via KSAT — What happens to Texas data centers after the governor's race (Nov. 4, 2026)"
+        },
+        {
+          "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121026-01",
+          "title": "ERCOT — Market Notice M-A121026-01: Issuance of Batch Zero Eligibility Verification and Audit Report and Data Center State and Community Impact Report (Dec. 10, 2026)"
+        },
+        {
+          "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf",
+          "title": "ERCOT — Batch Zero Eligibility Verification and Audit Report (Dec. 10, 2026)"
         }
       ],
       "policy_type": "administrative pause pending audit (governor's directive)",
       "enacted_by": "Governor Greg Abbott (directive to PUCT and ERCOT)",
       "session": "2026",
-      "captured_at": "2026-11-09"
+      "captured_at": "2026-12-21"
     },
     {
       "enacted_date": "2026-09-08",
@@ -4237,6 +4249,10 @@
         {
           "url": "https://wizs.com/vance-commissioners-vote-to-extend-data-center-moratorium/",
           "title": "WIZS — Vance Commissioners Vote To Extend Data Center Moratorium (Nov 16, 2026)"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/commissioners-implement-data-center-regulations-045900493.html",
+          "title": "Henderson Daily Dispatch (via Yahoo News) — Commissioners implement data center regulations (Dec 10, 2026)"
         }
       ],
       "bill_number": null,
@@ -4250,14 +4266,14 @@
       "city_council_vote": "5-2",
       "failure_reason": null,
       "session": "2026",
-      "captured_at": "2026-11-18",
+      "captured_at": "2026-12-21",
       "id": "vance-county-nc-2026-09",
       "jurisdiction": "Vance County",
       "jurisdiction_type": "county",
       "state_code": "NC",
       "status": "enacted",
-      "duration_description": "60 days, originally ending November 13, 2026 or upon adoption of a data-center zoning text amendment, whichever came first; extended by 30 days at a special called meeting on Friday, November 13, 2026 (unanimous; Commissioner Tommy Hester absent). The extension expires December 13, 2026.",
-      "summary": "The Vance County Board of Commissioners voted 5-2 on Monday, September 14, 2026 (Commissioners Leo Kelly and Valencia Perry opposed) to adopt a 60-day moratorium on new data center development, effective upon adoption and ending November 13, 2026 or upon adoption of an amendment to the county zoning ordinance's data-center requirements. The motion by Commissioner Tommy Hester followed public opposition to Natelli Holdings' proposed 900-megawatt campus off US 158; residents asked for a 24-month pause. The Board 'reserves the right to extend, amend, or repeal this moratorium as deemed necessary in accordance with N.C.G.S. 160D-107.' At a special called meeting on Friday, November 13, 2026, the day the original moratorium was to end, the Board voted unanimously to extend it by 30 days, to December 13, 2026 (WIZS, Nov 16).",
+      "duration_description": "60 days, originally ending November 13, 2026 or upon adoption of a data-center zoning text amendment, whichever came first; extended by 30 days at a special called meeting on Friday, November 13, 2026 (unanimous; Commissioner Tommy Hester absent). The extension expires December 13, 2026. On Monday, December 7, 2026 the Board unanimously adopted Article 5 of the Unified Development Ordinance, the county's data-center standards, as a text amendment (Henderson Daily Dispatch, Dec 10); the moratorium was written to end upon adoption of such an amendment. No further extension was found.",
+      "summary": "The Vance County Board of Commissioners voted 5-2 on Monday, September 14, 2026 (Commissioners Leo Kelly and Valencia Perry opposed) to adopt a 60-day moratorium on new data center development, effective upon adoption and ending November 13, 2026 or upon adoption of an amendment to the county zoning ordinance's data-center requirements. The motion by Commissioner Tommy Hester followed public opposition to Natelli Holdings' proposed 900-megawatt campus off US 158; residents asked for a 24-month pause. The Board 'reserves the right to extend, amend, or repeal this moratorium as deemed necessary in accordance with N.C.G.S. 160D-107.' At a special called meeting on Friday, November 13, 2026, the day the original moratorium was to end, the Board voted unanimously to extend it by 30 days, to December 13, 2026 (WIZS, Nov 16). On Monday, December 7, 2026 the Board unanimously adopted Article 5 of the Unified Development Ordinance as a text amendment; the standards include a 60-decibel noise limit at the property line, a bar on private wells and state riparian buffers (Henderson Daily Dispatch, Dec 10). No further extension of the moratorium was found.",
       "source_url": "https://wizs.com/towntalk-vance-county-commissioners-adopt-60-day-moratorium/",
       "source_title": "WIZS — TownTalk: Vance County Commissioners Adopt 60-Day Data Center Moratorium"
     },
@@ -4671,6 +4687,10 @@
         {
           "url": "https://www.gpb.org/news/2026/08/31/savannah-getting-interest-data-center-companies-the-city-says-not-so-fast",
           "title": "Georgia Public Broadcasting — Savannah is getting interest from data center companies. But the city says not so fast"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/savannah-city-leaders-discuss-data-030834300.html",
+          "title": "WSAV (via Yahoo News) — Savannah city leaders discuss data centers, alcohol overlay, flock cameras (Dec 10, 2026)"
         }
       ],
       "bill_number": null,
@@ -4682,14 +4702,14 @@
       "city_council_vote": "Unanimous",
       "failure_reason": null,
       "session": "2026",
-      "captured_at": "2026-09-22",
+      "captured_at": "2026-12-21",
       "id": "savannah-ga-2026-08",
       "jurisdiction": "Savannah",
       "jurisdiction_type": "city",
       "state_code": "GA",
       "status": "enacted",
-      "duration_description": "155 days (into late January 2027)",
-      "summary": "Savannah City Council unanimously adopted a 155-day moratorium on Thursday, August 27, 2026 on large-load data centers with an electrical capacity of 10 megawatts or more and on the conversion of warehouses or industrial buildings of 200,000 square feet or more into data centers, so staff can evaluate what such facilities would require of the city's water resources and energy grid, along with noise, neighborhood and transportation impacts. Mayor Van Johnson: 'We need to fully understand how many jobs one can create, what public resources are required and whether the economic benefits are worth the long-term impacts.' The city had already accepted a permit for a smaller (under 25,000 sq ft) data center and had been approached by a larger applicant.",
+      "duration_description": "155 days (into late January 2027). On Thursday, December 10, 2026 the council voted to extend the moratorium; the extension will last no more than 60 days (WSAV, Dec 10). No new end date was stated.",
+      "summary": "Savannah City Council unanimously adopted a 155-day moratorium on Thursday, August 27, 2026 on large-load data centers with an electrical capacity of 10 megawatts or more and on the conversion of warehouses or industrial buildings of 200,000 square feet or more into data centers, so staff can evaluate what such facilities would require of the city's water resources and energy grid, along with noise, neighborhood and transportation impacts. Mayor Van Johnson: 'We need to fully understand how many jobs one can create, what public resources are required and whether the economic benefits are worth the long-term impacts.' The city had already accepted a permit for a smaller (under 25,000 sq ft) data center and had been approached by a larger applicant. On Thursday, December 10, 2026 the council voted to extend the moratorium by no more than 60 days; Mayor Van Johnson said the extra time will allow the city to make a proper ordinance (WSAV, Dec 10).",
       "source_url": "https://www.wtoc.com/2026/08/28/savannah-city-council-approves-155-day-moratorium-large-scale-data-centers/",
       "source_title": "WTOC — Savannah City Council approves 155-day moratorium on large-scale data centers"
     },
@@ -5515,6 +5535,33 @@
       "source_title": "The Pagosa Springs Sun — Moratorium on data centers approved by county board",
       "session": "2026",
       "captured_at": "2026-09-25"
+    },
+    {
+      "id": "pagosa-springs-co-2026-08",
+      "jurisdiction": "Pagosa Springs",
+      "jurisdiction_type": "city",
+      "state_code": "CO",
+      "status": "enacted",
+      "enacted_date": "2026-08-18",
+      "effective_date": null,
+      "duration_months": 6,
+      "duration_description": "Six months (Ordinance 1037), second reading approved unanimously August 18, 2026. The article states no end date; staff noted the moratorium can be extended.",
+      "power_threshold_mw": null,
+      "key_reasons": [],
+      "summary": "The Pagosa Springs Town Council unanimously approved the second reading of Ordinance 1037 at its August 18, 2026 meeting, authorizing a six-month moratorium on accepting or processing permit and land development applications where a data center is a proposed principal or accessory use. The town's pause follows Archuleta County's June 2026 moratorium. Reported by a single outlet, The Pagosa Springs Sun.",
+      "source_url": "https://www.pagosasun.com/stories/towns-new-river-access-park-given-official-name-data-center-moratorium-approved,150671",
+      "source_title": "The Pagosa Springs Sun — Town's new river access park given official name, data center moratorium approved (Sept 2, 2026)",
+      "resources": [
+        {
+          "url": "https://www.pagosasun.com/stories/town-joins-county-in-placing-six-month-moratorium-on-data-centers,147485",
+          "title": "The Pagosa Springs Sun — Town joins county in placing six-month moratorium on data centers (first reading, Aug 2026)"
+        }
+      ],
+      "policy_type": "Town ordinance moratorium on data center permit and land development applications",
+      "enacted_by": "Pagosa Springs Town Council",
+      "city_council_vote": "Unanimous (second reading), August 18, 2026",
+      "session": "2026",
+      "captured_at": "2026-12-22"
     },
     {
       "id": "marysville-wa-2026-07",

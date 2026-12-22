@@ -1,6 +1,6 @@
 # ISSUES.md — Data Audit Report
-Generated: 2026-12-20
-Total projects needing attention: 175
+Generated: 2026-12-22
+Total projects needing attention: 179
 
 ## Critical Missing Commitment Details
 (79 projects)
@@ -78,7 +78,7 @@ Projects missing required fields based on status:
 - **ms-quincy-wa** (operational): claimed_investment_usd, capacity
 - **nscale-madison-nc** (construction): claimed_investment_usd
 - **nscale-ward-county-tx** (operational): claimed_investment_usd
-- **openai-abilene-tx** (construction): claimed_investment_usd
+- **openai-abilene-tx** (operational): claimed_investment_usd
 - **prologis-trenton-oh** (construction): claimed_investment_usd
 - **qts-aurora-co** (construction): claimed_investment_usd
 - **qts-bessemer-al** (construction): claimed_investment_usd
@@ -87,7 +87,7 @@ Projects missing required fields based on status:
 - **xai-memphis-tn** (operational): claimed_investment_usd
 
 ## Medium Priority Missing Details
-(96 projects)
+(100 projects)
 
 Projects with important gaps:
 - **amazon-boardman-or** (announced): claimed_investment_usd, claimed_jobs, capacity
@@ -144,14 +144,17 @@ Projects with important gaps:
 - **google-spacex-gpu-partnership** (announced): claimed_investment_usd, claimed_jobs, capacity
 - **google-stillwater-ok** (announced): claimed_jobs, capacity
 - **meta-aiken-sc** (construction): claimed_jobs, capacity, at_a_glance
+- **meta-beaver-dam-wi** (construction): claimed_jobs
 - **meta-bowling-green-oh** (construction): claimed_jobs, capacity, at_a_glance
 - **meta-cheyenne-wy** (construction): claimed_jobs, capacity, at_a_glance
+- **meta-el-paso-tx** (construction): claimed_jobs
 - **meta-jeffersonville-in** (construction): claimed_jobs, capacity, at_a_glance
-- **meta-mason-county-ky** (announced): capacity, at_a_glance
-- **meta-montgomery-al** (construction): capacity
+- **meta-lebanon-in** (construction): claimed_jobs
+- **meta-mason-county-ky** (announced): claimed_jobs, capacity, at_a_glance
+- **meta-montgomery-al** (construction): claimed_jobs, capacity
 - **meta-richland-la** (construction): claimed_jobs
 - **meta-rosemount-mn** (construction): claimed_jobs, capacity, at_a_glance
-- **meta-tulsa-ok** (construction): capacity
+- **meta-tulsa-ok** (construction): claimed_jobs, capacity
 - **microsoft-castroville-tx** (announced): claimed_jobs, capacity
 - **microsoft-cheyenne-wy** (announced): claimed_investment_usd, claimed_jobs, capacity
 - **microsoft-dorr-township-mi** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
@@ -176,12 +179,13 @@ Projects with important gaps:
 - **prologis-yorkville-il** (announced): claimed_investment_usd, claimed_jobs, capacity, at_a_glance
 - **qts-blakely-ga** (announced): claimed_jobs
 - **qts-clinton-ia** (announced): claimed_jobs, capacity
-- **qts-eagle-mountain-ut** (construction): capacity
+- **qts-eagle-mountain-ut** (construction): claimed_jobs, capacity
 - **qts-fayetteville-ga** (announced): claimed_investment_usd, capacity
 - **qts-hall-county-tx** (announced): claimed_jobs, capacity, at_a_glance
 - **qts-salem-twp-pa** (announced): claimed_jobs, capacity
+- **qts-van-wert-oh** (construction): claimed_jobs
 - **qts-wilmer-tx** (construction): claimed_jobs
-- **qts-york-county-sc** (construction): capacity
+- **qts-york-county-sc** (construction): claimed_jobs, capacity
 - **sb-energy-piketon-oh** (construction): claimed_jobs
 - **wonder-valley-box-elder-ut** (announced): capacity
 - **xai-cochise-az** (announced): claimed_investment_usd, claimed_jobs, at_a_glance
@@ -191,47 +195,47 @@ Projects with important gaps:
 (44 records)
 
 `proposed` moratoriums/tariffs/policies or `pending` rate cases not re-verified in 21+ days — status may have changed (signed/vetoed/enacted/rejected). Re-check source and update:
-- **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 89 days ago
-- **ferc-rm26-4-large-loads** (rate_case, US): captured 2026-09-25, 86 days ago
-- **tuscaloosa-county-al-applied-digital-delta-forge-2-2026** (policy, Brookwood / Tuscaloosa County, AL): captured 2026-10-08, 73 days ago
-- **swatara-township-pa-corscale-cba-2026** (policy, Swatara Township (Dauphin County), PA): captured 2026-10-18, 63 days ago
-- **rogersville-al-2026-07** (moratorium, Rogersville): captured 2026-10-19, 62 days ago
-- **hastings-mn-2026-08** (moratorium, Hastings): captured 2026-10-19, 62 days ago
-- **mchenry-county-il-2026-10** (moratorium, McHenry County): captured 2026-10-19, 62 days ago
-- **knoxville-tn-2026-08** (moratorium, Knoxville): captured 2026-10-19, 62 days ago
-- **agawam-city-ma-2026-08** (moratorium, Agawam): captured 2026-10-19, 62 days ago
-- **ashville-oh-edgeconnex-term-summary-resolution-2026** (policy, Ashville, OH (Pickaway County)): captured 2026-10-19, 62 days ago
-- **coeur-dalene-id-datacenter-non-approval-2026** (policy, Coeur d'Alene, ID): captured 2026-10-19, 62 days ago
-- **morton-county-nd-datacenter-ordinance-2026-08** (policy, Morton County): captured 2026-10-19, 62 days ago
-- **federal-sanders-ocasio-cortez-2026-03** (moratorium, Federal): captured 2026-10-21, 60 days ago
-- **ohio-state-amendment-2024** (moratorium, Ohio): captured 2026-10-21, 60 days ago
-- **virginia-state-2026-01** (moratorium, Virginia): captured 2026-10-21, 60 days ago
-- **in-iurc-im-base-rate-reduction-2026** (rate_case, IN): captured 2026-10-21, 60 days ago
-- **dane-county-wi-qts-community-commitment-2025** (policy, Dane County / Town of Vienna / DeForest, WI): captured 2026-10-21, 60 days ago
-- **chicago-city-il-2026-09** (moratorium, Chicago): captured 2026-10-26, 55 days ago
-- **ny-state-2026-06** (moratorium, New York): captured 2026-11-06, 44 days ago
-- **south-carolina-state-2026-01** (moratorium, South Carolina): captured 2026-11-06, 44 days ago
-- **oracle-jupiter-epe-credit-proposal-2026** (policy, New Mexico — El Paso Electric residential and small-business customers): captured 2026-11-07, 43 days ago
-- **spartanburg-county-sc-valara-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-09, 41 days ago
-- **nj-s4304-data-center-nda-ban-2026** (policy, New Jersey): captured 2026-11-09, 41 days ago
-- **fort-worth-tx-2026-08** (moratorium, Fort Worth): captured 2026-11-11, 39 days ago
-- **boise-id-2026-11** (moratorium, Boise): captured 2026-11-11, 39 days ago
-- **fl-psc-tampa-electric-large-load-tariff-2026** (rate_case, FL): captured 2026-11-15, 35 days ago
-- **spartanburg-county-sc-aib-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-15, 35 days ago
-- **spartanburg-county-sc-300-jones-road-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-15, 35 days ago
-- **michigan-state-2026-06** (moratorium, Michigan): captured 2026-11-16, 34 days ago
-- **minnesota-state-hf4888-2026** (moratorium, Minnesota): captured 2026-11-16, 34 days ago
-- **pennsylvania-state-2026-01** (moratorium, Pennsylvania): captured 2026-11-16, 34 days ago
-- **pennsylvania-state-2026-02** (moratorium, Pennsylvania): captured 2026-11-16, 34 days ago
-- **xcel-colorado-large-load-tariff** (tariff, CO): captured 2026-11-16, 34 days ago
-- **nv-microsoft-ratepayer-protection-tariff** (tariff, NV): captured 2026-11-16, 34 days ago
-- **aps-arizona-large-load-rate-case-2025** (tariff, AZ): captured 2026-11-16, 34 days ago
-- **duke-nc-large-load-rate-case-2025** (tariff, NC): captured 2026-11-16, 34 days ago
-- **northwestern-energy-mt-2026-03** (tariff, MT): captured 2026-11-16, 34 days ago
-- **pa-puc-oca-ppl-complaint-2026** (rate_case, PA): captured 2026-11-16, 34 days ago
-- **hawaii-county-bill-170-2026-07** (policy, Hawaii County): captured 2026-11-16, 34 days ago
-- **boston-ma-datacenter-prohibited-use-order-2026-09** (policy, Boston): captured 2026-11-16, 34 days ago
-- **fairbanks-north-star-borough-2027-priorities-datacenter-moratorium-2026-08** (policy, Fairbanks North Star Borough): captured 2026-11-16, 34 days ago
-- **pa-puc-large-load-cost-allocation-2026** (rate_case, PA): captured 2026-11-18, 32 days ago
-- **ferc-pjm-colocated-el25-49** (rate_case, US): captured 2026-11-19, 31 days ago
-- **nc-ncuc-duke-settlement-2026** (rate_case, NC): captured 2026-11-26, 24 days ago
+- **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 91 days ago
+- **ferc-rm26-4-large-loads** (rate_case, US): captured 2026-09-25, 88 days ago
+- **tuscaloosa-county-al-applied-digital-delta-forge-2-2026** (policy, Brookwood / Tuscaloosa County, AL): captured 2026-10-08, 75 days ago
+- **swatara-township-pa-corscale-cba-2026** (policy, Swatara Township (Dauphin County), PA): captured 2026-10-18, 65 days ago
+- **rogersville-al-2026-07** (moratorium, Rogersville): captured 2026-10-19, 64 days ago
+- **hastings-mn-2026-08** (moratorium, Hastings): captured 2026-10-19, 64 days ago
+- **mchenry-county-il-2026-10** (moratorium, McHenry County): captured 2026-10-19, 64 days ago
+- **knoxville-tn-2026-08** (moratorium, Knoxville): captured 2026-10-19, 64 days ago
+- **agawam-city-ma-2026-08** (moratorium, Agawam): captured 2026-10-19, 64 days ago
+- **ashville-oh-edgeconnex-term-summary-resolution-2026** (policy, Ashville, OH (Pickaway County)): captured 2026-10-19, 64 days ago
+- **coeur-dalene-id-datacenter-non-approval-2026** (policy, Coeur d'Alene, ID): captured 2026-10-19, 64 days ago
+- **morton-county-nd-datacenter-ordinance-2026-08** (policy, Morton County): captured 2026-10-19, 64 days ago
+- **federal-sanders-ocasio-cortez-2026-03** (moratorium, Federal): captured 2026-10-21, 62 days ago
+- **ohio-state-amendment-2024** (moratorium, Ohio): captured 2026-10-21, 62 days ago
+- **virginia-state-2026-01** (moratorium, Virginia): captured 2026-10-21, 62 days ago
+- **in-iurc-im-base-rate-reduction-2026** (rate_case, IN): captured 2026-10-21, 62 days ago
+- **dane-county-wi-qts-community-commitment-2025** (policy, Dane County / Town of Vienna / DeForest, WI): captured 2026-10-21, 62 days ago
+- **chicago-city-il-2026-09** (moratorium, Chicago): captured 2026-10-26, 57 days ago
+- **ny-state-2026-06** (moratorium, New York): captured 2026-11-06, 46 days ago
+- **south-carolina-state-2026-01** (moratorium, South Carolina): captured 2026-11-06, 46 days ago
+- **oracle-jupiter-epe-credit-proposal-2026** (policy, New Mexico — El Paso Electric residential and small-business customers): captured 2026-11-07, 45 days ago
+- **spartanburg-county-sc-valara-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-09, 43 days ago
+- **nj-s4304-data-center-nda-ban-2026** (policy, New Jersey): captured 2026-11-09, 43 days ago
+- **fort-worth-tx-2026-08** (moratorium, Fort Worth): captured 2026-11-11, 41 days ago
+- **boise-id-2026-11** (moratorium, Boise): captured 2026-11-11, 41 days ago
+- **fl-psc-tampa-electric-large-load-tariff-2026** (rate_case, FL): captured 2026-11-15, 37 days ago
+- **spartanburg-county-sc-aib-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-15, 37 days ago
+- **spartanburg-county-sc-300-jones-road-development-agreement-2026** (policy, Spartanburg County, SC): captured 2026-11-15, 37 days ago
+- **michigan-state-2026-06** (moratorium, Michigan): captured 2026-11-16, 36 days ago
+- **minnesota-state-hf4888-2026** (moratorium, Minnesota): captured 2026-11-16, 36 days ago
+- **pennsylvania-state-2026-01** (moratorium, Pennsylvania): captured 2026-11-16, 36 days ago
+- **pennsylvania-state-2026-02** (moratorium, Pennsylvania): captured 2026-11-16, 36 days ago
+- **xcel-colorado-large-load-tariff** (tariff, CO): captured 2026-11-16, 36 days ago
+- **nv-microsoft-ratepayer-protection-tariff** (tariff, NV): captured 2026-11-16, 36 days ago
+- **aps-arizona-large-load-rate-case-2025** (tariff, AZ): captured 2026-11-16, 36 days ago
+- **duke-nc-large-load-rate-case-2025** (tariff, NC): captured 2026-11-16, 36 days ago
+- **northwestern-energy-mt-2026-03** (tariff, MT): captured 2026-11-16, 36 days ago
+- **pa-puc-oca-ppl-complaint-2026** (rate_case, PA): captured 2026-11-16, 36 days ago
+- **hawaii-county-bill-170-2026-07** (policy, Hawaii County): captured 2026-11-16, 36 days ago
+- **boston-ma-datacenter-prohibited-use-order-2026-09** (policy, Boston): captured 2026-11-16, 36 days ago
+- **fairbanks-north-star-borough-2027-priorities-datacenter-moratorium-2026-08** (policy, Fairbanks North Star Borough): captured 2026-11-16, 36 days ago
+- **pa-puc-large-load-cost-allocation-2026** (rate_case, PA): captured 2026-11-18, 34 days ago
+- **ferc-pjm-colocated-el25-49** (rate_case, US): captured 2026-11-19, 33 days ago
+- **nc-ncuc-duke-settlement-2026** (rate_case, NC): captured 2026-11-26, 26 days ago
