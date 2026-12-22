@@ -57,7 +57,7 @@
       <nav class="primary-nav" aria-label="Main navigation">
         <div class="tabbar nav-tabs">
           <a id="tab-overview" class="tab" aria-controls="view-overview" href="#overview" aria-current="page">Overview</a>
-          <a id="tab-ratepayer" class="tab" aria-controls="view-ratepayer" href="#ratepayer">Ratepayer protection</a>
+          <a id="tab-ratepayer" class="tab" aria-controls="view-ratepayer" href="#ratepayer">Pledge and BAAJA</a>
           <a id="tab-government" class="tab" href="#moratoriums">Government actions</a>
           <a id="tab-comparison" class="tab" aria-controls="view-comparison" href="#comparison">Company actions</a>
           <a id="tab-explorer" class="tab" aria-controls="view-explorer" href="#explorer">Sites</a>
@@ -118,7 +118,7 @@
           <ol class="ledger" id="home-cards">
             <li class="ledger-row" data-topic="pledge">
               <button class="home-card ledger-head" type="button" data-path-target="pledge">
-                <span class="home-card-title">Ratepayer protection</span>
+                <span class="home-card-title">Pledge and BAAJA</span>
                 <span class="home-card-num" data-count-for="pledge">&mdash;</span>
                 <span class="home-card-sub" data-sub-for="pledge"></span>
               </button>
@@ -668,10 +668,19 @@
         hidden
       >
         <div class="hero">
-
-          <h2 class="hero-title">Ratepayer protection</h2>
-          <p class="hero-dek hero-status"><span id="rp-status"></span> <a id="rp-pledge-link" href="#" target="_blank" rel="noopener noreferrer">White House pledge, <span id="rp-pledge-date">March 4, 2026</span> →</a></p>
+          <h2 class="hero-title">Pledge and BAAJA</h2>
         </div>
+
+        <!-- Two equal sub-tabs (owner, 2026-12-21): the Pledge is a promise,
+             BAAJA an obligation; each opens on its own top line. The strip
+             moves into the section navigation row (wireSectionNavigation). -->
+        <div class="subtabs" role="tablist" aria-label="Pledge and BAAJA">
+          <button class="subtab" role="tab" type="button" id="subtab-pb-pledge" aria-selected="true" tabindex="0" aria-controls="subpane-pb-pledge">Ratepayer Pledge <span class="subtab-count" id="pb-pledge-count"></span></button>
+          <button class="subtab" role="tab" type="button" id="subtab-pb-baaja" aria-selected="false" tabindex="-1" aria-controls="subpane-pb-baaja">BAAJA <span class="subtab-count" id="pb-baaja-count"></span></button>
+        </div>
+
+        <div class="subtab-panel" id="subpane-pb-pledge" role="tabpanel" aria-labelledby="subtab-pb-pledge">
+        <p class="hero-dek hero-status"><span id="rp-status"></span> <a id="rp-pledge-link" href="#" target="_blank" rel="noopener noreferrer">White House pledge, <span id="rp-pledge-date">March 4, 2026</span> →</a></p>
 
         <!-- ---------------------------------------------------------------
              1. THE PLEDGE — the five commitments, rendered as the page's
@@ -718,23 +727,6 @@
           </div>
         </details>
 
-        <!-- Federal compliance (owner, 2026-12-19: "treat baaja like RPP, but
-             much smaller ... federal compliance actions"; placed on this tab
-             by the owner's pick). What the law directs agencies and utilities
-             to do and what they have recorded doing; the promise above, the
-             obligation here. No signer or site is graded. Collapsed; its body
-             loads the policy payload on first open. -->
-        <details class="rp-band acc acc--band" id="rp-federal-section">
-          <summary>
-            <h3 class="rp-band-title acc-title" id="rp-federal-heading">Federal compliance</h3>
-            <span class="acc-count" id="rp-federal-count"></span>
-            <span class="acc-chevron" aria-hidden="true"></span>
-          </summary>
-          <div class="acc-body">
-            <div id="federal-compliance"></div>
-          </div>
-        </details>
-
         <!-- ---------------------------------------------------------------
              2. ROSTER (collapsed: "did my utility sign?" is one tap away),
                 then TRACKED SITES (the tab's own question, open), then
@@ -753,7 +745,7 @@
             </p>
             <div class="rp-roster-controls">
               <label class="rp-roster-search" for="rp-roster-q">
-                <span class="visually-hidden">Search signatories by name or domain</span>
+                <span class="sr-only">Search signatories by name or domain</span>
                 <input
                   id="rp-roster-q"
                   type="search"
@@ -889,7 +881,7 @@
                    this the only way to find a site was to scroll all of them. -->
               <div class="rp-filterbar" id="rp-filterbar">
                 <label class="rp-filter-search" for="rp-q">
-                  <span class="visually-hidden">Search assessed sites</span>
+                  <span class="sr-only">Search assessed sites</span>
                   <input
                     id="rp-q"
                     type="search"
@@ -1056,6 +1048,67 @@
             <div id="sd-body" class="state-detail-body"></div>
           </div>
         </div>
+        </div>
+
+        <!-- ================= BAAJA SUB-TAB (owner, 2026-12-21) =================
+             The Pledge's anatomy for a law: a status sentence, what the law
+             does, every dated action it requires, where it shows up, the
+             standing rules. Bodies load on first open.
+             No site, agency or utility is graded. -->
+        <div class="subtab-panel" id="subpane-pb-baaja" role="tabpanel" aria-labelledby="subtab-pb-baaja" hidden>
+          <p class="hero-dek hero-status" id="baaja-status" aria-live="polite"></p>
+
+          <details class="acc" id="baaja-parts-section">
+            <summary>
+              <h3 class="acc-title" id="baaja-parts-heading">What the law does</h3>
+              <span class="acc-count" id="baaja-parts-count"></span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="acc-body"><ol id="baaja-parts" class="baaja-parts"></ol></div>
+          </details>
+
+          <details class="acc" id="baaja-actions-section" open>
+            <summary>
+              <h3 class="acc-title" id="baaja-actions-heading">Required actions</h3>
+              <span class="acc-count" id="baaja-actions-count"></span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="acc-body">
+              <div class="rp-roster-controls">
+                <label class="rp-roster-search" for="baaja-q">
+                  <span class="sr-only">Search required actions</span>
+                  <input id="baaja-q" type="search" placeholder="Search actions…" autocomplete="off" />
+                </label>
+                <label class="baaja-agency" for="baaja-agency">
+                  <span class="sr-only">Filter by agency</span>
+                  <select id="baaja-agency"><option value="">All agencies</option></select>
+                </label>
+              </div>
+              <p class="rp-roster-count" id="baaja-actions-shown" role="status"></p>
+              <ol id="baaja-actions" class="fc-steps" aria-label="Required actions"></ol>
+              <button id="baaja-actions-more" class="btn-link" type="button" hidden></button>
+            </div>
+          </details>
+
+          <details class="acc" id="baaja-shows-section">
+            <summary>
+              <h3 class="acc-title" id="baaja-shows-heading">Where it shows up</h3>
+              <span class="acc-count" id="baaja-shows-count"></span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="acc-body"><ul id="baaja-shows" class="fc-filings"></ul></div>
+          </details>
+
+          <details class="acc" id="baaja-duties-section">
+            <summary>
+              <h3 class="acc-title" id="baaja-duties-heading">Standing rules</h3>
+              <span class="acc-count" id="baaja-duties-count"></span>
+              <span class="acc-chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="acc-body"><ul id="baaja-duties" class="fc-duties"></ul></div>
+          </details>
+        </div>
+
       </section>
 
       <!-- ====================== MORATORIUMS VIEW ====================== -->

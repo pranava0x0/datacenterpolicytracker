@@ -7406,26 +7406,11 @@ details > summary {
 .world-record.is-target { outline: 2px solid var(--accent); outline-offset: 2px; }
 .intl-level-filter { margin: 8px 0 12px; flex-wrap: wrap; }
 
-/* Federal compliance (Laws and orders > Federal compliance, 2026-12-19).
+/* BAAJA rows (2026-12-19, moved to Pledge and BAAJA > BAAJA 2026-12-21).
    The Pledge's commitments list in miniature: a dated step per row, the
    statute's words under it. Status colour only where it carries meaning:
    taken (green), deadline passed with nothing recorded (amber). */
-.fc-law { margin: 0 0 32px; }
-.fc-status { margin: 4px 0 18px; font-size: var(--fs-md); line-height: 1.5; color: var(--text); }
-.fc-status-num { font-size: var(--fs-3xl); font-variant-numeric: tabular-nums; font-weight: 600; margin-right: 8px; }
-.fc-law-title { margin: 0; font-size: var(--fs-lg); font-weight: 600; text-transform: none; letter-spacing: 0; }
-.fc-law-title a { color: inherit; }
 .fc-meta { margin: 2px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
-.fc-sub {
-  margin: 24px 0 0;
-  padding-top: 10px;
-  border-top: 2px solid var(--text);
-  font-size: var(--fs-base);
-  font-weight: 600;
-  text-transform: none;
-  letter-spacing: 0;
-  color: var(--text);
-}
 .fc-steps, .fc-duties, .fc-filings { list-style: none; margin: 0; padding: 0; }
 .fc-step {
   display: grid;
@@ -7436,7 +7421,7 @@ details > summary {
 }
 .fc-step-date { font-variant-numeric: tabular-nums; font-size: var(--fs-sm); font-weight: 600; color: var(--text); }
 .fc-step-title { margin: 0; font-size: var(--fs-base); font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--text); }
-.fc-chip { display: inline-block; margin: 6px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
+.fc-chip { display: inline; font-size: var(--fs-xs); color: var(--text-muted); }
 .fc-chip.is-taken { color: var(--stance-positive); font-weight: 600; }
 .fc-chip.is-lapsed { color: var(--stance-mixed); font-weight: 600; }
 .fc-quote {
@@ -7454,14 +7439,33 @@ details > summary {
   .fc-step { grid-template-columns: 1fr; gap: 4px; }
 }
 
-/* Pledge commitments: the law's words under a promise (owner, 2026-12-18). */
-.rp-commit-law { margin: 14px 0 0; max-width: 62ch; }
-.rp-commit-law blockquote {
-  margin: 0;
-  padding-left: 12px;
-  border-left: 2px solid var(--band-hairline);
+/* BAAJA sub-tab (2026-12-21): the same rows, a part of the law per row, and
+   the quotes folded so 53 actions stay scannable on a phone. */
+.baaja-parts { list-style: none; margin: 0; padding: 0; }
+.baaja-part { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.baaja-sections { margin: 8px 0 0; font-size: var(--fs-sm); }
+.baaja-sections summary, .fc-quote-disc summary {
+  cursor: pointer;
+  color: var(--accent);
   font-size: var(--fs-sm);
-  line-height: 1.5;
-  color: var(--band-text);
+  min-height: 24px;
 }
-.rp-commit-law-cite { margin: 4px 0 0 14px; font-size: var(--fs-xs); color: var(--band-text-muted); }
+.baaja-section-list { margin: 6px 0 0; padding-left: 18px; color: var(--text-muted); font-size: var(--fs-sm); }
+.baaja-section-list li { padding: 2px 0; }
+.fc-quote-disc { margin: 6px 0 0; }
+.baaja-agency select {
+  padding: 7px 10px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font: inherit;
+  font-size: var(--fs-base);
+  max-width: 100%;
+}
+#baaja-status #baaja-actions-more { margin: 12px 0 0; }
+@media (max-width: 600px) {
+  #baaja-q { min-width: 0; width: 100%; }
+  .baaja-agency, .baaja-agency select { width: 100%; }
+}
+

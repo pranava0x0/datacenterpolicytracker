@@ -1234,6 +1234,8 @@ function _routeFromLocation(boot) {
         select.dispatchEvent(new Event("change"));
       }
     }
+    // The BAAJA pane is chosen before the view opens so only it loads.
+    if (sub.group === "pb") _activeSubtab.pb = sub.key;
     activateView(sub.view);
     if (sub.group === "ben" && sub.key === "agreements") setActiveSubtab("cba", sub.agreement || SUBTAB_GROUPS.cba[0]);
     setActiveSubtab(sub.group, sub.key);
@@ -1262,7 +1264,9 @@ function _routeFromLocation(boot) {
     // Read the code BEFORE activating: activateView rewrites the hash to
     // "#ratepayer", so reading it afterwards yields "yer" instead of "TX".
     const code = window.location.hash.slice("#state/".length).toUpperCase();
+    _activeSubtab.pb = "pledge";
     activateView("ratepayer");
+    setActiveSubtab("pb", "pledge");
     openStatePanel(code);
   } else {
     // No hash and no filters: land on the pledge, not on whatever section
@@ -1429,10 +1433,10 @@ function activateView(name) {
     // Small and lazy: only so company cards can count sites abroad.
     loadInternationalData().then(renderCompanyCards).catch((err) => console.error("Failed to load international data:", err));
   }
-  if (target.name === "ratepayer") {
+  if (target.name === "ratepayer" && _activeSubtab.pb !== "baaja") {
     loadHomeData().then(renderPledgeStatus).catch((err) => console.error("Failed to load pledge status:", err));
   }
-  if (["comparison", "explorer", "ratepayer"].includes(target.name)) {
+  if (["comparison", "explorer"].includes(target.name) || (target.name === "ratepayer" && _activeSubtab.pb !== "baaja")) {
     loadAggregateView().catch((err) => {
       console.error("Failed to load totals tables:", err);
     });
@@ -1491,7 +1495,8 @@ function activateView(name) {
         if (ol) ol.replaceChildren(el("li", "muted", "Couldn't load the latest records."));
       });
   } else if (target.name === "ratepayer") {
-    loadRatepayerView().then(() => clearViewLoadError("ratepayer")).catch((err) => {
+    if (_activeSubtab.pb === "baaja") loadBaajaPane();
+    else loadRatepayerView().then(() => clearViewLoadError("ratepayer")).catch((err) => {
       console.error("Failed to load ratepayer view:", err);
       showViewLoadError("ratepayer");
     });
@@ -4494,40 +4499,25 @@ function renderPolicyActions(all) {
 }
 
 // --------------------------------------------------------------------------
-// Federal compliance (Ratepayer protection > Federal compliance, 2026-12-19)
+// BAAJA sub-tab (Pledge and BAAJA > BAAJA, 2026-12-21)
 //
-// The Pledge tab in miniature, for a law instead of a promise: one status
-// line, the steps the text directs by a date, the standing duties, and the
-// filings that cite the act. A step is "taken" only when the directed body's
-// own record is curated on it (`deadlines[].action`); a passed deadline with
-// none reads as "None recorded", never as a failure. Same rule as
-// refresh.py::_build_toplines "federal" (Home's Government actions line).
+// The Pledge sub-tab in miniature, for a law instead of a promise: one status
+// sentence, what each title does, every dated action the text requires, the
+// records that cite the act, and the standing rules. An action is "taken"
+// only when the directed body's own record is curated on it
+// (`deadlines[].action`); a passed deadline with none reads as "None
+// recorded", never as a failure. Same rule as
+// refresh.py::_build_toplines "federal" (Home's Pledge and BAAJA line): the
+// newest federal law with deadlines, all of its dated actions. The law's
+// data-center sections are rows like any other.
 // --------------------------------------------------------------------------
+const BAAJA_PAGE = 15;
+const baajaView = { law: null, shown: BAAJA_PAGE, wired: false };
+
 function federalLaws(all) {
   return (all || governmentPolicies())
     .filter((p) => p.scope === "federal" && (p.deadlines || []).length)
     .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-}
-
-// The collapsed bar carries the figure from home.json; the body needs
-// policies.json, so it loads on first open, not with the tab.
-function renderFederalCount() {
-  const fe = (state.home && state.home.toplines && state.home.toplines.federal) || {};
-  const c = document.getElementById("rp-federal-count");
-  if (c) c.textContent = fe.required ? `${fe.taken} of ${fe.required} taken` : "";
-}
-function wireFederalSection() {
-  const d = document.getElementById("rp-federal-section");
-  if (!d || d.dataset.wired === "1") return;
-  d.dataset.wired = "1";
-  const draw = () => {
-    if (!d.open || d.dataset.drawn === "1") return;
-    loadPoliciesData()
-      .then(() => { d.dataset.drawn = "1"; renderFederalCompliance(); })
-      .catch((err) => console.error("Could not load federal compliance:", err));
-  };
-  d.addEventListener("toggle", draw);
-  draw();
 }
 
 function federalStepStatus(d, today) {
@@ -4536,101 +4526,179 @@ function federalStepStatus(d, today) {
   return ["due", "Due"];
 }
 
-function renderFederalCompliance(all) {
-  const root = document.getElementById("federal-compliance");
+// The pane's data (policies.json) loads on its first open, not with the tab.
+function loadBaajaPane() {
+  const status = document.getElementById("baaja-status");
+  if (status && !baajaView.law) status.textContent = "Loading…";
+  return Promise.all([loadPoliciesData(), loadHomeData().then(renderBaajaCounts)])
+    .then(() => renderBaaja())
+    .catch((err) => {
+      console.error("Could not load BAAJA:", err);
+      if (status) status.textContent = "Couldn't load BAAJA. Reload to try again.";
+    });
+}
+
+// Counts for the sub-tab pills and the BAAJA sections, from home.json, so
+// they read before policies.json loads (and while the Pledge is open).
+function renderBaajaCounts() {
+  const tl = (state.home && state.home.toplines) || {};
+  const fe = tl.federal || {}, pl = tl.pledge || {};
+  setSubtabCount("pb-pledge-count", pl.signers);
+  setSubtabCount("pb-baaja-count", fe.required);
+  setAccCount("baaja-parts-count", fe.parts, "part", "parts");
+  setAccCount("baaja-actions-count", fe.required, "action", "actions");
+  setAccCount("baaja-shows-count", fe.cited, "record", "records");
+  setAccCount("baaja-duties-count", fe.duties, "rule", "rules");
+}
+
+function baajaPartLabel(part) {
+  return [`Division ${part.division}`, part.title].filter(Boolean).join(", ");
+}
+
+function baajaMatches(d, q, agency) {
+  if (agency && d.authority !== agency) return false;
+  if (!q) return true;
+  return [d.title, d.authority, d.section, d.quote].filter(Boolean).join(" ").toLowerCase().includes(q);
+}
+
+function renderBaaja(all) {
+  const root = document.getElementById("subpane-pb-baaja");
   if (!root) return;
-  const laws = federalLaws(all);
-  if (!laws.length) {
-    root.replaceChildren(el("p", "muted", "No federal records."));
+  const law = federalLaws(all)[0];
+  baajaView.law = law || null;
+  const status = document.getElementById("baaja-status");
+  if (!law) {
+    status.textContent = "No federal law with required actions is recorded.";
     return;
   }
   const today = todayIso();
-  root.replaceChildren(...laws.map((p) => {
-    const sec = el("section", "fc-law");
-    sec.setAttribute("aria-labelledby", `fc-${p.id}`);
-    const steps = [...p.deadlines].sort((a, b) => a.date.localeCompare(b.date));
-    const taken = steps.filter((d) => d.action).length;
-    const next = steps.find((d) => !d.action && d.date >= today);
+  const steps = [...law.deadlines].sort((a, b) => a.date.localeCompare(b.date));
+  const taken = steps.filter((d) => d.action).length;
+  const next = steps.find((d) => !d.action && d.date >= today);
 
-    // Top line: a figure and the next step, like the Pledge's status line.
-    const status = el("p", "fc-status");
-    status.append(
-      el("span", "fc-status-num", `${taken} of ${steps.length}`),
-      ` required federal actions taken.`
+  // Top line, like the Pledge's: one figure, then the next action due.
+  const link = el("a", null, `${law.title}, signed ${formatAsOf(law.date)} →`);
+  link.href = law.source_url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  status.replaceChildren(`${taken} of ${steps.length} required actions taken.`,
+    ...(next ? [` Next due ${formatAsOf(next.date)}: ${next.authority}. `] : [" "]), link);
+
+  // What the law does: one row per title, its own words, its sections folded.
+  const parts = law.parts || [];
+  setAccCount("baaja-parts-count", parts.length, "part", "parts");
+  document.getElementById("baaja-parts").replaceChildren(...parts.map((part) => {
+    const li = el("li", "baaja-part");
+    const sections = el("details", "baaja-sections");
+    const list = el("ul", "baaja-section-list");
+    for (const sec of part.sections) list.append(el("li", null, `Sec. ${sec.number}. ${sec.heading}`));
+    sections.append(el("summary", null, `${part.sections.length} ${part.sections.length === 1 ? "section" : "sections"}`), list);
+    li.append(
+      el("h4", "fc-step-title", part.heading),
+      el("p", "fc-meta", [baajaPartLabel(part), part.section].join(" · ")),
+      el("blockquote", "fc-quote", part.quote),
+      sections
     );
-    if (next) status.append(` Next due ${formatAsOf(next.date)}: ${next.authority}.`);
-    const h = el("h3", "fc-law-title");
-    h.id = `fc-${p.id}`;
-    const a = el("a", null, p.title);
-    a.href = recordHref("policy", p.id);
-    h.append(a);
-    const meta = el("p", "fc-meta", [p.identifier, p.date && `signed ${formatAsOf(p.date)}`].filter(Boolean).join(" · "));
-    const src = el("a", null, "Enrolled text");
-    src.href = p.source_url;
-    src.target = "_blank";
-    src.rel = "noopener noreferrer";
-    meta.append(" · ", src);
-    sec.append(status, h, meta);
-
-    const ol = el("ol", "fc-steps");
-    ol.setAttribute("aria-label", "Required actions");
-    for (const d of steps) {
-      const [cls, label] = federalStepStatus(d, today);
-      const li = el("li", `fc-step is-${cls}`);
-      const when = el("time", "fc-step-date", formatAsOf(d.date));
-      when.setAttribute("datetime", d.date);
-      const body = el("div", "fc-step-body");
-      body.append(
-        el("h4", "fc-step-title", d.title),
-        el("p", "fc-meta", [d.authority, d.section].filter(Boolean).join(" · "))
-      );
-      const chip = el("span", `fc-chip is-${cls}`, label);
-      if (d.action) {
-        const ev = el("a", null, d.action.title);
-        ev.href = d.action.url;
-        ev.target = "_blank";
-        ev.rel = "noopener noreferrer";
-        chip.append(". ", ev);
-      }
-      body.append(chip, el("blockquote", "fc-quote", d.quote));
-      li.append(when, body);
-      ol.append(li);
-    }
-    sec.append(el("h4", "fc-sub", "Required by a date"), ol);
-
-    if ((p.duties || []).length) {
-      const ul = el("ul", "fc-duties");
-      for (const d of p.duties) {
-        const li = el("li", "fc-duty");
-        li.append(
-          el("h4", "fc-step-title", d.title),
-          el("p", "fc-meta", [d.who, d.section].filter(Boolean).join(" · ")),
-          el("blockquote", "fc-quote", d.quote)
-        );
-        ul.append(li);
-      }
-      sec.append(el("h4", "fc-sub", "Standing and undated requirements"), ul);
-    }
-
-    // Filings that cite the act: a tariff or rate case links `implements`
-    // only when its own text cites the law (SPEC_BAAJA.md section 3).
-    const filings = el("ul", "fc-filings");
-    const drawFilings = () => {
-      const edges = ((state.links || {})[`policy:${p.id}`] || [])
-        .filter((e) => e.relation === "authorizes");
-      filings.replaceChildren(...(edges.length ? edges.map((e) => {
-        const li = el("li");
-        const fa = el("a", null, recordLabel(e.kind, e.id));
-        fa.href = recordHref(e.kind, e.id);
-        li.append(el("span", "fc-meta", `${RECORD_KIND_LABELS[e.kind]} · `), fa);
-        return li;
-      }) : [el("li", "muted", "None recorded.")]));
-    };
-    if (state.links) drawFilings();
-    else loadLinksData().then(drawFilings).catch((err) => console.error("Failed to load links:", err));
-    sec.append(el("h4", "fc-sub", "Filings that cite the act"), filings);
-    return sec;
+    return li;
   }));
+
+  // Required actions: all of them, by date; search and agency narrow the list.
+  const select = document.getElementById("baaja-agency");
+  if (select.options.length <= 1) {
+    const counts = new Map();
+    for (const d of steps) counts.set(d.authority, (counts.get(d.authority) || 0) + 1);
+    for (const name of [...counts.keys()].sort((a, b) => a.localeCompare(b))) {
+      const o = el("option", null, `${name} (${counts.get(name)})`);
+      o.value = name;
+      select.append(o);
+    }
+  }
+  if (!baajaView.wired) {
+    baajaView.wired = true;
+    const redraw = () => { baajaView.shown = BAAJA_PAGE; drawBaajaActions(); };
+    document.getElementById("baaja-q").addEventListener("input", redraw);
+    select.addEventListener("change", redraw);
+    document.getElementById("baaja-actions-more").addEventListener("click", () => {
+      baajaView.shown += 20;
+      drawBaajaActions();
+    });
+  }
+  setAccCount("baaja-actions-count", steps.length, "action", "actions");
+  drawBaajaActions();
+
+  // Standing rules.
+  const duties = law.duties || [];
+  setAccCount("baaja-duties-count", duties.length, "rule", "rules");
+  document.getElementById("baaja-duties").replaceChildren(...duties.map((d) => {
+    const li = el("li", "fc-duty");
+    li.append(
+      el("h4", "fc-step-title", d.title),
+      el("p", "fc-meta", [d.who, d.section].filter(Boolean).join(" · ")),
+      el("blockquote", "fc-quote", d.quote)
+    );
+    return li;
+  }));
+
+  // Where it shows up: a record links `implements` only when its own text
+  // cites the law (SPEC_BAAJA.md section 3). Nothing is graded.
+  const drawShows = () => {
+    const edges = ((state.links || {})[`policy:${law.id}`] || []).filter((e) => e.relation === "authorizes");
+    setAccCount("baaja-shows-count", edges.length, "record", "records");
+    document.getElementById("baaja-shows").replaceChildren(...(edges.length ? edges.map((e) => {
+      const li = el("li");
+      const fa = el("a", null, recordLabel(e.kind, e.id));
+      fa.href = recordHref(e.kind, e.id);
+      li.append(el("span", "fc-meta", `${RECORD_KIND_LABELS[e.kind]} · `), fa);
+      return li;
+    }) : [el("li", "muted", "None recorded.")]));
+  };
+  if (state.links) drawShows();
+  else loadLinksData().then(drawShows).catch((err) => console.error("Failed to load links:", err));
+}
+
+function drawBaajaActions() {
+  const law = baajaView.law;
+  const ol = document.getElementById("baaja-actions");
+  if (!law || !ol) return;
+  const today = todayIso();
+  const q = document.getElementById("baaja-q").value.trim().toLowerCase();
+  const agency = document.getElementById("baaja-agency").value;
+  const steps = [...law.deadlines].sort((a, b) => a.date.localeCompare(b.date));
+  const hits = steps.filter((d) => baajaMatches(d, q, agency));
+  const shown = hits.slice(0, baajaView.shown);
+  ol.replaceChildren(...shown.map((d) => {
+    const [cls, label] = federalStepStatus(d, today);
+    const li = el("li", `fc-step is-${cls}`);
+    const when = el("time", "fc-step-date", formatAsOf(d.date));
+    when.setAttribute("datetime", d.date);
+    const body = el("div", "fc-step-body");
+    const meta = el("p", "fc-meta", [d.authority, d.section].filter(Boolean).join(" · "));
+    body.append(el("h4", "fc-step-title", d.title), meta);
+    const chip = el("span", `fc-chip is-${cls}`, label);
+    if (cls !== "due") meta.append(" · ", chip);
+    if (d.action) {
+      const ev = el("a", null, d.action.title);
+      ev.href = d.action.url;
+      ev.target = "_blank";
+      ev.rel = "noopener noreferrer";
+      chip.append(". ", ev);
+    }
+    const quote = el("details", "fc-quote-disc");
+    quote.append(el("summary", null, "Quote"), el("blockquote", "fc-quote", d.quote));
+    body.append(quote);
+    li.append(when, body);
+    return li;
+  }));
+  const status = document.getElementById("baaja-actions-shown");
+  status.textContent = !hits.length
+    ? "No actions match."
+    : hits.length === steps.length && shown.length === hits.length
+      ? `${hits.length} actions, by due date`
+      : `${shown.length} of ${hits.length} actions`;
+  const more = document.getElementById("baaja-actions-more");
+  const left = hits.length - shown.length;
+  more.hidden = left <= 0;
+  more.textContent = `Show ${Math.min(left, 20)} more`;
 }
 
 function formatActionDate(iso) {
@@ -5215,6 +5283,7 @@ function renderLedgerMarks(tl) {
 
 // The Pledge tab opens on the same top line Home shows for it.
 function renderPledgeStatus() {
+  renderBaajaCounts();
   const p = document.getElementById("rp-status");
   const pl = state.home && state.home.toplines && state.home.toplines.pledge;
   if (!p || !pl) return;
@@ -5249,8 +5318,8 @@ function renderHome() {
   }
   const join = (parts) => parts.filter(Boolean).join(" · ");
   const lines = {
-    // Federal compliance sits on the Pledge tab (owner, 2026-12-19).
-    pledge: fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA federal actions taken` : "",
+    // BAAJA counts the whole law (owner, 2026-12-21).
+    pledge: fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA required actions taken` : "",
     government: join([
       po.in_effect != null && `${fmt(po.in_effect)} laws and orders in effect`,
       ag.signed != null && `${fmt(ag.signed)} signed community agreements`,
@@ -5290,7 +5359,10 @@ function renderHome() {
   const newestGov = [mo.newest, ag.newest, po.newest].filter((r) => r && r.date)
     .sort((a, b) => b.date.localeCompare(a.date))[0];
   const latest = {
-    pledge: pl.as_of ? [`Roster as of ${formatAsOf(pl.as_of)}`, null] : null,
+    // The next BAAJA action leads; the roster date is on the Pledge sub-tab.
+    pledge: fe.next && fe.next.date >= today
+      ? ["Next BAAJA action", { kind: "baaja", id: "baaja", title: fe.next.title, date: fe.next.date }]
+      : pl.as_of ? [`Roster as of ${formatAsOf(pl.as_of)}`, null] : null,
     government: newestGov ? ["Newest", newestGov] : null,
     tariffs: nextStep ? ["Next step", nextStep] : null,
   };
@@ -5410,6 +5482,8 @@ function openHomeTarget(target) {
     openRateCase(target.id);
   } else if (target.kind === "roster") {
     goToPledgeTarget("roster");
+  } else if (target.kind === "baaja") {
+    goToPledgeTarget("baaja");
   }
 }
 
@@ -5444,7 +5518,9 @@ const PLEDGE_TARGETS = {
   roster: { view: "ratepayer", anchor: "rp-roster-details" },
   coverage: { view: "ratepayer", anchor: "rp-coverage-section" },
   commitments: { view: "ratepayer", anchor: "rp-commitments-section" },
-  federal: { view: "ratepayer", anchor: "rp-federal-section" },
+  // The old Federal compliance band is the BAAJA sub-tab now.
+  federal: { view: "ratepayer", anchor: null, subtab: { group: "pb", key: "baaja" } },
+  baaja: { view: "ratepayer", anchor: null, subtab: { group: "pb", key: "baaja" } },
   // `subtab` pins the cohort this entry point PROMISES. The Overview's
   // "Which sites have real evidence?" card means the assessed, five-commitment
   // scorecard -- but the cohort persists across navigations, so a reader who
@@ -5538,6 +5614,8 @@ function openAccordionsFor(node) {
 // --------------------------------------------------------------------------
 
 const SUBTAB_GROUPS = {
+  // Pledge and BAAJA (owner, 2026-12-21): two equal sub-tabs under one tab.
+  pb: ["pledge", "baaja"],
   "rp-sites": ["assessed", "unassessed", "pre-pledge", "non-signatory"],
   co: ["profiles", "commitments", "plans", "footprint"],
   sites: ["map", "contested", "states"],
@@ -5555,6 +5633,7 @@ const SUBTAB_GROUPS = {
 // key is the default and keeps the bare hash. rp-sites is a group INSIDE a
 // section of The Pledge, not the view's own strip, so it stays out of the URL.
 const VIEW_SUBTAB_GROUP = {
+  ratepayer: "pb",
   comparison: "co",
   explorer: "sites",
   tariffs: "tar",
@@ -5574,6 +5653,7 @@ function setActiveSubtab(group, key) {
   const keys = SUBTAB_GROUPS[group];
   if (!keys) return;
   if (!keys.includes(key)) key = keys[0];
+  const prevKey = _activeSubtab[group];
   _activeSubtab[group] = key;
   for (const k of keys) {
     const btn = document.getElementById(`subtab-${group}-${k}`);
@@ -5589,6 +5669,14 @@ function setActiveSubtab(group, key) {
     if (pane) pane.hidden = !active;
   }
   syncSubtabHash(group);
+  if (group === "pb" && state.activeView === "ratepayer" && prevKey !== key) {
+    if (key === "baaja") loadBaajaPane();
+    else {
+      loadHomeData().then(renderPledgeStatus).catch((err) => console.error("Failed to load pledge status:", err));
+      loadAggregateView().catch((err) => console.error("Failed to load totals tables:", err));
+      loadRatepayerView().catch((err) => console.error("Failed to load ratepayer view:", err));
+    }
+  }
   if (group === "world" && state.activeView === "world") renderWorldPane(key);
   if (group === "co" && key === "plans" && state.activeView === "comparison") {
     loadPoliciesData().then(renderCompanyPlans).catch((err) => console.error("Could not load company plans:", err));
@@ -5705,14 +5793,18 @@ function syncSubtabHash(group) {
   }
   const target = VIEWS.find((v) => v.name === view);
   const key = _activeSubtab[group];
-  const hash = key && key !== SUBTAB_GROUPS[group][0] ? `${target.hash}/${key}` : target.hash;
+  // BAAJA has its own short hash, owned by the Pledge and BAAJA tab.
+  const hash = group === "pb" && key === "baaja" ? BAAJA_HASH
+    : key && key !== SUBTAB_GROUPS[group][0] ? `${target.hash}/${key}` : target.hash;
   if (window.location.hash !== hash || window.location.search) {
     history.replaceState(null, "", window.location.pathname + hash);
   }
 }
 
 // "#tariffs/elements" -> { view, key }, or null for any other hash shape.
+const BAAJA_HASH = "#baaja";
 function parseSubtabHash(hash) {
+  if (hash === BAAJA_HASH) return { view: "ratepayer", group: "pb", key: "baaja" };
   // #benefits/drafts: an agreements pane named straight off the tab.
   const nested = /^#benefits\/([a-z]+)$/.exec(hash || "");
   if (nested && SUBTAB_GROUPS.cba.includes(nested[1])) return { view: "benefits", group: "ben", key: "agreements", agreement: nested[1] };
@@ -5923,6 +6015,9 @@ function syncSectionNavigation() {
     }
     const nested = nav.querySelector('[data-group="cba"]');
     if (nested) nested.hidden = benefitsPane() !== "agreements";
+    // The site cohorts belong to the Pledge sub-tab.
+    const cohorts = nav.querySelector('[data-group="rp-sites"]');
+    if (cohorts) cohorts.hidden = (_activeSubtab.pb || SUBTAB_GROUPS.pb[0]) !== "pledge";
   }
 }
 
@@ -6026,9 +6121,12 @@ function setSubtabCount(id, n) {
 function goToPledgeTarget(name) {
   const target = PLEDGE_TARGETS[name];
   if (!target) return;
+  // Pledge and BAAJA is one view: name the sub-tab before it opens.
+  if (target.view === "ratepayer") _activeSubtab.pb = target.subtab && target.subtab.group === "pb" ? target.subtab.key : "pledge";
   activateView(target.view);
   // Set the promised pane first: an anchor inside a hidden sub-tab panel has
   // no box, so scrolling to it would land nowhere.
+  if (target.view === "ratepayer") setActiveSubtab("pb", _activeSubtab.pb);
   if (target.subtab) setActiveSubtab(target.subtab.group, target.subtab.key);
   if (!target.anchor) return;
   // The Ratepayer view renders asynchronously; wait a frame so the anchor
@@ -6754,7 +6852,9 @@ function renderCompanyCards() {
     const sitesBtn = li.querySelector(".co-sites");
     if (sitesBtn) sitesBtn.addEventListener("click", () => openCompanySites(co.slug, "map"));
     li.querySelector(".co-roster")?.addEventListener("click", () => {
+      _activeSubtab.pb = "pledge";
       activateView("ratepayer");
+      setActiveSubtab("pb", "pledge");
       openWhenStillOn("ratepayer", loadSignatoryData(), () => {
         const record = state.signatoryByCompany.get(co.slug);
         if (!record) return;
@@ -8501,11 +8601,6 @@ function renderRatepayerView() {
   }
 
   renderPledgeCommitments();
-  // The law quotes and the federal count ride in home.json; a deep link can
-  // land here first.
-  if (!state.home) loadHomeData().then(() => { renderPledgeCommitments(); renderFederalCount(); }).catch(() => {});
-  else renderFederalCount();
-  wireFederalSection();
   renderCoverageStats();
   // The proportional roster bar and the 50-state strip render into the
   // Coverage section here (they moved from the Home band in the v3 minimal
@@ -8584,22 +8679,6 @@ function renderPledgeCommitments() {
         }
       }
       body.append(meter);
-      // The law's words on the same subject (owner, 2026-12-18): a promise
-      // beside an obligation. Says nothing about any signer or site.
-      for (const q of ((state.home && state.home.pledge_law) || []).filter((x) => x.principle === key)) {
-        const fig = el("figure", "rp-commit-law");
-        const src = el("a", null, "Source");
-        src.href = q.source_url;
-        src.target = "_blank";
-        src.rel = "noopener noreferrer";
-        const law = el("button", "linkish", "Federal law");
-        law.type = "button";
-        law.addEventListener("click", () => goToPledgeTarget("federal"));
-        const cap = el("figcaption", "rp-commit-law-cite");
-        cap.append(law, `, BAAJA ${q.section.replace(/^Sec\./, "sec.")}. `, src, ".");
-        fig.append(el("blockquote", null, q.quote), cap);
-        body.append(fig);
-      }
       li.append(body);
       return li;
     })
