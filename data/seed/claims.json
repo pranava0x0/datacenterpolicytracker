@@ -3297,12 +3297,11 @@
       "source_title": "QTS data center project will put Cedar Rapids on 'cutting edge' (Tag Greason, Co-CEO) — Corridor Business",
       "captured_at": "2026-10-19",
       "project_id": "qts-cedar-rapids-ia",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "We don’t need to build infrastructure and put the burden on the individual ratepayers. We can pay our own way.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3310,13 +3309,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://corridorbusiness.com/qts-data-center-project-will-put-cedar-rapids-on-cutting-edge-leaders-say-after-site-tour/",
               "title": "QTS data center project will put Cedar Rapids on 'cutting edge' (Tag Greason, Co-CEO) — Corridor Business",
-              "quote": null,
+              "quote": "We don’t need to build infrastructure and put the burden on the individual ratepayers. We can pay our own way.",
               "published_at": null
             }
           ]
@@ -3477,12 +3476,11 @@
       "source_title": "First Data Center Project Gains Permitting Council's FAST-41 Coverage (Ryan Hunter, QTS COO)",
       "captured_at": "2026-11-07",
       "project_id": "qts-richmond-va",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "FAST‑41 provides a clear framework for advancing major infrastructure investments and ensures that projects meet all the requirements of federal permitting and agencies allocate resources and prioritize timelines for covered projects.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3490,13 +3488,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.permitting.gov/newsroom/press-releases/first-data-center-project-gains-permitting-councils-fast-41-coverage",
               "title": "First Data Center Project Gains Permitting Council's FAST-41 Coverage (Ryan Hunter, QTS COO)",
-              "quote": null,
+              "quote": "FAST‑41 provides a clear framework for advancing major infrastructure investments and ensures that projects meet all the requirements of federal permitting and agencies allocate resources and prioritize timelines for covered projects.",
               "published_at": null
             }
           ]
@@ -7433,12 +7431,11 @@
         "unit": "GW",
         "kind": "load_equivalent"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "Enough power for one million four-bedroom homes in the United States.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7446,13 +7443,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/openai-and-oracle-to-deploy-450000-gb200-gpus-at-stargate-abilene-data-center/",
               "title": "Data Center Dynamics — Larry Ellison (Oracle CTO) on Stargate Abilene power consumption (Oracle AI World, Oct 15 2025)",
-              "quote": null,
+              "quote": "Enough power for one million four-bedroom homes in the United States.",
               "published_at": null
             }
           ]
@@ -8052,12 +8049,11 @@
       "captured_at": "2026-05-16",
       "published_at": "2026-02-11",
       "project_id": "meta-lebanon-in",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "We've been proud to call Indiana home since 2024, and this project deepens that commitment, creating local jobs, supporting the community, and partnering with state and local leaders to drive real impact across the region.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8065,13 +8061,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://lebanon.in.gov/2026/02/11/meta-makes-lebanon-data-center-announcement-official/",
               "title": "City of Lebanon — Rachel Peterson (Meta VP Data Centers) on Lebanon IN announcement",
-              "quote": null,
+              "quote": "We've been proud to call Indiana home since 2024, and this project deepens that commitment, creating local jobs, supporting the community, and partnering with state and local leaders to drive real impact across the region.",
               "published_at": null
             }
           ]
@@ -8233,12 +8229,11 @@
       "captured_at": "2026-05-16",
       "published_at": "2025-08-27",
       "project_id": "google-chesterfield-va",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "With today's announcement, Google is deepening our roots in Virginia [and] extending our investments across the state to help position Virginia — and America — for the opportunities technology can deliver. Google's investments in technical infrastructure and AI skills development help to ensure that people across Virginia and across the United States have access to opportunity in this exciting era of American innovation.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8246,13 +8241,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://virginiabusiness.com/google-announces-chesterfield-data-center-as-part-of-9b-investment/",
               "title": "Virginia Business — Ruth Porat (Alphabet/Google President & CIO) on Chesterfield announcement",
-              "quote": null,
+              "quote": "With today's announcement, Google is deepening our roots in Virginia [and] extending our investments across the state to help position Virginia — and America — for the opportunities technology can deliver. Google's investments in technical infrastructure and AI skills development help to ensure that people across Virginia and across the United States have access to opportunity in this exciting era of American innovation.",
               "published_at": null
             }
           ]
@@ -11163,12 +11158,11 @@
       "captured_at": "2026-07-13",
       "project_id": "google-sand-springs-ok",
       "published_at": "2026-02-05",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "Additional safeguards are put in place through the contractual requirements in the electric service agreement with PSO, which include long-term commitments to minimum bills and other financial guarantees that ensure PSO and residents do not incur costs as a result of the new project demand.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -11176,13 +11170,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/google-gets-greenlight-for-data-center-in-tulsa-oklahoma/",
               "title": "DataCenterDynamics — Google gets greenlight for Sand Springs (Project Spring) data center, Oklahoma",
-              "quote": null,
+              "quote": "Additional safeguards are put in place through the contractual requirements in the electric service agreement with PSO, which include long-term commitments to minimum bills and other financial guarantees that ensure PSO and residents do not incur costs as a result of the new project demand.",
               "published_at": null
             }
           ]
@@ -11507,12 +11501,11 @@
       "source_url": "https://www.datacenterdynamics.com/en/news/crusoe-partners-with-aalo-on-nuclear-powered-ai-data-center-deployment-at-idaho-national-lab/",
       "source_title": "DCD — Cully Cavness (Crusoe co-founder, president & CSO) on the Aalo SMR partnership",
       "captured_at": "2026-08-03",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "The next generation of AI infrastructure demands power that is reliable, abundant, clean, and at scale, and Aalo's nuclear reactors are built to meet that need. One of Crusoe's core values is to 'bend the arc of energy toward sustainability,' and within that value we embrace the principle of using Crusoe's market position to support and accelerate energy innovation.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -11520,13 +11513,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.datacenterdynamics.com/en/news/crusoe-partners-with-aalo-on-nuclear-powered-ai-data-center-deployment-at-idaho-national-lab/",
               "title": "DCD — Cully Cavness (Crusoe co-founder, president & CSO) on the Aalo SMR partnership",
-              "quote": null,
+              "quote": "The next generation of AI infrastructure demands power that is reliable, abundant, clean, and at scale, and Aalo's nuclear reactors are built to meet that need. One of Crusoe's core values is to 'bend the arc of energy toward sustainability,' and within that value we embrace the principle of using Crusoe's market position to support and accelerate energy innovation.",
               "published_at": null
             }
           ]

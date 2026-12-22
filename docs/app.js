@@ -873,9 +873,9 @@ const GOV_VIEWS = ["moratoriums", "policies", "benefits", "tariffs", "elections"
 // Which government acted. A record's own field decides: a moratorium's
 // jurisdiction_type, a policy's scope, a rate case's jurisdiction_level.
 // Tariffs are state utility-commission schedules. Company plans have no level.
-const GOV_LEVELS = { federal: "Federal", state: "State", local: "Local" };
+const GOV_LEVELS = { federal: "Federal", state: "State", local: "Local", tribal: "Tribal" };
 function govLevel(kind, r) {
-  const by = { federal: "federal", state: "state", county: "local", city: "local" };
+  const by = { federal: "federal", state: "state", county: "local", city: "local", tribal: "tribal" };
   if (kind === "moratorium") return by[r.jurisdiction_type] || "";
   if (kind === "policy") return by[r.scope] || "";
   if (kind === "tariff") return isFederalTariff(r) ? "federal" : "state";
@@ -7876,8 +7876,8 @@ async function exportMoratoriumsToPDF() {
     value: count((m) => effectiveStatus(m) === s),
     color: MPDF_STATUS[s].ink,
   })).filter((r) => r.value > 0);
-  const jurOrder = ["state", "county", "city", "federal"];
-  const jurLabels = { state: "State", county: "County", city: "City", federal: "Federal" };
+  const jurOrder = ["state", "county", "city", "federal", "tribal"];
+  const jurLabels = { state: "State", county: "County", city: "City", federal: "Federal", tribal: "Tribal" };
   const jurRows = jurOrder
     .map((t) => ({ label: jurLabels[t], value: count((m) => m.jurisdiction_type === t) }))
     .filter((r) => r.value > 0);

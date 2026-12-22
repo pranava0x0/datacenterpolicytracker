@@ -3217,7 +3217,7 @@
         "key_terms[0]": {
           "value": "Datakeskuksissa käytetty sähkö siirrettiin I-veroluokkaan 1.7.2026.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3225,8 +3225,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-30",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/valmisteverotus/sahkovero/",
@@ -11846,12 +11846,11 @@
         "kind": "operational"
       },
       "project_id": "be-google-st-ghislain",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "The funds will expand the company's data center campus in St. Ghislain and add 300 full-time jobs.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -11859,13 +11858,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.googlecloudpresscorner.com/2025-10-07-Google-Announces-New-EUR5-Billion-AI-Infrastructure-Investment-in-Belgium-through-2027",
               "title": "Google Cloud Press Corner — Google Announces New €5 Billion AI Infrastructure Investment in Belgium through 2027",
-              "quote": null,
+              "quote": "The funds will expand the company's data center campus in St. Ghislain and add 300 full-time jobs.",
               "published_at": null
             }
           ]
@@ -11884,12 +11883,11 @@
       "country": "BE",
       "statement_lang": "en",
       "project_id": "be-google-st-ghislain",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "Today, the company announced new deals with Eneco, Luminus, and Renner of more than 110 megawatts (MW)",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -11897,13 +11895,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.googlecloudpresscorner.com/2025-10-07-Google-Announces-New-EUR5-Billion-AI-Infrastructure-Investment-in-Belgium-through-2027",
               "title": "Google Cloud Press Corner — Google Announces New €5 Billion AI Infrastructure Investment in Belgium through 2027",
-              "quote": null,
+              "quote": "Today, the company announced new deals with Eneco, Luminus, and Renner of more than 110 megawatts (MW)",
               "published_at": null
             }
           ]
@@ -12270,12 +12268,11 @@
         "unit": "jobs",
         "kind": "operational"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "The data center will generate 100 direct full-time jobs, and create thousands more through construction, suppliers, and local businesses.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -12283,13 +12280,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.googlecloudpresscorner.com/2026-06-02-Google-Breaks-Ground-on-Data-Center-in-Horndal,-Sweden",
               "title": "Google Cloud Press Corner — Google Breaks Ground on Data Center in Horndal, Sweden (2 Jun 2026)",
-              "quote": null,
+              "quote": "The data center will generate 100 direct full-time jobs, and create thousands more through construction, suppliers, and local businesses.",
               "published_at": null
             }
           ]
@@ -12312,12 +12309,11 @@
         "unit": "EUR",
         "kind": "community_fund"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "Google also announced a EUR 5 million fund to support local community initiatives focused on education, sustainability, economic growth and workforce development.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -12325,13 +12321,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.googlecloudpresscorner.com/2026-06-02-Google-Breaks-Ground-on-Data-Center-in-Horndal,-Sweden",
               "title": "Google Cloud Press Corner — Google Breaks Ground on Data Center in Horndal, Sweden (2 Jun 2026)",
-              "quote": null,
+              "quote": "Google also announced a EUR 5 million fund to support local community initiatives focused on education, sustainability, economic growth and workforce development.",
               "published_at": null
             }
           ]
