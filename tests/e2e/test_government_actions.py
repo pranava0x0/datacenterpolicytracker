@@ -62,3 +62,17 @@ def test_elections_and_company_profiles_page_on_phones(page, base_url, election_
     assert page.locator("#co-cards .project-list-more").count() == 0
     page.goto(f"{base_url}/#elections")
     page.wait_for_function(f"document.querySelectorAll('.election-row').length === {election_counts['total']}")
+
+
+def test_tribal_level_is_offered_only_on_moratoriums(page: Page, base_url: str):
+    page.goto(base_url + "/#moratoriums")
+    page.wait_for_selector("#moratoriums-tbody tr", timeout=E2E_WAIT)
+    tribal = page.locator('#gov-level button[data-level="tribal"]')
+    expect(tribal).to_be_visible()
+    _level(page, "tribal")
+    n = page.evaluate("() => state.moratoriums.filter(m => m.jurisdiction_type === 'tribal').length")
+    assert n > 0
+    expect(page.locator("#moratoriums-meta")).to_contain_text(f"{n} of ")
+    page.click("#tab-tariffs")
+    expect(tribal).to_be_hidden()
+    expect(page.locator('#gov-level button[data-level=""]')).to_have_attribute("aria-pressed", "true")

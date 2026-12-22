@@ -1376,6 +1376,13 @@ function activateView(name) {
   const inGov = GOV_VIEWS.includes(target.name);
   if (inGov) state.lastGovView = target.name;
   if (inGov && state.govStale?.delete(target.name)) rerenderGovView();
+  // Only moratoriums carry a tribal level, so Tribal is offered there alone;
+  // leaving with it selected returns the filter to All.
+  const tribalBtn = document.querySelector('#gov-level button[data-level="tribal"]');
+  if (tribalBtn) {
+    tribalBtn.hidden = target.name !== "moratoriums";
+    if (tribalBtn.hidden && state.govLevel === "tribal") setGovLevel("");
+  }
   const govTab = document.getElementById("tab-government");
   if (inGov) govTab.setAttribute("aria-current", "page");
   else govTab.removeAttribute("aria-current");
