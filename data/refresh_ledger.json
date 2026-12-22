@@ -67,6 +67,10 @@
       "last_reviewed": "2026-11-16",
       "summary": "Checked q.com/news: the six latest items (Maricopa partnership, Fayette $14M weatherization, Station 93, Lancium Turkey, Towaliga, co-CEO interview) are all already in the seed. Fetched the Jul 23 2026 statement (Eagle Mountain road claim added under that site). 24-campus lead in BACKLOG left open."
     },
+    "company:sb-energy": {
+      "last_reviewed": "2026-12-22",
+      "summary": "Checked sbenergy.com/communities (no news items; now lists a 1+ GW Milam County TX data center -> BACKLOG lead) and Piketon news (FOX19 Dec 10 hearing already in notes). No new verbatim company-level claims; last_reviewed bumped."
+    },
     "company:wonder-valley": {
       "last_reviewed": "2026-11-19",
       "summary": "Checked KUER, Deseret, SL Tribune. Added 3 site timeline updates (May 28 referendum rejection, June 3 lawsuit, July 29 MIDA pause); last_reviewed bumped. Dedicated page is a PR Newswire release; no new first-party claims found."
@@ -422,8 +426,8 @@
       "summary": "Re-read source_url/project_page_url via WebFetch (live): 'Microsoft operates datacenters in East Wenatchee and Quincy and is developing new datacenters in Malaga and East Wenatchee.'; employee projection unchanged. No dated Dec 2026 Quincy permit/vote news found; Grant PUD data-center load limit claim seen only on an aggregator (Baxtel), not added. captured_at bumped."
     },
     "site:openai-abilene-tx": {
-      "last_reviewed": "2026-10-17",
-      "summary": "2026-10-17: checked status/news via Epoch AI Apr 2026; added operational-buildings and reversed-expansion note; no permit or local-government sources reviewed; investment/jobs still undisclosed"
+      "last_reviewed": "2026-12-22",
+      "summary": "Checked status/news: Data Center Frontier (Dec 18) reports Oracle delivered 832 MW IT capacity / 455,000 GB200 GPUs at Abilene; status construction -> operational, notes + dated update added. DCD 'Oracle completes…' article 403s. No local permit sources reviewed; investment/jobs still undisclosed; openai.com source not re-fetched (403)."
     },
     "site:openai-lordstown-oh": {
       "last_reviewed": "2026-11-01",
@@ -611,25 +615,25 @@
     "state:CO": {
       "follow_ups": [
         {
-          "due": "2026-12-22",
-          "what": "Archuleta County (archuleta-county-co-2026-06): confirm Dec 8 extension (Resolution 26-12-01754?) from county minutes or Pagosa Springs Sun."
-        },
-        {
           "due": "2027-01-06",
           "what": "Archuleta County (archuleta-county-co-2026-06): did Resolution 2026-47 lapse ~Dec 16 2026 or was it extended/replaced? Check BoCC minutes and Pagosa Springs SUN"
         },
         {
           "due": "2027-01-20",
           "what": "Moffat County: any BOCC moratorium decision or adopted data-center regulations? (Craig Daily Press / BOCC minutes)"
+        },
+        {
+          "due": "2027-02-19",
+          "what": "Pagosa Springs (pagosa-springs-co-2026-08): six-month Ordinance 1037 moratorium from Aug 18 2026 nears its end ~Feb 2027 — extended, lapsed or replaced? (Pagosa Springs Sun / town council minutes)"
         }
       ],
       "last_check": {
-        "date": "2026-12-20",
-        "summary": "2026-12-20: Archuleta: no source found confirming an extension past Dec 15; Pagosa Sun search page 404. Unresolved."
+        "date": "2026-12-22",
+        "summary": "Added Town of Pagosa Springs moratorium (Ordinance 1037, second reading Aug 18 2026, six months; Pagosa Springs Sun Sept 2). Archuleta: still no Pagosa Sun story or fetchable BoCC record of a December extension; record unchanged."
       },
       "blocked": {
-        "date": "2026-12-21",
-        "reason": "Archuleta County moratorium (Res. 2026-47, Jun 16, 6 months): no December 2026 extension, lapse or permanent rule found in Pagosa Springs Sun or search; pagosasun.com search 404s. Unblock with the BoCC December agenda/minutes (archuletacounty.org) or a Sun story. Lead: Town of Pagosa Springs six-month moratorium (council first reading Aug 4, 2026, Pagosa Springs Sun Aug 5) — check whether tracked."
+        "date": "2026-12-22",
+        "reason": "Archuleta Res. 2026-47 ended Dec 15 unless extended; the reported Dec 8 extension (Res. 26-12-01754) is only in a newsletter aggregator, archuletacounty.gov proceedings sit behind a bot check, and the Pagosa Sun has no story (searched 2026-12-20/21/22). Unblock with the BoCC Dec 8 proceedings or a Pagosa Sun report."
       }
     },
     "state:DE": {
@@ -649,10 +653,6 @@
     "state:GA": {
       "follow_ups": [
         {
-          "due": "2026-12-22",
-          "what": "Coweta County (coweta-county-ga-2026-06): fetch BOC minutes/resolution for the moratorium extension into 2027 (vote date and new end date; reportedly Feb 2, 2027)."
-        },
-        {
           "due": "2027-01-01",
           "what": "Bulloch County moratorium ends Dec 31, 2026 unless extended or replaced (bulloch-county-ga-2026-02)"
         },
@@ -668,8 +668,8 @@
       "last_reviewed": "2026-10-12",
       "summary": "Searched new GA moratoriums; Paulding/Camden/Newton found untracked, filed as BACKLOG leads (need primary source/dates). Existing records not re-verified.",
       "last_check": {
-        "date": "2026-12-21",
-        "summary": "Savannah: council voted Thu Dec 10 2026 to extend the moratorium by no more than 60 days (WSAV Dec 10); no new end date stated. Garden City: WTOC Dec 7 reports the Dec 7 public hearing on data-center rules (moratorium set to expire Dec 15) but no adoption vote found; record unchanged. Forest Park: Nov 16 TA-2026-04 approval already recorded; minutes not fetched."
+        "date": "2026-12-22",
+        "summary": "Coweta: searched for the Dec 2026 extension vote/resolution; only 2025 WSB/Citizen Portal coverage and the paywalled Times-Herald Dec 3 story surfaced. Vote date and resolution still unconfirmed; record unchanged. Feb 3 2027 follow-up stands."
       },
       "blocked": {
         "date": "2026-12-10",
@@ -680,18 +680,10 @@
       "last_reviewed": "2026-11-21",
       "summary": "No pending/proposed IA records; searched new county moratoriums; added Plymouth County (Jun 16 2026, KLEM); Iowa/Sioux/Shelby/Ida counties left as leads; legislature/IUB not checked",
       "last_check": {
-        "date": "2026-12-11",
-        "summary": "Waterloo: Nov 16 2026 council minutes (in Dec 7 packet, fileId=3836) record Resolution 2026-658, 7-0, extending the moratorium until April 20 2027; record updated. City page shows a draft data center zoning ordinance with P&Z in Jan/Feb 2027 and council readings Feb-Apr 2027."
+        "date": "2026-12-22",
+        "summary": "Waterloo: city data-centers page (fetched Dec 22) still lists only the Sept 8 adoption and the Dec 7 work session on its preliminary timeline; no new council action. The Nov 16 extension to April 20 2027 (Res. 2026-658) is already recorded; Dec follow-ups answered by it."
       },
       "follow_ups": [
-        {
-          "due": "2026-12-22",
-          "what": "Waterloo (waterloo-ia-2026-09): Dec 7 work session outcome and any extension vote (council minutes)"
-        },
-        {
-          "due": "2026-12-22",
-          "what": "Waterloo (waterloo-ia-2026-09): did the council extend the Sept 8 three-month moratorium or let it lapse? Check Dec council agendas/minutes and the city data-centers page."
-        },
         {
           "due": "2027-01-13",
           "what": "Waterloo: did the moratorium lapse or get extended? Check Dec council minutes and the Jan 12 P&Z agenda for the data center zoning amendment."
@@ -743,14 +735,10 @@
     },
     "state:ME": {
       "last_check": {
-        "date": "2026-12-16",
-        "summary": "Brunswick: Nov 16 2026 council minutes (item 131) record the moratorium extension carried 8-0; packet ordinance extends 180 days from Nov 28 2026. duration_months 6->12, captured_at bumped."
+        "date": "2026-12-22",
+        "summary": "Brunswick: searches found no council action after Dec 1; the Nov 16 extension (180 days from Nov 28 2026) is already recorded. Record unchanged."
       },
       "follow_ups": [
-        {
-          "due": "2026-12-22",
-          "what": "Brunswick (brunswick-city-me-2026-06): town council minutes for an extension or data center ordinance after Dec 1."
-        },
         {
           "due": "2027-01-05",
           "what": "Eliot: commencement date of the Question 5 moratorium (clerk notice or Select Board minutes)"
@@ -801,16 +789,18 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-19",
-        "summary": "2026-12-19: ER-2026-0291 docket sheet shows rate-design direct testimony filed Dec 18 (Staff, OPC, Google, Warrenton DC Owner, MECG, MIEC, Sierra Club) and an Order Changing Location of St. Louis Local Public Hearing (Dec 18). Next milestone set to rebuttal Jan 15 2027."
-      }
+        "date": "2026-12-22",
+        "summary": "Jackson County: 180-day moratorium from June 22 2026 ran to about Dec 19. Searches (KSHB, KCTV5, Fox 4) found no December extension, lapse notice or adopting ordinance; KSHB (undated, ~Oct 1) says only that the legislature has until mid-December to evaluate regulation. Record unchanged."
+      },
+      "follow_ups": [
+        {
+          "due": "2027-01-05",
+          "what": "Jackson County MO (jackson-county-mo-2026-06): did the moratorium lapse ~Dec 19 2026, or was it extended or replaced? Check the county legislature's December journal/ordinances."
+        }
+      ]
     },
     "state:NC": {
       "follow_ups": [
-        {
-          "due": "2026-12-22",
-          "what": "Vance County (vance-county-nc-2026-09): extended again, lapsed or replaced by the UDO amendment after Dec 13? Check WIZS and the commissioners' Dec agenda/minutes."
-        },
         {
           "due": "2026-12-23",
           "what": "Vance County (vance-county-nc-2026-09): Dec 7 text-amendment outcome and whether the moratorium lapsed Dec 13 or was extended; check WIZS and Dec minutes"
@@ -825,8 +815,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-21",
-        "summary": "Vance County: board unanimously adopted UDO Article 5 data-center text amendment Mon Dec 7 2026 (Henderson Daily Dispatch Dec 10), the moratorium's stated end condition; no further extension found. Lead: Civic Action Network filed a Board of Adjustment appeal Dec 17 of the Nov 30 approval / Dec 1 zoning permit for Natelli's Vance County Technology Campus (WIZS Dec 18; page blocks scripts)."
+        "date": "2026-12-22",
+        "summary": "Vance County: no WIZS or county record of a further extension after Dec 13; Dec 7 UDO Article 5 adoption already recorded. lifted_date not set because no source states the date the moratorium ended (it was written to end on adoption of the amendment). Record unchanged."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",

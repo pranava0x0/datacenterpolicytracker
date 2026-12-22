@@ -5537,6 +5537,33 @@
       "captured_at": "2026-09-25"
     },
     {
+      "id": "pagosa-springs-co-2026-08",
+      "jurisdiction": "Pagosa Springs",
+      "jurisdiction_type": "city",
+      "state_code": "CO",
+      "status": "enacted",
+      "enacted_date": "2026-08-18",
+      "effective_date": null,
+      "duration_months": 6,
+      "duration_description": "Six months (Ordinance 1037), second reading approved unanimously August 18, 2026. The article states no end date; staff noted the moratorium can be extended.",
+      "power_threshold_mw": null,
+      "key_reasons": [],
+      "summary": "The Pagosa Springs Town Council unanimously approved the second reading of Ordinance 1037 at its August 18, 2026 meeting, authorizing a six-month moratorium on accepting or processing permit and land development applications where a data center is a proposed principal or accessory use. The town's pause follows Archuleta County's June 2026 moratorium. Reported by a single outlet, The Pagosa Springs Sun.",
+      "source_url": "https://www.pagosasun.com/stories/towns-new-river-access-park-given-official-name-data-center-moratorium-approved,150671",
+      "source_title": "The Pagosa Springs Sun — Town's new river access park given official name, data center moratorium approved (Sept 2, 2026)",
+      "resources": [
+        {
+          "url": "https://www.pagosasun.com/stories/town-joins-county-in-placing-six-month-moratorium-on-data-centers,147485",
+          "title": "The Pagosa Springs Sun — Town joins county in placing six-month moratorium on data centers (first reading, Aug 2026)"
+        }
+      ],
+      "policy_type": "Town ordinance moratorium on data center permit and land development applications",
+      "enacted_by": "Pagosa Springs Town Council",
+      "city_council_vote": "Unanimous (second reading), August 18, 2026",
+      "session": "2026",
+      "captured_at": "2026-12-22"
+    },
+    {
       "id": "marysville-wa-2026-07",
       "jurisdiction": "Marysville",
       "jurisdiction_type": "city",

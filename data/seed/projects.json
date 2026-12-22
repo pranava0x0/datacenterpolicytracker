@@ -3083,14 +3083,14 @@
       "country": "US",
       "lat": 32.4487,
       "lon": -99.7331,
-      "status": "construction",
+      "status": "operational",
       "announced_year": 2024,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "First Stargate site, developed by Crusoe and operated as Oracle Cloud Infrastructure capacity for OpenAI. Initial buildings underway in 2024–2025. Apr 17 2026 (Epoch AI): an estimated four of the eight buildings were already operational, and OpenAI had planned to expand the site to 2.1 GW but recently reversed course. Numeric source check, November 28, 2026: GPU count, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
+      "notes": "First Stargate site, developed by Crusoe and operated as Oracle Cloud Infrastructure capacity for OpenAI. Initial buildings underway in 2024–2025. Apr 17 2026 (Epoch AI): an estimated four of the eight buildings were already operational, and OpenAI had planned to expand the site to 2.1 GW but recently reversed course. Numeric source check, November 28, 2026: GPU count, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Dec 18 2026 (Data Center Frontier): Oracle said on its earnings call that it has delivered 832 MW of IT capacity for OpenAI at Abilene, with 455,000 NVIDIA GB200 GPUs; the 1,200 MW figure above is total campus power, not IT load.",
       "source_url": "https://openai.com/index/announcing-the-stargate-project/",
       "source_title": "OpenAI — Announcing the Stargate Project (Jan 2025)",
-      "captured_at": "2026-10-17",
+      "captured_at": "2026-12-22",
       "project_page_url": "https://openai.com/index/announcing-the-stargate-project/",
       "acreage": 1100,
       "power_mw": 1200,
@@ -3110,6 +3110,15 @@
           "authority": "Epoch AI",
           "source_url": "https://epoch.ai/blog/openai-stargate-where-the-us-sites-stand",
           "source_title": "Epoch AI — OpenAI Stargate: where the US sites stand"
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "news",
+          "title": "Oracle reports 832 MW of IT capacity delivered for OpenAI at Abilene",
+          "summary": "Data Center Frontier reports that Oracle has delivered 832 megawatts of IT capacity for OpenAI in Abilene. On Oracle's earnings call, CEO Clay Magouyrk put the count at 455,000 NVIDIA GB200 GPUs across that IT load.",
+          "authority": "Oracle",
+          "source_url": "https://www.datacenterfrontier.com/press-releases/news/55426024/dcf-signal-the-price-of-scale-december-1418-2026",
+          "source_title": "Data Center Frontier — DCF Signal: The Price of Scale (December 14–18, 2026)"
         }
       ],
       "field_evidence": {
