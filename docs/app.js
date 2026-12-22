@@ -4581,7 +4581,7 @@ function renderBaaja(all) {
   link.href = law.source_url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  status.replaceChildren(`${taken} of ${steps.length} required federal actions taken.`,
+  status.replaceChildren(`${taken} of ${steps.length} required actions taken.`,
     ...(next ? [` Next due ${formatAsOf(next.date)}: ${next.authority}. `] : [" "]), link);
 
   // What the law does: one row per title, its own words, its sections folded.
@@ -4591,7 +4591,7 @@ function renderBaaja(all) {
     const li = el("li", "baaja-part");
     const sections = el("details", "baaja-sections");
     const list = el("ul", "baaja-section-list");
-    for (const sec of part.sections) list.append(el("li", null, `${sec.number} ${sec.heading}`));
+    for (const sec of part.sections) list.append(el("li", null, `Sec. ${sec.number}. ${sec.heading}`));
     sections.append(el("summary", null, `${part.sections.length} ${part.sections.length === 1 ? "section" : "sections"}`), list);
     li.append(
       el("h4", "fc-step-title", part.heading),
@@ -4672,11 +4672,10 @@ function drawBaajaActions() {
     const when = el("time", "fc-step-date", formatAsOf(d.date));
     when.setAttribute("datetime", d.date);
     const body = el("div", "fc-step-body");
-    body.append(
-      el("h4", "fc-step-title", d.title),
-      el("p", "fc-meta", [d.authority, d.section].filter(Boolean).join(" · "))
-    );
+    const meta = el("p", "fc-meta", [d.authority, d.section].filter(Boolean).join(" · "));
+    body.append(el("h4", "fc-step-title", d.title), meta);
     const chip = el("span", `fc-chip is-${cls}`, label);
+    if (cls !== "due") meta.append(" · ", chip);
     if (d.action) {
       const ev = el("a", null, d.action.title);
       ev.href = d.action.url;
@@ -4686,7 +4685,7 @@ function drawBaajaActions() {
     }
     const quote = el("details", "fc-quote-disc");
     quote.append(el("summary", null, "Quote"), el("blockquote", "fc-quote", d.quote));
-    body.append(chip, quote);
+    body.append(quote);
     li.append(when, body);
     return li;
   }));

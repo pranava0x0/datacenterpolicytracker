@@ -7421,7 +7421,7 @@ details > summary {
 }
 .fc-step-date { font-variant-numeric: tabular-nums; font-size: var(--fs-sm); font-weight: 600; color: var(--text); }
 .fc-step-title { margin: 0; font-size: var(--fs-base); font-weight: 600; text-transform: none; letter-spacing: 0; color: var(--text); }
-.fc-chip { display: inline-block; margin: 6px 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
+.fc-chip { display: inline; font-size: var(--fs-xs); color: var(--text-muted); }
 .fc-chip.is-taken { color: var(--stance-positive); font-weight: 600; }
 .fc-chip.is-lapsed { color: var(--stance-mixed); font-weight: 600; }
 .fc-quote {

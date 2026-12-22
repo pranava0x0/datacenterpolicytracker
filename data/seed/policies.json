@@ -16509,7 +16509,7 @@
         "a Federal right of first refusal is prohibited with respect to a transmission facility selected in a regional or interregional transmission plan for the purposes of cost allocation.",
         "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator."
       ],
-      "summary": "Federal permitting and energy law in three divisions. Division A amends the National Environmental Policy Act, the Clean Water Act and the Endangered Species Act, limits agencies' power to revoke permits already granted, and changes nuclear licensing hearings. Division B rewrites federal transmission permitting and planning; onshore, geothermal, hydropower and offshore energy permitting; FERC and power marketing administration hiring; and historic preservation review. Its transmission title also sets cost rules for data centers and a DOE information program for communities. Division C is a tax provision. The text sets 53 dated actions for agencies and grid operators, due between January 2027 and September 2032.",
+      "summary": "Federal permitting and energy law in three divisions. Division A amends the National Environmental Policy Act, the Clean Water Act and the Endangered Species Act, limits agencies' power to revoke permits already granted, and changes nuclear licensing hearings. Division B rewrites federal transmission permitting and planning; onshore, geothermal, hydropower and offshore energy permitting; FERC and power marketing administration hiring; and historic preservation review. Its transmission title also sets cost rules for data centers and a DOE information program for communities. Division C is a tax provision. The text sets 53 dated actions for federal bodies and grid operators, due between January 2027 and September 2032.",
       "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
       "source_title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
       "resources": [
@@ -16900,7 +16900,7 @@
         },
         {
           "who": "EPA and States",
-          "title": "Extend Clean Water Act discharge permits from five years to ten",
+          "title": "Allow Clean Water Act discharge permit terms of up to 10 years, from 5",
           "section": "Sec. 1203",
           "quote": "Section 402(b)(1)(B) of the Federal Water Pollution Control Act (33 U.S.C. 1342(b)(1)(B)) is amended by striking ``five years'' and inserting ``10 years''."
         },
@@ -16918,18 +16918,18 @@
         },
         {
           "who": "Interior and Commerce",
-          "title": "Shorten Endangered Species Act consultations from 90 days to 60",
+          "title": "Shorten the initial Endangered Species Act consultation period from 90 days to 60",
           "section": "Sec. 1302",
           "quote": "in subparagraph (A), by striking ``90-day'' and inserting ``60-day''"
         },
         {
           "who": "Federal agencies",
-          "title": "Do not revoke or reopen permits already granted, except in listed cases",
+          "title": "Do not revoke or reopen a non-federal project's permits, except in listed cases",
           "section": "Sec. 1401",
           "quote": "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit in effect on or after November 6, 2026"
         },
         {
-          "who": "FERC",
+          "who": "Public utilities",
           "title": "No federal right of first refusal for regionally planned transmission",
           "section": "Sec. 2105",
           "quote": "a Federal right of first refusal is prohibited with respect to a transmission facility selected in a regional or interregional transmission plan for the purposes of cost allocation."
@@ -16966,7 +16966,7 @@
         },
         {
           "who": "Interior",
-          "title": "Answer a geothermal drilling permit application within 30 days",
+          "title": "Tell a geothermal drilling permit applicant within 30 days whether the application is complete",
           "section": "Sec. 2223",
           "quote": "Not later than 30 days after the date on which the Secretary receives an application for any geothermal drilling permit, the Secretary shall"
         },

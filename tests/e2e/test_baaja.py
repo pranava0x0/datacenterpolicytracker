@@ -62,7 +62,7 @@ def test_status_line_is_taken_over_all_required(page: Page, base_url: str) -> No
     )
     assert counts[1] == 53
     status = page.locator("#baaja-status")
-    expect(status).to_contain_text(f"{counts[0]} of {counts[1]} required federal actions taken.")
+    expect(status).to_contain_text(f"{counts[0]} of {counts[1]} required actions taken.")
     expect(status).to_contain_text("Next due")
     # Home shows the same figure, without ratepayer wording.
     page.goto(base_url + "/#overview")

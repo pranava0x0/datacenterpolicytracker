@@ -43,7 +43,7 @@ on first open of BAAJA (promise-memoized), not with the tab.
 
 | Pledge sub-tab | BAAJA sub-tab |
 |---|---|
-| Status line (signers) | "N of 53 required federal actions taken. Next due {date}: {agency}." N counts the whole law. Never "taken" until `deadlines[].action` is curated. |
+| Status line (signers) | "N of 53 required actions taken. Next due {date}: {agency}." N counts the whole law. Never "taken" until `deadlines[].action` is curated. |
 | Five commitments, quoted | What the law does: one row per title or subtitle (`Policy.parts`, 16 rows): heading, "Division B, Title I · Sec. 2101", one verbatim line, and the part's sections (number + heading, verbatim from the table of contents) in a collapsed disclosure |
 | Signatory roster (search, filter) | Required actions: all 53 dated directives by date, search plus an agency filter (options derived from the distinct `authority` values), paged 15 at a time. Each row: date, title, agency · section, a chip, the verbatim quote in a disclosure |
 | Tracked sites | Where it shows up: records whose own text cites the act (`authorizes` edges in links.json); "None recorded." until then. No site or utility is graded |
@@ -261,7 +261,7 @@ Rules:
 
 | Place | Text |
 |---|---|
-| BAAJA status | 0 of 53 required federal actions taken. Next due Jan 2, 2027: Every federal agency. |
+| BAAJA status | 0 of 53 required actions taken. Next due Jan 2, 2027: Every federal agency. |
 | Lapsed action | Deadline passed. None recorded |
 | Where it shows up, empty | None recorded. |
 | Coming up | FERC transmission pricing proposal due. Deadline, not an announced date. |
