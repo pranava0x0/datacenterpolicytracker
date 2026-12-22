@@ -85,14 +85,10 @@
         "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
-        "date": "2026-12-20",
-        "summary": "2026-12-20: BNN/CP Dec 15: closing arguments in the hearing's last week; no Régie decision or decision date reported. Unchanged."
+        "date": "2026-12-22",
+        "summary": "R-4333-2026: English press (BNN Bloomberg/CP Dec 15; CTV on Google's argument) covers only the hearing's last week; no Régie decision or announced decision date found. Record unchanged; Jan 12 follow-up stands."
       },
       "follow_ups": [
-        {
-          "due": "2026-12-21",
-          "what": "Québec R-4333-2026: hearing ended Dec 18? Record any announced decision date (English Hydro-Québec or press page)"
-        },
         {
           "due": "2027-01-12",
           "what": "Québec R-4333-2026: decision on the data-centre rate filed? Need an English source (Hydro-Québec or press)."
@@ -416,6 +412,10 @@
     "site:microsoft-west-des-moines-ia": {
       "last_reviewed": "2026-11-15",
       "summary": "Business Record source live (Ruthenium location, >$6B). Jobs/largest/water figures in notes not on source: BACKLOG lead. Jan 2026 zero-water Ginger East approval found, but Axios blocked; lead filed."
+    },
+    "site:microsoft-woodward-ia": {
+      "last_reviewed": "2026-12-22",
+      "summary": "Re-fetched Newsweek source (live; 600-acre and spokesperson sentences confirmed). Searched council/development-agreement/rezoning news Nov-Dec 2026: none found; DCD 616-acre/$95.5M story 403s -> BACKLOG lead. No changes; captured_at bumped."
     },
     "site:ms-goodyear-az": {
       "last_reviewed": "2026-12-21",
