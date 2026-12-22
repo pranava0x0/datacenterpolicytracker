@@ -89,9 +89,9 @@
     {
       "url": "https://abc45.com/news/local/greensboro-weighs-120-day-pause-on-data-centers-citing-power-and-water-use",
       "first_cited_at": "2026-08-24",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://abc57.com/news/starke-county-commissioners-approve-12-month-moratorium-on-hyperscale-data-centers",
@@ -277,9 +277,9 @@
     {
       "url": "https://apps.puc.state.or.us/orders/2026ords/26-443.pdf",
       "first_cited_at": "2026-08-24",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://aptg.co/BNH8N5",
@@ -337,9 +337,9 @@
     {
       "url": "https://atlantafi.com/coweta-county-data-center-proposal-backlash/",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://atlantatribune.com/2026/07/16/data-center-in-fayetteville-investigated-for-water-usage/",
@@ -573,9 +573,9 @@
     {
       "url": "https://bendbulletin.com/2024/05/09/prineville-doubles-down-on-water-conservation-with-tech-giant-backed-project/",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://bendbulletin.com/2025/08/21/oregon-business-property-tax-breaks-cost-schools-275-million-last-year-study-finds/",
@@ -4122,6 +4122,14 @@
       "snapshot_at": "2026-10-23T00:26:34Z"
     },
     {
+      "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0897.pdf",
+      "first_cited_at": "2026-09-23",
+      "status": "archived",
+      "checked_at": "2026-12-22",
+      "wayback_url": "https://web.archive.org/web/20261026211757/https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0897.pdf",
+      "snapshot_at": "2026-10-26T21:17:57Z"
+    },
+    {
       "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0911.pdf",
       "first_cited_at": "2026-09-23",
       "status": "archived",
@@ -4579,14 +4587,6 @@
       "checked_at": "2026-12-22",
       "wayback_url": "https://web.archive.org/web/20260808165339/https://michigancityin.gov/google-gift/",
       "snapshot_at": "2026-08-08T16:53:39Z"
-    },
-    {
-      "url": "https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
-      "first_cited_at": "2026-09-23",
-      "status": "archived",
-      "checked_at": "2026-12-19",
-      "wayback_url": "https://web.archive.org/web/20260718030732/https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
-      "snapshot_at": "2026-07-18T03:07:32Z"
     },
     {
       "url": "https://minciencia.gob.cl",
@@ -5998,9 +5998,9 @@
     {
       "url": "https://sandspringsline.substack.com/p/school-board-inks-google-payment",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://sanjosespotlight.com/san-jose-enacts-temporary-data-center-moratorium/",
@@ -6081,6 +6081,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261202195058/https://sdlegislature.gov/Session/Bill/27269/301228",
       "snapshot_at": "2026-12-02T19:50:58Z"
+    },
+    {
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb15/05_EN/pdf/",
+      "first_cited_at": "2026-09-23",
+      "status": "archived",
+      "checked_at": "2026-12-22",
+      "wayback_url": "https://web.archive.org/web/20260924001229/https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb15/05_EN/pdf/",
+      "snapshot_at": "2026-09-24T00:12:29Z"
     },
     {
       "url": "https://seattle.legistar.com/LegislationDetail.aspx?GUID=86F14A6D-9247-4BB5-839E-0A26937BFD3C&ID=8032163",
@@ -6424,9 +6432,9 @@
     {
       "url": "https://thecitizen.com/?p=246504",
       "first_cited_at": "2026-07-15",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://thecitizenchronicle.substack.com/p/southbridge-unanimously-approves",
@@ -8112,6 +8120,14 @@
       "snapshot_at": "2026-07-14T03:17:18Z"
     },
     {
+      "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT548.pdf",
+      "first_cited_at": "2026-11-15",
+      "status": "archived",
+      "checked_at": "2026-12-22",
+      "wayback_url": "https://web.archive.org/web/20261104092221/https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT548.pdf",
+      "snapshot_at": "2026-11-04T09:22:21Z"
+    },
+    {
       "url": "https://www.assemblydems.com/m/newsflash/Home/Detail/13131",
       "first_cited_at": "2026-11-16",
       "status": "pending",
@@ -8395,9 +8411,9 @@
     {
       "url": "https://www.bigcountryhomepage.com/news/ai-boom-hits-abilene-as-new-website-raises-housing-growth-concerns/",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.bigislandvideonews.com/2026/07/08/hawai%CA%BBi-county-council-forwards-data-center-bill-to-planning-commissions/",
@@ -10701,9 +10717,9 @@
     {
       "url": "https://www.golaurens.com/news/sc-counties-enacting-data-center-moratoriums/article_e7888ad9-9d73-56a0-9cc2-ca9263c1b5dd.html",
       "first_cited_at": "2026-07-25",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.golocalarizona.com/blog/andy-biggs-addresses-small-business-priorities-in-go-local-arizona-interview",
@@ -12368,9 +12384,9 @@
     {
       "url": "https://www.longmontleader.com/local-news/broomfield-city-council-unanimously-approves-pause-on-new-data-centers-with-18-month-moratorium-12524652",
       "first_cited_at": "2026-07-27",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.loudoun.gov/5990/Data-Center-Standards-Locations",
@@ -12844,9 +12860,9 @@
     {
       "url": "https://www.msn.com/en-us/news/other/kenilworth-data-center-land-split-approved-despite-public-concerns/gm-GM10CB25DC",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.mt.co.kr/en/tech/2026/09/09/2026090910103788638",
@@ -12882,9 +12898,9 @@
     {
       "url": "https://www.mypanhandle.com/news/local-news/jackson-county/jackson-county-implements-a-full-ban-on-data-centers/",
       "first_cited_at": "2026-06-25",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.mysuncoast.com/2026/10/08/manatee-county-approves-one-year-moratorium-data-centers/",
@@ -12919,9 +12935,9 @@
     {
       "url": "https://www.nbcnews.com/tech/internet/drought-stricken-communities-push-back-against-data-centers-n1271344",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.nbcpalmsprings.com/2026/07/16/indio-city-council-extends-data-center-moratorium-with-planning-commission-already-recommending-a-full-ban",
@@ -13253,6 +13269,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260729073209/https://njleg.state.nj.us/bill-search/2026/S731",
       "snapshot_at": "2026-07-29T07:32:09Z"
+    },
+    {
+      "url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0235.pdf",
+      "first_cited_at": "2026-09-23",
+      "status": "archived",
+      "checked_at": "2026-12-22",
+      "wayback_url": "https://web.archive.org/web/20260717074330/https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0235.PDF",
+      "snapshot_at": "2026-07-17T07:43:30Z"
     },
     {
       "url": "https://www.nmlegis.gov/Sessions/26%20Regular/firs/SB0235.PDF",
@@ -14626,9 +14650,9 @@
     {
       "url": "https://www.shreveportbossieradvocate.com/business/caddo-group-blanchard-violated-laws-data-center-agreement/article_45d925b7-b47f-45d8-b199-e59938d3ab8a.html",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.shreveportbossieradvocate.com/business/staack-and-aws-to-host-first-data-center-meeting-for-caddo-parish/article_7824f681-e203-475e-ab4b-71ab2835a5ad.html",
@@ -15815,16 +15839,16 @@
     {
       "url": "https://www.wcmu.org/local-regional-news/2026-07-14/lansing-passes-6-month-data-center-moratorium",
       "first_cited_at": "2026-07-15",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.wcnc.com/article/tech/science/environment/data-center-concerns-york-county-sc-2-11-2026/275-1d5a7101-2b38-43fe-b5ef-9032464e5f8b",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.wctv.tv/2026/05/15/drought-concerns-fuel-new-debate-over-data-centers-georgia/",
@@ -15923,9 +15947,10 @@
     {
       "url": "https://www.wfae.org/2026-07-21/surry-county-enacts-two-year-data-center-development-moratorium",
       "first_cited_at": "2026-07-27",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260728091212/https://www.wfae.org/2026-07-21/surry-county-enacts-two-year-data-center-development-moratorium",
+      "snapshot_at": "2026-07-28T09:12:12Z"
     },
     {
       "url": "https://www.wfae.org/2026-09-08/charlotte-could-extend-data-center-moratorium",
@@ -15994,9 +16019,9 @@
     {
       "url": "https://www.wfla.com/news/local-news/citrus-county/citrus-county-puts-moratorium-on-ai-data-centers/",
       "first_cited_at": "2026-06-25",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.wfla.com/news/local-news/hernando-county/hernando-county-moves-forward-with-proposed-data-center-moratorium-after-resident-concerns/",
@@ -16403,9 +16428,9 @@
     {
       "url": "https://www.wnep.com/article/news/local/luzerne-county/massive-data-center-buyouts-leave-some-homeowners-worried-about-the-future/523-be21b6d1-dc98-4068-acc6-ba9b3418f97f",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.wnewsj.com/2025/11/19/wilmington-school-board-approves-compensation-agreement-for-potential-amazon-data-center/",
@@ -16601,9 +16626,9 @@
     {
       "url": "https://www.wric.com/news/local-news/chesterfield-county/resident-concerns-google-data-center-plan/",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.wrightcountymn.gov/DocumentCenter/View/37658/Ordinance-26-2-Planning-and-Zoning-Data-Center-Moratorium",
@@ -16759,9 +16784,9 @@
     {
       "url": "https://www.wthr.com/article/news/local/constructions-begins-10-billion-dollar-meta-data-center-campus-leap-district-lebanon-boone-county/531-c85df967-1125-4606-b7cd-2323e7efc019",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.wthr.com/article/news/local/indianapolis-data-center-moratorium-takes-effect-passage-metropolitan-development-commission/531-1517b382-2202-40bb-8fa5-6b1947a6bf4d",
@@ -17259,9 +17284,9 @@
     {
       "url": "https://www.yahoo.com/news/us/articles/mexico-leaders-potential-google-data-004610186.html",
       "first_cited_at": "2026-08-03",
-      "status": "pending",
+      "status": "failed",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "note": "Save failed: ConnectionError."
     },
     {
       "url": "https://www.yahoo.com/news/us/articles/spartanburg-county-council-passes-data-003433994.html",
