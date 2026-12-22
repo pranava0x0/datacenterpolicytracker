@@ -3105,7 +3105,7 @@ class TestTouchTargets:
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
         heights = page.evaluate(
-            """() => [...document.querySelectorAll('#view-ratepayer .acc > summary')]
+            """() => [...document.querySelectorAll('#view-ratepayer .subtab-panel:not([hidden]) .acc > summary')]
                    .map((s) => s.getBoundingClientRect().height)"""
         )
         assert heights, "no accordion summaries found -- extractor broken"
@@ -3219,17 +3219,20 @@ class TestPledgeTargetsAndTabOrder:
         """
         page.goto(base_url + "/#ratepayer")
         page.wait_for_selector("#rp-scorecard .rp-card", timeout=E2E_WAIT)
-        state = page.evaluate(
-            """() => [...document.querySelectorAll('#sections-ratepayer .subtab')]
-                 .map((b) => [b.id, b.getAttribute('aria-selected'), b.tabIndex])"""
+        groups = page.evaluate(
+            """() => [...document.querySelectorAll('#sections-ratepayer [role="tablist"]')]
+                 .map((strip) => [...strip.querySelectorAll('.subtab')]
+                   .map((b) => [b.id, b.getAttribute('aria-selected'), b.tabIndex]))"""
         )
-        assert state, "no sub-tabs found -- extractor broken"
-        for tab_id, selected, tabindex in state:
-            expected = 0 if selected == "true" else -1
-            assert tabindex == expected, (
-                f"{tab_id}: aria-selected={selected} but tabIndex={tabindex}"
-            )
-        assert sum(1 for _, sel, _ in state if sel == "true") == 1
+        assert groups, "no sub-tabs found -- extractor broken"
+        # Pledge and BAAJA, and the Pledge's site cohorts: one strip each.
+        for state in groups:
+            for tab_id, selected, tabindex in state:
+                expected = 0 if selected == "true" else -1
+                assert tabindex == expected, (
+                    f"{tab_id}: aria-selected={selected} but tabIndex={tabindex}"
+                )
+            assert sum(1 for _, sel, _ in state if sel == "true") == 1
 
     def test_tab_order_follows_selection(self, page: Page, base_url: str):
         """The static markup being right isn't enough -- setActiveSubtab has to

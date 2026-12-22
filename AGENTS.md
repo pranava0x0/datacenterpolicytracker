@@ -39,9 +39,10 @@ Those files were moved out of CLAUDE.md and AGENTS.md verbatim on
   when it changes what the reader understands (a promise vs an obligation,
   adoption vs effectiveness, a cohort boundary). "Conference postponed."
   "Source." "No date announced."
-- One primary navigation row of six (owner, 2026-11-30): Overview, Ratepayer
-  protection (renamed from Ratepayer Pledge 2026-12-19, when BAAJA's
-  federal compliance joined it), Government actions, Company actions, Sites,
+- One primary navigation row of six (owner, 2026-11-30): Overview, Pledge
+  and BAAJA (owner, 2026-12-21: one tab, two equal sub-tabs, Ratepayer
+  Pledge and BAAJA, each opening on its own top line; `#ratepayer` and
+  `#baaja`), Government actions, Company actions, Sites,
   International actions.
   Government actions carries its five areas (Moratoriums, Laws and orders,
   Community agreements, Tariffs and rate cases, Elections) plus an All /
@@ -55,7 +56,7 @@ Those files were moved out of CLAUDE.md and AGENTS.md verbatim on
 - No stacked sub-lines. A heading gets no subtitle unless it carries a fact;
   a figure's unit sits beside it ("350 signers"), not on a line of its own;
   stat tiles are number + label, without a breakdown line.
-- Home is a ledger: search, then one top line per tab (Ratepayer protection,
+- Home is a ledger: search, then one top line per tab (Pledge and BAAJA,
   Government actions, Company actions, Sites, International actions), each a
   large tabular figure, a line of supporting figures and, where dated, the
   newest or next item. Government actions leads with moratoriums in force and

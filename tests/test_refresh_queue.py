@@ -369,6 +369,20 @@ def test_federal_units_come_from_the_watch_config() -> None:
             assert dl["what"] and ("days" in dl["plus"]) != ("months" in dl["plus"]), dl
 
 
+def test_every_baaja_authority_is_watched_by_a_federal_unit() -> None:
+    """The unit set follows the law: each body BAAJA's dated actions direct
+    sits in some unit's `covers` (data/federal_watch.json), so adding an action
+    for a new agency fails here until a unit watches it."""
+    watch = rq.load_federal_watch()
+    covered = {a for u in watch["units"].values() for a in u.get("covers", [])}
+    seed = json.loads((ROOT / "data" / "seed" / "policies.json").read_text())["policies"]
+    law = next(p for p in seed if p["id"] == "us-baaja-2026")
+    assert {d["authority"] for d in law["deadlines"]} <= covered
+    for key in ("federal:ceq", "federal:epa", "federal:army-corps", "federal:fws-nmfs", "federal:nrc",
+                "federal:interior", "federal:gao", "federal:ferc", "federal:doe", "federal:eia"):
+        assert key in watch["units"], key
+
+
 def test_federal_deadlines_are_computed_from_enactment() -> None:
     dates = {d["id"]: d["date"] for d in rq.federal_deadlines()}
     assert dates["baaja-ferc-nopr"] == date(2027, 3, 3)       # 90 days after 2026-12-03

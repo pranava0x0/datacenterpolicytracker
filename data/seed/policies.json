@@ -16493,7 +16493,7 @@
       "benefit_themes": [
         "energy",
         "infrastructure",
-        "engagement"
+        "water"
       ],
       "principles": [
         "pay_own_way",
@@ -16502,17 +16502,14 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them, regardless of whether they take the electric service that they request, so that such costs are not borne by other customers, including residential customers",
-        "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
-        "an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site",
-        "treat computational load owners and computational load operators as a separate class of retail electric service",
-        "Subsections (b) and (c) apply to any computational load site that interconnects on or after the date of enactment of this section.",
-        "Any arrangement to serve a computational load site that was approved by a State before the date of enactment of this section shall remain in effect",
-        "the Secretary shall establish a program, to be known as the ``Data Center Community Assistance Program''",
-        "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized",
-        "shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites"
+        "This Act prescribes a procedure by which Federal agencies shall consider and inform the public about the reasonably foreseeable environmental effects of major Federal actions on the human environment of the United States",
+        "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit in effect on or after November 6, 2026",
+        "require each transmission planning region to establish a process for planning for regional transmission facilities in accordance with this section",
+        "a civil action arising under Federal law seeking judicial review of a final agency action granting or denying an authorization shall be barred unless the civil action is filed by the date that is 150 days after the date on which the grant or denial of the authorization is required to be made public",
+        "a Federal right of first refusal is prohibited with respect to a transmission facility selected in a regional or interregional transmission plan for the purposes of cost allocation.",
+        "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator."
       ],
-      "summary": "Federal permitting and energy law whose Division B, Title I adds data-center provisions to the Federal Power Act. Section 2107 directs FERC to revise its 1994 transmission pricing policy for computational load customers and sets a retail floor: the incremental cost of serving a computational load site may not be recovered from other customers, with financial assurances before utilities build for it. The floor applies to sites that interconnect on or after enactment; State-approved arrangements already in place remain in effect. Section 2117 has DOE offer local governments information and assessments of proposed sites without recommending approval or rejection.",
+      "summary": "Federal permitting and energy law in three divisions. Division A amends the National Environmental Policy Act, the Clean Water Act and the Endangered Species Act, limits agencies' power to revoke permits already granted, and changes nuclear licensing hearings. Division B rewrites federal transmission permitting and planning; onshore, geothermal, hydropower and offshore energy permitting; FERC and power marketing administration hiring; and historic preservation review. Its transmission title also sets cost rules for data centers and a DOE information program for communities. Division C is a tax provision. The text sets 53 dated actions for federal bodies and grid operators, due between January 2027 and September 2032.",
       "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
       "source_title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
       "resources": [
@@ -16523,18 +16520,263 @@
       ],
       "deadlines": [
         {
+          "date": "2027-01-02",
+          "title": "Report each agency's categorical exclusions to CEQ",
+          "authority": "Every federal agency",
+          "section": "Sec. 1108",
+          "quote": "Not later than 30 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, each Federal agency shall submit to the Council a notification of all categorical exclusions of the agency"
+        },
+        {
+          "date": "2027-02-01",
+          "title": "Publish data standards for permitting records",
+          "authority": "CEQ",
+          "section": "Sec. 1121",
+          "quote": "Not later than 60 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Chairman, in consultation with the Chief Information Officers Council, the Office of Management and Budget, the Federal Permitting Improvement Steering Council, and each key permitting agency, shall develop, publish, and iteratively update data standards for the collection and curation of authorization data by Federal agencies"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "Compare agency permitting systems with the data standards and file a plan",
+          "authority": "Key permitting agencies",
+          "section": "Sec. 1121",
+          "quote": "The head of each key permitting agency shall-- ``(A) not later than 90 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026-- ``(i) compare existing Federal agency systems for environmental reviews and authorizations under the authority of the agency with the data standards and minimum functional requirements and report findings from such comparison to the Chairman"
+        },
+        {
+          "date": "2027-04-02",
+          "title": "Publish guidance on implementing the data standards",
+          "authority": "CEQ",
+          "section": "Sec. 1121",
+          "quote": "Not later than 120 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Chairman shall publish guidance for how each Federal agency responsible for environmental reviews or authorizations shall implement the following"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Begin implementing the data standards",
+          "authority": "Key permitting agencies",
+          "section": "Sec. 1121",
+          "quote": "not later than 180 days after that date of enactment, begin implementing the data standards published and the minimum functional requirements"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Update agency NEPA rules and procedures to match the amended Act",
+          "authority": "Every federal agency",
+          "section": "Sec. 1103",
+          "quote": "Not later than 180 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, each agency of the Federal Government shall make any changes to the existing regulations, guidance documents, procedures, or policies of the agency that are necessary to implement the intent, purposes, and procedures set forth in this Act"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Pilot shared services for environmental reviews",
+          "authority": "CEQ",
+          "section": "Sec. 1121",
+          "quote": "Not later than 1 year after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Chairman shall oversee piloting of shared services for environmental reviews and authorizations, including the authorization portal under paragraph (2)(B)."
+        },
+        {
+          "date": "2028-12-01",
+          "title": "Build the ePermit unified interagency data system",
+          "authority": "CEQ",
+          "section": "Sec. 1121",
+          "quote": "To the maximum extent practicable, not later than December 1, 2028, the Chairman shall develop and implement the ePermit unified interagency data system under paragraph (2)."
+        },
+        {
+          "date": "2027-08-30",
+          "title": "Propose a rule for States to take on Endangered Species Act consultations",
+          "authority": "Interior",
+          "section": "Sec. 1304",
+          "quote": "Not later than 270 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Secretary shall issue a proposed rule to establish a program that would comply with the requirements of this section"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Establish the Coastal State Fund",
+          "authority": "National Fish and Wildlife Foundation",
+          "section": "Sec. 1308",
+          "quote": "Not later than 1 year after the date of enactment of this Act, subject to the availability of appropriations, the Foundation shall establish and carry out a program, to be known as the ``National Fish and Wildlife Foundation Coastal State Fund'', to award grants to coastal States"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Issue or revise uranium enrichment licensing rules",
+          "authority": "NRC",
+          "section": "Sec. 1502",
+          "quote": "Not later than 180 days after the date of enactment of this Act, the Commission shall issue or revise regulations to carry out this section and the amendments made by this section."
+        },
+        {
+          "date": "2027-08-30",
+          "title": "Propose revised rules on wildfire and prescribed-fire air quality data",
+          "authority": "EPA",
+          "section": "Sec. 1601",
+          "quote": "Not later than 270 days after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Administrator, after consultation with Federal land managers, State air pollution control agencies, State foresters, State fish and wildlife agencies, and Indian tribes, shall publish in the Federal Register any necessary revisions"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Issue guidance on permitting projects on brownfield sites",
+          "authority": "EPA",
+          "section": "Sec. 1602",
+          "quote": "Not later than 1 year after the date of enactment of this Act, the Administrator shall develop guidance to assist Federal agencies in more efficiently issuing Federal authorizations, and conducting environmental reviews for such authorizations, with respect to projects relating to brownfield sites."
+        },
+        {
+          "date": "2028-12-03",
+          "title": "Review or audit brownfields grants and loans",
+          "authority": "EPA Inspector General",
+          "section": "Sec. 1602",
+          "quote": "Not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, and every 2 years thereafter, the Inspector General of the Environmental Protection Agency shall conduct reviews or audits of the use of"
+        },
+        {
+          "date": "2028-12-03",
+          "title": "Report to Congress on the brownfields program",
+          "authority": "EPA Inspector General",
+          "section": "Sec. 1602",
+          "quote": "in subparagraph (D), by striking ``September 30, 2022'' and inserting ``2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, and every 2 years thereafter''"
+        },
+        {
+          "date": "2028-12-03",
+          "title": "Report on a brownfields loan program",
+          "authority": "EPA",
+          "section": "Sec. 1602",
+          "quote": "Not later than 2 years after the date of enactment of this Act, the Administrator shall submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Environment and Public Works of the Senate a report"
+        },
+        {
+          "date": "2028-09-30",
+          "title": "Review brownfields revolving loan funds",
+          "authority": "GAO",
+          "section": "Sec. 1602",
+          "quote": "Not later than September 30, 2028, the Comptroller General of the United States shall submit to Congress a report containing a review of revolving loan funds"
+        },
+        {
+          "date": "2030-09-30",
+          "title": "Report on brownfields funding for covered entities and applicants",
+          "authority": "EPA",
+          "section": "Sec. 1602",
+          "quote": "Not later than September 30, 2030, the Administrator shall submit to Congress a report on"
+        },
+        {
+          "date": "2032-09-30",
+          "title": "Update the brownfields funding report",
+          "authority": "EPA",
+          "section": "Sec. 1602",
+          "quote": "Not later than September 30, 2032, the Administrator shall submit to Congress an update to the report submitted under subparagraph (A)."
+        },
+        {
+          "date": "2028-06-03",
+          "title": "Issue rules to carry out transmission permitting coordination",
+          "authority": "Lead agency (FERC, Interior or DOE)",
+          "section": "Sec. 2101",
+          "quote": "in subparagraph (A), by striking ``18 months after the date of enactment of this section'' and inserting ``18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026''"
+        },
+        {
+          "date": "2028-06-03",
+          "title": "Sign a memorandum of understanding on coordinated transmission permitting",
+          "authority": "Lead agency and permitting agencies",
+          "section": "Sec. 2101",
+          "quote": "in subparagraph (B)(i), by striking ``1 year after the date of enactment of this section'' and inserting ``18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026''"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Study transmission capacity constraints and congestion",
+          "authority": "DOE",
+          "section": "Sec. 2103",
+          "quote": "Not later than 1 year after the date of enactment of this section and every 3 years thereafter, the Secretary of Energy (referred to in this section as the `Secretary'), in consultation with affected States and Indian Tribes, shall conduct a study of electric transmission capacity constraints and congestion."
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Issue a rule on regional and interregional transmission planning",
+          "authority": "FERC",
+          "section": "Sec. 2103",
+          "quote": "Not later than 180 days after the date of enactment of this section, the Commission shall, consistent with the requirements of this section, by rule"
+        },
+        {
+          "date": "2028-12-03",
+          "title": "Submit regional transmission planning processes",
+          "authority": "Transmission planning regions",
+          "section": "Sec. 2103",
+          "quote": "submitted to the Commission not later than 2 years after the date of enactment of this section"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Set procedures for State commissions to refer local transmission planning",
+          "authority": "FERC",
+          "section": "Sec. 2104",
+          "quote": "Not later than 1 year after the date of enactment of this section, the Commission shall, by rule, establish procedures by which 1 or more State commissions may refer a public utility over which those State commissions have jurisdiction to the Commission for an investigation"
+        },
+        {
+          "date": "2028-06-03",
+          "title": "Issue a rule for consolidated interconnection and regional transmission planning",
+          "authority": "FERC",
+          "section": "Sec. 2106",
+          "quote": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission (referred to in this section as the `Commission') shall issue a rule"
+        },
+        {
+          "date": "2028-12-03",
+          "title": "File consolidated planning processes with FERC",
+          "authority": "Transmission Organizations",
+          "section": "Sec. 2106",
+          "quote": "filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "Revise the 1994 transmission pricing policy and propose a rule",
+          "authority": "FERC",
+          "section": "Sec. 2107",
+          "quote": "Not later than 90 days after the date of enactment of this Act, the Commission shall-- (i) revise the 1994 transmission pricing policy statement"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "File market rules for behind-the-meter energy systems",
+          "authority": "Transmission Organizations",
+          "section": "Sec. 2108",
+          "quote": "Not later than 180 days after the date of enactment of this section, each Transmission Organization that administers a wholesale market subject to the jurisdiction of the Commission shall file with the Commission proposed rates, terms, and conditions of service that comply with the requirements of this section."
+        },
+        {
+          "date": "2027-06-01",
+          "title": "File settlement and metering rules that prevent double compensation",
+          "authority": "Transmission Organizations",
+          "section": "Sec. 2108",
+          "quote": "Not later than 180 days after the date of enactment of this section, each Transmission Organization shall file with the Commission under section 205 revisions to its tariff establishing settlement, metering, and telemetry protocols"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Run a program on streamlined permitting for distributed energy systems",
+          "authority": "DOE",
+          "section": "Sec. 2108",
+          "quote": "Not later than 180 days after the date of enactment of this Act, the Secretary, in consultation with trade associations and other entities representing distributed energy system installers"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Issue an order or rule on grid-enhancing technologies",
+          "authority": "FERC",
+          "section": "Sec. 2109",
+          "quote": "Not later than 1 year after the date of enactment of this section, the Commission shall issue an order or rule to implement this section."
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Start a rulemaking on computing tools in interconnection queues",
+          "authority": "FERC",
+          "section": "Sec. 2110",
+          "quote": "Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Issue a rule or order on grid data access",
+          "authority": "FERC",
+          "section": "Sec. 2111",
+          "quote": "The Commission shall issue at least 1 rule or order described in paragraph (1) not later than 1 year after the date of enactment of this section."
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Publish a reference specification for automated grid studies",
+          "authority": "FERC and DOE",
+          "section": "Sec. 2111",
+          "quote": "Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission and the Secretary of Energy"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Develop initial compensation plans for power marketing administrations",
+          "authority": "Power marketing administrations",
+          "section": "Sec. 2112",
+          "quote": "Not later than 1 year after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, each Administrator shall, in consultation with the Director of the Office of Personnel Management"
+        },
+        {
           "date": "2027-01-01",
           "title": "Revise Form EIA-861 to report computational load sites separately",
           "authority": "EIA",
           "section": "Sec. 2114",
           "quote": "Not later than 90 days before the first April 1 after the date of enactment of this Act, the Administrator of the Energy Information Administration shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites."
-        },
-        {
-          "date": "2027-03-03",
-          "title": "Revise the 1994 transmission pricing policy and propose a rule on computational load rates",
-          "authority": "FERC",
-          "section": "Sec. 2107",
-          "quote": "Not later than 90 days after the date of enactment of this Act, the Commission shall-- (i) revise the 1994 transmission pricing policy statement"
         },
         {
           "date": "2027-06-01",
@@ -16551,28 +16793,147 @@
           "quote": "Not later than 180 days after the date of enactment of this Act, the Secretary shall develop a Data Center Community Toolkit"
         },
         {
-          "date": "2027-12-03",
-          "title": "Start a rulemaking on AI and automation in interconnection queues",
-          "authority": "FERC",
-          "section": "Sec. 2110",
-          "quote": "Not later than 1 year after the date of enactment of this Act, the Federal Energy Regulatory Commission shall initiate a rulemaking"
-        },
-        {
-          "date": "2028-06-03",
-          "title": "Issue a rule for consolidated interconnection and regional transmission planning",
-          "authority": "FERC",
-          "section": "Sec. 2106",
-          "quote": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission (referred to in this section as the `Commission') shall issue a rule"
+          "date": "2027-06-01",
+          "title": "Adopt categorical exclusions for low-disturbance renewable energy work",
+          "authority": "Interior and Agriculture",
+          "section": "Sec. 2213",
+          "quote": "Not later than 180 days after the date of enactment of this Act, to facilitate timely permitting of eligible projects, the Secretary of the Interior and the Secretary of Agriculture shall each develop or adopt 1 or more categorical exclusions"
         },
         {
           "date": "2028-12-03",
-          "title": "File consolidated planning processes with FERC",
-          "authority": "Transmission Organizations",
-          "section": "Sec. 2106",
-          "quote": "filed with the Commission not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026"
+          "title": "Issue renewable energy project review standards",
+          "authority": "BLM",
+          "section": "Sec. 2213",
+          "quote": "Not later than 2 years after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, for the purpose of encouraging standardized reviews and facilitating the permitting of eligible projects, the National Renewable Energy Coordination Office of the Bureau of Land Management shall promulgate renewable energy project review standards"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Adopt categorical exclusions for electric grid projects",
+          "authority": "Interior and Agriculture",
+          "section": "Sec. 2214",
+          "quote": "Not later than 180 days after the date of enactment of this Act, to facilitate timely permitting, the Secretary of the Interior and the Secretary of Agriculture shall each develop or adopt 1 or more categorical exclusions"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Develop a categorical exclusion for geothermal test projects",
+          "authority": "Interior or Agriculture",
+          "section": "Sec. 2221",
+          "quote": "Not later than 1 year after the date of enactment of this section, the Secretary concerned shall develop a categorical exclusion for geothermal observation test projects."
+        },
+        {
+          "date": "2027-02-01",
+          "title": "Appoint a Geothermal Ombudsman",
+          "authority": "Interior",
+          "section": "Sec. 2224",
+          "quote": "Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall appoint from within the Bureau an individual to serve as Geothermal Ombudsman."
+        },
+        {
+          "date": "2027-02-01",
+          "title": "Establish the Geothermal Permitting Task Force",
+          "authority": "Interior",
+          "section": "Sec. 2224",
+          "quote": "Not later than 60 days after the date of enactment of this Act, the Secretary of the Interior shall establish within the Bureau a task force, to be known as the ``Geothermal Permitting Task Force''."
+        },
+        {
+          "date": "2031-12-03",
+          "title": "Report on geothermal cost recovery",
+          "authority": "Interior",
+          "section": "Sec. 2227",
+          "quote": "Not later than 5 years after the date of enactment of this Act, the Secretary of the Interior, in consultation with representatives of the geothermal industry and other stakeholders, shall submit"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Identify standard procedures for geothermal leasing and permitting",
+          "authority": "Interior",
+          "section": "Sec. 2228",
+          "quote": "Not later than 1 year after the date of enactment of this Act, the Secretary of the Interior, in consultation with other relevant Federal agencies, shall identify standard procedures and guidelines for efficient and environmentally responsible geothermal leasing and permitting"
+        },
+        {
+          "date": "2027-08-30",
+          "title": "Report on market barriers to hydropower",
+          "authority": "FERC",
+          "section": "Sec. 2231",
+          "quote": "Not later than 270 days after the date of enactment of this Act, the Commission, in consultation with the Secretary of Energy, shall submit to the Committee on Energy and Natural Resources of the Senate and the Committee on Energy and Commerce of the House of Representatives a report"
+        },
+        {
+          "date": "2027-03-03",
+          "title": "Propose a rule on hydropower maintenance and alterations",
+          "authority": "FERC",
+          "section": "Sec. 2233",
+          "quote": "Not later than 90 days after the date of enactment of this Act, the Federal Energy Regulatory Commission shall issue a notice of proposed rulemaking"
+        },
+        {
+          "date": "2027-06-01",
+          "title": "Issue rules for micro hydrokinetic energy projects",
+          "authority": "FERC",
+          "section": "Sec. 2234",
+          "quote": "Not later than 180 days after the date of enactment of this section, the Commission shall promulgate regulations to implement this section"
+        },
+        {
+          "date": "2027-12-03",
+          "title": "Develop and implement a FERC staff compensation plan",
+          "authority": "FERC",
+          "section": "Sec. 2241",
+          "quote": "Not later than 1 year after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Chairman shall develop and implement the initial compensation plan under subparagraph (A)."
+        },
+        {
+          "date": "2028-12-03",
+          "title": "Identify preferred offshore transmission routes",
+          "authority": "Interior and DOE",
+          "section": "Sec. 2252",
+          "quote": "Not later than 2 years after the date of enactment of this Act, the Secretary and the Secretary of Energy"
+        },
+        {
+          "date": "2028-12-03",
+          "title": "Issue a final rule on offshore transmission authorizations",
+          "authority": "Interior",
+          "section": "Sec. 2252",
+          "quote": "Not later than 2 years after the date of enactment of this Act, the Secretary, in coordination with other relevant Federal agencies, shall issue, pursuant to section 5 of the Outer Continental Shelf Lands Act (43 U.S.C. 1334), a final rule relating to Federal authorizations for offshore transmission facilities."
         }
       ],
       "duties": [
+        {
+          "who": "Plaintiffs",
+          "title": "Bar NEPA lawsuits filed more than 150 days after the decision",
+          "section": "Sec. 1110",
+          "quote": "a claim shall be barred unless the claim-- ``(1) is filed not later than 150 days after the date on which"
+        },
+        {
+          "who": "EPA and States",
+          "title": "Allow Clean Water Act discharge permit terms of up to 10 years, from 5",
+          "section": "Sec. 1203",
+          "quote": "Section 402(b)(1)(B) of the Federal Water Pollution Control Act (33 U.S.C. 1342(b)(1)(B)) is amended by striking ``five years'' and inserting ``10 years''."
+        },
+        {
+          "who": "State certifying authorities",
+          "title": "Treat a water quality certification as complete from Dec. 31, 2027, unless a State sets its own rules",
+          "section": "Sec. 1202",
+          "quote": "Beginning on or after December 31, 2027, if a certifying authority fails to promulgate regulations under subclause (I), a certification application to that certifying authority shall be considered complete"
+        },
+        {
+          "who": "Plaintiffs",
+          "title": "Bar lawsuits against State Section 404 permit programs after 150 days",
+          "section": "Sec. 1205",
+          "quote": "shall be filed not later than the date that is 150 days after the date on which the approval was issued"
+        },
+        {
+          "who": "Interior and Commerce",
+          "title": "Shorten the initial Endangered Species Act consultation period from 90 days to 60",
+          "section": "Sec. 1302",
+          "quote": "in subparagraph (A), by striking ``90-day'' and inserting ``60-day''"
+        },
+        {
+          "who": "Federal agencies",
+          "title": "Do not revoke or reopen a non-federal project's permits, except in listed cases",
+          "section": "Sec. 1401",
+          "quote": "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit in effect on or after November 6, 2026"
+        },
+        {
+          "who": "Public utilities",
+          "title": "No federal right of first refusal for regionally planned transmission",
+          "section": "Sec. 2105",
+          "quote": "a Federal right of first refusal is prohibited with respect to a transmission facility selected in a regional or interregional transmission plan for the purposes of cost allocation."
+        },
         {
           "who": "Electric utilities",
           "title": "Require financial assurances before building to serve a data center",
@@ -16586,46 +16947,40 @@
           "quote": "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator."
         },
         {
-          "who": "Utilities and States",
-          "title": "Keep recovering costs if a data center leaves early",
-          "section": "Sec. 2107, FPA sec. 229(b)(3)",
-          "quote": "A rate, charge, or agreement for service to a computational load site shall be designed to recover from the computational load owner or computational load operator the full retail incremental cost of the electric utility, and such recovery shall continue notwithstanding the termination by the computational load owner or computational load operator of a contract or other agreement pertaining to the sale of electric energy"
-        },
-        {
           "who": "FERC",
           "title": "Issue the final transmission pricing rule a year after the proposal",
           "section": "Sec. 2107(a)(3)(B)",
           "quote": "Not later than 1 year after the date on which the notice of proposed rulemaking described in subparagraph (A)(ii) is issued, the Commission shall issue a final rule"
         },
         {
-          "who": "FERC",
-          "title": "Revisit interconnection-queue computing practices every four years",
-          "section": "Sec. 2110(b)",
-          "quote": "The Federal Energy Regulatory Commission shall initiate and finalize a rulemaking pursuant to subsection (a) not less frequently than once every 4 years"
+          "who": "Transmission Organizations",
+          "title": "Open wholesale markets to behind-the-meter energy aggregations from June 3, 2028",
+          "section": "Sec. 2108, FPA sec. 230(b)",
+          "quote": "Effective on the date that is 18 months after the date of enactment of this section, it shall not be just and reasonable within the meaning of sections 205 and 206 for any Transmission Organization to maintain rates, terms, or conditions of service that"
+        },
+        {
+          "who": "Plaintiffs",
+          "title": "Bar lawsuits over energy and mineral authorizations after 150 days",
+          "section": "Sec. 2201",
+          "quote": "a civil action arising under Federal law seeking judicial review of a final agency action granting or denying an authorization shall be barred unless the civil action is filed by the date that is 150 days after the date on which the grant or denial of the authorization is required to be made public"
+        },
+        {
+          "who": "Interior",
+          "title": "Tell a geothermal drilling permit applicant within 30 days whether the application is complete",
+          "section": "Sec. 2223",
+          "quote": "Not later than 30 days after the date on which the Secretary receives an application for any geothermal drilling permit, the Secretary shall"
         },
         {
           "who": "DOE",
-          "title": "Stay neutral on whether any site should be approved",
-          "section": "Sec. 2117(e)",
-          "quote": "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized"
+          "title": "Announce changes to nuclear facility directives within 72 hours",
+          "section": "Sec. 2261",
+          "quote": "Not later than 72 hours after altering a directive or safety standard relating to covered DOE nuclear facilities, the Secretary of Energy shall post, on a publicly accessible website of the Department of Energy, an announcement regarding such alteration."
         }
       ],
-      "pledge_counterparts": [
-        {
-          "principle": "delivery_infra",
-          "section": "Sec. 2107(a)(1)(A)",
-          "quote": "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them"
-        },
-        {
-          "principle": "separate_rate",
-          "section": "Sec. 2107, FPA sec. 229(b)(3)",
-          "quote": "such recovery shall continue notwithstanding the termination by the computational load owner or computational load operator of a contract or other agreement pertaining to the sale of electric energy, or the cessation by the computational load owner or computational load operator of the purchase of electric energy"
-        }
-      ],
-      "captured_at": "2026-12-18",
+      "captured_at": "2026-12-21",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them, regardless of whether they take the electric service that they request, so that such costs are not borne by other customers, including residential customers",
+          "value": "This Act prescribes a procedure by which Federal agencies shall consider and inform the public about the reasonably foreseeable environmental effects of major Federal actions on the human environment of the United States",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -16635,18 +16990,106 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-12-18",
+          "checked_at": "2026-12-21",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
               "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "it is the policy of the United States that computational load owners and computational load operators bear the full cost of any electric service that they require and the full cost of any infrastructure built to serve them, regardless of whether they take the electric service that they request, so that such costs are not borne by other customers, including residential customers",
+              "quote": "This Act prescribes a procedure by which Federal agencies shall consider and inform the public about the reasonably foreseeable environmental effects of major Federal actions on the human environment of the United States",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
+          "value": "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit in effect on or after November 6, 2026",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-21",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit in effect on or after November 6, 2026",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "require each transmission planning region to establish a process for planning for regional transmission facilities in accordance with this section",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-21",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "require each transmission planning region to establish a process for planning for regional transmission facilities in accordance with this section",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "a civil action arising under Federal law seeking judicial review of a final agency action granting or denying an authorization shall be barred unless the civil action is filed by the date that is 150 days after the date on which the grant or denial of the authorization is required to be made public",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-21",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "a civil action arising under Federal law seeking judicial review of a final agency action granting or denying an authorization shall be barred unless the civil action is filed by the date that is 150 days after the date on which the grant or denial of the authorization is required to be made public",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[4]": {
+          "value": "a Federal right of first refusal is prohibited with respect to a transmission facility selected in a regional or interregional transmission plan for the purposes of cost allocation.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-21",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
+              "quote": "a Federal right of first refusal is prohibited with respect to a transmission facility selected in a regional or interregional transmission plan for the purposes of cost allocation.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[5]": {
           "value": "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.",
           "status": "unverified",
           "basis": "text_match",
@@ -16657,7 +17100,7 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-12-18",
+          "checked_at": "2026-12-21",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
@@ -16667,162 +17110,485 @@
               "published_at": null
             }
           ]
-        },
-        "key_terms[2]": {
-          "value": "an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
+        }
+      },
+      "parts": [
+        {
+          "division": "A",
+          "title": "Title I",
+          "heading": "National Environmental Policy Act of 1969",
+          "section": "Sec. 1101",
+          "quote": "This Act prescribes a procedure by which Federal agencies shall consider and inform the public about the reasonably foreseeable environmental effects of major Federal actions on the human environment of the United States",
+          "sections": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "an electric utility shall require the computational load owner or computational load operator to provide reasonable financial assurances or contributions sufficient to cover the expected cost of, or upgrade to, the computational load site",
-              "published_at": null
+              "number": "1101",
+              "heading": "Purposes; procedure; savings provision."
+            },
+            {
+              "number": "1102",
+              "heading": "Definitions."
+            },
+            {
+              "number": "1103",
+              "heading": "Implementing procedures."
+            },
+            {
+              "number": "1104",
+              "heading": "Cooperation of agencies; reports; availability of information; recommendations; international and national coordination of efforts."
+            },
+            {
+              "number": "1105",
+              "heading": "Procedure for determination of level of review."
+            },
+            {
+              "number": "1106",
+              "heading": "Timely and unified Federal reviews."
+            },
+            {
+              "number": "1107",
+              "heading": "Programmatic environmental document."
+            },
+            {
+              "number": "1108",
+              "heading": "Use of categorical exclusions by other agencies."
+            },
+            {
+              "number": "1109",
+              "heading": "Applications for authorizations."
+            },
+            {
+              "number": "1110",
+              "heading": "Judicial review."
+            },
+            {
+              "number": "1121",
+              "heading": "Council on Environmental Quality."
+            },
+            {
+              "number": "1131",
+              "heading": "Definitions."
+            },
+            {
+              "number": "1132",
+              "heading": "Environmental Review and Permitting Tracker."
+            },
+            {
+              "number": "1133",
+              "heading": "Permitting Improvement Fund."
+            },
+            {
+              "number": "1134",
+              "heading": "Limitation on claims for FAST-41 covered projects."
             }
           ]
         },
-        "key_terms[3]": {
-          "value": "treat computational load owners and computational load operators as a separate class of retail electric service",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
+        {
+          "division": "A",
+          "title": "Title II",
+          "heading": "Clean Water Act",
+          "section": "Sec. 1202",
+          "quote": "If a certifying authority grants a certification application or if a certifying authority waives the certification requirement for a certification application, the agency with jurisdiction over the Federal license or permit for which the certification application was made shall consider water quality requirements satisfied",
+          "sections": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "treat computational load owners and computational load operators as a separate class of retail electric service",
-              "published_at": null
+              "number": "1201",
+              "heading": "Water quality criteria."
+            },
+            {
+              "number": "1202",
+              "heading": "Clean Water Act permitting and State certification."
+            },
+            {
+              "number": "1203",
+              "heading": "Permit term for NPDES permits."
+            },
+            {
+              "number": "1204",
+              "heading": "Permits for dredged or fill material."
+            },
+            {
+              "number": "1205",
+              "heading": "Judicial review timeline clarity."
             }
           ]
         },
-        "key_terms[4]": {
-          "value": "Subsections (b) and (c) apply to any computational load site that interconnects on or after the date of enactment of this section.",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
+        {
+          "division": "A",
+          "title": "Title III",
+          "heading": "Endangered Species Act of 1973",
+          "section": "Sec. 1304",
+          "quote": "the Secretary shall carry out a program under which the Secretary may assign the consultation responsibilities of the Secretary described in paragraph (4)(A) to States.",
+          "sections": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "Subsections (b) and (c) apply to any computational load site that interconnects on or after the date of enactment of this section.",
-              "published_at": null
+              "number": "1301",
+              "heading": "Definitions."
+            },
+            {
+              "number": "1302",
+              "heading": "Timeline for Section 7 consultations."
+            },
+            {
+              "number": "1303",
+              "heading": "Projects in the operational right-of-way."
+            },
+            {
+              "number": "1304",
+              "heading": "State assumption of consultation responsibilities."
+            },
+            {
+              "number": "1305",
+              "heading": "Judicial review."
+            },
+            {
+              "number": "1306",
+              "heading": "Listing determinations."
+            },
+            {
+              "number": "1307",
+              "heading": "Authorization of appropriations."
+            },
+            {
+              "number": "1308",
+              "heading": "National Fish and Wildlife Foundation Coastal State Fund."
+            },
+            {
+              "number": "1309",
+              "heading": "State wildlife action plans."
             }
           ]
         },
-        "key_terms[5]": {
-          "value": "Any arrangement to serve a computational load site that was approved by a State before the date of enactment of this section shall remain in effect",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
+        {
+          "division": "A",
+          "title": "Title IV",
+          "heading": "Project certainty",
+          "section": "Sec. 1401",
+          "quote": "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit in effect on or after November 6, 2026",
+          "sections": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "Any arrangement to serve a computational load site that was approved by a State before the date of enactment of this section shall remain in effect",
-              "published_at": null
+              "number": "1401",
+              "heading": "Maintaining Federal authorizations or permits for projects with non-Federal sponsors."
+            },
+            {
+              "number": "1402",
+              "heading": "Ensuring fairness for specific types of covered projects."
+            },
+            {
+              "number": "1403",
+              "heading": "Avoiding unreasonable delays in permitting."
             }
           ]
         },
-        "key_terms[6]": {
-          "value": "the Secretary shall establish a program, to be known as the ``Data Center Community Assistance Program''",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
+        {
+          "division": "A",
+          "title": "Title V",
+          "heading": "Nuclear energy licensing",
+          "section": "Sec. 1501",
+          "quote": "The Commission may, in the absence of a request for a hearing by any person whose interest may be affected, issue a construction permit, an operating license, a combined construction permit and operating license",
+          "sections": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "the Secretary shall establish a program, to be known as the ``Data Center Community Assistance Program''",
-              "published_at": null
+              "number": "1501",
+              "heading": "Updating Hearing Procedures."
+            },
+            {
+              "number": "1502",
+              "heading": "Licensing of uranium enrichment facilities."
+            },
+            {
+              "number": "1503",
+              "heading": "Applicability of deadlines to certain nuclear facilities."
+            },
+            {
+              "number": "1504",
+              "heading": "Compensation authority for career appointees."
             }
           ]
         },
-        "key_terms[7]": {
-          "value": "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
+        {
+          "division": "A",
+          "title": "Title VI",
+          "heading": "Other environmental matters",
+          "section": "Sec. 1602",
+          "quote": "the Administrator shall develop guidance to assist Federal agencies in more efficiently issuing Federal authorizations, and conducting environmental reviews for such authorizations, with respect to projects relating to brownfield sites.",
+          "sections": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "shall not make any recommendation to a State, local, or Tribal government regarding whether any particular computational load site should be approved, rejected, permitted, or otherwise authorized",
-              "published_at": null
+              "number": "1601",
+              "heading": "Wildfire emissions prevention."
+            },
+            {
+              "number": "1602",
+              "heading": "Brownfields revitalization."
             }
           ]
         },
-        "key_terms[8]": {
-          "value": "shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites",
-          "status": "unverified",
-          "basis": "text_match",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-12-18",
-          "limitation": "The words match the source text. Scope and meaning have not been checked.",
-          "sources": [
+        {
+          "division": "B",
+          "title": "Title I",
+          "heading": "Electric transmission",
+          "section": "Sec. 2103",
+          "quote": "require each transmission planning region to establish a process for planning for regional transmission facilities in accordance with this section",
+          "sections": [
             {
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
-              "title": "GovInfo — H.R. 2347 Enrolled Bill (ENR), Bipartisan American Affordability and Jobs Act of 2026",
-              "quote": "shall revise Form 861 (or any successor form) of the Energy Information Administration to separately include information from computational load sites",
-              "published_at": null
+              "number": "2101",
+              "heading": "Transmission permitting."
+            },
+            {
+              "number": "2102",
+              "heading": "Reconductoring and other activities in existing rights-of-way."
+            },
+            {
+              "number": "2103",
+              "heading": "Transmission planning."
+            },
+            {
+              "number": "2104",
+              "heading": "Improvements relating to local transmission planning and development."
+            },
+            {
+              "number": "2105",
+              "heading": "Prohibition of right of first refusal."
+            },
+            {
+              "number": "2106",
+              "heading": "Consolidated planning process."
+            },
+            {
+              "number": "2107",
+              "heading": "Ratepayer protection."
+            },
+            {
+              "number": "2108",
+              "heading": "Dispatchable energy systems market access."
+            },
+            {
+              "number": "2109",
+              "heading": "Grid-enhancing advanced transmission technologies."
+            },
+            {
+              "number": "2110",
+              "heading": "Expediting generator interconnection queues."
+            },
+            {
+              "number": "2111",
+              "heading": "Grid data access."
+            },
+            {
+              "number": "2112",
+              "heading": "Power marketing administrations."
+            },
+            {
+              "number": "2113",
+              "heading": "FERC fee assessments."
+            },
+            {
+              "number": "2114",
+              "heading": "Collection of data on computational load entities."
+            },
+            {
+              "number": "2115",
+              "heading": "De novo review of civil penalties under the Natural Gas Act."
+            },
+            {
+              "number": "2116",
+              "heading": "Transmission Organization governance."
+            },
+            {
+              "number": "2117",
+              "heading": "Data Center Community Assistance Program."
+            },
+            {
+              "number": "2118",
+              "heading": "Conforming amendments; savings provision."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title II, Subtitle A",
+          "heading": "Accelerating claims",
+          "section": "Sec. 2201",
+          "quote": "a civil action arising under Federal law seeking judicial review of a final agency action granting or denying an authorization shall be barred unless the civil action is filed by the date that is 150 days after the date on which the grant or denial of the authorization is required to be made public",
+          "sections": [
+            {
+              "number": "2201",
+              "heading": "Accelerating claims."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title II, Subtitle B",
+          "heading": "Federal onshore energy leasing and permitting",
+          "section": "Sec. 2211",
+          "quote": "the Secretary of the Interior shall not require a permit to drill for an oil and gas lease under the Mineral Leasing Act (30 U.S.C. 181 et seq.) for an action occurring within an oil and gas drilling or spacing unit",
+          "sections": [
+            {
+              "number": "2211",
+              "heading": "Permitting compliance on non-Federal land."
+            },
+            {
+              "number": "2212",
+              "heading": "Modification of Tribal leases and rights-of-way across Indian land."
+            },
+            {
+              "number": "2213",
+              "heading": "Accelerating renewable energy permitting."
+            },
+            {
+              "number": "2214",
+              "heading": "Electric grid projects."
+            },
+            {
+              "number": "2215",
+              "heading": "Hardrock mining mill sites."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title II, Subtitle C",
+          "heading": "Geothermal leasing and permitting",
+          "section": "Sec. 2223",
+          "quote": "If a lease sale under paragraph (1) for a year is cancelled or delayed, the Secretary shall conduct a replacement sale during the same year.",
+          "sections": [
+            {
+              "number": "2221",
+              "heading": "Geothermal observation test projects."
+            },
+            {
+              "number": "2222",
+              "heading": "Geothermal royalties."
+            },
+            {
+              "number": "2223",
+              "heading": "Geothermal leasing reform."
+            },
+            {
+              "number": "2224",
+              "heading": "Geothermal Ombudsman and Permitting Task Force."
+            },
+            {
+              "number": "2225",
+              "heading": "No Federal permit required for geothermal activities on certain land."
+            },
+            {
+              "number": "2226",
+              "heading": "Effect of pending civil actions on processing applications relating to geothermal leasing."
+            },
+            {
+              "number": "2227",
+              "heading": "Cost recovery from geothermal leasing, permitting, and inspections."
+            },
+            {
+              "number": "2228",
+              "heading": "Publication of Gold Book for geothermal operations on Federal land."
+            },
+            {
+              "number": "2229",
+              "heading": "NEPA review."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title II, Subtitle D",
+          "heading": "Hydropower",
+          "section": "Sec. 2231",
+          "quote": "describing any market barriers to the development and proper compensation of conventional, storage, conduit, and emerging hydropower technologies",
+          "sections": [
+            {
+              "number": "2231",
+              "heading": "Identifying and removing market barriers to hydropower."
+            },
+            {
+              "number": "2232",
+              "heading": "Certain conditions on issuance of licenses."
+            },
+            {
+              "number": "2233",
+              "heading": "Hydropower maintenance and temporary adjustments."
+            },
+            {
+              "number": "2234",
+              "heading": "Micro hydrokinetic energy projects."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title II, Subtitle E",
+          "heading": "Hiring and retention",
+          "section": "Sec. 2241",
+          "quote": "shall develop, implement, and, as appropriate, update based on the results of an annual review under paragraph (4), a compensation plan that specifies and fixes the compensation",
+          "sections": [
+            {
+              "number": "2241",
+              "heading": "Federal Energy Regulatory Commission staffing."
+            },
+            {
+              "number": "2242",
+              "heading": "Federal Energy Regulatory Commission personnel safety."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title II, Subtitle F",
+          "heading": "Offshore energy",
+          "section": "Sec. 2251",
+          "quote": "may grant rights-of-way on the outer Continental Shelf within units of the National Marine Sanctuary System for the transmission of electricity.",
+          "sections": [
+            {
+              "number": "2251",
+              "heading": "Offshore energy."
+            },
+            {
+              "number": "2252",
+              "heading": "Offshore energy transmission."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title II, Subtitle G",
+          "heading": "Department of Energy Nuclear Transparency Act",
+          "section": "Sec. 2261",
+          "quote": "Not later than 72 hours after altering a directive or safety standard relating to covered DOE nuclear facilities, the Secretary of Energy shall post, on a publicly accessible website of the Department of Energy, an announcement regarding such alteration.",
+          "sections": [
+            {
+              "number": "2261",
+              "heading": "Public announcement requirements for Department of Energy actions relating to certain nuclear facilities."
+            }
+          ]
+        },
+        {
+          "division": "B",
+          "title": "Title III",
+          "heading": "Historic preservation",
+          "section": "Sec. 2301",
+          "quote": "A State program shall not be considered consistent with this division under paragraph (1) if the applicable State Historic Preservation Officer does not regularly comply with timelines for consultation, complete consultation expeditiously, or meet required metrics under this division.",
+          "sections": [
+            {
+              "number": "2301",
+              "heading": "Historic preservation."
+            },
+            {
+              "number": "2302",
+              "heading": "Funding for the Historic Preservation Fund; grants for Tribal Historic Preservation officers; additional funding."
+            }
+          ]
+        },
+        {
+          "division": "C",
+          "heading": "Survivor Justice Tax Prevention Act",
+          "section": "Sec. 3001",
+          "quote": "any sexual act (as defined in paragraph (2) of section 2246 of title 18, United States Code, as in effect on the date of the enactment of this subparagraph) or sexual contact",
+          "sections": [
+            {
+              "number": "3001",
+              "heading": "Exclusion from gross income of any damages, other than punitive damages, received on account of sexual acts or sexual contact."
             }
           ]
         }
-      }
+      ]
     },
     {
       "id": "us-eo-federal-permitting-data-centers-2025",

@@ -734,3 +734,26 @@ budget 2. No budget raised. One e2e run measured `home_latest` and
 `home_coming_up` at 2 swipes on desktop (budget 1); the full rerun passed,
 and element positions at 1366×900 are identical with main's app.js and
 home.json, so the change doesn't move them. Watch for flakiness there.
+
+## 2026-12-21 — Pledge and BAAJA (BAAJA as a sub-tab)
+
+The tab is "Pledge and BAAJA", with sub-tabs Ratepayer Pledge and BAAJA
+(`#ratepayer`, `#baaja`); the collapsed Federal compliance band is gone.
+Home's top line for it leads with the signer count, supports it with "0 of
+53 BAAJA required actions taken" and names the next BAAJA action (a button
+that opens the sub-tab, where the roster date used to sit).
+
+Interaction cost, default context, mobile / tablet / desktop (before on
+main 3218e25, after):
+
+- `federal_compliance` ("which actions does BAAJA require"): 2 / 2 / 2 → 1 / 1 / 1;
+  budget lowered 2 → 1 on every device.
+- `baaja_next_action` ("next required action, and who"): new; 0 / 0 / 0
+  (the answer is on Home); budget 0.
+- Every other task, including `pledge_signatory`, `pledge_site_score`,
+  `state_panel` and `topline_pledge`: unchanged. No budget raised.
+
+An earlier draft put a link row ("Ratepayer Pledge", "BAAJA") under the
+Pledge row on Home; it pushed Latest and Coming up down one swipe on desktop
+(`home_latest`, `home_coming_up`, `latest_item_record` 1/1/2 → 2/2/3), so it
+was dropped for the next-action button.

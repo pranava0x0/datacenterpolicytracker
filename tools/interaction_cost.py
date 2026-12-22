@@ -105,7 +105,7 @@ class Task:
 # each reason, not only to individual selectors.
 JOURNEYS: dict[str, str] = {
     "briefing": "What is happening overall, and what changed?",
-    "pledge": "Who signed the ratepayer pledge, and is it showing up at sites?",
+    "pledge": "Who signed the ratepayer pledge, is it showing up at sites, and what does BAAJA require?",
     "moratoriums": "Where are moratoriums in force, and what did they do?",
     "benefits": "What have communities won in benefit agreements?",
     "power": "What are regulators deciding about who pays for power?",
@@ -129,12 +129,13 @@ TASKS: list[Task] = [
          [("see", '[data-latest-for="tariffs"] .ledger-ref')], "power"),
     Task("topline_policy", "How many laws and orders are in effect?",
          [("see", '[data-line-for="government"]')], "policy"),
-    # Federal compliance (2026-12-19): BAAJA's required actions, a section
-    # of the Ratepayer protection tab (owner's pick).
+    # BAAJA (2026-12-21): a sub-tab of Pledge and BAAJA. Home's top line for
+    # it names the next required action and opens the sub-tab.
+    Task("baaja_next_action", "What is BAAJA's next required action, and who must take it?",
+         [("see", '[data-latest-for="pledge"] .ledger-ref')], "pledge"),
     Task("federal_compliance", "Which federal actions does BAAJA require, and have agencies taken them?",
-         [("tap", "#tab-ratepayer"),
-          ("tap", "#rp-federal-section > summary"),
-          ("see", "#federal-compliance .fc-step")], "pledge"),
+         [("tap", '[data-latest-for="pledge"] .ledger-ref'),
+          ("see", "#baaja-actions .fc-step")], "pledge"),
     Task("plans_rural", "Read the draft plan for a rural county.",
          [("tap", '[data-topic="government"] .ledger-links [data-path-target="benefits"]'),
           ("tap", "#subtab-ben-plans"),
