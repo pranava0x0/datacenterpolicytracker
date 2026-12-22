@@ -670,13 +670,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "investment threshold for standard qualified data center lowered to $100 million",
-        "new 'Qualified Large Data Center' tier requires $2 billion investment within 10 years",
-        "$3 million minimum aggregate annualized in-state compensation for the large-center tier, over the two calendar years after the year operations begin",
-        "cryptocurrency mining explicitly excluded",
-        "oversight shifted to Dept. of Finance and Administration"
+        "($100,000,000) at the facility no later than five (5) years of the issuance",
+        "billion dollars ($2,000,000,000) at the facility no later than ten (10) years",
+        "annualized compensation of at least three million dollars ($3,000,000)",
+        "transactions involving virtual currency to a distributed ledger at the",
+        "Department of Finance and Administration"
       ],
-      "summary": "Arkansas Act 548 of 2025 (HB1444) revised the state's qualified-data-center sales and use tax exemption program: it lowered the standard qualified-data-center investment threshold from $500 million to $100 million, created a new 'Qualified Large Data Center' tier requiring at least $2 billion in investment within ten years and at least $3 million in aggregate annualized compensation to Arkansas-based workers over the two calendar years following the calendar year operations begin, broadened exempt equipment/services to include construction-related services and electricity consumption, explicitly excluded cryptocurrency mining from eligibility, and shifted program administration from the Arkansas Economic Development Commission to the Department of Finance and Administration (with AEDC still performing a cost-benefit analysis). Governor Sanders signed it April 10, 2025, effective July 1, 2025. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Arkansas Act 548 of 2025 (HB1444) revised the state's qualified-data-center sales and use tax exemption program: it lowered the standard qualified-data-center investment threshold from $500 million to $100 million, created a new 'Qualified Large Data Center' tier requiring at least $2 billion in investment within ten years and at least $3 million in aggregate annualized compensation to Arkansas-based workers over the two calendar years following the calendar year operations begin, broadened exempt equipment/services to include construction-related services and electricity consumption, explicitly excluded cryptocurrency mining from eligibility, and shifted program administration from the Arkansas Economic Development Commission to the Department of Finance and Administration (with AEDC still performing a cost-benefit analysis). Governor Sanders signed it April 10, 2025, effective July 1, 2025.",
       "source_url": "https://arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2025%2F2025R&id=hb1444",
       "source_title": "Arkansas State Legislature — HB1444 (2025) bill detail",
       "resources": [
@@ -695,9 +695,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "investment threshold for standard qualified data center lowered to $100 million",
+          "value": "($100,000,000) at the facility no later than five (5) years of the issuance",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -705,21 +705,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2025%2F2025R&id=hb1444",
-              "title": "Arkansas State Legislature — HB1444 (2025) bill detail",
-              "quote": "Cancel Confirm Legislators List All | Search | District Finder Committees Joint | Senate | House | Task Force | Bills in House Committees | Bills in Senate Committees | Bills in Joint Committees | Meetings Of The Whole/Business Meetings Whole/Business Meetings",
+              "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT548.pdf",
+              "title": "Arkansas General Assembly — Act 548 of 2025 (PDF)",
+              "quote": "($100,000,000) at the facility no later than five (5) years of the issuance",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "new 'Qualified Large Data Center' tier requires $2 billion investment within 10 years",
+          "value": "billion dollars ($2,000,000,000) at the facility no later than ten (10) years",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -727,21 +727,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2025%2F2025R&id=hb1444",
-              "title": "Arkansas State Legislature — HB1444 (2025) bill detail",
-              "quote": "Cancel Confirm Legislators List All | Search | District Finder Committees Joint | Senate | House | Task Force | Bills in House Committees | Bills in Senate Committees | Bills in Joint Committees | Meetings Of The Whole/Business Meetings Whole/Business Meetings",
+              "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT548.pdf",
+              "title": "Arkansas General Assembly — Act 548 of 2025 (PDF)",
+              "quote": "billion dollars ($2,000,000,000) at the facility no later than ten (10) years",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "$3 million minimum aggregate annualized in-state compensation for the large-center tier, over the two calendar years after the year operations begin",
+          "value": "annualized compensation of at least three million dollars ($3,000,000)",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -749,21 +749,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2025%2F2025R&id=hb1444",
-              "title": "Arkansas State Legislature — HB1444 (2025) bill detail",
-              "quote": "HB1444 Bill Information-Arkansas State Legislature Assembly | House | Senate | BLR | Audit Arkansas State Legislature 95th General Assembly-Regular Session, 2025 You are leaving our site and the Bureau of Legislative Research is not responsible for the content",
+              "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT548.pdf",
+              "title": "Arkansas General Assembly — Act 548 of 2025 (PDF)",
+              "quote": "annualized compensation of at least three million dollars ($3,000,000)",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "cryptocurrency mining explicitly excluded",
+          "value": "transactions involving virtual currency to a distributed ledger at the",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -771,21 +771,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2025%2F2025R&id=hb1444",
-              "title": "Arkansas State Legislature — HB1444 (2025) bill detail",
-              "quote": null,
+              "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT548.pdf",
+              "title": "Arkansas General Assembly — Act 548 of 2025 (PDF)",
+              "quote": "transactions involving virtual currency to a distributed ledger at the",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "oversight shifted to Dept. of Finance and Administration",
+          "value": "Department of Finance and Administration",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -793,13 +793,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://arkleg.state.ar.us/Bills/Detail?Search=&ddBienniumSession=2025%2F2025R&id=hb1444",
-              "title": "Arkansas State Legislature — HB1444 (2025) bill detail",
-              "quote": "Dismang 3/19/2025 10:58:21 AM PDF View Previous Versions DFA Fiscal Impacts FI Number Requestor Date Issued Document DFA1 3/3/2025--> PDF Subnavigation for Bills-Search by Range-Advanced Search-Recent Activities-Recently Filed-Personalized Bill Tracking-Bills ",
+              "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT548.pdf",
+              "title": "Arkansas General Assembly — Act 548 of 2025 (PDF)",
+              "quote": "Department of Finance and Administration",
               "published_at": null
             }
           ]
@@ -2754,12 +2754,12 @@
       ],
       "community_benefits_framework": true,
       "key_terms": [
-        "Meta would fund $2.5 million of a $2.8 million sanitary-sewer extension.",
-        "The City agreed to improve Monroe and Liberty Hill roads and install a traffic signal on Pulaski Pike.",
-        "The $750 million, 250-acre expansion required 50 new jobs with an annual wage of $80,000, excluding fringe benefits.",
-        "The city estimated an $8.1 million return to the city and school system and an additional $8–10 million for local schools when the second campus was complete."
+        "Other infrastructure improvements include $2.8 million in sanitary sewer extension, $2.5 million of which the company will fund.",
+        "the City agreed to improve Monroe and Liberty Hill roads and install a traffic signal on Pulaski Pike.",
+        "The new $750 million expansion will add 50 new jobs with a required annual wage of $80,000, exclusive of fringe benefits.",
+        "the return on investment to the City and school system is estimated at $8.1 million."
       ],
-      "summary": "Huntsville announced Meta’s North Huntsville expansion agreement on December 30, 2021. The city described road and sewer improvements, a 50-job requirement with $80,000 annual wages, and projected school revenue from the $750 million second-campus expansion. The announcement does not state the agreement’s exact approval date. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Huntsville announced Meta’s North Huntsville expansion agreement on December 30, 2021. The city described road and sewer improvements, a 50-job requirement with $80,000 annual wages, and projected school revenue from the $750 million second-campus expansion. The announcement does not state the agreement’s exact approval date.",
       "source_url": "https://www.huntsvilleal.gov/data-center-expansion-to-benefit-north-huntsville-local-schools/",
       "source_title": "City of Huntsville, AL — Data center expansion to benefit North Huntsville, local schools",
       "related_project_ids": [
@@ -2774,9 +2774,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Meta would fund $2.5 million of a $2.8 million sanitary-sewer extension.",
+          "value": "Other infrastructure improvements include $2.8 million in sanitary sewer extension, $2.5 million of which the company will fund.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2784,8 +2784,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.huntsvilleal.gov/data-center-expansion-to-benefit-north-huntsville-local-schools/",
@@ -2796,7 +2796,7 @@
           ]
         },
         "key_terms[1]": {
-          "value": "The City agreed to improve Monroe and Liberty Hill roads and install a traffic signal on Pulaski Pike.",
+          "value": "the City agreed to improve Monroe and Liberty Hill roads and install a traffic signal on Pulaski Pike.",
           "status": "unverified",
           "basis": "text_match",
           "scope": null,
@@ -2806,21 +2806,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-22",
           "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.huntsvilleal.gov/data-center-expansion-to-benefit-north-huntsville-local-schools/",
               "title": "City of Huntsville, AL — Data center expansion to benefit North Huntsville, local schools",
-              "quote": "The City agreed to improve Monroe and Liberty Hill roads and install a traffic signal on Pulaski Pike.",
+              "quote": "the City agreed to improve Monroe and Liberty Hill roads and install a traffic signal on Pulaski Pike.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "The $750 million, 250-acre expansion required 50 new jobs with an annual wage of $80,000, excluding fringe benefits.",
+          "value": "The new $750 million expansion will add 50 new jobs with a required annual wage of $80,000, exclusive of fringe benefits.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2828,8 +2828,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.huntsvilleal.gov/data-center-expansion-to-benefit-north-huntsville-local-schools/",
@@ -2840,9 +2840,9 @@
           ]
         },
         "key_terms[3]": {
-          "value": "The city estimated an $8.1 million return to the city and school system and an additional $8–10 million for local schools when the second campus was complete.",
+          "value": "the return on investment to the City and school system is estimated at $8.1 million.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2850,13 +2850,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.huntsvilleal.gov/data-center-expansion-to-benefit-north-huntsville-local-schools/",
               "title": "City of Huntsville, AL — Data center expansion to benefit North Huntsville, local schools",
-              "quote": "When the second campus is complete, it will generate an extra $8-10 million for local schools.",
+              "quote": "the return on investment to the City and school system is estimated at $8.1 million.",
               "published_at": null
             }
           ]
@@ -3022,12 +3022,12 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "sales tax exemption limited to server equipment",
-        "phase-out of large capital investment property tax exemption",
-        "advance notice of water use required",
-        "cost-recovery electric rate structures required"
+        "TO LIMIT ELIGIBILITY FOR THE TAX EXEMPTION FOR NEW CAPITAL INVESTMENTS",
+        "located within a single county in Idaho shall be exempt from property",
+        "detailing the anticipated water consumption needs of the data center",
+        "receive electricity service under an electricity rate schedule or"
       ],
-      "summary": "Idaho House Bill 897 would have limited the state's sales tax exemption for new data center facilities to server equipment only, phased out eligibility for the large capital investment property tax exemption, required new data centers to take electric service under cost-recovery rate structures, and required advance notice of water use. It passed the House 68-0-2 on March 23, 2026 and, as amended, the Senate 34-0-1 on April 1, 2026, but was returned to the House for a concurrence vote on the Senate amendments and never received final House concurrence or a Governor's signature before the session's provisions lapsed. Source check, November 28, 2026: 4 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Idaho House Bill 897 would have limited the state's sales tax exemption for new data center facilities to server equipment only, phased out eligibility for the large capital investment property tax exemption, required new data centers to take electric service under cost-recovery rate structures, and required advance notice of water use. It passed the House 68-0-2 on March 23, 2026 and, as amended, the Senate 34-0-1 on April 1, 2026, but was returned to the House for a concurrence vote on the Senate amendments and never received final House concurrence or a Governor's signature before the session's provisions lapsed.",
       "source_url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0897/",
       "source_title": "Idaho State Legislature — House Bill 897 (2026) status page",
       "resources": [
@@ -3047,9 +3047,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "sales tax exemption limited to server equipment",
+          "value": "TO LIMIT ELIGIBILITY FOR THE TAX EXEMPTION FOR NEW CAPITAL INVESTMENTS",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3057,21 +3057,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0897/",
-              "title": "Idaho State Legislature — House Bill 897 (2026) status page",
-              "quote": "Full Bill Information Individual Links: Bill Text Amendment Statement of Purpose / Fiscal Note H0897aaS by WAYS AND MEANS COMMITTEE TAXATION-Amends existing law to revise a sales tax exemption for data center equipment and to revise a certain property tax exem",
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0897.pdf",
+              "title": "Idaho Legislature — H0897 bill text (PDF)",
+              "quote": "TO LIMIT ELIGIBILITY FOR THE TAX EXEMPTION FOR NEW CAPITAL INVESTMENTS",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "phase-out of large capital investment property tax exemption",
+          "value": "located within a single county in Idaho shall be exempt from property",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3079,21 +3079,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0897/",
-              "title": "Idaho State Legislature — House Bill 897 (2026) status page",
-              "quote": "Full Bill Information Individual Links: Bill Text Amendment Statement of Purpose / Fiscal Note H0897aaS by WAYS AND MEANS COMMITTEE TAXATION-Amends existing law to revise a sales tax exemption for data center equipment and to revise a certain property tax exem",
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0897.pdf",
+              "title": "Idaho Legislature — H0897 bill text (PDF)",
+              "quote": "located within a single county in Idaho shall be exempt from property",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "advance notice of water use required",
+          "value": "detailing the anticipated water consumption needs of the data center",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3101,21 +3101,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0897/",
-              "title": "Idaho State Legislature — House Bill 897 (2026) status page",
-              "quote": null,
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0897.pdf",
+              "title": "Idaho Legislature — H0897 bill text (PDF)",
+              "quote": "detailing the anticipated water consumption needs of the data center",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "cost-recovery electric rate structures required",
+          "value": "receive electricity service under an electricity rate schedule or",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3123,13 +3123,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0897/",
-              "title": "Idaho State Legislature — House Bill 897 (2026) status page",
-              "quote": null,
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0897.pdf",
+              "title": "Idaho Legislature — H0897 bill text (PDF)",
+              "quote": "receive electricity service under an electricity rate schedule or",
               "published_at": null
             }
           ]
@@ -3566,12 +3566,12 @@
       ],
       "community_benefits_framework": true,
       "key_terms": [
-        "To use an IEDC specific transaction award certificate, a qualifying data-center user must make quarterly local payments of not more than 1% of the state sales/use taxes not paid on its electricity bills for the duration of the certificate.",
-        "Applies only when both the local development/construction/operation permit and the IEDC specific transaction award certificate are issued after June 30, 2026.",
-        "The host county or city determines how the contributions are allocated and used.",
-        "The payment provision in HEA 1210 Section 100 took effect July 1, 2026."
+        "an amount equal to not more than 1% of the state gross retail and use taxes not paid on the data center's total amount of electricity billed each calendar quarter",
+        "is issued after June 30, 2026, by the local authority with jurisdiction over the local unit",
+        "Permits the county or city to determine how the contributions will be allocated and for what purposes the contributions will be used.",
+        "Enrolled Act: HEA 1210, Sec. 100 Effective date: July 1, 2026"
       ],
-      "summary": "HEA 1210 Section 100, effective July 1, 2026, requires qualifying data-center users to make quarterly local payments of not more than 1% of the state sales/use taxes not paid on their electricity bills for the duration of their IEDC certificate. It applies when both the local development permit and the specific transaction award certificate are issued after June 30, 2026. The host county or city determines how the contributions are allocated and used. Source check, November 28, 2026: 4 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "HEA 1210 Section 100, effective July 1, 2026, requires qualifying data-center users to make quarterly local payments of not more than 1% of the state sales/use taxes not paid on their electricity bills for the duration of their IEDC certificate. It applies when both the local development permit and the specific transaction award certificate are issued after June 30, 2026. The host county or city determines how the contributions are allocated and used.",
       "source_url": "https://www.in.gov/dor/files/legislative-synopsis-2026.pdf",
       "source_title": "Indiana Department of Revenue — Legislative Synopsis 2026, IC 6-2.5-15-15.5 / HEA 1210 Section 100 (printed page 14)",
       "resources": [
@@ -3590,9 +3590,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "To use an IEDC specific transaction award certificate, a qualifying data-center user must make quarterly local payments of not more than 1% of the state sales/use taxes not paid on its electricity bills for the duration of the certificate.",
+          "value": "an amount equal to not more than 1% of the state gross retail and use taxes not paid on the data center's total amount of electricity billed each calendar quarter",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3600,21 +3600,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.in.gov/dor/files/legislative-synopsis-2026.pdf",
-              "title": "Indiana Department of Revenue — Legislative Synopsis 2026, IC 6-2.5-15-15.5 / HEA 1210 Section 100 (printed page 14)",
-              "quote": "100 Effective date: July 1, 2026 • Requires that, in order to use the specific transaction award certificate issued by the Indiana economic development corporation, a qualified data center user (described below) must submit to the county treasurer or city fisc",
+              "title": "Indiana Department of Revenue — Legislative Synopsis 2026 (PDF)",
+              "quote": "an amount equal to not more than 1% of the state gross retail and use taxes not paid on the data center's total amount of electricity billed each calendar quarter",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Applies only when both the local development/construction/operation permit and the IEDC specific transaction award certificate are issued after June 30, 2026.",
+          "value": "is issued after June 30, 2026, by the local authority with jurisdiction over the local unit",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3622,21 +3622,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.in.gov/dor/files/legislative-synopsis-2026.pdf",
-              "title": "Indiana Department of Revenue — Legislative Synopsis 2026, IC 6-2.5-15-15.5 / HEA 1210 Section 100 (printed page 14)",
-              "quote": "• The requirement above applies to a qualified data center user that: o uses or will use qualified data center equipment in connection with a qualified data center for which a permit that:  authorizes the development, construction, or operation of the qualifi",
+              "title": "Indiana Department of Revenue — Legislative Synopsis 2026 (PDF)",
+              "quote": "is issued after June 30, 2026, by the local authority with jurisdiction over the local unit",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "The host county or city determines how the contributions are allocated and used.",
+          "value": "Permits the county or city to determine how the contributions will be allocated and for what purposes the contributions will be used.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3644,21 +3644,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.in.gov/dor/files/legislative-synopsis-2026.pdf",
-              "title": "Indiana Department of Revenue — Legislative Synopsis 2026, IC 6-2.5-15-15.5 / HEA 1210 Section 100 (printed page 14)",
-              "quote": "• Permits the county or city to determine how the contributions will be allocated and for what purposes the contributions will be used.",
+              "title": "Indiana Department of Revenue — Legislative Synopsis 2026 (PDF)",
+              "quote": "Permits the county or city to determine how the contributions will be allocated and for what purposes the contributions will be used.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "The payment provision in HEA 1210 Section 100 took effect July 1, 2026.",
+          "value": "Enrolled Act: HEA 1210, Sec. 100 Effective date: July 1, 2026",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3666,13 +3666,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.in.gov/dor/files/legislative-synopsis-2026.pdf",
-              "title": "Indiana Department of Revenue — Legislative Synopsis 2026, IC 6-2.5-15-15.5 / HEA 1210 Section 100 (printed page 14)",
-              "quote": "• Defines \"foreign adversary\" to mean a country described in 15 CFR 791.2 as in effect on July 1, 2026.",
+              "title": "Indiana Department of Revenue — Legislative Synopsis 2026 (PDF)",
+              "quote": "Enrolled Act: HEA 1210, Sec. 100 Effective date: July 1, 2026",
               "published_at": null
             }
           ]
@@ -4010,9 +4010,9 @@
       "community_benefits_framework": false,
       "key_terms": [
         "Eligibility requires Louisiana Economic Development certification and a sworn attestation of at least 50 new direct, permanent Louisiana jobs and at least $200 million of new Louisiana capital investment between July 1, 2024 and July 1, 2029.",
-        "Signed June 19, 2024; effective July 1, 2024, according to the legislature’s bill history."
+        "06/19 H Effective date: 07/01/2024. 06/19 H Signed by the Governor. Becomes Act No. 730."
       ],
-      "summary": "Louisiana Act 730 creates a 20-year sales/use tax rebate, renewable to 30 years, for certified data centers investing at least $200 million and creating at least 50 permanent jobs. The governor signed the act on June 19, 2024; it became effective July 1, 2024. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Louisiana Act 730 creates a 20-year sales/use tax rebate, renewable to 30 years, for certified data centers investing at least $200 million and creating at least 50 permanent jobs. The governor signed the act on June 19, 2024; it became effective July 1, 2024.",
       "source_url": "https://louisianai.com/incentives",
       "source_title": "LouisianAI — Louisiana Data Center Tax Incentives: Act 730, PILOTs, ITEP",
       "resources": [
@@ -4054,9 +4054,9 @@
           ]
         },
         "key_terms[1]": {
-          "value": "Signed June 19, 2024; effective July 1, 2024, according to the legislature’s bill history.",
+          "value": "06/19 H Effective date: 07/01/2024. 06/19 H Signed by the Governor. Becomes Act No. 730.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4064,13 +4064,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://louisianai.com/incentives",
-              "title": "LouisianAI — Louisiana Data Center Tax Incentives: Act 730, PILOTs, ITEP",
-              "quote": "47:305.73 to give approved data centers a state and local sales and use tax rebate, effective July 1, 2024.",
+              "url": "https://legis.la.gov/legis/BillInfo.aspx?b=ACT730&s=24RS",
+              "title": "Louisiana Legislature — Act 730 (HB 827), 2024 Regular Session",
+              "quote": "06/19 H Effective date: 07/01/2024. 06/19 H Signed by the Governor. Becomes Act No. 730.",
               "published_at": null
             }
           ]
@@ -6638,14 +6638,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "20 MW+ microgrid threshold",
-        "renewable portfolio standard for large microgrids (40% by enactment, 50% by 2030, 80% by 2040, 100% zero-carbon by 2045)",
-        "Public Regulation Commission enforcement authority, including shutdown power",
-        "motivated by Project Jupiter data center microgrid"
+        "is capable of generating not less than twenty megawatts",
+        "requires a microgrid to achieve incremental benchmarks for electricity generation from renewable and zero carbon resources, culminating in one hundred percent electricity generation from zero carbon resources by 2045",
+        "prohibit the operation of a microgrid that fails to meet the requirements of the rule promulgated pursuant to Subsection A of this section"
       ],
-      "summary": "New Mexico Senate Bill 235, the 'Microgrid Oversight Act' sponsored by Sen. Jeff Steinborn, would have given the state Public Regulation Commission oversight of large (20 MW+) microgrids, including the power to shut down non-compliant projects, and imposed a renewable-portfolio ramp for such microgrids (40% renewable initially, 50% by 2030, 80% by 2040, and 100% zero-carbon energy by 2045). It was introduced after Sen. Steinborn learned that data-center microgrids planned for New Mexico — including the roughly $165 billion, 700-900 MW gas-fired microgrid for the 'Project Jupiter' data center in Doña Ana County — would collectively generate two to three times the electricity the entire state currently consumes. The Senate passed it 22-20 on February 15, 2026, but the House failed to act before the session ended, and it never reached the Governor. Source check, November 28, 2026: 4 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
-      "source_url": "https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
-      "source_title": "Microgrid Knowledge — Microgrid Renewable Portfolio Standard Approved by NM Senate",
+      "summary": "New Mexico Senate Bill 235, the 'Microgrid Oversight Act' sponsored by Sen. Jeff Steinborn, would have given the state Public Regulation Commission oversight of large (20 MW+) microgrids, including the power to shut down non-compliant projects, and imposed a renewable-portfolio ramp for such microgrids (incremental benchmarks, culminating in 100% zero-carbon generation by 2045). It was introduced after Sen. Steinborn learned that data-center microgrids planned for New Mexico — including the roughly $165 billion, 700-900 MW gas-fired microgrid for the 'Project Jupiter' data center in Doña Ana County — would collectively generate two to three times the electricity the entire state currently consumes. The Senate passed it 22-20 on February 15, 2026, but the House failed to act before the session ended, and it never reached the Governor.",
+      "source_url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0235.pdf",
+      "source_title": "New Mexico Legislature — SB 235 bill text (PDF)",
       "resources": [
         {
           "url": "https://www.nmlegis.gov/Sessions/26%20Regular/firs/SB0235.PDF",
@@ -6658,9 +6657,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "20 MW+ microgrid threshold",
+          "value": "is capable of generating not less than twenty megawatts",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6668,21 +6667,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
-              "title": "Microgrid Knowledge — Microgrid Renewable Portfolio Standard Approved by NM Senate",
-              "quote": "Microgrid Renewable Portfolio Standard Approved by NM Senate Content and Community on the Grid Edge Menu Stories Distributed Generation Storage & EVs Virtual Power Energy Efficiency Policy Microgrids Now Resource Library Podcast About Newsletter Substack Featu",
+              "url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0235.pdf",
+              "title": "New Mexico Legislature — SB 235 bill text (PDF)",
+              "quote": "is capable of generating not less than twenty megawatts",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "renewable portfolio standard for large microgrids (40% by enactment, 50% by 2030, 80% by 2040, 100% zero-carbon by 2045)",
+          "value": "requires a microgrid to achieve incremental benchmarks for electricity generation from renewable and zero carbon resources, culminating in one hundred percent electricity generation from zero carbon resources by 2045",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6690,21 +6689,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
-              "title": "Microgrid Knowledge — Microgrid Renewable Portfolio Standard Approved by NM Senate",
-              "quote": "The legislation would require large microgrids to provide 40% of their power from renewable energy, with the figure rising to 50% by 2030, 80% by 2040 and 100% zero carbon energy by 2045.",
+              "url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0235.pdf",
+              "title": "New Mexico Legislature — SB 235 bill text (PDF)",
+              "quote": "requires a microgrid to achieve incremental benchmarks for electricity generation from renewable and zero carbon resources, culminating in one hundred percent electricity generation from zero carbon resources by 2045",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Public Regulation Commission enforcement authority, including shutdown power",
+          "value": "prohibit the operation of a microgrid that fails to meet the requirements of the rule promulgated pursuant to Subsection A of this section",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6712,35 +6711,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
-              "title": "Microgrid Knowledge — Microgrid Renewable Portfolio Standard Approved by NM Senate",
-              "quote": "The state public service commission would enforce the new microgrid rules.",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[3]": {
-          "value": "motivated by Project Jupiter data center microgrid",
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
-          "sources": [
-            {
-              "url": "https://microgridsnow.com/microgrid-renewable-portfolio-standard-new-mexico/",
-              "title": "Microgrid Knowledge — Microgrid Renewable Portfolio Standard Approved by NM Senate",
-              "quote": "Subscribe to the free Energy Changemakers Newsletter In debate over the bill, proponents repeatedly raised concerns about Project Jupiter, a $165 billion data center planned in Doña Ana County.",
+              "url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/senate/SB0235.pdf",
+              "title": "New Mexico Legislature — SB 235 bill text (PDF)",
+              "quote": "prohibit the operation of a microgrid that fails to meet the requirements of the rule promulgated pursuant to Subsection A of this section",
               "published_at": null
             }
           ]
@@ -6823,13 +6800,11 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Creates 'mercantile customer self-power systems': large commercial/industrial users (700,000+ kWh/yr, or multi-facility national accounts) may build and operate their own generation, sited on owned/controlled or adjacent property, connected directly to their meter and bypassing utility distribution",
-        "Allows third parties (not just generator agents) to install and operate behind-the-meter facilities, and multiple mercantile customers to jointly own a self-power system",
-        "Exempts these systems from the Certified Territory Act so they can be sited within existing utility service territories",
-        "Regulated utilities are explicitly barred from owning new behind-the-meter generation facilities",
-        "Effective date: August 14, 2025 (per the official Ohio House bill page)"
+        "(i) A property owned or controlled by a mercantile customer member or the entity that owns or operates the mercantile customer self-power system",
+        "The mercantile customer self-power system may be owned or operated by a mercantile customer member, group of mercantile customer members, or an entity that is not a mercantile customer member.",
+        "Deliver electricity to the mercantile customer member's side of the electric meter without the use of an electric distribution utility's or electric cooperative's distribution system or transmission system"
       ],
-      "summary": "Ohio HB 15, effective August 14, 2025, authorizes large power users including data centers to build their own behind-the-meter 'self-power' generation (e.g. gas or fuel-cell) on-site rather than drawing solely from the grid, while barring regulated utilities from owning that new generation themselves. AEP Ohio and Amazon subsequently used the provision for a 73 MW Bloom Energy fuel-cell array in Hilliard. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Ohio HB 15, effective August 14, 2025, authorizes large power users including data centers to build their own behind-the-meter 'self-power' generation (e.g. gas or fuel-cell) on-site rather than drawing solely from the grid. AEP Ohio and Amazon subsequently used the provision for a 73 MW Bloom Energy fuel-cell array in Hilliard.",
       "source_url": "https://ohiohouse.gov/legislation/136/hb15",
       "source_title": "Ohio House of Representatives — House Bill 15 (136th General Assembly)",
       "resources": [
@@ -6847,9 +6822,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Creates 'mercantile customer self-power systems': large commercial/industrial users (700,000+ kWh/yr, or multi-facility national accounts) may build and operate their own generation, sited on owned/controlled or adjacent property, connected directly to their meter and bypassing utility distribution",
+          "value": "(i) A property owned or controlled by a mercantile customer member or the entity that owns or operates the mercantile customer self-power system",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6857,21 +6832,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://ohiohouse.gov/legislation/136/hb15",
-              "title": "Ohio House of Representatives — House Bill 15 (136th General Assembly)",
-              "quote": "Track It Summary Status Votes Committee Legislation General Information Amend competitive retail electric service law Long Title + To amend sections 122.6511, 3313.372, 3313.373, 4905.03, 4906.01, 4906.03, 4906.06, 4906.07, 4906.10, 4909.04, 4909.05, 4909.052,",
+              "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb15/05_EN/pdf/",
+              "title": "Ohio Legislature — Sub. H.B. 15 as enrolled (PDF)",
+              "quote": "(i) A property owned or controlled by a mercantile customer member or the entity that owns or operates the mercantile customer self-power system",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Allows third parties (not just generator agents) to install and operate behind-the-meter facilities, and multiple mercantile customers to jointly own a self-power system",
+          "value": "The mercantile customer self-power system may be owned or operated by a mercantile customer member, group of mercantile customer members, or an entity that is not a mercantile customer member.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6879,21 +6854,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://ohiohouse.gov/legislation/136/hb15",
-              "title": "Ohio House of Representatives — House Bill 15 (136th General Assembly)",
-              "quote": null,
+              "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb15/05_EN/pdf/",
+              "title": "Ohio Legislature — Sub. H.B. 15 as enrolled (PDF)",
+              "quote": "The mercantile customer self-power system may be owned or operated by a mercantile customer member, group of mercantile customer members, or an entity that is not a mercantile customer member.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Exempts these systems from the Certified Territory Act so they can be sited within existing utility service territories",
+          "value": "Deliver electricity to the mercantile customer member's side of the electric meter without the use of an electric distribution utility's or electric cooperative's distribution system or transmission system",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6901,57 +6876,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://ohiohouse.gov/legislation/136/hb15",
-              "title": "Ohio House of Representatives — House Bill 15 (136th General Assembly)",
-              "quote": "Track It Summary Status Votes Committee Legislation General Information Amend competitive retail electric service law Long Title + To amend sections 122.6511, 3313.372, 3313.373, 4905.03, 4906.01, 4906.03, 4906.06, 4906.07, 4906.10, 4909.04, 4909.05, 4909.052,",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[3]": {
-          "value": "Regulated utilities are explicitly barred from owning new behind-the-meter generation facilities",
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
-          "sources": [
-            {
-              "url": "https://ohiohouse.gov/legislation/136/hb15",
-              "title": "Ohio House of Representatives — House Bill 15 (136th General Assembly)",
-              "quote": "Introduced In House In House Committee Reported By Committee Passed By House Introduced In Senate In Senate Committee Reported By Committee Passed By Senate Signed By The Governor Current Version As Enrolled View Bill Text (PDF) Effective Date August 14, 2025 ",
-              "published_at": null
-            }
-          ]
-        },
-        "key_terms[4]": {
-          "value": "Effective date: August 14, 2025 (per the official Ohio House bill page)",
-          "status": "unverified",
-          "basis": "unmatched",
-          "scope": null,
-          "unit": null,
-          "source_unit": null,
-          "currency": null,
-          "job_category": null,
-          "as_of": null,
-          "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
-          "sources": [
-            {
-              "url": "https://ohiohouse.gov/legislation/136/hb15",
-              "title": "Ohio House of Representatives — House Bill 15 (136th General Assembly)",
-              "quote": "Introduced In House In House Committee Reported By Committee Passed By House Introduced In Senate In Senate Committee Reported By Committee Passed By Senate Signed By The Governor Current Version As Enrolled View Bill Text (PDF) Effective Date August 14, 2025 ",
+              "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb15/05_EN/pdf/",
+              "title": "Ohio Legislature — Sub. H.B. 15 as enrolled (PDF)",
+              "quote": "Deliver electricity to the mercantile customer member's side of the electric meter without the use of an electric distribution utility's or electric cooperative's distribution system or transmission system",
               "published_at": null
             }
           ]
@@ -9091,13 +9022,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "NDA ban for state agencies on data center projects",
-        "VEDP exclusion for new data centers ≥25MW peak demand from Business Ready Sites/expedited permitting programs",
-        "VA-LEAD responsible-development designation criteria modeled on LEED/EnergyStar",
-        "Cooling water scarcity area designation for Eastern Virginia Groundwater Management Area",
-        "Directs advocacy for assigning PJM Reliability Backstop Procurement costs to the data-center large loads causing those costs"
+        "No executive branch agencies, departments, boards, commissions, authorities, and any other employees under the Governor's supervision shall enter into, and are otherwise prohibited from enforcing or requiring, a nondisclosure agreement that prevents public disclosure of material information concerning a proposed",
+        "VEDP shall not provide assistance through the Virginia Business Ready Sites Program, any expedited permitting program, or any similar discretionary state economic development, site-readiness, or expedited review program for a new data center project with an anticipated peak electrical demand of 25 MW or greater.",
+        "Modeled after successful resource-efficiency frameworks like LEED and EnergyStar, the VA-LEAD criteria shall use a standardized, tiered scoring system to evaluate data center facilities",
+        "The Eastern Virginia Groundwater Management Area shall be designated as a cooling water scarcity area.",
+        "assigning costs associated with PJM's Reliability Backstop Procurement to data center large loads causing those costs for electric utilities and cooperatives"
       ],
-      "summary": "Gov. Abigail Spanberger's EO 22, signed Sept. 18, 2026, directs the Office of the Chief Energy Officer to implement a five-pillar 'Virginia Data Center Accountability Framework' covering community engagement, environmental protection, affordability, clean energy/grid reliability, and workforce. It bans state-agency NDAs on data center projects, excludes new data centers of 25 MW or more from VEDP's Business Ready Sites/expedited-permitting programs, directs DEQ to develop noise rules and a cooling-water-scarcity-area designation (naming the Eastern Virginia Groundwater Management Area), and directs engagement with the SCC/PJM to shield ratepayers from data-center-driven grid costs. It also creates a rapid-response AI Task Force. It rescinds Youngkin's EO 30 (2024) and Executive Directive 5 (2023). Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Gov. Abigail Spanberger's EO 22, signed Sept. 18, 2026, directs the Office of the Chief Energy Officer to implement a five-pillar 'Virginia Data Center Accountability Framework' covering community engagement, environmental protection, affordability, clean energy/grid reliability, and workforce. It bans state-agency NDAs on data center projects, excludes new data centers of 25 MW or more from VEDP's Business Ready Sites/expedited-permitting programs, directs DEQ to develop noise rules and a cooling-water-scarcity-area designation (naming the Eastern Virginia Groundwater Management Area), and directs engagement with the SCC/PJM to shield ratepayers from data-center-driven grid costs. It also creates a rapid-response AI Task Force. It rescinds Youngkin's EO 30 (2024) and Executive Directive 5 (2023).",
       "source_url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
       "source_title": "Executive Order 22 (2026) — Establishing New Nation-Leading Standards and Initiatives to Implement the Virginia Data Center Accountability Framework and Responding to Unprecedented Risk from Artificial Intelligence",
       "resources": [
@@ -9121,9 +9052,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "NDA ban for state agencies on data center projects",
+          "value": "No executive branch agencies, departments, boards, commissions, authorities, and any other employees under the Governor's supervision shall enter into, and are otherwise prohibited from enforcing or requiring, a nondisclosure agreement that prevents public disclosure of material information concerning a proposed",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9131,21 +9062,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
               "title": "Executive Order 22 (2026) — Establishing New Nation-Leading Standards and Initiatives to Implement the Virginia Data Center Accountability Framework and Responding to Unprecedented Risk from Artificial Intelligence",
-              "quote": "State Agency Transparency and Banning Nondisclosure Agreements No executive branch agencies, departments, boards, commissions, authorities, and any other employees under the Governor's supervision shall enter into, and are otherwise prohibited from enforcing o",
+              "quote": "No executive branch agencies, departments, boards, commissions, authorities, and any other employees under the Governor's supervision shall enter into, and are otherwise prohibited from enforcing or requiring, a nondisclosure agreement that prevents public disclosure of material information concerning a proposed",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "VEDP exclusion for new data centers ≥25MW peak demand from Business Ready Sites/expedited permitting programs",
+          "value": "VEDP shall not provide assistance through the Virginia Business Ready Sites Program, any expedited permitting program, or any similar discretionary state economic development, site-readiness, or expedited review program for a new data center project with an anticipated peak electrical demand of 25 MW or greater.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9153,21 +9084,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
               "title": "Executive Order 22 (2026) — Establishing New Nation-Leading Standards and Initiatives to Implement the Virginia Data Center Accountability Framework and Responding to Unprecedented Risk from Artificial Intelligence",
-              "quote": "Exclusion From State Site-Readiness and Expedited-Review Programs Effective upon issuance of this Executive Order, VEDP shall not provide assistance through the Virginia Business Ready Sites Program, any expedited permitting program, or any similar discretiona",
+              "quote": "VEDP shall not provide assistance through the Virginia Business Ready Sites Program, any expedited permitting program, or any similar discretionary state economic development, site-readiness, or expedited review program for a new data center project with an anticipated peak electrical demand of 25 MW or greater.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "VA-LEAD responsible-development designation criteria modeled on LEED/EnergyStar",
+          "value": "Modeled after successful resource-efficiency frameworks like LEED and EnergyStar, the VA-LEAD criteria shall use a standardized, tiered scoring system to evaluate data center facilities",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9175,21 +9106,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
               "title": "Executive Order 22 (2026) — Establishing New Nation-Leading Standards and Initiatives to Implement the Virginia Data Center Accountability Framework and Responding to Unprecedented Risk from Artificial Intelligence",
-              "quote": "Modeled after successful resource-efficiency frameworks like LEED and EnergyStar, the VA-LEAD criteria shall use a standardized, tiered scoring system to evaluate data center facilities based on factors such as, but not limited to: • energy and infrastructure ",
+              "quote": "Modeled after successful resource-efficiency frameworks like LEED and EnergyStar, the VA-LEAD criteria shall use a standardized, tiered scoring system to evaluate data center facilities",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "Cooling water scarcity area designation for Eastern Virginia Groundwater Management Area",
+          "value": "The Eastern Virginia Groundwater Management Area shall be designated as a cooling water scarcity area.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9197,8 +9128,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
@@ -9209,9 +9140,9 @@
           ]
         },
         "key_terms[4]": {
-          "value": "Directs advocacy for assigning PJM Reliability Backstop Procurement costs to the data-center large loads causing those costs",
+          "value": "assigning costs associated with PJM's Reliability Backstop Procurement to data center large loads causing those costs for electric utilities and cooperatives",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9219,13 +9150,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-22-establishing-va-data-center-accountability-and-ai-initiatives.pdf",
               "title": "Executive Order 22 (2026) — Establishing New Nation-Leading Standards and Initiatives to Implement the Virginia Data Center Accountability Framework and Responding to Unprecedented Risk from Artificial Intelligence",
-              "quote": "Cost Allocation for Energy Infrastructure The Office of the Chief Energy Officer shall engage with utilities, the State Corporation Commission (\"SCC\"), PJM, and other related stakeholders to advocate for solutions that shield Virginia households from energy in",
+              "quote": "assigning costs associated with PJM's Reliability Backstop Procurement to data center large loads causing those costs for electric utilities and cooperatives",
               "published_at": null
             }
           ]
@@ -14536,13 +14467,13 @@
       ],
       "community_benefits_framework": true,
       "key_terms": [
-        "Major data centers require a Public Impact Agreement with the city before a building permit is granted.",
-        "The agreement requires a simple majority of the Board of Public Service and at least two-thirds of the Board of Aldermen.",
-        "Public comment must be accepted during the conditional-use hearing process before both boards approve the agreement.",
-        "Site-specific benefits may include land dedication or impact fees and must be related and roughly proportional to the development's impacts.",
-        "Default under the agreement may lead to revocation of the conditional-use permit."
+        "A copy of the executed Public Impact Agreement shall be",
+        "shall also be approved as a Resolution by at least two-thirds (2/3) of the votes of the Board of Aldermen, prior to the granting of a building permit.",
+        "Public comment on the Public Impact Agreement must be accepted during the conditional use hearing process prior to the approval by the Board of Public Service and by the Board of Aldermen.",
+        "Must be supported by an individualized determination that the benefit to the community is roughly proportional in scale to the",
+        "the agreement may be enforced by revocation of the applicant's conditional use permit and other remedies available at law."
       ],
-      "summary": "St. Louis added comprehensive data-center zoning rules, effective September 17. Major facilities require a Public Impact Agreement addressing site-specific impacts, with public comment and approval by both city boards before a building permit. The ordinance sets zoning and operating conditions rather than a moratorium. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "St. Louis added comprehensive data-center zoning rules, effective September 17. Major facilities require a Public Impact Agreement addressing site-specific impacts, with public comment and approval by both city boards before a building permit. The ordinance sets zoning and operating conditions rather than a moratorium.",
       "source_url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative//Ordinances/BOAPdf/72181.pdf",
       "source_title": "City of St. Louis — Ordinance 72181, Chapter 26.77",
       "resources": [
@@ -14554,9 +14485,9 @@
       "captured_at": "2026-11-07",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Major data centers require a Public Impact Agreement with the city before a building permit is granted.",
+          "value": "A copy of the executed Public Impact Agreement shall be",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14564,21 +14495,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative//Ordinances/BOAPdf/72181.pdf",
               "title": "City of St. Louis — Ordinance 72181, Chapter 26.77",
-              "quote": "When approving a conditional use permit for a Major Data Center, the 15 Board of Public Service shall, as an additional condition necessary to 16 ensure the use complies with the standards of Section 26.80.010, 17 subsection E, require the applicant to enter i",
+              "quote": "A copy of the executed Public Impact Agreement shall be",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The agreement requires a simple majority of the Board of Public Service and at least two-thirds of the Board of Aldermen.",
+          "value": "shall also be approved as a Resolution by at least two-thirds (2/3) of the votes of the Board of Aldermen, prior to the granting of a building permit.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14586,21 +14517,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative//Ordinances/BOAPdf/72181.pdf",
               "title": "City of St. Louis — Ordinance 72181, Chapter 26.77",
-              "quote": "The Public Impact Agreement shall be approved by both a simple 1 majority, meaning more than one-half (½) of the votes of the Board of 2 Public Service; and shall also be approved as a Resolution by at least two-3 thirds (2/3) of the votes of the Board of Alde",
+              "quote": "shall also be approved as a Resolution by at least two-thirds (2/3) of the votes of the Board of Aldermen, prior to the granting of a building permit.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Public comment must be accepted during the conditional-use hearing process before both boards approve the agreement.",
+          "value": "Public comment on the Public Impact Agreement must be accepted during the conditional use hearing process prior to the approval by the Board of Public Service and by the Board of Aldermen.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14608,21 +14539,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative//Ordinances/BOAPdf/72181.pdf",
               "title": "City of St. Louis — Ordinance 72181, Chapter 26.77",
-              "quote": "Public comment on the Public Impact Agreement must be accepted during 6 the conditional use hearing process prior to the approval by the Board of 7 Public Service and by the Board of Aldermen.",
+              "quote": "Public comment on the Public Impact Agreement must be accepted during the conditional use hearing process prior to the approval by the Board of Public Service and by the Board of Aldermen.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "Site-specific benefits may include land dedication or impact fees and must be related and roughly proportional to the development's impacts.",
+          "value": "Must be supported by an individualized determination that the benefit to the community is roughly proportional in scale to the",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14630,21 +14561,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative//Ordinances/BOAPdf/72181.pdf",
               "title": "City of St. Louis — Ordinance 72181, Chapter 26.77",
-              "quote": "Providing tangible benefits to the community by mitigating site-12 specific impacts on adjacent land use, public infrastructure and the 13 general welfare, such as: noise; air quality; energy usage, including 14 the percentage of energy derived from clean ener",
+              "quote": "Must be supported by an individualized determination that the benefit to the community is roughly proportional in scale to the",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "Default under the agreement may lead to revocation of the conditional-use permit.",
+          "value": "the agreement may be enforced by revocation of the applicant's conditional use permit and other remedies available at law.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14652,13 +14583,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.stlouis-mo.gov/government/city-laws/upload/legislative//Ordinances/BOAPdf/72181.pdf",
               "title": "City of St. Louis — Ordinance 72181, Chapter 26.77",
-              "quote": "If the Board of Public 2 Service determines that an event constituting default of the Public Impact 3 Agreement has occurred, it may revoke the conditional use permit in 4 accordance with the procedure in Section 26.100.030.",
+              "quote": "the agreement may be enforced by revocation of the applicant's conditional use permit and other remedies available at law.",
               "published_at": null
             }
           ]
@@ -15036,19 +14967,19 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "The overlay covers new and expanded data centers in the CC-A, CG-A, UM, DD, ML and MG zoning districts.",
-        "An April 1 extension continues the overlay through February 11, 2027.",
-        "Development applications undergo interim review while the city studies zoning amendments."
+        "The subject area for the IDC Overlay District is for all properties in the City that are zoned CC-A, CG-A, UM, DD, ML, and MG.",
+        "for a period of nine months, to expire February 11, 2027",
+        "The purpose of IDC No. 89 is to temporarily regulate the development of new or expanded data centers while the City's Department of City Planning and Engagement studies proposed changes to"
       ],
-      "summary": "Cincinnati established an interim development-control overlay on February 11 for new and expanded data centers in six zoning districts. It extended the overlay on April 1 through February 11, 2027 while it develops zoning amendments. Source check, November 28, 2026: 3 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Cincinnati established an interim development-control overlay on February 11 for new and expanded data centers in six zoning districts. It extended the overlay on April 1 through February 11, 2027 while it develops zoning amendments.",
       "source_url": "https://www.cincinnati-oh.gov/planning/idc-89",
       "source_title": "Cincinnati data-center interim development-control overlay — Interim Development Control Overlay 89",
       "captured_at": "2026-11-07",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The overlay covers new and expanded data centers in the CC-A, CG-A, UM, DD, ML and MG zoning districts.",
+          "value": "The subject area for the IDC Overlay District is for all properties in the City that are zoned CC-A, CG-A, UM, DD, ML, and MG.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15056,21 +14987,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.cincinnati-oh.gov/planning/idc-89",
               "title": "Cincinnati data-center interim development-control overlay — Interim Development Control Overlay 89",
-              "quote": "Background In January 2026, the Department of City Planning and Engagement received a directive from the City Manager to conduct a zoning study regarding the potential impacts of data centers and propose an Interim Development Control (IDC) Overlay District ov",
+              "quote": "The subject area for the IDC Overlay District is for all properties in the City that are zoned CC-A, CG-A, UM, DD, ML, and MG.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "An April 1 extension continues the overlay through February 11, 2027.",
+          "value": "for a period of nine months, to expire February 11, 2027",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15078,21 +15009,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.cincinnati-oh.gov/planning/idc-89",
               "title": "Cincinnati data-center interim development-control overlay — Interim Development Control Overlay 89",
-              "quote": "Public Meetings Initial Zoning Study Engagement Meeting(s) October 1, 2026-Virtual Engagement Meeting October 19, 2026-In-person Engagement Meeting at Walnut Hills Branch Library Public Staff Conference TBD City Planning Commission February 6, 2026-CPC recomme",
+              "quote": "for a period of nine months, to expire February 11, 2027",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Development applications undergo interim review while the city studies zoning amendments.",
+          "value": "The purpose of IDC No. 89 is to temporarily regulate the development of new or expanded data centers while the City's Department of City Planning and Engagement studies proposed changes to",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -15100,13 +15031,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.cincinnati-oh.gov/planning/idc-89",
               "title": "Cincinnati data-center interim development-control overlay — Interim Development Control Overlay 89",
-              "quote": "Contact Us--> City Planning and Engagement Connect With City Planning and Engagement: Interim Development Control Overlay #89 \"Data Centers\" and Zoning Study City Planning and Engagement Planning Projects and Studies Active Interim Development Control Overlay ",
+              "quote": "The purpose of IDC No. 89 is to temporarily regulate the development of new or expanded data centers while the City's Department of City Planning and Engagement studies proposed changes to",
               "published_at": null
             }
           ]
