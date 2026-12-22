@@ -17,14 +17,14 @@
       ],
       "community_benefits_framework": true,
       "key_terms": [
-        "Utilities must submit data-center service contracts to the Regulatory Commission of Alaska for approval",
-        "A municipality must enter into a community benefit agreement with the data center before the commission approves its utility contract",
-        "The community benefit agreement must require a waste-heat recovery assessment",
-        "An end-of-life decommissioning and recycling plan must be filed before contract approval",
-        "Utility capital investment over $1,000,000 requires the data center to provide financial security",
-        "Transmission built specifically to serve a data center is not initially treated as backbone transmission for cost allocation"
+        "The utility shall submit the proposed contract to the",
+        "A municipality shall enter into a community benefit agreement with a",
+        "submit a waste heat recovery assessment to the",
+        "end-of-life decommissioning and recycling plan",
+        "incur capital investment costs in excess of $1,000,000, a contract must require the data center to provide financial security to the utility",
+        "not initially be considered part of a backbone transmission system for the purpose of"
       ],
-      "summary": "Introduced on February 18, 2026, Alaska SB250 would have required Regulatory Commission approval of utility service contracts for large data centers, financial security for utility capital investment above $1 million, and a host-municipality community benefit agreement with a waste-heat recovery assessment. It also required a decommissioning plan and excluded data-center-specific transmission from initial shared backbone cost allocation. The bill passed the Senate and reached the House Community and Regional Affairs Committee, but did not become law before the session ended. Source check, November 28, 2026: 6 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Introduced on February 18, 2026, Alaska SB250 would have required Regulatory Commission approval of utility service contracts for large data centers, financial security for utility capital investment above $1 million, and a host-municipality community benefit agreement with a waste-heat recovery assessment. It also required a decommissioning plan and excluded data-center-specific transmission from initial shared backbone cost allocation. The bill passed the Senate and reached the House Community and Regional Affairs Committee, but did not become law before the session ended.",
       "source_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
       "source_title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
       "resources": [
@@ -40,9 +40,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Utilities must submit data-center service contracts to the Regulatory Commission of Alaska for approval",
+          "value": "The utility shall submit the proposed contract to the",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -50,21 +50,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
-              "title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
-              "quote": "G.pdf SL&C 5/6/2026 1:30:00 PM SB 250 SB250 Background Document-AO 2026-27 Municipality of Anchorage data center ordinance 4.23.2026.pdf SL&C 5/6/2026 1:30:00 PM SB 250 SB 250 SCRA Workdraft version I.pdf SCRA 4/21/2026 1:30:00 PM SB 250 SB 250 Version I expla",
+              "url": "https://www.akleg.gov/PDF/34/Bills/SB0250B.PDF",
+              "title": "Alaska Legislature — CS for SB 250(CRA) bill text (PDF)",
+              "quote": "The utility shall submit the proposed contract to the",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "A municipality must enter into a community benefit agreement with the data center before the commission approves its utility contract",
+          "value": "A municipality shall enter into a community benefit agreement with a",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -72,21 +72,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
-              "title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
-              "quote": "G.pdf SL&C 5/6/2026 1:30:00 PM SB 250 SB250 Background Document-AO 2026-27 Municipality of Anchorage data center ordinance 4.23.2026.pdf SL&C 5/6/2026 1:30:00 PM SB 250 SB 250 SCRA Workdraft version I.pdf SCRA 4/21/2026 1:30:00 PM SB 250 SB 250 Version I expla",
+              "url": "https://www.akleg.gov/PDF/34/Bills/SB0250B.PDF",
+              "title": "Alaska Legislature — CS for SB 250(CRA) bill text (PDF)",
+              "quote": "A municipality shall enter into a community benefit agreement with a",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "The community benefit agreement must require a waste-heat recovery assessment",
+          "value": "submit a waste heat recovery assessment to the",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -94,21 +94,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
-              "title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
-              "quote": "Alaska State Legislature The Alaska State Legislature menu Home Senate Current Members Past Members By Session Alphabetical House Current Members Past Members By Session Alphabetical Bills & Laws Bills All Introduced Actions by Date Awaiting Actions Bills sent",
+              "url": "https://www.akleg.gov/PDF/34/Bills/SB0250B.PDF",
+              "title": "Alaska Legislature — CS for SB 250(CRA) bill text (PDF)",
+              "quote": "submit a waste heat recovery assessment to the",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "An end-of-life decommissioning and recycling plan must be filed before contract approval",
+          "value": "end-of-life decommissioning and recycling plan",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -116,21 +116,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
-              "title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
-              "quote": null,
+              "url": "https://www.akleg.gov/PDF/34/Bills/SB0250B.PDF",
+              "title": "Alaska Legislature — CS for SB 250(CRA) bill text (PDF)",
+              "quote": "end-of-life decommissioning and recycling plan",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "Utility capital investment over $1,000,000 requires the data center to provide financial security",
+          "value": "incur capital investment costs in excess of $1,000,000, a contract must require the data center to provide financial security to the utility",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -138,21 +138,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
-              "title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
-              "quote": "Alaska State Legislature The Alaska State Legislature menu Home Senate Current Members Past Members By Session Alphabetical House Current Members Past Members By Session Alphabetical Bills & Laws Bills All Introduced Actions by Date Awaiting Actions Bills sent",
+              "url": "https://www.akleg.gov/PDF/34/Bills/SB0250B.PDF",
+              "title": "Alaska Legislature — CS for SB 250(CRA) bill text (PDF)",
+              "quote": "incur capital investment costs in excess of $1,000,000, a contract must require the data center to provide financial security to the utility",
               "published_at": null
             }
           ]
         },
         "key_terms[5]": {
-          "value": "Transmission built specifically to serve a data center is not initially treated as backbone transmission for cost allocation",
+          "value": "not initially be considered part of a backbone transmission system for the purpose of",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -160,13 +160,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20250",
-              "title": "Alaska State Legislature — SB 250 (34th Legislature): status (H) CRA, 05/17/2026",
-              "quote": "G.pdf HCRA 5/18/2026 8:00:00 AM SB 250 SB 250 Version G Sponsor Statement.pdf HCRA 5/18/2026 8:00:00 AM SB 250 SB 250 Version G Sectional Analysis 5.14.2026.pdf HCRA 5/18/2026 8:00:00 AM SB 250 SB 250 Version G Data Centers Presentation 4.23.2026.pdf HCRA 5/18",
+              "url": "https://www.akleg.gov/PDF/34/Bills/SB0250B.PDF",
+              "title": "Alaska Legislature — CS for SB 250(CRA) bill text (PDF)",
+              "quote": "not initially be considered part of a backbone transmission system for the purpose of",
               "published_at": null
             }
           ]
@@ -3151,13 +3151,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "50 MW+ new-large-load threshold",
-        "PUC-approved service contracts required",
-        "'no harm test' for existing customers",
-        "cost allocation and financial security requirements",
-        "dispute resolution process"
+        "fifty (50) megawatts or more",
+        "commission-approved service contract",
+        "to determine the impact a new large load will have on the rates of",
+        "The new large load is responsible for funding its full cost of",
+        "furnishing financial security, in a form and amount approved by the"
       ],
-      "summary": "Idaho House Bill 911 establishes a regulatory framework for utilities serving 'new large loads' of electricity — defined as any increase of 50 MW or more at a single service entrance, covering data centers among other large consumers. Utilities must submit service contracts for Idaho Public Utilities Commission approval, including a 'no harm test' to ensure existing ratepayers are not adversely affected, along with requirements for cost allocation, financial security, and dispute resolution. It passed the House 65-3-2 on March 20, 2026, the Senate 34-1-0 on March 30, 2026, and was signed by Governor Little on April 10, 2026 as Session Law Chapter 335, effective July 1, 2026. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Idaho House Bill 911 establishes a regulatory framework for utilities serving 'new large loads' of electricity — defined as any increase of 50 MW or more at a single service entrance, covering data centers among other large consumers. Utilities must submit service contracts for Idaho Public Utilities Commission approval, including a 'no harm test' to ensure existing ratepayers are not adversely affected, along with requirements for cost allocation, financial security, and dispute resolution. It passed the House 65-3-2 on March 20, 2026, the Senate 34-1-0 on March 30, 2026, and was signed by Governor Little on April 10, 2026 as Session Law Chapter 335, effective July 1, 2026.",
       "source_url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
       "source_title": "Idaho State Legislature — House Bill 911 (2026) status page",
       "resources": [
@@ -3176,9 +3176,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "50 MW+ new-large-load threshold",
+          "value": "fifty (50) megawatts or more",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3186,21 +3186,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
-              "title": "Idaho State Legislature — House Bill 911 (2026) status page",
-              "quote": "Full Bill Information Individual Links: Bill Text Statement of Purpose / Fiscal Note H0911 by WAYS AND MEANS COMMITTEE PUBLIC UTILITIES-Adds to existing law to provide for new large loads.",
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0911.pdf",
+              "title": "Idaho Legislature — H0911 bill text (PDF)",
+              "quote": "fifty (50) megawatts or more",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "PUC-approved service contracts required",
+          "value": "commission-approved service contract",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3208,21 +3208,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
-              "title": "Idaho State Legislature — House Bill 911 (2026) status page",
-              "quote": "03/17 Introduced, read first time, referred to JRA for Printing Reported Printed and Referred to State Affairs 03/19 Reported out of Committee with Do Pass Recommendation, Filed for Second Reading 03/20 Read second time; Filed for Third Reading Rules Suspended",
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0911.pdf",
+              "title": "Idaho Legislature — H0911 bill text (PDF)",
+              "quote": "commission-approved service contract",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "'no harm test' for existing customers",
+          "value": "to determine the impact a new large load will have on the rates of",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3230,21 +3230,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
-              "title": "Idaho State Legislature — House Bill 911 (2026) status page",
-              "quote": "Full Bill Information Individual Links: Bill Text Statement of Purpose / Fiscal Note H0911 by WAYS AND MEANS COMMITTEE PUBLIC UTILITIES-Adds to existing law to provide for new large loads.",
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0911.pdf",
+              "title": "Idaho Legislature — H0911 bill text (PDF)",
+              "quote": "to determine the impact a new large load will have on the rates of",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "cost allocation and financial security requirements",
+          "value": "The new large load is responsible for funding its full cost of",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3252,21 +3252,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
-              "title": "Idaho State Legislature — House Bill 911 (2026) status page",
-              "quote": null,
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0911.pdf",
+              "title": "Idaho Legislature — H0911 bill text (PDF)",
+              "quote": "The new large load is responsible for funding its full cost of",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "dispute resolution process",
+          "value": "furnishing financial security, in a form and amount approved by the",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3274,13 +3274,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0911/",
-              "title": "Idaho State Legislature — House Bill 911 (2026) status page",
-              "quote": "State of Idaho Search this site Search Laws & Rules Legislative Sessions Senate House Committees ← Back Overview Laws & Rules Idaho Statutes Idaho Constitution Session Laws Parliamentary Rules Senate Rules House Rules Joint Rules Idaho Administrative Rules Con",
+              "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0911.pdf",
+              "title": "Idaho Legislature — H0911 bill text (PDF)",
+              "quote": "furnishing financial security, in a form and amount approved by the",
               "published_at": null
             }
           ]
