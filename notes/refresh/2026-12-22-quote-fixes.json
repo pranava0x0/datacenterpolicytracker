@@ -1,0 +1,142 @@
+[
+ {
+  "id": "qts-cedar-rapids-ia-infrastructure-pay-our-own-way",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "id": "qts-richmond-va-fast-41-quote",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "id": "oracle-abilene-energy-ellison-2025",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "id": "meta-lebanon-engagement-peterson-2026",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "id": "crusoe-inl-energy-cavness",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "id": "fi-datacentre-electricity-tax-2026",
+  "path": "key_terms[0]",
+  "action": "restamp"
+ },
+ {
+  "id": "be-claim-google-st-ghislain-jobs",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "id": "be-claim-google-st-ghislain-energy",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "id": "ga-psc-district3-2026",
+  "path": "result.evidence.statement",
+  "action": "restamp"
+ },
+ {
+  "id": "ga-psc-district5-2026",
+  "path": "result.evidence.statement",
+  "action": "restamp"
+ },
+ {
+  "id": "ca-governor-2026",
+  "path": "candidates[0].statements[0].statement",
+  "action": "restamp"
+ },
+ {
+  "id": "ca-governor-2026",
+  "path": "candidates[0].statements[1].statement",
+  "action": "restamp"
+ },
+ {
+  "id": "ga-governor-2026",
+  "path": "outgoing.statements[0].statement",
+  "action": "restamp"
+ },
+ {
+  "id": "mi-governor-2026",
+  "path": "outgoing.statements[0].statement",
+  "action": "restamp"
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[0]",
+  "new": "Protect ratepayers by planning and paying our fair share We will study power needs early, before a project moves too far in the development process."
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[1]",
+  "new": "Use water responsibly We will evaluate local water conditions before advancing a project and design data centers to minimize water use. Our standard approach will prioritize closed-loop cooling systems that significantly reduce ongoing water demand."
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[2]",
+  "new": "Be clear about backup power Data centers need backup power to operate reliably. We will explain how backup power is expected to be used, including testing, emissions controls and applicable permitting requirements."
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[3]",
+  "new": "Reduce environmental impact We will evaluate greenhouse gas emissions and other environmental impacts as part of project planning."
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[4]",
+  "new": "Design with neighbors in mind We will plan sites with attention to the surrounding community. That includes using setbacks, screening, landscaping and building placement to reduce noise and visual impact."
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[5]",
+  "new": "Regularly engage with communities We will continue to engage with elected officials and community members to share information, answer questions and understand local priorities."
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[6]",
+  "new": "Explain benefits clearly We will explain the expected local benefits of each major project in simple terms. That includes jobs, tax revenue and community investment."
+ },
+ {
+  "id": "prologis-company-plan-responsible-development-2026",
+  "path": "key_terms[7]",
+  "new": "Follow through on commitments For major data center projects, we will document the commitments we make during the development process."
+ },
+ {
+  "id": "wa-eo-25-05-2025",
+  "path": "key_terms[0]",
+  "new": "The Department of Revenue shall establish and lead a Data Center Workgroup."
+ },
+ {
+  "id": "wa-eo-25-05-2025",
+  "path": "key_terms[1]",
+  "new": "The Workgroup shall include representatives from the Department of Commerce, the Utilities and Transportation Commission, the Department of Ecology, electric utilities, environmental advocacy groups, labor organizations, industry stakeholders, and others, as designated by the Office of the Governor."
+ },
+ {
+  "id": "wa-eo-25-05-2025",
+  "path": "key_terms[2]",
+  "new": "The Workgroup shall discuss the impacts of data centers on Washington State's economy, tax revenue, energy use, and the environment."
+ },
+ {
+  "id": "wa-eo-25-05-2025",
+  "path": "key_terms[3]",
+  "new": "By December 1, 2025, the Workgroup shall submit its findings and any policy recommendations to the Governor."
+ },
+ {
+  "id": "wa-eo-25-05-2025",
+  "path": "key_terms[4]",
+  "new": "the most recent analysis from the Joint Legislative Audit and Review Committee estimated that data center sales and use tax exemptions saved beneficiaries over $100 million in the 2017-2019 biennium"
+ },
+ {
+  "id": "dona-ana-county-nm-project-jupiter-cba-2025",
+  "path": "key_terms[7]",
+  "new": "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure under the Companies' respective Lease Agreements with the County (the \"Leases\") (subject to the Companies' applicable notice and cure rights thereunder) in connection with the Industrial Revenue Bonds, which shall include termination of the respective Leases (subject to the Companies' applicable notice and cure rights thereunder)."
+ }
+]

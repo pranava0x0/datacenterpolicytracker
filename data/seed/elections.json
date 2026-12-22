@@ -289,7 +289,7 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Hubbard reelected; no person or party change in District 3. Challenger Fitz Johnson previously held this seat, but was not the incumbent at this election. Johnson statement reproduced by Ballotpedia; original X post not independently read. Certification not verified. Commissioners regulate utility plans and rates; this result itself does not enact a siting ban. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Hubbard reelected; no person or party change in District 3. Challenger Fitz Johnson previously held this seat, but was not the incumbent at this election. Johnson statement reproduced by Ballotpedia; original X post not independently read. Certification not verified. Commissioners regulate utility plans and rates; this result itself does not enact a siting ban.",
       "proposed_changes": [
         {
           "topic": "Utility cost review",
@@ -369,7 +369,7 @@
         "result.evidence.statement": {
           "value": "Hubbard defeated former Republican commissioner Fitz Johnson",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -377,13 +377,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://georgiarecorder.com/2026/11/04/democrats-gain-control-of-georgia-board-that-regulates-utilities-for-first-time-in-decades/",
               "title": null,
-              "quote": null,
+              "quote": "Hubbard defeated former Republican commissioner Fitz Johnson",
               "published_at": null
             }
           ]
@@ -460,7 +460,7 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Stan Wise was appointed to the District 5 seat following Tricia Pridemore’s September resignation. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Stan Wise was appointed to the District 5 seat following Tricia Pridemore’s September resignation.",
       "proposed_changes": [
         {
           "topic": "Ratepayer costs",
@@ -563,7 +563,7 @@
         "result.evidence.statement": {
           "value": "She defeated Republican Josh Tolbert",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -571,13 +571,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://georgiarecorder.com/2026/11/04/democrats-gain-control-of-georgia-board-that-regulates-utilities-for-first-time-in-decades/",
               "title": null,
-              "quote": null,
+              "quote": "She defeated Republican Josh Tolbert",
               "published_at": null
             }
           ]
@@ -1213,7 +1213,7 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Gavin Newsom",
         "party": "Democratic",
@@ -1247,7 +1247,7 @@
         "candidates[0].statements[0].statement": {
           "value": "data centers that operate in California add value to our current energy infrastructure",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1255,13 +1255,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.xavierbecerra2026.com/priorities/ai/",
               "title": null,
-              "quote": null,
+              "quote": "data centers that operate in California add value to our current energy infrastructure",
               "published_at": null
             }
           ]
@@ -1269,7 +1269,7 @@
         "candidates[0].statements[1].statement": {
           "value": "my administration will improve data center permitting programs",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1277,13 +1277,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.xavierbecerra2026.com/priorities/ai/",
               "title": null,
-              "quote": null,
+              "quote": "my administration will improve data center permitting programs",
               "published_at": null
             }
           ]
@@ -1957,7 +1957,7 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Brian Kemp",
         "party": "Republican",
@@ -2081,7 +2081,7 @@
         "outgoing.statements[0].statement": {
           "value": "We don’t need to try to push these things where people don’t want them",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -2089,13 +2089,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.wabe.org/kemp-touts-data-centers-calls-ai-scary-but-essential/",
               "title": null,
-              "quote": null,
+              "quote": "We don’t need to try to push these things where people don’t want them",
               "published_at": null
             }
           ]
@@ -3212,7 +3212,7 @@
         "michigan-state-2026-06"
       ],
       "related_policy_ids": [],
-      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Gretchen Whitmer",
         "party": "Democratic",
@@ -3314,7 +3314,7 @@
         "outgoing.statements[0].statement": {
           "value": "any data center company that wants to invest in Michigan must ensure working families do not pay a single penny for data center development or operations",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3322,13 +3322,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.michigan.gov/whitmer/news/press-releases/2026/07/15/gov-whitmer-data",
               "title": null,
-              "quote": null,
+              "quote": "any data center company that wants to invest in Michigan must ensure working families do not pay a single penny for data center development or operations",
               "published_at": null
             }
           ]

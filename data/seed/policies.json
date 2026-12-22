@@ -7836,16 +7836,16 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "\"Protect ratepayers by planning and paying our fair share\" (power planning)",
-        "\"Use water responsibly,\" emphasizing closed-loop cooling systems",
-        "\"Be clear about backup power\" — testing and emissions controls transparency",
-        "\"Reduce environmental impact\" through design, tied to a net-zero-2040 goal",
-        "\"Design with neighbors in mind\" (setbacks/screening for noise and visual impact)",
-        "\"Regularly engage with communities,\" including elected officials and residents",
-        "\"Explain benefits clearly\" on jobs and tax revenue in plain terms",
-        "\"Follow through on commitments\" via documented obligations and assigned accountability"
+        "Protect ratepayers by planning and paying our fair share We will study power needs early, before a project moves too far in the development process.",
+        "Use water responsibly We will evaluate local water conditions before advancing a project and design data centers to minimize water use. Our standard approach will prioritize closed-loop cooling systems that significantly reduce ongoing water demand.",
+        "Be clear about backup power Data centers need backup power to operate reliably. We will explain how backup power is expected to be used, including testing, emissions controls and applicable permitting requirements.",
+        "Reduce environmental impact We will evaluate greenhouse gas emissions and other environmental impacts as part of project planning.",
+        "Design with neighbors in mind We will plan sites with attention to the surrounding community. That includes using setbacks, screening, landscaping and building placement to reduce noise and visual impact.",
+        "Regularly engage with communities We will continue to engage with elected officials and community members to share information, answer questions and understand local priorities.",
+        "Explain benefits clearly We will explain the expected local benefits of each major project in simple terms. That includes jobs, tax revenue and community investment.",
+        "Follow through on commitments For major data center projects, we will document the commitments we make during the development process."
       ],
-      "summary": "Prologis published an eight-point 'Responsible Data Center Development Commitments' framework on August 10, 2026, covering ratepayer-fair-share power planning, responsible/closed-loop water use, backup-power transparency, a net-zero-2040-linked environmental design standard, neighbor-conscious site design, regular community engagement, plain-language benefit communication, and documented accountability — framed against the company's 40-year real-estate track record. Source check, November 28, 2026: 8 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Prologis published an eight-point 'Responsible Data Center Development Commitments' framework on August 10, 2026, covering ratepayer-fair-share power planning, responsible/closed-loop water use, backup-power transparency, a net-zero-2040-linked environmental design standard, neighbor-conscious site design, regular community engagement, plain-language benefit communication, and documented accountability — framed against the company's 40-year real-estate track record.",
       "source_url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
       "source_title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
       "captured_at": "2026-09-23",
@@ -7856,9 +7856,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "\"Protect ratepayers by planning and paying our fair share\" (power planning)",
+          "value": "Protect ratepayers by planning and paying our fair share We will study power needs early, before a project moves too far in the development process.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7866,21 +7866,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Protect ratepayers by planning and paying our fair share We will study power needs early, before a project moves too far in the development process.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "\"Use water responsibly,\" emphasizing closed-loop cooling systems",
+          "value": "Use water responsibly We will evaluate local water conditions before advancing a project and design data centers to minimize water use. Our standard approach will prioritize closed-loop cooling systems that significantly reduce ongoing water demand.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7888,21 +7888,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Use water responsibly We will evaluate local water conditions before advancing a project and design data centers to minimize water use. Our standard approach will prioritize closed-loop cooling systems that significantly reduce ongoing water demand.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "\"Be clear about backup power\" — testing and emissions controls transparency",
+          "value": "Be clear about backup power Data centers need backup power to operate reliably. We will explain how backup power is expected to be used, including testing, emissions controls and applicable permitting requirements.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7910,21 +7910,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Be clear about backup power Data centers need backup power to operate reliably. We will explain how backup power is expected to be used, including testing, emissions controls and applicable permitting requirements.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "\"Reduce environmental impact\" through design, tied to a net-zero-2040 goal",
+          "value": "Reduce environmental impact We will evaluate greenhouse gas emissions and other environmental impacts as part of project planning.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7932,21 +7932,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Reduce environmental impact We will evaluate greenhouse gas emissions and other environmental impacts as part of project planning.",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "\"Design with neighbors in mind\" (setbacks/screening for noise and visual impact)",
+          "value": "Design with neighbors in mind We will plan sites with attention to the surrounding community. That includes using setbacks, screening, landscaping and building placement to reduce noise and visual impact.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7954,21 +7954,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Design with neighbors in mind We will plan sites with attention to the surrounding community. That includes using setbacks, screening, landscaping and building placement to reduce noise and visual impact.",
               "published_at": null
             }
           ]
         },
         "key_terms[5]": {
-          "value": "\"Regularly engage with communities,\" including elected officials and residents",
+          "value": "Regularly engage with communities We will continue to engage with elected officials and community members to share information, answer questions and understand local priorities.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7976,21 +7976,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Regularly engage with communities We will continue to engage with elected officials and community members to share information, answer questions and understand local priorities.",
               "published_at": null
             }
           ]
         },
         "key_terms[6]": {
-          "value": "\"Explain benefits clearly\" on jobs and tax revenue in plain terms",
+          "value": "Explain benefits clearly We will explain the expected local benefits of each major project in simple terms. That includes jobs, tax revenue and community investment.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7998,21 +7998,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Explain benefits clearly We will explain the expected local benefits of each major project in simple terms. That includes jobs, tax revenue and community investment.",
               "published_at": null
             }
           ]
         },
         "key_terms[7]": {
-          "value": "\"Follow through on commitments\" via documented obligations and assigned accountability",
+          "value": "Follow through on commitments For major data center projects, we will document the commitments we make during the development process.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -8020,13 +8020,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.prologis.com/insights-news/blog/prologis-announces-responsible-data-center-development-commitments",
               "title": "Prologis — Prologis Announces Responsible Data Center Development Commitments",
-              "quote": null,
+              "quote": "Follow through on commitments For major data center projects, we will document the commitments we make during the development process.",
               "published_at": null
             }
           ]
@@ -9490,13 +9490,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Department of Revenue directed to establish and lead a Data Center Workgroup",
-        "Workgroup includes Commerce, Utilities and Transportation Commission, Department of Ecology, electric utilities, environmental advocacy groups, labor organizations, industry stakeholders",
-        "Workgroup to discuss impacts on economy, tax revenue, energy use, and environment",
-        "findings/policy recommendations due to Governor by December 1, 2025",
-        "cites JLARC estimate that data center sales/use tax exemptions saved beneficiaries over $100 million in 2017-2019 biennium"
+        "The Department of Revenue shall establish and lead a Data Center Workgroup.",
+        "The Workgroup shall include representatives from the Department of Commerce, the Utilities and Transportation Commission, the Department of Ecology, electric utilities, environmental advocacy groups, labor organizations, industry stakeholders, and others, as designated by the Office of the Governor.",
+        "The Workgroup shall discuss the impacts of data centers on Washington State's economy, tax revenue, energy use, and the environment.",
+        "By December 1, 2025, the Workgroup shall submit its findings and any policy recommendations to the Governor.",
+        "the most recent analysis from the Joint Legislative Audit and Review Committee estimated that data center sales and use tax exemptions saved beneficiaries over $100 million in the 2017-2019 biennium"
       ],
-      "summary": "Gov. Bob Ferguson's EO 25-05, signed Feb. 3, 2025, directs the Washington Department of Revenue to establish and lead a multi-stakeholder Data Center Workgroup to evaluate data centers' impacts on the state's economy, tax revenue, energy use, and environment, and to develop policy recommendations balancing industry growth, tax needs, energy constraints, and sustainability. Findings and recommendations were due to the Governor by December 1, 2025 (the workgroup released a preliminary report on that date, which informed subsequent legislation). Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Gov. Bob Ferguson's EO 25-05, signed Feb. 3, 2025, directs the Washington Department of Revenue to establish and lead a multi-stakeholder Data Center Workgroup to evaluate data centers' impacts on the state's economy, tax revenue, energy use, and environment, and to develop policy recommendations balancing industry growth, tax needs, energy constraints, and sustainability. Findings and recommendations were due to the Governor by December 1, 2025 (the workgroup released a preliminary report on that date, which informed subsequent legislation).",
       "source_url": "https://governor.wa.gov/sites/default/files/exe_order/25-05%20-%20Data%20Center%20Workgroup.pdf",
       "source_title": "Executive Order 25-05 — Data Center Workgroup (Governor Bob Ferguson, State of Washington)",
       "resources": [
@@ -9512,9 +9512,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Department of Revenue directed to establish and lead a Data Center Workgroup",
+          "value": "The Department of Revenue shall establish and lead a Data Center Workgroup.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9522,8 +9522,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.wa.gov/sites/default/files/exe_order/25-05%20-%20Data%20Center%20Workgroup.pdf",
@@ -9534,9 +9534,9 @@
           ]
         },
         "key_terms[1]": {
-          "value": "Workgroup includes Commerce, Utilities and Transportation Commission, Department of Ecology, electric utilities, environmental advocacy groups, labor organizations, industry stakeholders",
+          "value": "The Workgroup shall include representatives from the Department of Commerce, the Utilities and Transportation Commission, the Department of Ecology, electric utilities, environmental advocacy groups, labor organizations, industry stakeholders, and others, as designated by the Office of the Governor.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9544,21 +9544,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.wa.gov/sites/default/files/exe_order/25-05%20-%20Data%20Center%20Workgroup.pdf",
               "title": "Executive Order 25-05 — Data Center Workgroup (Governor Bob Ferguson, State of Washington)",
-              "quote": "The Workgroup shall include representatives from the Department of Commerce, the Utilities and Transportation Commission, the Department of Ecology, electric utilities, environmental advocacy groups, labor organizations, industry stakeholders, and others, as d",
+              "quote": "The Workgroup shall include representatives from the Department of Commerce, the Utilities and Transportation Commission, the Department of Ecology, electric utilities, environmental advocacy groups, labor organizations, industry stakeholders, and others, as designated by the Office of the Governor.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Workgroup to discuss impacts on economy, tax revenue, energy use, and environment",
+          "value": "The Workgroup shall discuss the impacts of data centers on Washington State's economy, tax revenue, energy use, and the environment.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9566,8 +9566,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.wa.gov/sites/default/files/exe_order/25-05%20-%20Data%20Center%20Workgroup.pdf",
@@ -9578,9 +9578,9 @@
           ]
         },
         "key_terms[3]": {
-          "value": "findings/policy recommendations due to Governor by December 1, 2025",
+          "value": "By December 1, 2025, the Workgroup shall submit its findings and any policy recommendations to the Governor.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9588,8 +9588,8 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.wa.gov/sites/default/files/exe_order/25-05%20-%20Data%20Center%20Workgroup.pdf",
@@ -9600,9 +9600,9 @@
           ]
         },
         "key_terms[4]": {
-          "value": "cites JLARC estimate that data center sales/use tax exemptions saved beneficiaries over $100 million in 2017-2019 biennium",
+          "value": "the most recent analysis from the Joint Legislative Audit and Review Committee estimated that data center sales and use tax exemptions saved beneficiaries over $100 million in the 2017-2019 biennium",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9610,13 +9610,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://governor.wa.gov/sites/default/files/exe_order/25-05%20-%20Data%20Center%20Workgroup.pdf",
               "title": "Executive Order 25-05 — Data Center Workgroup (Governor Bob Ferguson, State of Washington)",
-              "quote": "EXECUTIVE ORDER 25-05 DATA CENTER WORKGROUP WHEREAS, data centers are critical infrastructure supporting Washington State's digital economy, providing essential services that drive innovation and economic growth; and WHEREAS, the data center industry is highly",
+              "quote": "the most recent analysis from the Joint Legislative Audit and Review Committee estimated that data center sales and use tax exemptions saved beneficiaries over $100 million in the 2017-2019 biennium",
               "published_at": null
             }
           ]
@@ -11227,10 +11227,10 @@
         "The microgrid and energy generated by the Onsite Microgrid System and used by the data center will be paid for by the Companies.",
         "This CBA will be binding on and for the benefit of each of the Parties hereto and their respective personal representatives, executives, agents, attorneys, principals, agents, and assigns.",
         "With the written consent of the County, which shall not be unreasonably withheld, the Companies may assign this CBA to another entity developing Project Jupiter under the Industrial Revenue Bonds.",
-        "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure in connection with the Industrial Revenue Bonds, which shall include termination of the respective Leases",
+        "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure under the Companies' respective Lease Agreements with the County (the \"Leases\") (subject to the Companies' applicable notice and cure rights thereunder) in connection with the Industrial Revenue Bonds, which shall include termination of the respective Leases (subject to the Companies' applicable notice and cure rights thereunder).",
         "the County shall have the right to seek payment for unpaid amounts listed in Exhibit B from the Guarantor"
       ],
-      "summary": "Doña Ana County and the Project Jupiter developer entities (four Red Chiles LLCs and Yucca Growth Infrastructure, with Green Chile Ventures as guarantor) executed this Community Benefits Agreement on November 12, 2025, as an inducement for the county's industrial revenue bonds of up to $165 billion. Exhibit B sets dated payments for workforce development, a county community fund, a desalination RFP, community-college connectivity, habitat restoration and county projects, and Exhibit A commits to a closed-loop cooling design with capped potable water use and developer-paid microgrid energy that does not affect existing customers' costs. The county's only remedy for a missed term is its rights under the project leases, including lease termination, plus a claim on the guarantor for unpaid Exhibit B amounts; there is no separate claim for damages or specific performance. The agreement names the developer entities, not Oracle; Oracle describes itself as the project's tenant, and this is a separate instrument from the PILOT/IRB record. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Doña Ana County and the Project Jupiter developer entities (four Red Chiles LLCs and Yucca Growth Infrastructure, with Green Chile Ventures as guarantor) executed this Community Benefits Agreement on November 12, 2025, as an inducement for the county's industrial revenue bonds of up to $165 billion. Exhibit B sets dated payments for workforce development, a county community fund, a desalination RFP, community-college connectivity, habitat restoration and county projects, and Exhibit A commits to a closed-loop cooling design with capped potable water use and developer-paid microgrid energy that does not affect existing customers' costs. The county's only remedy for a missed term is its rights under the project leases, including lease termination, plus a claim on the guarantor for unpaid Exhibit B amounts; there is no separate claim for damages or specific performance. The agreement names the developer entities, not Oracle; Oracle describes itself as the project's tenant, and this is a separate instrument from the PILOT/IRB record.",
       "source_url": "https://cms2.revize.com/revize/donaanacounty/Documents/About%20Us/Economic%20Development%20Projects/Community%20Benefits%20Agreement%20(CBA)%20Executed.pdf",
       "source_title": "Doña Ana County — Project Jupiter Community Benefits Agreement (executed Nov 12, 2025) (PDF)",
       "resources": [
@@ -11411,9 +11411,9 @@
           ]
         },
         "key_terms[7]": {
-          "value": "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure in connection with the Industrial Revenue Bonds, which shall include termination of the respective Leases",
+          "value": "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure under the Companies' respective Lease Agreements with the County (the \"Leases\") (subject to the Companies' applicable notice and cure rights thereunder) in connection with the Industrial Revenue Bonds, which shall include termination of the respective Leases (subject to the Companies' applicable notice and cure rights thereunder).",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -11421,13 +11421,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-22",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://cms2.revize.com/revize/donaanacounty/Documents/About%20Us/Economic%20Development%20Projects/Community%20Benefits%20Agreement%20(CBA)%20Executed.pdf",
               "title": "Doña Ana County — Project Jupiter Community Benefits Agreement (executed Nov 12, 2025) (PDF)",
-              "quote": "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure under the Companies' respective Lease Agreements",
+              "quote": "The sole and exclusive remedy of the County in the event of a failure by the Companies to satisfy the terms of this CBA will be to avail itself of the applicable rights and remedies corresponding to such failure under the Companies' respective Lease Agreements with the County (the \"Leases\") (subject to the Companies' applicable notice and cure rights thereunder) in connection with the Industrial Revenue Bonds, which shall include termination of the respective Leases (subject to the Companies' applicable notice and cure rights thereunder).",
               "published_at": null
             }
           ]
