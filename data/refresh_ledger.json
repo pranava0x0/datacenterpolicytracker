@@ -466,6 +466,10 @@
         "summary": "2026-12-15: no new NMED hearing date found for AQB 26-57 (docket page entry is JS-rendered, showed no filings); searches return only the earlier vacatur of the Dec 7 hearing."
       }
     },
+    "site:oracle-port-washington-wi": {
+      "last_reviewed": "2026-12-22",
+      "summary": "Re-fetched Construction Dive source (live; $15B, ~1 GW sentences present). News search: nothing dated Dec 2026 citable; Oracle Sept 17 and Aug 11 releases 403 -> BACKLOG leads; reported early-Dec council-meeting arrests unsourced. No data changes; captured_at bumped. Permits/dockets not reviewed."
+    },
     "site:prologis-coweta-ga": {
       "last_check": {
         "date": "2026-10-21",
