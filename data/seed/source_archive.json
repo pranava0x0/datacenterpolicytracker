@@ -4804,7 +4804,7 @@
       "first_cited_at": "2026-10-19",
       "status": "pending",
       "checked_at": "2026-12-22",
-      "note": "Archive lookup rate-limited; retry later."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://newhampshirebulletin.com/2026/05/15/house-sets-by-right-data-center-zoning-bill-aside-in-decisive-vote/",
@@ -4856,9 +4856,10 @@
     {
       "url": "https://news.hydroquebec.com/news/press-releases/all-quebec/future-data-center-in-beauharnois.html",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "Archive lookup rate-limited; retry later."
+      "wayback_url": "https://web.archive.org/web/20261009173435/https://news.hydroquebec.com/news/press-releases/all-quebec/future-data-center-in-beauharnois.html",
+      "snapshot_at": "2026-10-09T17:34:35Z"
     },
     {
       "url": "https://news.hydroquebec.com/news/press-releases/all-quebec/hydro-quebec-proposing-regie-energie-new-rate-large-data-centres-adjustment-rate-cryptographic-use-applied-blockchains.html",
@@ -4919,16 +4920,17 @@
     {
       "url": "https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "Archive lookup rate-limited; retry later."
+      "wayback_url": "https://web.archive.org/web/20261014215403/https://news.microsoft.com/source/2026/06/23/microsoft-completes-construction-on-first-datacenter-facility-in-mount-pleasant-wisconsin/",
+      "snapshot_at": "2026-10-14T21:54:03Z"
     },
     {
       "url": "https://news.microsoft.com/source/asia/2025/12/09/microsoft-invests-us17.5-billion-in-india-to-drive-ai-diffusion-at-population-scale/",
       "first_cited_at": "2026-10-19",
       "status": "pending",
       "checked_at": "2026-12-22",
-      "note": "Archive lookup rate-limited; retry later."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://news.microsoft.com/source/asia/2026/04/03/microsoft-deepens-its-commitment-to-japan-with-10-billion-investment-in-ai-infrastructure-cybersecurity-workforce/",
@@ -4972,9 +4974,10 @@
     {
       "url": "https://news.sktelecom.com/en/1948",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20261031020100/https://news.sktelecom.com/en/1948",
+      "snapshot_at": "2026-10-31T02:01:00Z"
     },
     {
       "url": "https://news.wfsu.org/state-news/2026-05-08/gov-desantis-has-signed-a-bill-regulating-data-centers-in-florida",
@@ -7659,9 +7662,10 @@
     {
       "url": "https://www.aboutamazon.in/news/aws/thane-data-centre-amazon",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20261004103137/https://www.aboutamazon.in/news/aws/thane-data-centre-amazon",
+      "snapshot_at": "2026-10-04T10:31:37Z"
     },
     {
       "url": "https://www.abqjournal.com/business/new-mexico-supreme-court-lifts-stays-on-project-jupiter-dealing-setback-to-opponents/3124024",
@@ -7990,9 +7994,10 @@
     {
       "url": "https://www.ambiente.gub.uy/oan/wp-content/uploads/2023/11/Resolucion-Ministerial-644-2024.pdf",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20261016232555/https://www.ambiente.gub.uy/oan/wp-content/uploads/2023/11/Resolucion-Ministerial-644-2024.pdf",
+      "snapshot_at": "2026-10-16T23:25:55Z"
     },
     {
       "url": "https://www.anthropic.com/news/anthropic-amazon-compute",
@@ -8330,9 +8335,10 @@
     {
       "url": "https://www.banquedesterritoires.fr/datacenters-le-senat-adopte-une-proposition-de-loi-allegee-renvoyant-lessentiel-aux-textes-en-cours",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20261005081948/https://www.banquedesterritoires.fr/datacenters-le-senat-adopte-une-proposition-de-loi-allegee-renvoyant-lessentiel-aux-textes-en-cours",
+      "snapshot_at": "2026-10-05T08:19:48Z"
     },
     {
       "url": "https://www.banquedesterritoires.fr/datacenters-les-projets-dimplantation-dans-la-drome-et-au-bourget-contestes",
@@ -9041,9 +9047,10 @@
     {
       "url": "https://www.cnnchile.com/negocios/google-se-rinde-con-proyecto-original-de-data-center-en-cerrillos-y-anuncia-futuro-rediseno-de-la-iniciativa_20240917/",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260124053550/https://www.cnnchile.com/negocios/google-se-rinde-con-proyecto-original-de-data-center-en-cerrillos-y-anuncia-futuro-rediseno-de-la-iniciativa_20240917/",
+      "snapshot_at": "2026-01-24T05:35:50Z"
     },
     {
       "url": "https://www.co.beaufort.nc.us/m/newsflash/Archive/Item/260?arcId=413",
@@ -12258,9 +12265,10 @@
     {
       "url": "https://www.letrap.com.ar/economia/argentina-quiere-ser-un-polo-inteligencia-artificial-pero-el-rigi-es-un-desierto-tecnologico-n5425031",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "Archive lookup failed: HTTPError."
+      "wayback_url": "https://web.archive.org/web/20260812085532/https://www.letrap.com.ar/economia/argentina-quiere-ser-un-polo-inteligencia-artificial-pero-el-rigi-es-un-desierto-tecnologico-n5425031",
+      "snapshot_at": "2026-08-12T08:55:32Z"
     },
     {
       "url": "https://www.lex18.com/news/covering-kentucky/lexington-city-council-passes-moratorium-on-data-center-development",
@@ -14202,9 +14210,10 @@
     {
       "url": "https://www.ree.es/",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20210219112212/https://www.ree.es/",
+      "snapshot_at": "2021-02-19T11:22:12Z"
     },
     {
       "url": "https://www.regie-energie.qc.ca",
@@ -14960,9 +14969,10 @@
     {
       "url": "https://www.svk.se/",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20261022030707/https://www.svk.se/",
+      "snapshot_at": "2026-10-22T03:07:07Z"
     },
     {
       "url": "https://www.svt.se/nyheter/lokalt/sormland/lokala-kraftnatet-klarar-inte-enorma-ai-satsningen-i-strangnas",
@@ -15044,9 +15054,10 @@
     {
       "url": "https://www.telecomtv.com/content/digital-platforms-services/nxtra-by-airtel-joins-re100-commits-to-becoming-a-100-renewable-energy-datacentre-company-50701/",
       "first_cited_at": "2026-10-19",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260811143414/https://www.telecomtv.com/content/digital-platforms-services/nxtra-by-airtel-joins-re100-commits-to-becoming-a-100-renewable-energy-datacentre-company-50701/",
+      "snapshot_at": "2026-08-11T14:34:14Z"
     },
     {
       "url": "https://www.texasmonthly.com/news-politics/data-center-water-shortage-medina-county/",
@@ -15967,9 +15978,10 @@
     {
       "url": "https://www.wfdd.org/politics-government/2026-08-04/greensboro-randolph-officials-take-steps-to-address-data-centers",
       "first_cited_at": "2026-08-24",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260811022613/https://www.wfdd.org/politics-government/2026-08-04/greensboro-randolph-officials-take-steps-to-address-data-centers",
+      "snapshot_at": "2026-08-11T02:26:13Z"
     },
     {
       "url": "https://www.wfdd.org/politics-government/2026-10-01/forsyth-rejects-data-center-moratorium-proposal-over-legal-concerns",
@@ -16076,9 +16088,10 @@
     {
       "url": "https://www.wglt.org/local-news/2026-09-22/normal-town-council-hears-financial-trends-approves-data-center-moratorium-extension",
       "first_cited_at": "2026-09-25",
-      "status": "pending",
+      "status": "archived",
       "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
+      "wayback_url": "https://web.archive.org/web/20260924191106/https://www.wglt.org/local-news/2026-09-22/normal-town-council-hears-financial-trends-approves-data-center-moratorium-extension",
+      "snapshot_at": "2026-09-24T19:11:06Z"
     },
     {
       "url": "https://www.wglt.org/local-news/2026-10-17/crowd-calls-for-stricter-limits-ban-on-data-centers-at-bloomington-planning-commission-hearing",
@@ -17206,7 +17219,7 @@
       "first_cited_at": "2026-10-19",
       "status": "pending",
       "checked_at": "2026-12-22",
-      "note": "Archive lookup failed: HTTPError."
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.yahoo.com/news/articles/savannah-city-leaders-discuss-data-030834300.html",
