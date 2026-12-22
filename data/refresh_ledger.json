@@ -109,7 +109,9 @@
       "last_check": {
         "date": "2026-12-19",
         "summary": "2026-12-19: No Form EIA-861 revision for computational load sites found (web search; federalregister.gov API unreachable). EIA instead noticed a proposed new survey, Form EIA-872 Data Center Energy Consumption Survey (FR doc 2026-24077, scheduled for publication 2026-11-27, 60-day comment period); filed as a lead."
-      }
+      },
+      "last_reviewed": "2026-12-22",
+      "summary": "eia.gov/survey (fetched 2026-12-22): lists 'EIA-872, Data Center Energy Consumption Survey' in the survey index and EIA-861/861M/861S with no revision notice for computational-load reporting. federalregister.gov agency page and API redirect to unblock page (blocked). No BAAJA sec. 2114(b) EIA-861 revision found; no records changed."
     },
     "site:amazon-boardman-or": {
       "last_reviewed": "2026-11-26",
