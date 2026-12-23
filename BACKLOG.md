@@ -2140,3 +2140,15 @@ Chrome: `get_page_text`, or `javascript_tool` with a normalised
   x.ai/memphis now redirects to spacex.com.
 - **Left alone:** Facebook posts (Seminole, Kickapoo) need a signed-in account;
   TH, KR, IN have no adequate official English text.
+
+### OCR pass and retries, 2026-12-23
+- Scanned PDFs the sandbox can download are OCR'd with tesseract (`pdftoppm -r 200`
+  then `tesseract --psm 6`) and checked by eye; `apply_quote_fixes.py` takes
+  `"ocr_checked": true` and writes that into the field's limitation. Done: KY EO
+  2026-494 (5 terms, now verbatim), Clearfield UT, Hazle Township, Sabattus ME
+  (read from the image), 10 NV PUC tariff quotes. The NV `aggregation_rules`
+  quote and the two Ohio BOE result PDFs (403 from the sandbox) remain.
+- Retried with no change: Thailand BOI (only law-firm notes, which still
+  disagree; no boi.go.th or Royal Gazette text found), Korea (no English official
+  text from MOTIE), India (the UP policy is already in the dataset), the 312
+  unarchived pages (Wayback resets every connection from the sandbox today).
