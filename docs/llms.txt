@@ -2,7 +2,7 @@
 
 > A sourced public record of data-center policy — what governments, utilities and residents have done, and what operators have promised host communities — in the US and selected countries. Every record links to its primary source and carries a capture date; company statements are quoted verbatim.
 
-Last refreshed 2026-12-22. Record counts: 199 sites, 17 companies, 368 moratoriums (315 enacted), 154 policies, 34 benefit agreements, 28 tariffs, 21 rate cases, 327 pledge signatories, 165 international records across 27 countries.
+Last refreshed 2026-12-23. Record counts: 199 sites, 17 companies, 368 moratoriums (315 enacted), 154 policies, 34 benefit agreements, 28 tariffs, 21 rate cases, 327 pledge signatories, 165 international records across 27 countries.
 
 ## Sections
 

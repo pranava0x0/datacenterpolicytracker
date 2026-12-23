@@ -3801,13 +3801,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Data center developers required to submit energy plan to Energy and Environment Cabinet showing no added costs to other ratepayers",
-        "PSC directed not to allow utilities to raise other ratepayers' rates to recover data-center-caused costs",
-        "Energy and Environment Cabinet directed to deny permits harming air quality, water use/quality/supply, federal wetlands, or natural resources",
-        "developers must pay full and fair share of state/local/school taxes",
-        "developers must engage in public discussions with local community leaders on job opportunities"
+        "Data center project developers are required to submit an energy plan to the Energy and Environment Cabinet showing how it will protect residential ratepayers, including assurances it can meet its energy needs now, into the near term, and long term without imposing additional costs on other utility ratepayers.",
+        "The Public Service Commission shall not allow a utility to increase rates paid by other ratepayers to recover costs caused by the development and operation of a data center.",
+        "The Energy and Environment Cabinet is directed to deny any permitting applications where a data center would negatively impact Kentucky’s air quality, water use, water quality, water supply, federal jurisdictional wetlands, or natural resources.",
+        "Data center project developers must commit to paying their full and fair share of state and local taxes and not attempt to avoid paying taxes, especially those for our local communities and schools.",
+        "Data center project developers must commit to engaging in public discussions with local community leaders and members where the project is proposing to locate, addressing with full transparency the community’s questions, including how the data center will create local job opportunities."
       ],
-      "summary": "Gov. Andy Beshear's EO 2026-494, effective Aug. 6, 2026, directs that data center developers in Kentucky demonstrate three commitments: (I) no detrimental impact on ratepayers or the environment — an energy plan to the Energy and Environment Cabinet showing no added ratepayer costs, a PSC bar on shifting data-center costs to other ratepayers, and Cabinet denial of permits harming air/water/wetlands/natural resources; (II) paying full state, local, and school taxes; and (III) building a 'meaningful relationship with the community' through public engagement on local job opportunities. The order states it does not affect local jurisdictions' own decisions on data center operations. Source check, November 28, 2026: 5 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Gov. Andy Beshear's EO 2026-494, effective Aug. 6, 2026, directs that data center developers in Kentucky demonstrate three commitments: (I) no detrimental impact on ratepayers or the environment — an energy plan to the Energy and Environment Cabinet showing no added ratepayer costs, a PSC bar on shifting data-center costs to other ratepayers, and Cabinet denial of permits harming air/water/wetlands/natural resources; (II) paying full state, local, and school taxes; and (III) building a 'meaningful relationship with the community' through public engagement on local job opportunities. The order states it does not affect local jurisdictions' own decisions on data center operations.",
       "source_url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
       "source_title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
       "resources": [
@@ -3824,9 +3824,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Data center developers required to submit energy plan to Energy and Environment Cabinet showing no added costs to other ratepayers",
+          "value": "Data center project developers are required to submit an energy plan to the Energy and Environment Cabinet showing how it will protect residential ratepayers, including assurances it can meet its energy needs now, into the near term, and long term without imposing additional costs on other utility ratepayers.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3834,21 +3834,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "Data center project developers are required to submit an energy plan to the Energy and Environment Cabinet showing how it will protect residential ratepayers, including assurances it can meet its energy needs now, into the near term, and long term without imposing additional costs on other utility ratepayers.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "PSC directed not to allow utilities to raise other ratepayers' rates to recover data-center-caused costs",
+          "value": "The Public Service Commission shall not allow a utility to increase rates paid by other ratepayers to recover costs caused by the development and operation of a data center.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3856,21 +3856,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "The Public Service Commission shall not allow a utility to increase rates paid by other ratepayers to recover costs caused by the development and operation of a data center.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Energy and Environment Cabinet directed to deny permits harming air quality, water use/quality/supply, federal wetlands, or natural resources",
+          "value": "The Energy and Environment Cabinet is directed to deny any permitting applications where a data center would negatively impact Kentucky’s air quality, water use, water quality, water supply, federal jurisdictional wetlands, or natural resources.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3878,21 +3878,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "The Energy and Environment Cabinet is directed to deny any permitting applications where a data center would negatively impact Kentucky’s air quality, water use, water quality, water supply, federal jurisdictional wetlands, or natural resources.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "developers must pay full and fair share of state/local/school taxes",
+          "value": "Data center project developers must commit to paying their full and fair share of state and local taxes and not attempt to avoid paying taxes, especially those for our local communities and schools.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3900,21 +3900,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "Data center project developers must commit to paying their full and fair share of state and local taxes and not attempt to avoid paying taxes, especially those for our local communities and schools.",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "developers must engage in public discussions with local community leaders on job opportunities",
+          "value": "Data center project developers must commit to engaging in public discussions with local community leaders and members where the project is proposing to locate, addressing with full transparency the community’s questions, including how the data center will create local job opportunities.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3922,13 +3922,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "Data center project developers must commit to engaging in public discussions with local community leaders and members where the project is proposing to locate, addressing with full transparency the community’s questions, including how the data center will create local job opportunities.",
               "published_at": null
             }
           ]
@@ -5946,13 +5946,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Extends the qualified data center construction window to 2037",
-        "Revises ownership requirements for qualifying data center property",
-        "Adds qualifying on-site generation and storage equipment to the Class 17 property category",
-        "Preserves 10-year Class 17 tax treatment (0.9% taxable valuation rate) for qualified dedicated communications infrastructure",
-        "Applies retroactively to tax years beginning after December 31, 2024"
+        "EXTENDING THE TIMEFRAME IN WHICH THE DATA CENTER PROPERTY MUST BE BUILT",
+        "REVISING OWNERSHIP REQUIREMENTS",
+        "REVISING PROPERTY INCLUDED IN CLASS SEVENTEEN AS DATA CENTER PROPERTY",
+        "If electrical power produced by a generator owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed the cost of production.",
+        "PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A RETROACTIVE APPLICABILITY DATE"
       ],
-      "summary": "Montana's HB 424, signed by Gov. Gianforte May 13, 2025, extends and revises the state's Class 17 reduced-valuation property tax treatment for qualified data centers — pushing the construction-window deadline to 2037, broadening eligible on-site generation/storage equipment, and applying retroactively to 2025. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Montana's HB 424, signed by Gov. Gianforte May 13, 2025, revises Class 17 data center property tax treatment: it extends the timeframe in which the property must be built, revises ownership requirements, provides that school equalization mills must be paid on Class 17 property in a tax-increment-financing district, caps the price at which a qualified data center's generator may sell power to a public utility or electric cooperative at the cost of production, and applies retroactively.",
       "source_url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
       "source_title": "Montana Free Press — Capitol Tracker 2025, HB 424",
       "resources": [
@@ -5967,9 +5967,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Extends the qualified data center construction window to 2037",
+          "value": "EXTENDING THE TIMEFRAME IN WHICH THE DATA CENTER PROPERTY MUST BE BUILT",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -5977,21 +5977,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "EXTENDING THE TIMEFRAME IN WHICH THE DATA CENTER PROPERTY MUST BE BUILT",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Revises ownership requirements for qualifying data center property",
+          "value": "REVISING OWNERSHIP REQUIREMENTS",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -5999,21 +5999,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "REVISING OWNERSHIP REQUIREMENTS",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Adds qualifying on-site generation and storage equipment to the Class 17 property category",
+          "value": "REVISING PROPERTY INCLUDED IN CLASS SEVENTEEN AS DATA CENTER PROPERTY",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6021,21 +6021,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "REVISING PROPERTY INCLUDED IN CLASS SEVENTEEN AS DATA CENTER PROPERTY",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "Preserves 10-year Class 17 tax treatment (0.9% taxable valuation rate) for qualified dedicated communications infrastructure",
+          "value": "If electrical power produced by a generator owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed the cost of production.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6043,21 +6043,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "If electrical power produced by a generator owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed the cost of production.",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "Applies retroactively to tax years beginning after December 31, 2024",
+          "value": "PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A RETROACTIVE APPLICABILITY DATE",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6065,13 +6065,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": null,
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A RETROACTIVE APPLICABILITY DATE",
               "published_at": null
             }
           ]
@@ -9849,13 +9849,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "100 MW / 20 GWh large-data-center threshold",
-        "Closed-loop cooling or another system using no more water than a closed-loop system required",
-        "annual DNR water-use reporting",
-        "renewable generation must be co-located with the data center it serves",
-        "reclamation bonds for abandoned projects"
+        "The facility has an information-technology load of more than 20 gigawatt-hours in electricity consumption or 100 megawatts of electrical demand.",
+        "Water used by a large data center for cooling purposes must be contained in a closed-loop cooling system or any other system that uses an amount of water equal to or less than the amount that a closed-loop cooling system would use.",
+        "The operator of a large data center must annually report to the Department of Natural Resources the total amount of water used by the large data center for the 12-month period prior to submitting the report.",
+        "Any renewable energy facility that primarily serves the load of a large data center must be located at the site of the large data center.",
+        "A person may not operate a large data center unless they file with DNR a bond or other security in an amount sufficient to cover the estimated cost of fulfilling any required reclamation."
       ],
-      "summary": "Wisconsin AB 840 (2025-2026 session), introduced January 9, 2026 by a group of GOP legislators, would have directed the Public Service Commission to ensure new electric infrastructure costs for a data center are borne by that facility rather than other ratepayers, required data centers above 100 MW demand or 20 GWh consumption to use closed-loop cooling or another system using no more water than a closed-loop system and report annual water use to the DNR, required any renewable generation facility primarily serving a data center's load to be sited at the data center itself, and required reclamation bonds for abandoned projects. The Assembly passed the bill 53-44 on January 20, 2026, but the Senate failed to concur on March 23, 2026, and it did not become law. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Wisconsin AB 840 (2025-2026 session), introduced January 9, 2026 by a group of GOP legislators, would have directed the Public Service Commission to ensure new electric infrastructure costs for a data center are borne by that facility rather than other ratepayers, required data centers above 100 MW demand or 20 GWh consumption to use closed-loop cooling or another system using no more water than a closed-loop system and report annual water use to the DNR, required any renewable generation facility primarily serving a data center's load to be sited at the data center itself, and required reclamation bonds for abandoned projects. The Assembly passed the bill 53-44 on January 20, 2026, but the Senate failed to concur on March 23, 2026, and it did not become law.",
       "source_url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
       "source_title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
       "resources": [
@@ -9876,9 +9876,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "100 MW / 20 GWh large-data-center threshold",
+          "value": "The facility has an information-technology load of more than 20 gigawatt-hours in electricity consumption or 100 megawatts of electrical demand.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9886,21 +9886,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": "2025-2026 Wisconsin Legislature Assembly Bill 840 An Act to create 196.20 (10), 196.492 and 299.70 of the statutes; Relating to: certain requirements related to data centers.",
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "The facility has an information-technology load of more than 20 gigawatt-hours in electricity consumption or 100 megawatts of electrical demand.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Closed-loop cooling or another system using no more water than a closed-loop system required",
+          "value": "Water used by a large data center for cooling purposes must be contained in a closed-loop cooling system or any other system that uses an amount of water equal to or less than the amount that a closed-loop cooling system would use.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9908,21 +9908,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": "Rules Indices Miscellaneous Archives Home Bill, Rule, and Appointment Histories Senators Representatives Committees Text of Introduced Proposals Amendment Text Acts Veto Messages Enrolled Bills Drafting Files Votes Assembly and Senate Floor Calendars Schedule ",
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "Water used by a large data center for cooling purposes must be contained in a closed-loop cooling system or any other system that uses an amount of water equal to or less than the amount that a closed-loop cooling system would use.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "annual DNR water-use reporting",
+          "value": "The operator of a large data center must annually report to the Department of Natural Resources the total amount of water used by the large data center for the 12-month period prior to submitting the report.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9930,21 +9930,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": null,
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "The operator of a large data center must annually report to the Department of Natural Resources the total amount of water used by the large data center for the 12-month period prior to submitting the report.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "renewable generation must be co-located with the data center it serves",
+          "value": "Any renewable energy facility that primarily serves the load of a large data center must be located at the site of the large data center.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9952,21 +9952,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": "2025-2026 Wisconsin Legislature Assembly Bill 840 An Act to create 196.20 (10), 196.492 and 299.70 of the statutes; Relating to: certain requirements related to data centers.",
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "Any renewable energy facility that primarily serves the load of a large data center must be located at the site of the large data center.",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "reclamation bonds for abandoned projects",
+          "value": "A person may not operate a large data center unless they file with DNR a bond or other security in an amount sufficient to cover the estimated cost of fulfilling any required reclamation.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9974,13 +9974,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": null,
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "A person may not operate a large data center unless they file with DNR a bond or other security in an amount sufficient to cover the estimated cost of fulfilling any required reclamation.",
               "published_at": null
             }
           ]
@@ -13817,7 +13817,7 @@
         "The order also directs the City's Engineering Department to incorporate an extended review period of at least five business days into its permitting process during the study.",
         "The executive order does not suspend, delay, restrict, or interfere with Council action."
       ],
-      "summary": "Mayor Paul Young announced on October 9, 2026 an executive order establishing a 90-day expert study on regulating large and hyperscale data centers, covering land use, infrastructure, air quality, water, energy and utility costs, and noise. The order adds a permit review period of at least five business days for the Engineering Department and requires three community sessions. It runs alongside the City Council's moratorium ordinances and does not pause permits or Council action. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Mayor Paul Young announced on October 9, 2026 an executive order establishing a 90-day expert study on regulating large and hyperscale data centers, covering land use, infrastructure, air quality, water, energy and utility costs, and noise. The order adds a permit review period of at least five business days for the Engineering Department and requires three community sessions. It runs alongside the City Council's moratorium ordinances and does not pause permits or Council action.",
       "source_url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
       "source_title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
       "related_moratorium_id": "memphis-city-2026-10",
@@ -13829,7 +13829,7 @@
         "key_terms[0]": {
           "value": "The executive order requires at least three community education sessions, including a written public comment period",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13837,13 +13837,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
               "title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
-              "quote": null,
+              "quote": "The executive order requires at least three community education sessions, including a written public comment period",
               "published_at": null
             }
           ]
@@ -13851,7 +13851,7 @@
         "key_terms[1]": {
           "value": "The order also directs the City's Engineering Department to incorporate an extended review period of at least five business days into its permitting process during the study.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13859,13 +13859,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
               "title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
-              "quote": null,
+              "quote": "The order also directs the City's Engineering Department to incorporate an extended review period of at least five business days into its permitting process during the study.",
               "published_at": null
             }
           ]
@@ -13873,7 +13873,7 @@
         "key_terms[2]": {
           "value": "The executive order does not suspend, delay, restrict, or interfere with Council action.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13881,13 +13881,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
               "title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
-              "quote": null,
+              "quote": "The executive order does not suspend, delay, restrict, or interfere with Council action.",
               "published_at": null
             }
           ]
@@ -13967,11 +13967,11 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "DEC must defer incomplete discretionary applications for covered data centers until DPS supplies its final environmental impact statement and findings; local-government permissions are outside this pause.",
-        "The definition covers facilities capable of consuming at least 50 MW, with stated manufacturing, research, education and medical-care exceptions.",
-        "ESD must develop guidance for local negotiations covering community funds, infrastructure, labor and reporting; DPS must consider grid-cost protections."
+        "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement, the Department of Environmental Conservation (DEC), consistent with its obligations under SEQRA, is directed to hold in abeyance all applications for any discretionary permit, approval, license, or similar form of permission for the construction or expansion of a data center that (1) are or may hereafter be pending before DEC and (2) have not been determined to be complete by DEC before the date of this Executive Order.",
+        "consume or can consume 50 megawatts of energy or more.",
+        "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework."
       ],
-      "summary": "Executive Order 62 pauses covered DEC approvals pending the state environmental review. It directs ESD to develop a Community Investment Framework and DPS to consider grid-cost protections. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Executive Order 62 pauses covered DEC approvals pending the state environmental review. It directs ESD to develop a Community Investment Framework and DPS to consider grid-cost protections.",
       "source_url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
       "source_title": "New York Governor — Executive Order 62 (July 14, 2026)",
       "captured_at": "2026-11-06",
@@ -13981,9 +13981,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "DEC must defer incomplete discretionary applications for covered data centers until DPS supplies its final environmental impact statement and findings; local-government permissions are outside this pause.",
+          "value": "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement, the Department of Environmental Conservation (DEC), consistent with its obligations under SEQRA, is directed to hold in abeyance all applications for any discretionary permit, approval, license, or similar form of permission for the construction or expansion of a data center that (1) are or may hereafter be pending before DEC and (2) have not been determined to be complete by DEC before the date of this Executive Order.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13991,21 +13991,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
               "title": "New York Governor — Executive Order 62 (July 14, 2026)",
-              "quote": null,
+              "quote": "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement, the Department of Environmental Conservation (DEC), consistent with its obligations under SEQRA, is directed to hold in abeyance all applications for any discretionary permit, approval, license, or similar form of permission for the construction or expansion of a data center that (1) are or may hereafter be pending before DEC and (2) have not been determined to be complete by DEC before the date of this Executive Order.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The definition covers facilities capable of consuming at least 50 MW, with stated manufacturing, research, education and medical-care exceptions.",
+          "value": "consume or can consume 50 megawatts of energy or more.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14013,21 +14013,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
               "title": "New York Governor — Executive Order 62 (July 14, 2026)",
-              "quote": null,
+              "quote": "consume or can consume 50 megawatts of energy or more.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "ESD must develop guidance for local negotiations covering community funds, infrastructure, labor and reporting; DPS must consider grid-cost protections.",
+          "value": "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14035,13 +14035,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
               "title": "New York Governor — Executive Order 62 (July 14, 2026)",
-              "quote": null,
+              "quote": "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework.",
               "published_at": null
             }
           ]
@@ -14165,19 +14165,19 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "The city says its March 5, 2026 ordinance disallows new data-center uses throughout its zoning districts.",
-        "The city identifies the measure as Ordinance 26-0-12, amending UDO chapters 200 and 400."
+        "As of March 5, 2026, new data centers are prohibited in every City of Fayetteville zoning district.",
+        "This prohibition was enacted by the Fayetteville City Council when they adopted Ordinance 26-0-12, which updated chapters 200 and 400 of the City’s Unified Development Ordinance."
       ],
-      "summary": "Fayetteville’s official information page states that its March 5 ordinance prohibits additional data centers across the city’s zoning districts. This is a continuing zoning restriction rather than a temporary pause. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Fayetteville’s official information page states that its March 5 ordinance prohibits additional data centers across the city’s zoning districts. This is a continuing zoning restriction rather than a temporary pause.",
       "source_url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
       "source_title": "City of Fayetteville — Data Center Discussion, new-facility zoning restriction",
       "captured_at": "2026-11-06",
       "related_moratorium_id": "fayetteville-ga-city-2026-03",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The city says its March 5, 2026 ordinance disallows new data-center uses throughout its zoning districts.",
+          "value": "As of March 5, 2026, new data centers are prohibited in every City of Fayetteville zoning district.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14185,21 +14185,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
-              "title": "City of Fayetteville — Data Center Discussion, new-facility zoning restriction",
-              "quote": null,
+              "url": "https://www.fayetteville-ga.gov/m/faq?cat=46",
+              "title": null,
+              "quote": "As of March 5, 2026, new data centers are prohibited in every City of Fayetteville zoning district.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The city identifies the measure as Ordinance 26-0-12, amending UDO chapters 200 and 400.",
+          "value": "This prohibition was enacted by the Fayetteville City Council when they adopted Ordinance 26-0-12, which updated chapters 200 and 400 of the City’s Unified Development Ordinance.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14207,13 +14207,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
-              "title": "City of Fayetteville — Data Center Discussion, new-facility zoning restriction",
-              "quote": null,
+              "url": "https://www.fayetteville-ga.gov/m/faq?cat=46",
+              "title": null,
+              "quote": "This prohibition was enacted by the Fayetteville City Council when they adopted Ordinance 26-0-12, which updated chapters 200 and 400 of the City’s Unified Development Ordinance.",
               "published_at": null
             }
           ]
@@ -14341,12 +14341,12 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Major data centers need a special-use permit in Industrial Mixed Use (IX) or Heavy Industrial (IH) districts.",
-        "The Board of Adjustment holds an evidentiary hearing and must approve applications meeting all required UDO standards.",
-        "Minor Utilities are no larger than 10,000 square feet, with low peak electrical demand and water use, and allowed in all zoning districts.",
-        "Hearing notices go to properties within 100 feet of the site; Board meetings are public."
+        "A Special Use Permit is required for Major Utility data centers (those exceeding Minor Utility thresholds) to locate in Industrial Mixed Use (IX) or Heavy Industrial (IH) zoning districts.",
+        "The permit may be granted by the Board of Adjustment after an evidentiary hearing. This is when the applicant must demonstrate compliance with zoning regulations and compatibility with surrounding uses. The permit must be granted by law if all required UDO standards, detailed in the next question, are met.",
+        "these small facilities are 10,000 square feet or less with low peak electrical demand and water use. They have minimal impact and are allowed in all zoning districts.",
+        "BOA meetings are open to the public and typically occur on the second Monday of each month. Meeting dates and agendas are posted on the City’s Boards and Commissions website. Properties within 100 feet of the proposed site receive mailed notice of the application."
       ],
-      "summary": "Raleigh requires major data centers to obtain a special-use permit in two industrial districts. These existing zoning rules are separate from its October 2026 application pause; the city FAQ does not give their enactment date. Source check, November 28, 2026: 4 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Raleigh requires major data centers to obtain a special-use permit in two industrial districts. These existing zoning rules are separate from its October 2026 application pause; the city FAQ does not give their enactment date.",
       "source_url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
       "source_title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
       "captured_at": "2026-11-06",
@@ -14355,9 +14355,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Major data centers need a special-use permit in Industrial Mixed Use (IX) or Heavy Industrial (IH) districts.",
+          "value": "A Special Use Permit is required for Major Utility data centers (those exceeding Minor Utility thresholds) to locate in Industrial Mixed Use (IX) or Heavy Industrial (IH) zoning districts.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14365,21 +14365,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "A Special Use Permit is required for Major Utility data centers (those exceeding Minor Utility thresholds) to locate in Industrial Mixed Use (IX) or Heavy Industrial (IH) zoning districts.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The Board of Adjustment holds an evidentiary hearing and must approve applications meeting all required UDO standards.",
+          "value": "The permit may be granted by the Board of Adjustment after an evidentiary hearing. This is when the applicant must demonstrate compliance with zoning regulations and compatibility with surrounding uses. The permit must be granted by law if all required UDO standards, detailed in the next question, are met.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14387,21 +14387,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "The permit may be granted by the Board of Adjustment after an evidentiary hearing. This is when the applicant must demonstrate compliance with zoning regulations and compatibility with surrounding uses. The permit must be granted by law if all required UDO standards, detailed in the next question, are met.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Minor Utilities are no larger than 10,000 square feet, with low peak electrical demand and water use, and allowed in all zoning districts.",
+          "value": "these small facilities are 10,000 square feet or less with low peak electrical demand and water use. They have minimal impact and are allowed in all zoning districts.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14409,21 +14409,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "these small facilities are 10,000 square feet or less with low peak electrical demand and water use. They have minimal impact and are allowed in all zoning districts.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "Hearing notices go to properties within 100 feet of the site; Board meetings are public.",
+          "value": "BOA meetings are open to the public and typically occur on the second Monday of each month. Meeting dates and agendas are posted on the City’s Boards and Commissions website. Properties within 100 feet of the proposed site receive mailed notice of the application.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14431,13 +14431,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "BOA meetings are open to the public and typically occur on the second Monday of each month. Meeting dates and agendas are posted on the City’s Boards and Commissions website. Properties within 100 feet of the proposed site receive mailed notice of the application.",
               "published_at": null
             }
           ]
@@ -14818,18 +14818,18 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "A 180-day municipal curative-amendment process addresses data-center and accessory uses in the zoning ordinance.",
-        "During the process, the township is protected from substantive-validity challenges to the affected zoning provisions."
+        "implementing a limited moratorium of 180 days from the date of this resolution to adopt a municipal curative amendment to cure the declared invalidity by addressing data centers and data center accessory uses in the Hazle Township Zoning Ordinance.",
+        "All we're doing is adopting a resolution and there will be a 180 day limited moratorium. In that 180 day period nobody will be able to challenge our ordinance and say it’s defective on those grounds."
       ],
-      "summary": "Hazle Township adopted a curative-amendment resolution on June 8 after declaring portions of its zoning ordinance substantively invalid concerning data centers and accessory uses. The resolution begins a 180-day process to revise those provisions. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Hazle Township adopted a curative-amendment resolution on June 8 after declaring portions of its zoning ordinance substantively invalid concerning data centers and accessory uses. The resolution begins a 180-day process to revise those provisions.",
       "source_url": "https://www.hazletownship.com/images/2026_Meeting_Minutes_SupervisorsJuneJulyAugust.pdf",
       "source_title": "Hazle Township data-center curative-amendment process — Resolution 2026-16",
       "captured_at": "2026-11-07",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "A 180-day municipal curative-amendment process addresses data-center and accessory uses in the zoning ordinance.",
+          "value": "implementing a limited moratorium of 180 days from the date of this resolution to adopt a municipal curative amendment to cure the declared invalidity by addressing data centers and data center accessory uses in the Hazle Township Zoning Ordinance.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14837,21 +14837,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://www.hazletownship.com/images/2026_Meeting_Minutes_SupervisorsJuneJulyAugust.pdf",
               "title": "Hazle Township data-center curative-amendment process — Resolution 2026-16",
-              "quote": null,
+              "quote": "implementing a limited moratorium of 180 days from the date of this resolution to adopt a municipal curative amendment to cure the declared invalidity by addressing data centers and data center accessory uses in the Hazle Township Zoning Ordinance.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "During the process, the township is protected from substantive-validity challenges to the affected zoning provisions.",
+          "value": "All we're doing is adopting a resolution and there will be a 180 day limited moratorium. In that 180 day period nobody will be able to challenge our ordinance and say it’s defective on those grounds.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14859,13 +14859,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://www.hazletownship.com/images/2026_Meeting_Minutes_SupervisorsJuneJulyAugust.pdf",
               "title": "Hazle Township data-center curative-amendment process — Resolution 2026-16",
-              "quote": null,
+              "quote": "All we're doing is adopting a resolution and there will be a 180 day limited moratorium. In that 180 day period nobody will be able to challenge our ordinance and say it’s defective on those grounds.",
               "published_at": null
             }
           ]
@@ -14891,10 +14891,10 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Temporary land-use regulation defines data centers and directs a study of zoning classifications and development standards.",
-        "The ordinance establishes a 180-day term from effectiveness."
+        "means a building, portion of a building, or group of buildings primarily used to house and operate computer servers, data-processing equipment, network telecommunications equipment, digital storage systems, or related electronic equipment for the purpose of processing, storing, managing, hosting, exchanging, or transmitting electronic data for commercial, institutional, governmental, or other users.",
+        "This temporary land use regulation shall remain in effect for one hundred eighty (180) days from its effective date, unless terminated earlier by ordinance of the City Council."
       ],
-      "summary": "Clearfield adopted a temporary land-use regulation on September 8 to define data centers and study zoning classifications and development standards. The operative text establishes the study and its duration. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Clearfield adopted a temporary land-use regulation on September 8 to define data centers and study zoning classifications and development standards. The operative text establishes the study and its duration.",
       "source_url": "https://clearfield.city/wp-content/uploads/2026/09/2026O-13-Ordinance-Establishing-a-temporary-land-use-Data-Center.pdf",
       "source_title": "Clearfield temporary data-center land-use study — Ordinance 2026-13",
       "captured_at": "2026-11-07",
@@ -14903,9 +14903,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Temporary land-use regulation defines data centers and directs a study of zoning classifications and development standards.",
+          "value": "means a building, portion of a building, or group of buildings primarily used to house and operate computer servers, data-processing equipment, network telecommunications equipment, digital storage systems, or related electronic equipment for the purpose of processing, storing, managing, hosting, exchanging, or transmitting electronic data for commercial, institutional, governmental, or other users.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14913,21 +14913,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://clearfield.city/wp-content/uploads/2026/09/2026O-13-Ordinance-Establishing-a-temporary-land-use-Data-Center.pdf",
               "title": "Clearfield temporary data-center land-use study — Ordinance 2026-13",
-              "quote": null,
+              "quote": "means a building, portion of a building, or group of buildings primarily used to house and operate computer servers, data-processing equipment, network telecommunications equipment, digital storage systems, or related electronic equipment for the purpose of processing, storing, managing, hosting, exchanging, or transmitting electronic data for commercial, institutional, governmental, or other users.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The ordinance establishes a 180-day term from effectiveness.",
+          "value": "This temporary land use regulation shall remain in effect for one hundred eighty (180) days from its effective date, unless terminated earlier by ordinance of the City Council.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14935,13 +14935,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://clearfield.city/wp-content/uploads/2026/09/2026O-13-Ordinance-Establishing-a-temporary-land-use-Data-Center.pdf",
               "title": "Clearfield temporary data-center land-use study — Ordinance 2026-13",
-              "quote": null,
+              "quote": "This temporary land use regulation shall remain in effect for one hundred eighty (180) days from its effective date, unless terminated earlier by ordinance of the City Council.",
               "published_at": null
             }
           ]

@@ -1457,7 +1457,7 @@
         "parameters.min_demand_threshold.verbatim": {
           "value": "an average annual hourly load of five megawatts or more based on a consecutive twelve-month rolling average",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1465,13 +1465,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AUlomseHlE%C3%81VcSKCkqwhsMynzoHCqBJyByXKOPmsBbTRGx%C3%898FCMCWTshIezNcJ2n%C3%89mydCqQ4rVu%C3%81MQ19H%C3%81W84o8%3D/",
               "title": null,
-              "quote": null,
+              "quote": "an average annual hourly load of five megawatts or more based on a consecutive twelve-month rolling average",
               "published_at": null
             }
           ]
@@ -1501,7 +1501,7 @@
         "parameters.min_contract_duration.verbatim": {
           "value": "the CTT Facility(s), unless otherwise specified and explained in the",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1509,13 +1509,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AUlomseHlE%C3%81VcSKCkqwhsMynzoHCqBJyByXKOPmsBbTRGx%C3%898FCMCWTshIezNcJ2n%C3%89mydCqQ4rVu%C3%81MQ19H%C3%81W84o8%3D/",
               "title": null,
-              "quote": null,
+              "quote": "the CTT Facility(s), unless otherwise specified and explained in the",
               "published_at": null
             }
           ]
@@ -1523,7 +1523,7 @@
         "parameters.customer_resource_procurement.verbatim": {
           "value": "from which NV Energy will procure or generate energy for Customer that is approved by the PUCN",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1531,13 +1531,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AUlomseHlE%C3%81VcSKCkqwhsMynzoHCqBJyByXKOPmsBbTRGx%C3%898FCMCWTshIezNcJ2n%C3%89mydCqQ4rVu%C3%81MQ19H%C3%81W84o8%3D/",
               "title": null,
-              "quote": null,
+              "quote": "from which NV Energy will procure or generate energy for Customer that is approved by the PUCN",
               "published_at": null
             }
           ]
@@ -1545,7 +1545,7 @@
         "parameters.customer_led_procurement.verbatim": {
           "value": "from which NV Energy will procure or generate energy for Customer that is approved by the PUCN",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1553,13 +1553,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AUlomseHlE%C3%81VcSKCkqwhsMynzoHCqBJyByXKOPmsBbTRGx%C3%898FCMCWTshIezNcJ2n%C3%89mydCqQ4rVu%C3%81MQ19H%C3%81W84o8%3D/",
               "title": null,
-              "quote": null,
+              "quote": "from which NV Energy will procure or generate energy for Customer that is approved by the PUCN",
               "published_at": null
             }
           ]
@@ -1567,7 +1567,7 @@
         "parameters.hold_harmless.verbatim": {
           "value": "Be attached to an Application that identifies system and/or non-participant benefits that will result from the Energy Supply Agreement",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1575,13 +1575,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AUlomseHlE%C3%81VcSKCkqwhsMynzoHCqBJyByXKOPmsBbTRGx%C3%898FCMCWTshIezNcJ2n%C3%89mydCqQ4rVu%C3%81MQ19H%C3%81W84o8%3D/",
               "title": null,
-              "quote": null,
+              "quote": "Be attached to an Application that identifies system and/or non-participant benefits that will result from the Energy Supply Agreement",
               "published_at": null
             }
           ]
@@ -1589,7 +1589,7 @@
         "parameters.no_harm_analysis.verbatim": {
           "value": "Be attached to an Application that identifies system and/or non-participant benefits that will result from the Energy Supply Agreement",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1597,13 +1597,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AUlomseHlE%C3%81VcSKCkqwhsMynzoHCqBJyByXKOPmsBbTRGx%C3%898FCMCWTshIezNcJ2n%C3%89mydCqQ4rVu%C3%81MQ19H%C3%81W84o8%3D/",
               "title": null,
-              "quote": null,
+              "quote": "Be attached to an Application that identifies system and/or non-participant benefits that will result from the Energy Supply Agreement",
               "published_at": null
             }
           ]
@@ -1620,7 +1620,7 @@
       "status_detail": "Approved. The PUCN's document portal (puc-onbase.nv.gov, the post-October-2023 docket system) lists for Docket 24-06014: STIPULATION filed 4/28/2025, DRAFT ORDER 5/7/2025, ORDER 5/14/2025, then compliance filings through 6/30/2025 and nothing since. The order itself (fetched from the portal 2026-09-22) states that the Commission, at its general session of May 13, 2025, 'accepts the Stipulation and grants the Application as modified by the Stipulation'; the stipulation was signed April 28, 2025 by Sierra Pacific Power, the Commission's Regulatory Operations Staff, the Attorney General's Bureau of Consumer Protection and counsel for Callisto Enterprises. Earlier passes that reported an 'April 29, 2026 open meeting' approval (from an AI news aggregator) had the year wrong; the two prior reversions to 'proposed' were correct to insist on a primary document. A second, separate Google ESA (Docket 26-06023, filed June 26, 2026) is tracked as nv-pucn-google-esa-2026.",
       "regulator": "Public Utilities Commission of Nevada (PUCN)",
       "docket_number": "24-06014",
-      "summary": "A bespoke energy-supply agreement between Sierra Pacific Power (NV Energy) and Callisto Enterprises LLC — identified in the Commission's own order as Google — filed June 10, 2024 and approved by the PUCN by order adopted at its May 13, 2025 general session (entered in the docket May 14, 2025), accepting an April 28, 2025 stipulation among the joint applicants, Regulatory Operations Staff and the Bureau of Consumer Protection that resolved all issues in the docket. Exit terms tie the termination payment to the price difference between the procured resource and NV Energy's most recent approved renewable facilities (per the DOE/Berkeley Lab brief). A second, separate Google ESA (Docket 26-06023) was filed June 26, 2026. Source check, November 28, 2026: 4 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "A bespoke energy-supply agreement between Sierra Pacific Power (NV Energy) and Callisto Enterprises LLC — identified in the Commission's own order as Google — filed June 10, 2024 and approved by the PUCN by order adopted at its May 13, 2025 general session (entered in the docket May 14, 2025), accepting an April 28, 2025 stipulation among the joint applicants, Regulatory Operations Staff and the Bureau of Consumer Protection that resolved all issues in the docket. Exit terms tie the termination payment to the price difference between the procured resource and NV Energy's most recent approved renewable facilities (per the DOE/Berkeley Lab brief). A second, separate Google ESA (Docket 26-06023) was filed June 26, 2026.",
       "parameters": {
         "customer_resource_procurement": {
           "status": "included",
@@ -1669,7 +1669,7 @@
         "parameters.customer_resource_procurement.verbatim": {
           "value": "Google is providing significant financial support, which facilitates a new technology",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1677,13 +1677,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AZiVT6xWJfVUYu4f8QdFE%C3%89tjb1l5fEH6PYmtSFTpD%C3%816hmWZcKd1nvXGL2uyVctCuOtDiQpaLaVJ88TWvxWWREK4%3D/",
               "title": null,
-              "quote": null,
+              "quote": "Google is providing significant financial support, which facilitates a new technology",
               "published_at": null
             }
           ]
@@ -1691,7 +1691,7 @@
         "parameters.customer_led_procurement.verbatim": {
           "value": "Google is providing significant financial support, which facilitates a new technology",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1699,13 +1699,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AZiVT6xWJfVUYu4f8QdFE%C3%89tjb1l5fEH6PYmtSFTpD%C3%816hmWZcKd1nvXGL2uyVctCuOtDiQpaLaVJ88TWvxWWREK4%3D/",
               "title": null,
-              "quote": null,
+              "quote": "Google is providing significant financial support, which facilitates a new technology",
               "published_at": null
             }
           ]
@@ -1713,7 +1713,7 @@
         "parameters.hold_harmless.verbatim": {
           "value": "detailing whether the Base Tariff General Rate portion of the Energy Supply Agreement rate has offset the generation credits in Statement O",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1721,13 +1721,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AckzzzMp%C3%8123fDLAE0kmsnAEO%C3%89fAhCMjq0AtJbUUW3HNUBxPFerGSDgKdb01cE%C3%81h%C3%89Cco248s%C3%897sEJyOEG5R8uJyA%3D/",
               "title": "PUCN Order, Docket 24-06014 (general session May 13, 2025; entered May 14, 2025) — accepts Stipulation, grants Application as modified",
-              "quote": null,
+              "quote": "detailing whether the Base Tariff General Rate portion of the Energy Supply Agreement rate has offset the generation credits in Statement O",
               "published_at": null
             }
           ]
@@ -1735,7 +1735,7 @@
         "parameters.no_harm_analysis.verbatim": {
           "value": "detailing whether the Base Tariff General Rate portion of the Energy Supply Agreement rate has offset the generation credits in Statement O",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1743,13 +1743,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://puc-onbase.nv.gov/api/Document/AckzzzMp%C3%8123fDLAE0kmsnAEO%C3%89fAhCMjq0AtJbUUW3HNUBxPFerGSDgKdb01cE%C3%81h%C3%89Cco248s%C3%897sEJyOEG5R8uJyA%3D/",
               "title": "PUCN Order, Docket 24-06014 (general session May 13, 2025; entered May 14, 2025) — accepts Stipulation, grants Application as modified",
-              "quote": null,
+              "quote": "detailing whether the Base Tariff General Rate portion of the Energy Supply Agreement rate has offset the generation credits in Statement O",
               "published_at": null
             }
           ]
