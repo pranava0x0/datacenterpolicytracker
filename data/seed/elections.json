@@ -7744,7 +7744,7 @@
         "sabattus-me-2026-11"
       ],
       "related_policy_ids": [],
-      "notes": "Municipal clerk certified the November 3 annual municipal election return on November 4, 2026; scanned return visually verified. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Municipal clerk certified the November 3 annual municipal election return on November 4, 2026; scanned return visually verified.",
       "field_evidence": {
         "ballot_evidence.statement": {
           "value": "This Temporary Moratorium shall become effective immediately upon its final passage by the Town",
@@ -7771,7 +7771,7 @@
         "result.evidence.statement": {
           "value": "DATA CENTER MORATORIUM *1565 YES 791 NO",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7779,13 +7779,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://storage.googleapis.com/juniper-media-library/571/2026/11/Sabattus%20-%20Clerk%20Return%20of%20Votes%20-%20Municipal%20Election.pdf",
               "title": null,
-              "quote": null,
+              "quote": "DATA CENTER MORATORIUM *1565 YES 791 NO",
               "published_at": null
             }
           ]

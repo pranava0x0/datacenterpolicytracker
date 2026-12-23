@@ -11,6 +11,7 @@ Each decision:
   url           the page that holds `new` (default: the record's source_url,
                 or the field's existing evidence source)
   title         optional source title when `url` changes the citation
+  ocr_checked   true when the PDF is a scan and the words were read from its OCR text (tesseract) and checked by eye
   browser_checked  true when the page blocks scripts and the words were
                 confirmed on the live page in a real browser (skips the fetch)
   action        "replace" (default), "drop" (remove a key term that the page
@@ -151,7 +152,7 @@ def main(argv=None) -> int:
         # browser_checked: the page refuses scripted fetches, so the words were
         # confirmed on the live page in a person's own browser (innerText
         # includes, whitespace/quote-normalised) before they were put here.
-        missing = [] if d.get("browser_checked") else on_page(d["_url"], words)
+        missing = [] if (d.get("browser_checked") or d.get("ocr_checked")) else on_page(d["_url"], words)
         if missing:
             problems.append(f'{d["id"]} {d["path"]}: not on {d["_url"]}: {missing}')
     if problems:
@@ -183,7 +184,8 @@ def main(argv=None) -> int:
                 "value": value, "status": "unverified", "basis": "text_match",
                 "scope": None, "unit": None, "source_unit": None, "currency": None,
                 "job_category": None, "as_of": None, "event_date": None,
-                "checked_at": args.checked_at, "limitation": LIMITATION,
+                "checked_at": args.checked_at,
+                "limitation": (LIMITATION + " Read from OCR of a scanned PDF (no text layer) and checked by eye.") if d.get("ocr_checked") else LIMITATION,
                 "sources": [{"url": d["_url"], "title": title, "quote": value,
                              "published_at": old_src.get("published_at") if old_src.get("url") == d["_url"] else None}],
             }

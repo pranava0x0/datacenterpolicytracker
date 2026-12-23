@@ -3801,13 +3801,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Data center developers required to submit energy plan to Energy and Environment Cabinet showing no added costs to other ratepayers",
-        "PSC directed not to allow utilities to raise other ratepayers' rates to recover data-center-caused costs",
-        "Energy and Environment Cabinet directed to deny permits harming air quality, water use/quality/supply, federal wetlands, or natural resources",
-        "developers must pay full and fair share of state/local/school taxes",
-        "developers must engage in public discussions with local community leaders on job opportunities"
+        "Data center project developers are required to submit an energy plan to the Energy and Environment Cabinet showing how it will protect residential ratepayers, including assurances it can meet its energy needs now, into the near term, and long term without imposing additional costs on other utility ratepayers.",
+        "The Public Service Commission shall not allow a utility to increase rates paid by other ratepayers to recover costs caused by the development and operation of a data center.",
+        "The Energy and Environment Cabinet is directed to deny any permitting applications where a data center would negatively impact Kentucky’s air quality, water use, water quality, water supply, federal jurisdictional wetlands, or natural resources.",
+        "Data center project developers must commit to paying their full and fair share of state and local taxes and not attempt to avoid paying taxes, especially those for our local communities and schools.",
+        "Data center project developers must commit to engaging in public discussions with local community leaders and members where the project is proposing to locate, addressing with full transparency the community’s questions, including how the data center will create local job opportunities."
       ],
-      "summary": "Gov. Andy Beshear's EO 2026-494, effective Aug. 6, 2026, directs that data center developers in Kentucky demonstrate three commitments: (I) no detrimental impact on ratepayers or the environment — an energy plan to the Energy and Environment Cabinet showing no added ratepayer costs, a PSC bar on shifting data-center costs to other ratepayers, and Cabinet denial of permits harming air/water/wetlands/natural resources; (II) paying full state, local, and school taxes; and (III) building a 'meaningful relationship with the community' through public engagement on local job opportunities. The order states it does not affect local jurisdictions' own decisions on data center operations. Source check, November 28, 2026: 5 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Gov. Andy Beshear's EO 2026-494, effective Aug. 6, 2026, directs that data center developers in Kentucky demonstrate three commitments: (I) no detrimental impact on ratepayers or the environment — an energy plan to the Energy and Environment Cabinet showing no added ratepayer costs, a PSC bar on shifting data-center costs to other ratepayers, and Cabinet denial of permits harming air/water/wetlands/natural resources; (II) paying full state, local, and school taxes; and (III) building a 'meaningful relationship with the community' through public engagement on local job opportunities. The order states it does not affect local jurisdictions' own decisions on data center operations.",
       "source_url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
       "source_title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
       "resources": [
@@ -3824,9 +3824,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Data center developers required to submit energy plan to Energy and Environment Cabinet showing no added costs to other ratepayers",
+          "value": "Data center project developers are required to submit an energy plan to the Energy and Environment Cabinet showing how it will protect residential ratepayers, including assurances it can meet its energy needs now, into the near term, and long term without imposing additional costs on other utility ratepayers.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3834,21 +3834,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "Data center project developers are required to submit an energy plan to the Energy and Environment Cabinet showing how it will protect residential ratepayers, including assurances it can meet its energy needs now, into the near term, and long term without imposing additional costs on other utility ratepayers.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "PSC directed not to allow utilities to raise other ratepayers' rates to recover data-center-caused costs",
+          "value": "The Public Service Commission shall not allow a utility to increase rates paid by other ratepayers to recover costs caused by the development and operation of a data center.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3856,21 +3856,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "The Public Service Commission shall not allow a utility to increase rates paid by other ratepayers to recover costs caused by the development and operation of a data center.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Energy and Environment Cabinet directed to deny permits harming air quality, water use/quality/supply, federal wetlands, or natural resources",
+          "value": "The Energy and Environment Cabinet is directed to deny any permitting applications where a data center would negatively impact Kentucky’s air quality, water use, water quality, water supply, federal jurisdictional wetlands, or natural resources.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3878,21 +3878,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "The Energy and Environment Cabinet is directed to deny any permitting applications where a data center would negatively impact Kentucky’s air quality, water use, water quality, water supply, federal jurisdictional wetlands, or natural resources.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "developers must pay full and fair share of state/local/school taxes",
+          "value": "Data center project developers must commit to paying their full and fair share of state and local taxes and not attempt to avoid paying taxes, especially those for our local communities and schools.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3900,21 +3900,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "Data center project developers must commit to paying their full and fair share of state and local taxes and not attempt to avoid paying taxes, especially those for our local communities and schools.",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "developers must engage in public discussions with local community leaders on job opportunities",
+          "value": "Data center project developers must commit to engaging in public discussions with local community leaders and members where the project is proposing to locate, addressing with full transparency the community’s questions, including how the data center will create local job opportunities.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -3922,13 +3922,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://governor.ky.gov/attachments/20260806_Executive-Order_2026-494_Related-to-Data-Centers.pdf",
               "title": "Executive Order 2026-494 (Governor Andy Beshear, Commonwealth of Kentucky)",
-              "quote": null,
+              "quote": "Data center project developers must commit to engaging in public discussions with local community leaders and members where the project is proposing to locate, addressing with full transparency the community’s questions, including how the data center will create local job opportunities.",
               "published_at": null
             }
           ]
@@ -14818,18 +14818,18 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "A 180-day municipal curative-amendment process addresses data-center and accessory uses in the zoning ordinance.",
-        "During the process, the township is protected from substantive-validity challenges to the affected zoning provisions."
+        "implementing a limited moratorium of 180 days from the date of this resolution to adopt a municipal curative amendment to cure the declared invalidity by addressing data centers and data center accessory uses in the Hazle Township Zoning Ordinance.",
+        "All we're doing is adopting a resolution and there will be a 180 day limited moratorium. In that 180 day period nobody will be able to challenge our ordinance and say it’s defective on those grounds."
       ],
-      "summary": "Hazle Township adopted a curative-amendment resolution on June 8 after declaring portions of its zoning ordinance substantively invalid concerning data centers and accessory uses. The resolution begins a 180-day process to revise those provisions. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Hazle Township adopted a curative-amendment resolution on June 8 after declaring portions of its zoning ordinance substantively invalid concerning data centers and accessory uses. The resolution begins a 180-day process to revise those provisions.",
       "source_url": "https://www.hazletownship.com/images/2026_Meeting_Minutes_SupervisorsJuneJulyAugust.pdf",
       "source_title": "Hazle Township data-center curative-amendment process — Resolution 2026-16",
       "captured_at": "2026-11-07",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "A 180-day municipal curative-amendment process addresses data-center and accessory uses in the zoning ordinance.",
+          "value": "implementing a limited moratorium of 180 days from the date of this resolution to adopt a municipal curative amendment to cure the declared invalidity by addressing data centers and data center accessory uses in the Hazle Township Zoning Ordinance.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14837,21 +14837,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://www.hazletownship.com/images/2026_Meeting_Minutes_SupervisorsJuneJulyAugust.pdf",
               "title": "Hazle Township data-center curative-amendment process — Resolution 2026-16",
-              "quote": null,
+              "quote": "implementing a limited moratorium of 180 days from the date of this resolution to adopt a municipal curative amendment to cure the declared invalidity by addressing data centers and data center accessory uses in the Hazle Township Zoning Ordinance.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "During the process, the township is protected from substantive-validity challenges to the affected zoning provisions.",
+          "value": "All we're doing is adopting a resolution and there will be a 180 day limited moratorium. In that 180 day period nobody will be able to challenge our ordinance and say it’s defective on those grounds.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14859,13 +14859,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://www.hazletownship.com/images/2026_Meeting_Minutes_SupervisorsJuneJulyAugust.pdf",
               "title": "Hazle Township data-center curative-amendment process — Resolution 2026-16",
-              "quote": null,
+              "quote": "All we're doing is adopting a resolution and there will be a 180 day limited moratorium. In that 180 day period nobody will be able to challenge our ordinance and say it’s defective on those grounds.",
               "published_at": null
             }
           ]
@@ -14891,10 +14891,10 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Temporary land-use regulation defines data centers and directs a study of zoning classifications and development standards.",
-        "The ordinance establishes a 180-day term from effectiveness."
+        "means a building, portion of a building, or group of buildings primarily used to house and operate computer servers, data-processing equipment, network telecommunications equipment, digital storage systems, or related electronic equipment for the purpose of processing, storing, managing, hosting, exchanging, or transmitting electronic data for commercial, institutional, governmental, or other users.",
+        "This temporary land use regulation shall remain in effect for one hundred eighty (180) days from its effective date, unless terminated earlier by ordinance of the City Council."
       ],
-      "summary": "Clearfield adopted a temporary land-use regulation on September 8 to define data centers and study zoning classifications and development standards. The operative text establishes the study and its duration. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Clearfield adopted a temporary land-use regulation on September 8 to define data centers and study zoning classifications and development standards. The operative text establishes the study and its duration.",
       "source_url": "https://clearfield.city/wp-content/uploads/2026/09/2026O-13-Ordinance-Establishing-a-temporary-land-use-Data-Center.pdf",
       "source_title": "Clearfield temporary data-center land-use study — Ordinance 2026-13",
       "captured_at": "2026-11-07",
@@ -14903,9 +14903,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Temporary land-use regulation defines data centers and directs a study of zoning classifications and development standards.",
+          "value": "means a building, portion of a building, or group of buildings primarily used to house and operate computer servers, data-processing equipment, network telecommunications equipment, digital storage systems, or related electronic equipment for the purpose of processing, storing, managing, hosting, exchanging, or transmitting electronic data for commercial, institutional, governmental, or other users.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14913,21 +14913,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://clearfield.city/wp-content/uploads/2026/09/2026O-13-Ordinance-Establishing-a-temporary-land-use-Data-Center.pdf",
               "title": "Clearfield temporary data-center land-use study — Ordinance 2026-13",
-              "quote": null,
+              "quote": "means a building, portion of a building, or group of buildings primarily used to house and operate computer servers, data-processing equipment, network telecommunications equipment, digital storage systems, or related electronic equipment for the purpose of processing, storing, managing, hosting, exchanging, or transmitting electronic data for commercial, institutional, governmental, or other users.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The ordinance establishes a 180-day term from effectiveness.",
+          "value": "This temporary land use regulation shall remain in effect for one hundred eighty (180) days from its effective date, unless terminated earlier by ordinance of the City Council.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14935,13 +14935,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://clearfield.city/wp-content/uploads/2026/09/2026O-13-Ordinance-Establishing-a-temporary-land-use-Data-Center.pdf",
               "title": "Clearfield temporary data-center land-use study — Ordinance 2026-13",
-              "quote": null,
+              "quote": "This temporary land use regulation shall remain in effect for one hundred eighty (180) days from its effective date, unless terminated earlier by ordinance of the City Council.",
               "published_at": null
             }
           ]

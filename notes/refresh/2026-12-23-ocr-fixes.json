@@ -1,0 +1,122 @@
+[
+ {
+  "ocr_checked": true,
+  "id": "ky-eo-2026-494",
+  "path": "key_terms[0]",
+  "new": "Data center project developers are required to submit an energy plan to the Energy and Environment Cabinet showing how it will protect residential ratepayers, including assurances it can meet its energy needs now, into the near term, and long term without imposing additional costs on other utility ratepayers."
+ },
+ {
+  "ocr_checked": true,
+  "id": "ky-eo-2026-494",
+  "path": "key_terms[1]",
+  "new": "The Public Service Commission shall not allow a utility to increase rates paid by other ratepayers to recover costs caused by the development and operation of a data center."
+ },
+ {
+  "ocr_checked": true,
+  "id": "ky-eo-2026-494",
+  "path": "key_terms[2]",
+  "new": "The Energy and Environment Cabinet is directed to deny any permitting applications where a data center would negatively impact Kentucky’s air quality, water use, water quality, water supply, federal jurisdictional wetlands, or natural resources."
+ },
+ {
+  "ocr_checked": true,
+  "id": "ky-eo-2026-494",
+  "path": "key_terms[3]",
+  "new": "Data center project developers must commit to paying their full and fair share of state and local taxes and not attempt to avoid paying taxes, especially those for our local communities and schools."
+ },
+ {
+  "ocr_checked": true,
+  "id": "ky-eo-2026-494",
+  "path": "key_terms[4]",
+  "new": "Data center project developers must commit to engaging in public discussions with local community leaders and members where the project is proposing to locate, addressing with full transparency the community’s questions, including how the data center will create local job opportunities."
+ },
+ {
+  "ocr_checked": true,
+  "id": "clearfield-ut-2026-09-framework",
+  "path": "key_terms[0]",
+  "new": "means a building, portion of a building, or group of buildings primarily used to house and operate computer servers, data-processing equipment, network telecommunications equipment, digital storage systems, or related electronic equipment for the purpose of processing, storing, managing, hosting, exchanging, or transmitting electronic data for commercial, institutional, governmental, or other users."
+ },
+ {
+  "ocr_checked": true,
+  "id": "clearfield-ut-2026-09-framework",
+  "path": "key_terms[1]",
+  "new": "This temporary land use regulation shall remain in effect for one hundred eighty (180) days from its effective date, unless terminated earlier by ordinance of the City Council."
+ },
+ {
+  "ocr_checked": true,
+  "id": "hazle-township-pa-2026-06-framework",
+  "path": "key_terms[0]",
+  "new": "implementing a limited moratorium of 180 days from the date of this resolution to adopt a municipal curative amendment to cure the declared invalidity by addressing data centers and data center accessory uses in the Hazle Township Zoning Ordinance."
+ },
+ {
+  "ocr_checked": true,
+  "id": "hazle-township-pa-2026-06-framework",
+  "path": "key_terms[1]",
+  "new": "All we're doing is adopting a resolution and there will be a 180 day limited moratorium. In that 180 day period nobody will be able to challenge our ordinance and say it’s defective on those grounds."
+ },
+ {
+  "ocr_checked": true,
+  "id": "sabattus-me-moratorium-2026",
+  "path": "result.evidence.statement",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-clean-transition-tariff",
+  "path": "parameters.min_demand_threshold.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-clean-transition-tariff",
+  "path": "parameters.min_contract_duration.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-clean-transition-tariff",
+  "path": "parameters.customer_resource_procurement.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-clean-transition-tariff",
+  "path": "parameters.customer_led_procurement.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-clean-transition-tariff",
+  "path": "parameters.hold_harmless.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-clean-transition-tariff",
+  "path": "parameters.no_harm_analysis.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-callisto-esa",
+  "path": "parameters.customer_resource_procurement.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-callisto-esa",
+  "path": "parameters.customer_led_procurement.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-callisto-esa",
+  "path": "parameters.hold_harmless.verbatim",
+  "action": "restamp"
+ },
+ {
+  "ocr_checked": true,
+  "id": "nv-energy-callisto-esa",
+  "path": "parameters.no_harm_analysis.verbatim",
+  "action": "restamp"
+ }
+]
