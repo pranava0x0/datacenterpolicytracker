@@ -192,7 +192,7 @@ Projects with important gaps:
 - **xai-southaven-ms** (construction): claimed_jobs, capacity
 
 ## Stale Pending Records
-(44 records)
+(43 records)
 
 `proposed` moratoriums/tariffs/policies or `pending` rate cases not re-verified in 21+ days — status may have changed (signed/vetoed/enacted/rejected). Re-check source and update:
 - **nv-pucn-google-esa-2026** (rate_case, NV): captured 2026-09-22, 92 days ago
@@ -237,5 +237,4 @@ Projects with important gaps:
 - **boston-ma-datacenter-prohibited-use-order-2026-09** (policy, Boston): captured 2026-11-16, 37 days ago
 - **fairbanks-north-star-borough-2027-priorities-datacenter-moratorium-2026-08** (policy, Fairbanks North Star Borough): captured 2026-11-16, 37 days ago
 - **pa-puc-large-load-cost-allocation-2026** (rate_case, PA): captured 2026-11-18, 35 days ago
-- **ferc-pjm-colocated-el25-49** (rate_case, US): captured 2026-11-19, 34 days ago
 - **nc-ncuc-duke-settlement-2026** (rate_case, NC): captured 2026-11-26, 27 days ago

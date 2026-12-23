@@ -113,6 +113,10 @@
       "last_reviewed": "2026-12-22",
       "summary": "eia.gov/survey (fetched 2026-12-22): lists 'EIA-872, Data Center Energy Consumption Survey' in the survey index and EIA-861/861M/861S with no revision notice for computational-load reporting. federalregister.gov agency page and API redirect to unblock page (blocked). No BAAJA sec. 2114(b) EIA-861 revision found; no records changed."
     },
+    "federal:ferc": {
+      "last_reviewed": "2026-12-23",
+      "summary": "Federal Register API (FERC, since Nov 1): Dec 15 Sunshine notice for the Dec 17 meeting listed EL25-49-003 as E-1. Read the Dec 17 order (197 FERC ¶ 61,193): clarification granted in part, Third Compliance Filing accepted effective Apr 16 2026; rates to be addressed in future orders. Updated ferc-pjm-colocated-el25-49. No BAAJA NOPR or RM26-4 order found."
+    },
     "site:amazon-boardman-or": {
       "last_reviewed": "2026-11-26",
       "summary": "GeekWire source re-read (now loads); added Johnson Economics 16-20 bldg / $8-12B / 1 GW estimates and Amazon 'plans not final' quote to notes; no 2026 county decision or news found (OPB Sept 10 not site-specific); county file ACM-155-25 lead added"
