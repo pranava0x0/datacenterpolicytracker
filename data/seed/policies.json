@@ -13817,7 +13817,7 @@
         "The order also directs the City's Engineering Department to incorporate an extended review period of at least five business days into its permitting process during the study.",
         "The executive order does not suspend, delay, restrict, or interfere with Council action."
       ],
-      "summary": "Mayor Paul Young announced on October 9, 2026 an executive order establishing a 90-day expert study on regulating large and hyperscale data centers, covering land use, infrastructure, air quality, water, energy and utility costs, and noise. The order adds a permit review period of at least five business days for the Engineering Department and requires three community sessions. It runs alongside the City Council's moratorium ordinances and does not pause permits or Council action. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Mayor Paul Young announced on October 9, 2026 an executive order establishing a 90-day expert study on regulating large and hyperscale data centers, covering land use, infrastructure, air quality, water, energy and utility costs, and noise. The order adds a permit review period of at least five business days for the Engineering Department and requires three community sessions. It runs alongside the City Council's moratorium ordinances and does not pause permits or Council action.",
       "source_url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
       "source_title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
       "related_moratorium_id": "memphis-city-2026-10",
@@ -13829,7 +13829,7 @@
         "key_terms[0]": {
           "value": "The executive order requires at least three community education sessions, including a written public comment period",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13837,13 +13837,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
               "title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
-              "quote": null,
+              "quote": "The executive order requires at least three community education sessions, including a written public comment period",
               "published_at": null
             }
           ]
@@ -13851,7 +13851,7 @@
         "key_terms[1]": {
           "value": "The order also directs the City's Engineering Department to incorporate an extended review period of at least five business days into its permitting process during the study.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13859,13 +13859,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
               "title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
-              "quote": null,
+              "quote": "The order also directs the City's Engineering Department to incorporate an extended review period of at least five business days into its permitting process during the study.",
               "published_at": null
             }
           ]
@@ -13873,7 +13873,7 @@
         "key_terms[2]": {
           "value": "The executive order does not suspend, delay, restrict, or interfere with Council action.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13881,13 +13881,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://memphistn.gov/mayor-paul-young-strengthens-data-center-protections-90-day-policy-review/",
               "title": "City of Memphis — Mayor Paul Young Takes Action to Strengthen Data Center Protections, Orders 90-Day Policy Review (Oct. 9, 2026)",
-              "quote": null,
+              "quote": "The executive order does not suspend, delay, restrict, or interfere with Council action.",
               "published_at": null
             }
           ]
@@ -13967,11 +13967,11 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "DEC must defer incomplete discretionary applications for covered data centers until DPS supplies its final environmental impact statement and findings; local-government permissions are outside this pause.",
-        "The definition covers facilities capable of consuming at least 50 MW, with stated manufacturing, research, education and medical-care exceptions.",
-        "ESD must develop guidance for local negotiations covering community funds, infrastructure, labor and reporting; DPS must consider grid-cost protections."
+        "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement, the Department of Environmental Conservation (DEC), consistent with its obligations under SEQRA, is directed to hold in abeyance all applications for any discretionary permit, approval, license, or similar form of permission for the construction or expansion of a data center that (1) are or may hereafter be pending before DEC and (2) have not been determined to be complete by DEC before the date of this Executive Order.",
+        "consume or can consume 50 megawatts of energy or more.",
+        "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework."
       ],
-      "summary": "Executive Order 62 pauses covered DEC approvals pending the state environmental review. It directs ESD to develop a Community Investment Framework and DPS to consider grid-cost protections. Source check, November 28, 2026: 3 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Executive Order 62 pauses covered DEC approvals pending the state environmental review. It directs ESD to develop a Community Investment Framework and DPS to consider grid-cost protections.",
       "source_url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
       "source_title": "New York Governor — Executive Order 62 (July 14, 2026)",
       "captured_at": "2026-11-06",
@@ -13981,9 +13981,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "DEC must defer incomplete discretionary applications for covered data centers until DPS supplies its final environmental impact statement and findings; local-government permissions are outside this pause.",
+          "value": "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement, the Department of Environmental Conservation (DEC), consistent with its obligations under SEQRA, is directed to hold in abeyance all applications for any discretionary permit, approval, license, or similar form of permission for the construction or expansion of a data center that (1) are or may hereafter be pending before DEC and (2) have not been determined to be complete by DEC before the date of this Executive Order.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -13991,21 +13991,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
               "title": "New York Governor — Executive Order 62 (July 14, 2026)",
-              "quote": null,
+              "quote": "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement, the Department of Environmental Conservation (DEC), consistent with its obligations under SEQRA, is directed to hold in abeyance all applications for any discretionary permit, approval, license, or similar form of permission for the construction or expansion of a data center that (1) are or may hereafter be pending before DEC and (2) have not been determined to be complete by DEC before the date of this Executive Order.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The definition covers facilities capable of consuming at least 50 MW, with stated manufacturing, research, education and medical-care exceptions.",
+          "value": "consume or can consume 50 megawatts of energy or more.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14013,21 +14013,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
               "title": "New York Governor — Executive Order 62 (July 14, 2026)",
-              "quote": null,
+              "quote": "consume or can consume 50 megawatts of energy or more.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "ESD must develop guidance for local negotiations covering community funds, infrastructure, labor and reporting; DPS must consider grid-cost protections.",
+          "value": "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14035,13 +14035,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.ny.gov/executive-order/no-62-establishing-temporary-moratorium-data-centers-new-york-while-state-develops",
               "title": "New York Governor — Executive Order 62 (July 14, 2026)",
-              "quote": null,
+              "quote": "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework.",
               "published_at": null
             }
           ]
@@ -14165,19 +14165,19 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "The city says its March 5, 2026 ordinance disallows new data-center uses throughout its zoning districts.",
-        "The city identifies the measure as Ordinance 26-0-12, amending UDO chapters 200 and 400."
+        "As of March 5, 2026, new data centers are prohibited in every City of Fayetteville zoning district.",
+        "This prohibition was enacted by the Fayetteville City Council when they adopted Ordinance 26-0-12, which updated chapters 200 and 400 of the City’s Unified Development Ordinance."
       ],
-      "summary": "Fayetteville’s official information page states that its March 5 ordinance prohibits additional data centers across the city’s zoning districts. This is a continuing zoning restriction rather than a temporary pause. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Fayetteville’s official information page states that its March 5 ordinance prohibits additional data centers across the city’s zoning districts. This is a continuing zoning restriction rather than a temporary pause.",
       "source_url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
       "source_title": "City of Fayetteville — Data Center Discussion, new-facility zoning restriction",
       "captured_at": "2026-11-06",
       "related_moratorium_id": "fayetteville-ga-city-2026-03",
       "field_evidence": {
         "key_terms[0]": {
-          "value": "The city says its March 5, 2026 ordinance disallows new data-center uses throughout its zoning districts.",
+          "value": "As of March 5, 2026, new data centers are prohibited in every City of Fayetteville zoning district.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14185,21 +14185,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
-              "title": "City of Fayetteville — Data Center Discussion, new-facility zoning restriction",
-              "quote": null,
+              "url": "https://www.fayetteville-ga.gov/m/faq?cat=46",
+              "title": null,
+              "quote": "As of March 5, 2026, new data centers are prohibited in every City of Fayetteville zoning district.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The city identifies the measure as Ordinance 26-0-12, amending UDO chapters 200 and 400.",
+          "value": "This prohibition was enacted by the Fayetteville City Council when they adopted Ordinance 26-0-12, which updated chapters 200 and 400 of the City’s Unified Development Ordinance.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14207,13 +14207,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.fayetteville-ga.gov/746/Data-Center-Discussion",
-              "title": "City of Fayetteville — Data Center Discussion, new-facility zoning restriction",
-              "quote": null,
+              "url": "https://www.fayetteville-ga.gov/m/faq?cat=46",
+              "title": null,
+              "quote": "This prohibition was enacted by the Fayetteville City Council when they adopted Ordinance 26-0-12, which updated chapters 200 and 400 of the City’s Unified Development Ordinance.",
               "published_at": null
             }
           ]
@@ -14341,12 +14341,12 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Major data centers need a special-use permit in Industrial Mixed Use (IX) or Heavy Industrial (IH) districts.",
-        "The Board of Adjustment holds an evidentiary hearing and must approve applications meeting all required UDO standards.",
-        "Minor Utilities are no larger than 10,000 square feet, with low peak electrical demand and water use, and allowed in all zoning districts.",
-        "Hearing notices go to properties within 100 feet of the site; Board meetings are public."
+        "A Special Use Permit is required for Major Utility data centers (those exceeding Minor Utility thresholds) to locate in Industrial Mixed Use (IX) or Heavy Industrial (IH) zoning districts.",
+        "The permit may be granted by the Board of Adjustment after an evidentiary hearing. This is when the applicant must demonstrate compliance with zoning regulations and compatibility with surrounding uses. The permit must be granted by law if all required UDO standards, detailed in the next question, are met.",
+        "these small facilities are 10,000 square feet or less with low peak electrical demand and water use. They have minimal impact and are allowed in all zoning districts.",
+        "BOA meetings are open to the public and typically occur on the second Monday of each month. Meeting dates and agendas are posted on the City’s Boards and Commissions website. Properties within 100 feet of the proposed site receive mailed notice of the application."
       ],
-      "summary": "Raleigh requires major data centers to obtain a special-use permit in two industrial districts. These existing zoning rules are separate from its October 2026 application pause; the city FAQ does not give their enactment date. Source check, November 28, 2026: 4 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "summary": "Raleigh requires major data centers to obtain a special-use permit in two industrial districts. These existing zoning rules are separate from its October 2026 application pause; the city FAQ does not give their enactment date.",
       "source_url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
       "source_title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
       "captured_at": "2026-11-06",
@@ -14355,9 +14355,9 @@
       },
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Major data centers need a special-use permit in Industrial Mixed Use (IX) or Heavy Industrial (IH) districts.",
+          "value": "A Special Use Permit is required for Major Utility data centers (those exceeding Minor Utility thresholds) to locate in Industrial Mixed Use (IX) or Heavy Industrial (IH) zoning districts.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14365,21 +14365,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "A Special Use Permit is required for Major Utility data centers (those exceeding Minor Utility thresholds) to locate in Industrial Mixed Use (IX) or Heavy Industrial (IH) zoning districts.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "The Board of Adjustment holds an evidentiary hearing and must approve applications meeting all required UDO standards.",
+          "value": "The permit may be granted by the Board of Adjustment after an evidentiary hearing. This is when the applicant must demonstrate compliance with zoning regulations and compatibility with surrounding uses. The permit must be granted by law if all required UDO standards, detailed in the next question, are met.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14387,21 +14387,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "The permit may be granted by the Board of Adjustment after an evidentiary hearing. This is when the applicant must demonstrate compliance with zoning regulations and compatibility with surrounding uses. The permit must be granted by law if all required UDO standards, detailed in the next question, are met.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Minor Utilities are no larger than 10,000 square feet, with low peak electrical demand and water use, and allowed in all zoning districts.",
+          "value": "these small facilities are 10,000 square feet or less with low peak electrical demand and water use. They have minimal impact and are allowed in all zoning districts.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14409,21 +14409,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "these small facilities are 10,000 square feet or less with low peak electrical demand and water use. They have minimal impact and are allowed in all zoning districts.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "Hearing notices go to properties within 100 feet of the site; Board meetings are public.",
+          "value": "BOA meetings are open to the public and typically occur on the second Monday of each month. Meeting dates and agendas are posted on the City’s Boards and Commissions website. Properties within 100 feet of the proposed site receive mailed notice of the application.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -14431,13 +14431,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://raleighnc.gov/services/unified-development-ordinance-udo/data-centers-faq",
               "title": "City of Raleigh — Data Centers FAQ: zoning and special-use permit requirements",
-              "quote": null,
+              "quote": "BOA meetings are open to the public and typically occur on the second Monday of each month. Meeting dates and agendas are posted on the City’s Boards and Commissions website. Properties within 100 feet of the proposed site receive mailed notice of the application.",
               "published_at": null
             }
           ]

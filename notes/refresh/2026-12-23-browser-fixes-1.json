@@ -72,5 +72,152 @@
   "id": "ny-eo62-data-center-review-community-framework-2026",
   "path": "key_terms[2]",
   "new": "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework."
+ },
+ {
+  "browser_checked": true,
+  "id": "aws-cumberland-pa-energy-talen-ppa",
+  "path": "statement",
+  "new": "Talen enters power purchase agreement for 1,920 megawatts of carbon-free electricity at full quantity to support Amazon operations"
+ },
+ {
+  "browser_checked": true,
+  "id": "openai-education-lehane-nabtu",
+  "path": "statement",
+  "new": "It's imperative for us to have this workforce to be able to continue to build out at the speed and pace that we need to build out, particularly with the global competition with China"
+ },
+ {
+  "browser_checked": true,
+  "id": "oracle-saline-twp-jobs-thiagarajan-2026",
+  "path": "statement",
+  "new": "Together with our partners, we are not just building a data center—we are creating high-quality jobs, investing in the communities in which we operate, and driving long-term economic growth."
+ },
+ {
+  "browser_checked": true,
+  "id": "coreweave-kenilworth-engagement-intrator-2025",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "coreweave-kenilworth-tax-venturo-2025",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "prologis-coweta-engagement-witt-codes-2025",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "prologis-coweta-engagement-witt-execute-2025",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "prologis-coweta-infrastructure-mason-lines-2025",
+  "path": "statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "google-hermantown-energy-grid-partnership-2026",
+  "path": "statement",
+  "url": "https://hermantownmn.com/wp-content/uploads/2026/03/PressRelease03032026.pdf",
+  "title": "Minnesota Power press release, March 3, 2026 (posted by City of Hermantown)",
+  "source_url_change": true,
+  "new": "This collaboration with Google will enable the development of 700 megawatts (MW) of new clean energy resources without increasing costs to customers. These system assets, including 300 MW of wind energy and 400 MW of battery storage, will support progress toward Minnesota's carbon-free standard"
+ },
+ {
+  "browser_checked": true,
+  "id": "ar-governor-2026",
+  "path": "result.evidence.statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "ar-governor-2026",
+  "path": "outgoing.evidence.statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "co-governor-2026",
+  "path": "outgoing.statements[0].statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "ny-governor-2026",
+  "path": "candidates[0].statements[0].statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "tx-governor-2026",
+  "path": "candidates[1].statements[0].statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "tx-governor-2026",
+  "path": "candidates[1].statements[1].statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "tx-governor-2026",
+  "path": "candidates[1].statements[2].statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "tx-governor-2026",
+  "path": "candidates[1].statements[3].statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "tx-governor-2026",
+  "path": "candidates[1].statements[6].statement",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "nh-governor-2026",
+  "path": "result.evidence.statement",
+  "new": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire."
+ },
+ {
+  "browser_checked": true,
+  "id": "nh-governor-2026",
+  "path": "outgoing.evidence.statement",
+  "new": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire."
+ },
+ {
+  "browser_checked": true,
+  "id": "trenton-oh-issue17-2026",
+  "path": "result.evidence.statement",
+  "new": "ISSUE 17 CITY OF TRENTON (VOTE FOR 1) Precinct Reported: 8 of 8 (100%) Candidate Name Total Votes Percentage Yes Yes, Winner 3,594 79.50% No No 927 20.50%"
+ },
+ {
+  "browser_checked": true,
+  "id": "el-dorado-ks-data-centers-2026",
+  "path": "result.evidence.statement",
+  "new": "Yes (NON) Yes, NON 3,019 71.54% No (NON) No, NON 1,201 28.46%"
+ },
+ {
+  "browser_checked": true,
+  "id": "boulder-city-nv-question1-2026",
+  "path": "result.evidence.statement",
+  "new": "CITY OF BOULDER CITY QUESTION NUM 1 VOTE FOR 1 Response Graph Votes %/Total YES 2,165 29.29% NO 5,227 70.71%"
+ },
+ {
+  "browser_checked": true,
+  "id": "alhambra-ca-measure-db-2026",
+  "path": "result.evidence.statement",
+  "new": "YES 19,162 83.91% NO 3,675 16.09%"
  }
 ]
