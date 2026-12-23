@@ -58,10 +58,10 @@ def test_home_card_numbers_match_their_tab(page: Page, base_url: str):
     # actions taken") is the BAAJA sub-tab's own status sentence.
     page.goto(base_url + "/")
     line = page.locator('[data-line-for="pledge"]')
-    expect(line).to_contain_text("BAAJA required actions taken", timeout=E2E_WAIT)
+    expect(line).to_contain_text("BAAJA data-center actions taken", timeout=E2E_WAIT)
     figure = re.search(r"([\d,]+ of [\d,]+) BAAJA", line.inner_text()).group(1)
     page.locator('[data-latest-for="pledge"] .ledger-ref').click()
-    expect(page.locator("#baaja-status")).to_contain_text(figure + " required actions taken", timeout=E2E_WAIT)
+    expect(page.locator("#baaja-status")).to_contain_text(figure + " data-center actions taken", timeout=E2E_WAIT)
 
 
 def test_tab_name_is_the_same_everywhere(page: Page, base_url: str):

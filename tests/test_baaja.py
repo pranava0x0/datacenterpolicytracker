@@ -1,4 +1,5 @@
-"""BAAJA as the Pledge's counterpart (owner, 2026-12-21): data-shape guards.
+"""BAAJA as the Pledge's counterpart (owner, 2026-12-21), kept to its
+data-center sections (owner, 2026-12-23): data-shape guards.
 
 The rendered pane is checked in tests/e2e/test_baaja.py."""
 
@@ -6,7 +7,7 @@ import json
 from pathlib import Path
 
 import refresh
-from schema import PolicyDeadline, PolicyDuty, PolicyPart, PolicyPartSection
+from schema import Policy, PolicyDeadline, PolicyDuty
 
 ROOT = Path(__file__).resolve().parent.parent
 LAW_ID = "us-baaja-2026"
@@ -17,24 +18,28 @@ def _law() -> dict:
     return next(p for p in data["policies"] if p["id"] == LAW_ID)
 
 
-def test_parts_cover_every_table_of_contents_section_exactly_once() -> None:
-    toc = json.loads((ROOT / "notes" / "refresh" / "2026-12-21" / "baaja-toc-sections.json").read_text())["sections"]
-    used = [s["number"] for part in _law()["parts"] for s in part["sections"]]
-    assert sorted(used) == sorted(toc), "a section is missing from, or repeated across, the parts"
-    assert len(used) == len(set(used))
+# The sections of the act that name computational load sites (data centers).
+# Checked against the enrolled text 2026-12-23: 2106, 2110 and 2118 do not.
+DATA_CENTER_SECTIONS = {"2107", "2114", "2117"}
 
 
-def test_every_part_is_quoted_and_lists_sections() -> None:
-    for part in _law()["parts"]:
-        assert part["quote"].strip() and part["sections"], part["heading"]
-    assert {p["division"] for p in _law()["parts"]} == {"A", "B", "C"}
+def _section_number(section: str) -> str:
+    return section.removeprefix("Sec. ").split(",")[0].split("(")[0].strip()
 
 
-def test_no_grading_fields_on_parts_deadlines_or_duties() -> None:
+def test_only_data_center_deadlines_and_rules_are_recorded() -> None:
+    law = _law()
+    for row in law["deadlines"] + law["duties"]:
+        assert _section_number(row["section"]) in DATA_CENTER_SECTIONS, row["title"]
+    # Every dated data-center directive in the act: FERC pricing policy (2107),
+    # Form EIA-861 (2114), DOE program and Toolkit (2117).
+    assert sorted(_section_number(d["section"]) for d in law["deadlines"]) == ["2107", "2114", "2117", "2117"]
+    assert "parts" not in law and "parts" not in Policy.model_fields
+
+
+def test_no_grading_fields_on_deadlines_or_duties() -> None:
     # Schema forbids extras; pin the exact vocabularies so a "score" or
     # "compliant" field can't be added without a deliberate edit here.
-    assert set(PolicyPart.model_fields) == {"division", "title", "heading", "section", "quote", "sections"}
-    assert set(PolicyPartSection.model_fields) == {"number", "heading"}
     assert set(PolicyDeadline.model_fields) == {"date", "title", "authority", "quote", "section", "action"}
     assert set(PolicyDuty.model_fields) == {"who", "title", "quote", "section"}
 
@@ -43,7 +48,7 @@ def test_home_figure_is_actions_taken_over_all_required() -> None:
     law = _law()
     home = json.loads((ROOT / "docs" / "data" / "home.json").read_text())
     fed = home["toplines"]["federal"]
-    assert fed["required"] == len(law["deadlines"]) == 53
+    assert fed["required"] == len(law["deadlines"]) == 4
     assert fed["taken"] == sum(bool(d.get("action")) for d in law["deadlines"])
 
 

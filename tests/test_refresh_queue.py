@@ -378,18 +378,14 @@ def test_every_baaja_authority_is_watched_by_a_federal_unit() -> None:
     seed = json.loads((ROOT / "data" / "seed" / "policies.json").read_text())["policies"]
     law = next(p for p in seed if p["id"] == "us-baaja-2026")
     assert {d["authority"] for d in law["deadlines"]} <= covered
-    for key in ("federal:ceq", "federal:epa", "federal:army-corps", "federal:fws-nmfs", "federal:nrc",
-                "federal:interior", "federal:gao", "federal:ferc", "federal:doe", "federal:eia"):
-        assert key in watch["units"], key
 
 
 def test_federal_deadlines_are_computed_from_enactment() -> None:
     dates = {d["id"]: d["date"] for d in rq.federal_deadlines()}
+    # Only BAAJA's data-center clocks (sections 2107, 2114, 2117; owner, 2026-12-23).
+    assert set(dates) == {"baaja-ferc-nopr", "baaja-doe-program", "baaja-eia-861"}
     assert dates["baaja-ferc-nopr"] == date(2027, 3, 3)       # 90 days after 2026-12-03
     assert dates["baaja-doe-program"] == date(2027, 6, 1)     # 180 days
-    assert dates["baaja-ferc-ai-rule"] == date(2027, 12, 3)   # 1 year
-    assert dates["baaja-ferc-interconnection"] == date(2028, 6, 3)  # 18 months
-    assert dates["baaja-to-planning-filings"] == date(2028, 12, 3)  # 2 years
     assert dates["baaja-eia-861"] == date(2027, 1, 1)  # 90 days before 2027-04-01
 
 
@@ -398,11 +394,14 @@ def test_federal_deadline_follow_ups_come_due_and_clear(tmp_ledger) -> None:
     assert any(f["due"] == "2027-02-17" for f in due)  # 14 days before the 90-day clock
     assert any(f["due"] == "2027-03-04" for f in due)  # the day after
     assert all("not an announced date" in f["what"] or "has passed" in f["what"] for f in due)
-    # A review on 2027-03-10 clears everything due by then, not later clocks.
+    # A review before the clock runs out clears only the lead; one on
+    # 2027-03-10 clears everything due by then.
+    rq.mark("federal:ferc", "Lead checked", [], date(2027, 2, 20), False, None)
+    left = {f["due"] for f in rq.derived_follow_ups().get("federal:ferc", [])}
+    assert "2027-02-17" not in left and "2027-03-04" in left
     rq.mark("federal:ferc", "NOPR checked", [], date(2027, 3, 10), False, None)
-    left = {f["due"] for f in rq.derived_follow_ups()["federal:ferc"]}
+    left = {f["due"] for f in rq.derived_follow_ups().get("federal:ferc", [])}
     assert "2027-02-17" not in left and "2027-03-04" not in left
-    assert "2027-11-19" in left  # the 1-year clock's lead is still ahead
 
 
 def test_a_due_federal_deadline_is_planned_first(tmp_ledger, monkeypatch) -> None:

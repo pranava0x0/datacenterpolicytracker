@@ -502,7 +502,7 @@ class TestFederalCompliance:
         assert fed["required"] == len(steps) > 0
         assert fed["taken"] == sum(bool(d.get("action")) for d in steps)
 
-    def test_baaja_counts_the_whole_law(self) -> None:
+    def test_baaja_counts_its_data_center_deadlines(self) -> None:
         import json as _json
 
         data = ROOT / "docs" / "data"
@@ -510,7 +510,7 @@ class TestFederalCompliance:
         pols = _json.loads((data / "policies.json").read_text())["policies"]
         law = next(p for p in pols if p["id"] == "us-baaja-2026")
         fed = home["toplines"]["federal"]
-        assert fed["required"] == len(law["deadlines"]) == 53
+        assert fed["required"] == len(law["deadlines"]) == 4
         assert fed["taken"] == sum(bool(d.get("action")) for d in law["deadlines"])
 
 def test_every_payload_is_in_the_updates_feed_or_explicitly_exempt():

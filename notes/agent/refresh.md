@@ -38,7 +38,7 @@ claude.ai/code/routines.
   `deadlines` in `data/seed/policies.json`, citing the agency's own page
   (Federal Register, eLibrary order, published form), never news. That
   flips the step to "Taken" in Pledge and BAAJA > BAAJA, moves
-  Home's "N of 53 BAAJA required actions taken", and drops it from Coming
+  Home's "N of 4 BAAJA data-center actions taken", and drops it from Coming
   up. A tariff or rate case whose own filing cites the act gets
   `related: [{kind: "policy", id: "us-baaja-2026", relation: "implements"}]`
   and appears under "Where it shows up".

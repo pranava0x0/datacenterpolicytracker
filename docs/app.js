@@ -4515,11 +4515,10 @@ function renderPolicyActions(all) {
 // (`deadlines[].action`); a passed deadline with none reads as "None
 // recorded", never as a failure. Same rule as
 // refresh.py::_build_toplines "federal" (Home's Pledge and BAAJA line): the
-// newest federal law with deadlines, all of its dated actions. The law's
-// data-center sections are rows like any other.
+// newest federal law with deadlines. Only the law's data-center deadlines are
+// recorded (owner, 2026-12-23: "just the data center ones ... keep it tight").
 // --------------------------------------------------------------------------
-const BAAJA_PAGE = 15;
-const baajaView = { law: null, shown: BAAJA_PAGE, wired: false };
+const baajaView = { law: null };
 
 function federalLaws(all) {
   return (all || governmentPolicies())
@@ -4552,20 +4551,9 @@ function renderBaajaCounts() {
   const fe = tl.federal || {}, pl = tl.pledge || {};
   setSubtabCount("pb-pledge-count", pl.signers);
   setSubtabCount("pb-baaja-count", fe.required);
-  setAccCount("baaja-parts-count", fe.parts, "part", "parts");
   setAccCount("baaja-actions-count", fe.required, "action", "actions");
   setAccCount("baaja-shows-count", fe.cited, "record", "records");
   setAccCount("baaja-duties-count", fe.duties, "rule", "rules");
-}
-
-function baajaPartLabel(part) {
-  return [`Division ${part.division}`, part.title].filter(Boolean).join(", ");
-}
-
-function baajaMatches(d, q, agency) {
-  if (agency && d.authority !== agency) return false;
-  if (!q) return true;
-  return [d.title, d.authority, d.section, d.quote].filter(Boolean).join(" ").toLowerCase().includes(q);
 }
 
 function renderBaaja(all) {
@@ -4588,48 +4576,9 @@ function renderBaaja(all) {
   link.href = law.source_url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  status.replaceChildren(`${taken} of ${steps.length} required actions taken.`,
+  status.replaceChildren(`${taken} of ${steps.length} data-center actions taken.`,
     ...(next ? [` Next due ${formatAsOf(next.date)}: ${next.authority}. `] : [" "]), link);
 
-  // What the law does: one row per title, its own words, its sections folded.
-  const parts = law.parts || [];
-  setAccCount("baaja-parts-count", parts.length, "part", "parts");
-  document.getElementById("baaja-parts").replaceChildren(...parts.map((part) => {
-    const li = el("li", "baaja-part");
-    const sections = el("details", "baaja-sections");
-    const list = el("ul", "baaja-section-list");
-    for (const sec of part.sections) list.append(el("li", null, `Sec. ${sec.number}. ${sec.heading}`));
-    sections.append(el("summary", null, `${part.sections.length} ${part.sections.length === 1 ? "section" : "sections"}`), list);
-    li.append(
-      el("h4", "fc-step-title", part.heading),
-      el("p", "fc-meta", [baajaPartLabel(part), part.section].join(" · ")),
-      el("blockquote", "fc-quote", part.quote),
-      sections
-    );
-    return li;
-  }));
-
-  // Required actions: all of them, by date; search and agency narrow the list.
-  const select = document.getElementById("baaja-agency");
-  if (select.options.length <= 1) {
-    const counts = new Map();
-    for (const d of steps) counts.set(d.authority, (counts.get(d.authority) || 0) + 1);
-    for (const name of [...counts.keys()].sort((a, b) => a.localeCompare(b))) {
-      const o = el("option", null, `${name} (${counts.get(name)})`);
-      o.value = name;
-      select.append(o);
-    }
-  }
-  if (!baajaView.wired) {
-    baajaView.wired = true;
-    const redraw = () => { baajaView.shown = BAAJA_PAGE; drawBaajaActions(); };
-    document.getElementById("baaja-q").addEventListener("input", redraw);
-    select.addEventListener("change", redraw);
-    document.getElementById("baaja-actions-more").addEventListener("click", () => {
-      baajaView.shown += 20;
-      drawBaajaActions();
-    });
-  }
   setAccCount("baaja-actions-count", steps.length, "action", "actions");
   drawBaajaActions();
 
@@ -4668,12 +4617,8 @@ function drawBaajaActions() {
   const ol = document.getElementById("baaja-actions");
   if (!law || !ol) return;
   const today = todayIso();
-  const q = document.getElementById("baaja-q").value.trim().toLowerCase();
-  const agency = document.getElementById("baaja-agency").value;
   const steps = [...law.deadlines].sort((a, b) => a.date.localeCompare(b.date));
-  const hits = steps.filter((d) => baajaMatches(d, q, agency));
-  const shown = hits.slice(0, baajaView.shown);
-  ol.replaceChildren(...shown.map((d) => {
+  ol.replaceChildren(...steps.map((d) => {
     const [cls, label] = federalStepStatus(d, today);
     const li = el("li", `fc-step is-${cls}`);
     const when = el("time", "fc-step-date", formatAsOf(d.date));
@@ -4696,16 +4641,6 @@ function drawBaajaActions() {
     li.append(when, body);
     return li;
   }));
-  const status = document.getElementById("baaja-actions-shown");
-  status.textContent = !hits.length
-    ? "No actions match."
-    : hits.length === steps.length && shown.length === hits.length
-      ? `${hits.length} actions, by due date`
-      : `${shown.length} of ${hits.length} actions`;
-  const more = document.getElementById("baaja-actions-more");
-  const left = hits.length - shown.length;
-  more.hidden = left <= 0;
-  more.textContent = `Show ${Math.min(left, 20)} more`;
 }
 
 function formatActionDate(iso) {
@@ -5326,7 +5261,7 @@ function renderHome() {
   const join = (parts) => parts.filter(Boolean).join(" · ");
   const lines = {
     // BAAJA counts the whole law (owner, 2026-12-21).
-    pledge: fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA required actions taken` : "",
+    pledge: fe.required ? `${fmt(fe.taken)} of ${fmt(fe.required)} BAAJA data-center actions taken` : "",
     government: join([
       po.in_effect != null && `${fmt(po.in_effect)} laws and orders in effect`,
       ag.signed != null && `${fmt(ag.signed)} signed community agreements`,

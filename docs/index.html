@@ -26,7 +26,7 @@
         "description": "Data-center moratoriums, policies, benefit agreements, utility tariffs, rate cases, elections, operators' published commitments to host communities and community responses, each linked to its primary source.",
         "url": "https://pranava0x0.github.io/datacenterpolicytracker/",
         "isAccessibleForFree": true,
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-23",
         "creator": { "@type": "Person", "name": "pranava0x0", "url": "https://github.com/pranava0x0" },
         "spatialCoverage": "United States and selected countries",
         "distribution": [
@@ -1051,42 +1051,21 @@
         </div>
 
         <!-- ================= BAAJA SUB-TAB (owner, 2026-12-21) =================
-             The Pledge's anatomy for a law: a status sentence, what the law
-             does, every dated action it requires, where it shows up, the
-             standing rules. Bodies load on first open.
+             The Pledge's anatomy for a law, kept to its data-center sections
+             (2107, 2114, 2117; owner, 2026-12-23): a status sentence, the dated
+             actions, where it shows up, the standing rules. Bodies load on first open.
              No site, agency or utility is graded. -->
         <div class="subtab-panel" id="subpane-pb-baaja" role="tabpanel" aria-labelledby="subtab-pb-baaja" hidden>
           <p class="hero-dek hero-status" id="baaja-status" aria-live="polite"></p>
 
-          <details class="acc" id="baaja-parts-section">
-            <summary>
-              <h3 class="acc-title" id="baaja-parts-heading">What the law does</h3>
-              <span class="acc-count" id="baaja-parts-count"></span>
-              <span class="acc-chevron" aria-hidden="true"></span>
-            </summary>
-            <div class="acc-body"><ol id="baaja-parts" class="baaja-parts"></ol></div>
-          </details>
-
           <details class="acc" id="baaja-actions-section" open>
             <summary>
-              <h3 class="acc-title" id="baaja-actions-heading">Required actions</h3>
+              <h3 class="acc-title" id="baaja-actions-heading">Data-center deadlines</h3>
               <span class="acc-count" id="baaja-actions-count"></span>
               <span class="acc-chevron" aria-hidden="true"></span>
             </summary>
             <div class="acc-body">
-              <div class="rp-roster-controls">
-                <label class="rp-roster-search" for="baaja-q">
-                  <span class="sr-only">Search required actions</span>
-                  <input id="baaja-q" type="search" placeholder="Search actions…" autocomplete="off" />
-                </label>
-                <label class="baaja-agency" for="baaja-agency">
-                  <span class="sr-only">Filter by agency</span>
-                  <select id="baaja-agency"><option value="">All agencies</option></select>
-                </label>
-              </div>
-              <p class="rp-roster-count" id="baaja-actions-shown" role="status"></p>
-              <ol id="baaja-actions" class="fc-steps" aria-label="Required actions"></ol>
-              <button id="baaja-actions-more" class="btn-link" type="button" hidden></button>
+              <ol id="baaja-actions" class="fc-steps" aria-label="Data-center deadlines"></ol>
             </div>
           </details>
 
