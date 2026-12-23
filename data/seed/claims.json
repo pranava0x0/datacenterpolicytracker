@@ -4428,7 +4428,7 @@
       "id": "aws-cumberland-pa-energy-talen-ppa",
       "company_slug": "amazon",
       "theme": "energy",
-      "statement": "Talen entered into a power purchase agreement for 1,920 megawatts of carbon-free electricity at full quantity to support Amazon operations.",
+      "statement": "Talen enters power purchase agreement for 1,920 megawatts of carbon-free electricity at full quantity to support Amazon operations",
       "source_url": "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-expands-nuclear-energy-relationship-amazon",
       "source_title": "Talen Energy Expands Nuclear Energy Relationship with Amazon (June 11, 2025)",
       "captured_at": "2026-05-14",
@@ -4438,12 +4438,11 @@
         "unit": "mwh",
         "kind": "ppa_capacity"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Talen entered into a power purchase agreement for 1,920 megawatts of carbon-free electricity at full quantity to support Amazon operations.",
+          "value": "Talen enters power purchase agreement for 1,920 megawatts of carbon-free electricity at full quantity to support Amazon operations",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4451,13 +4450,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-expands-nuclear-energy-relationship-amazon",
               "title": "Talen Energy Expands Nuclear Energy Relationship with Amazon (June 11, 2025)",
-              "quote": null,
+              "quote": "Talen enters power purchase agreement for 1,920 megawatts of carbon-free electricity at full quantity to support Amazon operations",
               "published_at": null
             }
           ]
@@ -5845,17 +5844,16 @@
       "id": "openai-education-lehane-nabtu",
       "company_slug": "openai",
       "theme": "education",
-      "statement": "It's imperative for us to have this workforce to be able to continue to build out at the speed and pace that we need to build out, particularly with the global competition with China.",
+      "statement": "It's imperative for us to have this workforce to be able to continue to build out at the speed and pace that we need to build out, particularly with the global competition with China",
       "source_url": "https://www.axios.com/2026/03/11/openai-building-trades-union-data-centers",
       "source_title": "Axios — Chris Lehane (OpenAI Chief Global Affairs) on NABTU workforce partnership ($1.5M / 5-yr commitment, Mar 11, 2026)",
       "captured_at": "2026-05-15",
       "published_at": "2026-03-11",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "It's imperative for us to have this workforce to be able to continue to build out at the speed and pace that we need to build out, particularly with the global competition with China.",
+          "value": "It's imperative for us to have this workforce to be able to continue to build out at the speed and pace that we need to build out, particularly with the global competition with China",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -5863,13 +5861,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.axios.com/2026/03/11/openai-building-trades-union-data-centers",
               "title": "Axios — Chris Lehane (OpenAI Chief Global Affairs) on NABTU workforce partnership ($1.5M / 5-yr commitment, Mar 11, 2026)",
-              "quote": null,
+              "quote": "It's imperative for us to have this workforce to be able to continue to build out at the speed and pace that we need to build out, particularly with the global competition with China",
               "published_at": null
             }
           ]
@@ -6488,7 +6486,7 @@
       "id": "oracle-saline-twp-jobs-thiagarajan-2026",
       "company_slug": "oracle",
       "theme": "jobs",
-      "statement": "Together with our partners, we are not just building a data center—we are creating high-quality jobs.",
+      "statement": "Together with our partners, we are not just building a data center—we are creating high-quality jobs, investing in the communities in which we operate, and driving long-term economic growth.",
       "source_url": "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
       "source_title": "Blackstone — Mahesh Thiagarajan (Oracle EVP, OCI) on Saline Township jobs",
       "captured_at": "2026-05-16",
@@ -6499,12 +6497,11 @@
         "unit": "permanent_jobs",
         "kind": "onsite"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Together with our partners, we are not just building a data center—we are creating high-quality jobs.",
+          "value": "Together with our partners, we are not just building a data center—we are creating high-quality jobs, investing in the communities in which we operate, and driving long-term economic growth.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6512,13 +6509,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
               "title": "Blackstone — Mahesh Thiagarajan (Oracle EVP, OCI) on Saline Township jobs",
-              "quote": null,
+              "quote": "Together with our partners, we are not just building a data center—we are creating high-quality jobs, investing in the communities in which we operate, and driving long-term economic growth.",
               "published_at": null
             }
           ]
@@ -6761,12 +6758,11 @@
       "captured_at": "2026-05-16",
       "published_at": "2025-11-25",
       "project_id": "coreweave-kenilworth-nj",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "We are incredibly excited to open a next-generation data center in CoreWeave's home state of New Jersey.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6774,13 +6770,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://re-nj.com/coreweave-begins-1-8-billion-data-center-project-in-kenilworth-landing-first-award-under-new-eda-tax-credit-program/",
               "title": "Real Estate NJ — Michael Intrator on Kenilworth groundbreaking",
-              "quote": null,
+              "quote": "We are incredibly excited to open a next-generation data center in CoreWeave's home state of New Jersey.",
               "published_at": null
             }
           ]
@@ -6802,12 +6798,11 @@
         "unit": "usd",
         "kind": "tax_credit_received"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "The signing of this bill is definitive proof that New Jersey is open for AI business.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6815,13 +6810,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://re-nj.com/coreweave-begins-1-8-billion-data-center-project-in-kenilworth-landing-first-award-under-new-eda-tax-credit-program/",
               "title": "Real Estate NJ — Brian Venturo (CoreWeave CSO) on NJ EDA AI tax credit",
-              "quote": null,
+              "quote": "The signing of this bill is definitive proof that New Jersey is open for AI business.",
               "published_at": null
             }
           ]
@@ -9078,12 +9073,11 @@
       "captured_at": "2026-05-17",
       "published_at": "2025-05-27",
       "project_id": "prologis-coweta-ga",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "A lot of communities don't have any sort of codes or regulations around how these are being constructed. They're doing the right thing by spending the time and research to make sure that (data centers) are brought into their code in a prudent manner.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9091,13 +9085,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
               "title": "AJC — JC Witt (Prologis SVP Data Center Investments) on Coweta County's data-center code work",
-              "quote": null,
+              "quote": "A lot of communities don't have any sort of codes or regulations around how these are being constructed. They're doing the right thing by spending the time and research to make sure that (data centers) are brought into their code in a prudent manner.",
               "published_at": "2025-05-22"
             }
           ]
@@ -9114,12 +9108,11 @@
       "captured_at": "2026-05-17",
       "published_at": "2025-05-27",
       "project_id": "prologis-coweta-ga",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "Nine hundred megawatts is nothing to take lightly. It's something that we really want to execute on for the community and for the company.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9127,13 +9120,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
               "title": "AJC — JC Witt (Prologis SVP Data Center Investments) on Project Sail",
-              "quote": null,
+              "quote": "Nine hundred megawatts is nothing to take lightly. It's something that we really want to execute on for the community and for the company.",
               "published_at": "2025-05-22"
             }
           ]
@@ -9157,12 +9150,11 @@
         "source_title": "AJC — Georgia Power's data center build-out raises fears of eminent domain (May 2026)",
         "assessed_at": "2026-05-17"
       },
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
           "value": "What we like, as a company with a conscience, is that there's already this massive Georgia Power generating station and the lines are there.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9170,13 +9162,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.ajc.com/news/2025/05/a-new-group-steps-in-to-develop-17b-project-sail-data-center-near-atlanta/",
               "title": "AJC — Kent Mason (Prologis Atlanta market officer) on Project Sail siting",
-              "quote": null,
+              "quote": "What we like, as a company with a conscience, is that there's already this massive Georgia Power generating station and the lines are there.",
               "published_at": "2025-05-22"
             }
           ]
@@ -9413,17 +9405,16 @@
       "id": "google-hermantown-energy-grid-partnership-2026",
       "company_slug": "google",
       "theme": "energy",
-      "statement": "Google and Minnesota Power are partnering to bring 700 megawatts of new clean energy — including 300 megawatts of wind and 400 megawatts of battery storage — to the Arrowhead region, with no cost increases to existing Minnesota Power customers.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
-      "source_title": "Data Center Dynamics — Google confirms 403-acre Hermantown, Minnesota campus",
+      "statement": "This collaboration with Google will enable the development of 700 megawatts (MW) of new clean energy resources without increasing costs to customers. These system assets, including 300 MW of wind energy and 400 MW of battery storage, will support progress toward Minnesota's carbon-free standard",
+      "source_url": "https://hermantownmn.com/wp-content/uploads/2026/03/PressRelease03032026.pdf",
+      "source_title": "Minnesota Power press release, March 3, 2026 (posted by City of Hermantown)",
       "captured_at": "2026-06-01",
       "project_id": "google-hermantown-mn",
-      "review_note": "Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
       "field_evidence": {
         "statement": {
-          "value": "Google and Minnesota Power are partnering to bring 700 megawatts of new clean energy — including 300 megawatts of wind and 400 megawatts of battery storage — to the Arrowhead region, with no cost increases to existing Minnesota Power customers.",
+          "value": "This collaboration with Google will enable the development of 700 megawatts (MW) of new clean energy resources without increasing costs to customers. These system assets, including 300 MW of wind energy and 400 MW of battery storage, will support progress toward Minnesota's carbon-free standard",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9431,13 +9422,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://www.datacenterdynamics.com/en/news/google-confirms-it-is-behind-403-acre-data-center-campus-in-hermantown-minnesota/",
-              "title": "Data Center Dynamics — Google confirms 403-acre Hermantown, Minnesota campus",
-              "quote": null,
+              "url": "https://hermantownmn.com/wp-content/uploads/2026/03/PressRelease03032026.pdf",
+              "title": "Minnesota Power press release, March 3, 2026 (posted by City of Hermantown)",
+              "quote": "This collaboration with Google will enable the development of 700 megawatts (MW) of new clean energy resources without increasing costs to customers. These system assets, including 300 MW of wind energy and 400 MW of battery storage, will support progress toward Minnesota's carbon-free standard",
               "published_at": null
             }
           ]

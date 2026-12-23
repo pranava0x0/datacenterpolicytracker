@@ -1,0 +1,77 @@
+[
+ {
+  "id": "mt-hb424-2025",
+  "path": "key_terms[0]",
+  "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+  "title": "Montana Legislature — HB 424 enrolled bill text",
+  "new": "EXTENDING THE TIMEFRAME IN WHICH THE DATA CENTER PROPERTY MUST BE BUILT"
+ },
+ {
+  "id": "mt-hb424-2025",
+  "path": "key_terms[1]",
+  "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+  "title": "Montana Legislature — HB 424 enrolled bill text",
+  "new": "REVISING OWNERSHIP REQUIREMENTS"
+ },
+ {
+  "id": "mt-hb424-2025",
+  "path": "key_terms[2]",
+  "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+  "title": "Montana Legislature — HB 424 enrolled bill text",
+  "new": "REVISING PROPERTY INCLUDED IN CLASS SEVENTEEN AS DATA CENTER PROPERTY"
+ },
+ {
+  "id": "mt-hb424-2025",
+  "path": "key_terms[3]",
+  "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+  "title": "Montana Legislature — HB 424 enrolled bill text",
+  "new": "If electrical power produced by a generator owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed the cost of production."
+ },
+ {
+  "id": "mt-hb424-2025",
+  "path": "key_terms[4]",
+  "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+  "title": "Montana Legislature — HB 424 enrolled bill text",
+  "new": "PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A RETROACTIVE APPLICABILITY DATE"
+ },
+ {
+  "id": "wi-ab840-2026-failed",
+  "path": "key_terms[0]",
+  "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+  "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+  "browser_checked": true,
+  "new": "The facility has an information-technology load of more than 20 gigawatt-hours in electricity consumption or 100 megawatts of electrical demand."
+ },
+ {
+  "id": "wi-ab840-2026-failed",
+  "path": "key_terms[1]",
+  "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+  "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+  "browser_checked": true,
+  "new": "Water used by a large data center for cooling purposes must be contained in a closed-loop cooling system or any other system that uses an amount of water equal to or less than the amount that a closed-loop cooling system would use."
+ },
+ {
+  "id": "wi-ab840-2026-failed",
+  "path": "key_terms[2]",
+  "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+  "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+  "browser_checked": true,
+  "new": "The operator of a large data center must annually report to the Department of Natural Resources the total amount of water used by the large data center for the 12-month period prior to submitting the report."
+ },
+ {
+  "id": "wi-ab840-2026-failed",
+  "path": "key_terms[3]",
+  "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+  "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+  "browser_checked": true,
+  "new": "Any renewable energy facility that primarily serves the load of a large data center must be located at the site of the large data center."
+ },
+ {
+  "id": "wi-ab840-2026-failed",
+  "path": "key_terms[4]",
+  "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+  "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+  "browser_checked": true,
+  "new": "A person may not operate a large data center unless they file with DNR a bond or other security in an amount sufficient to cover the estimated cost of fulfilling any required reclamation."
+ }
+]

@@ -1105,7 +1105,7 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Reported race call; certification has not been verified. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 2 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Reported race call; certification has not been verified. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Sarah Huckabee Sanders",
         "party": "Republican",
@@ -1120,7 +1120,7 @@
         "result.evidence.statement": {
           "value": "Republican Gov. Sarah Huckabee Sanders is set to serve a second four-year term",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1128,13 +1128,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.axios.com/local/nw-arkansas/2026/11/04/voters-reelect-gov-sanders",
               "title": null,
-              "quote": null,
+              "quote": "Republican Gov. Sarah Huckabee Sanders is set to serve a second four-year term",
               "published_at": null
             }
           ]
@@ -1142,7 +1142,7 @@
         "outgoing.evidence.statement": {
           "value": "Republican Gov. Sarah Huckabee Sanders is set to serve a second four-year term",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1150,13 +1150,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.axios.com/local/nw-arkansas/2026/11/04/voters-reelect-gov-sanders",
               "title": null,
-              "quote": null,
+              "quote": "Republican Gov. Sarah Huckabee Sanders is set to serve a second four-year term",
               "published_at": null
             }
           ]
@@ -1407,7 +1407,7 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Jared Polis",
         "party": "Democratic",
@@ -1530,7 +1530,7 @@
         "outgoing.statements[0].statement": {
           "value": "As long as you can show me it's going to reduce our utility rates and be consistent with our water use",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -1538,13 +1538,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.axios.com/local/colorado-springs/2026/07/08/colorado-jared-polis-bullish-data-centers-backlash",
               "title": null,
-              "quote": null,
+              "quote": "As long as you can show me it's going to reduce our utility rates and be consistent with our water use",
               "published_at": null
             }
           ]
@@ -3952,7 +3952,7 @@
         "status": "reported",
         "winner": "Kelly Ayotte",
         "evidence": {
-          "statement": "While Republican Gov. Kelly Ayotte won re-election Tuesday",
+          "statement": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
           "source_url": "https://www.nhpr.org/nh-news/2026-11-04/governor-nh-newhampshire-election-ayotte",
           "source_title": "New Hampshire governor result",
           "captured_at": "2026-11-04"
@@ -3961,12 +3961,12 @@
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Reported race call; certification has not been verified. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 2 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "notes": "Reported race call; certification has not been verified. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Kelly Ayotte",
         "party": "Republican",
         "evidence": {
-          "statement": "While Republican Gov. Kelly Ayotte won re-election Tuesday",
+          "statement": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
           "source_url": "https://www.nhpr.org/nh-news/2026-11-04/governor-nh-newhampshire-election-ayotte",
           "source_title": "Incumbent governor — New Hampshire",
           "captured_at": "2026-11-04"
@@ -4006,9 +4006,9 @@
           ]
         },
         "result.evidence.statement": {
-          "value": "While Republican Gov. Kelly Ayotte won re-election Tuesday",
+          "value": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4016,21 +4016,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.nhpr.org/nh-news/2026-11-04/governor-nh-newhampshire-election-ayotte",
               "title": null,
-              "quote": "Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
+              "quote": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
               "published_at": null
             }
           ]
         },
         "outgoing.evidence.statement": {
-          "value": "While Republican Gov. Kelly Ayotte won re-election Tuesday",
+          "value": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4038,13 +4038,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.nhpr.org/nh-news/2026-11-04/governor-nh-newhampshire-election-ayotte",
               "title": null,
-              "quote": "Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
+              "quote": "Gov. Kelly Ayotte has won another term in office, providing a rare bright spot for Republicans on an Election Day that featured big wins for Democrats up and down the ballot in New Hampshire.",
               "published_at": null
             }
           ]
@@ -4325,7 +4325,7 @@
         "ny-state-eo62-2026-07"
       ],
       "related_policy_ids": [],
-      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Kathy Hochul",
         "party": "Democratic",
@@ -4349,7 +4349,7 @@
         "candidates[0].statements[0].statement": {
           "value": "New York will lead the way in creating the strongest standards in the nation for data center development",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -4357,13 +4357,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.governor.ny.gov/news/first-statewide-moratorium-new-hyperscale-data-centers-launched-governor-kathy-hochul",
               "title": null,
-              "quote": null,
+              "quote": "New York will lead the way in creating the strongest standards in the nation for data center development",
               "published_at": null
             }
           ]
@@ -6013,7 +6013,7 @@
       "related_policy_ids": [
         "tx-sb6-2025"
       ],
-      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy. Source check, November 28, 2026: 5 quoted passages could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Reported race call; results remain unofficial until state certification. Candidate statements are dated evidence, not enacted policy.",
       "outgoing": {
         "name": "Greg Abbott",
         "party": "Republican",
@@ -6100,7 +6100,7 @@
         "candidates[1].statements[0].statement": {
           "value": "We need an immediate moratorium on data centers to last until the legislature can meet",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6108,13 +6108,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://ginafortexas.com/priority/data-centers/",
               "title": null,
-              "quote": null,
+              "quote": "We need an immediate moratorium on data centers to last until the legislature can meet",
               "published_at": null
             }
           ]
@@ -6122,7 +6122,7 @@
         "candidates[1].statements[1].statement": {
           "value": "Gina will direct the Public Utility Commission to freeze the rates residential customers pay",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6130,13 +6130,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://ginafortexas.com/priority/an-affordable-texas-that-works-for-everyone/",
               "title": null,
-              "quote": null,
+              "quote": "Gina will direct the Public Utility Commission to freeze the rates residential customers pay",
               "published_at": null
             }
           ]
@@ -6144,7 +6144,7 @@
         "candidates[1].statements[2].statement": {
           "value": "Requiring American union jobs so operators hire skilled, licensed, union labor",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6152,13 +6152,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://ginafortexas.com/2026/07/new-hinojosa-calls-on-greg-abbott-to-put-moratorium-on-data-centers-until-a-legislative-session-that-puts-texans-first/",
               "title": null,
-              "quote": null,
+              "quote": "Requiring American union jobs so operators hire skilled, licensed, union labor",
               "published_at": null
             }
           ]
@@ -6166,7 +6166,7 @@
         "candidates[1].statements[3].statement": {
           "value": "Creating full transparency by stopping data center companies from using NDAs.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6174,13 +6174,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://ginafortexas.com/2026/07/new-hinojosa-calls-on-greg-abbott-to-put-moratorium-on-data-centers-until-a-legislative-session-that-puts-texans-first/",
               "title": null,
-              "quote": null,
+              "quote": "Creating full transparency by stopping data center companies from using NDAs.",
               "published_at": null
             }
           ]
@@ -6232,7 +6232,7 @@
         "candidates[1].statements[6].statement": {
           "value": "the state is shutting down its permitting system because Abbott didn't even enforce his own directive.",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6240,13 +6240,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://ginafortexas.com/2026/10/release-abbott-scrambles-after-data-center-pause-exposed-as-lie/",
               "title": null,
-              "quote": null,
+              "quote": "the state is shutting down its permitting system because Abbott didn't even enforce his own directive.",
               "published_at": null
             }
           ]
@@ -6806,7 +6806,7 @@
       "jurisdiction": "Trenton",
       "title": "Issue 17 — Data center charter amendment",
       "election_date": "2026-11-03",
-      "captured_at": "2026-11-04",
+      "captured_at": "2026-12-23",
       "effect": "binding",
       "ballot_evidence": {
         "statement": "Article IX, Section 9.06 \"Prohibition of Construction of a Data Center\"",
@@ -6819,16 +6819,16 @@
         "status": "reported",
         "outcome": "passed",
         "evidence": {
-          "statement": "ISSUE 17 CITY OF TRENTON (VOTE FOR 1) Precinct Reported: 8 of 8 (100%) Yes Yes, Winner 3,541 79.68% No No 903 20.32%",
+          "statement": "ISSUE 17 CITY OF TRENTON (VOTE FOR 1) Precinct Reported: 8 of 8 (100%) Candidate Name Total Votes Percentage Yes Yes, Winner 3,594 79.50% No No 927 20.50%",
           "source_url": "https://liveresults.boe.ohio.gov/ENR/butlerohenr/24/en/Index_24.html",
           "source_title": "Butler County Board of Elections — unofficial November 3 results",
-          "captured_at": "2026-11-04"
+          "captured_at": "2026-12-23"
         },
         "source_type": "official"
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Election-night returns; not a certification or independent verification that the charter amendment has taken effect. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Unofficial county results page re-read December 23, 2026 (election night showed 3,541 yes and 903 no); not a certification or independent verification that the charter amendment has taken effect.",
       "field_evidence": {
         "ballot_evidence.statement": {
           "value": "Article IX, Section 9.06 \"Prohibition of Construction of a Data Center\"",
@@ -6853,9 +6853,9 @@
           ]
         },
         "result.evidence.statement": {
-          "value": "ISSUE 17 CITY OF TRENTON (VOTE FOR 1) Precinct Reported: 8 of 8 (100%) Yes Yes, Winner 3,541 79.68% No No 903 20.32%",
+          "value": "ISSUE 17 CITY OF TRENTON (VOTE FOR 1) Precinct Reported: 8 of 8 (100%) Candidate Name Total Votes Percentage Yes Yes, Winner 3,594 79.50% No No 927 20.50%",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6863,13 +6863,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://liveresults.boe.ohio.gov/ENR/butlerohenr/24/en/Index_24.html",
               "title": null,
-              "quote": null,
+              "quote": "ISSUE 17 CITY OF TRENTON (VOTE FOR 1) Precinct Reported: 8 of 8 (100%) Candidate Name Total Votes Percentage Yes Yes, Winner 3,594 79.50% No No 927 20.50%",
               "published_at": null
             }
           ]
@@ -7110,7 +7110,7 @@
       "jurisdiction": "Alhambra",
       "title": "Measure DB — Data centers prohibited",
       "election_date": "2026-11-03",
-      "captured_at": "2026-11-15",
+      "captured_at": "2026-12-23",
       "effect": "binding",
       "ballot_evidence": {
         "statement": "affirming the Council adopted ban on \"Data Centers\"",
@@ -7123,16 +7123,16 @@
         "status": "reported",
         "outcome": "passed",
         "evidence": {
-          "statement": "YES 19,132 83.92% NO 3,667 16.08%",
+          "statement": "YES 19,162 83.91% NO 3,675 16.09%",
           "source_url": "https://results.lavote.gov/text-results/4348",
           "source_title": "Los Angeles County Registrar-Recorder/County Clerk — November 13 results bulletin, Measure DB",
-          "captured_at": "2026-11-15"
+          "captured_at": "2026-12-23"
         },
         "source_type": "official"
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "The county’s November 13 results bulletin reports the tally. Certification has not been verified. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
+      "notes": "The county’s text results page, re-read December 23, 2026, reports the tally (the November 13 bulletin showed 19,132 yes and 3,667 no). Certification has not been verified.",
       "field_evidence": {
         "ballot_evidence.statement": {
           "value": "affirming the Council adopted ban on \"Data Centers\"",
@@ -7157,9 +7157,9 @@
           ]
         },
         "result.evidence.statement": {
-          "value": "YES 19,132 83.92% NO 3,667 16.08%",
+          "value": "YES 19,162 83.91% NO 3,675 16.09%",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7167,13 +7167,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://results.lavote.gov/text-results/4348",
               "title": null,
-              "quote": null,
+              "quote": "YES 19,162 83.91% NO 3,675 16.09%",
               "published_at": null
             }
           ]
@@ -7490,7 +7490,7 @@
       "jurisdiction": "El Dorado",
       "title": "High-impact data centers and battery systems initiative",
       "election_date": "2026-11-03",
-      "captured_at": "2026-11-04",
+      "captured_at": "2026-12-23",
       "effect": "binding",
       "ballot_evidence": {
         "statement": "prohibiting the installation and operation of High Impact Data Centers",
@@ -7503,16 +7503,16 @@
         "status": "reported",
         "outcome": "passed",
         "evidence": {
-          "statement": "Yes (NON) Yes, NON 2,972 71.53% No (NON) No, NON 1,183 28.47%",
+          "statement": "Yes (NON) Yes, NON 3,019 71.54% No (NON) No, NON 1,201 28.46%",
           "source_url": "https://www.livevoterturnout.com/ENR/butlerksenr/4/en/Index_4.html",
           "source_title": "Butler County KS Elections — unofficial results",
-          "captured_at": "2026-11-04"
+          "captured_at": "2026-12-23"
         },
         "source_type": "official"
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "County results read at the November 4 1:39:53 PM update: 2,972 yes and 1,183 no. Earlier secondary compilations showed 2,966 yes; this record uses the later county page. Results remain unofficial. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
+      "notes": "County results page re-read December 23, 2026: 3,019 yes and 1,201 no (the November 4 1:39:53 PM update showed 2,972 and 1,183). Earlier secondary compilations showed 2,966 yes; this record uses the later county page. Results remain unofficial.",
       "field_evidence": {
         "ballot_evidence.statement": {
           "value": "prohibiting the installation and operation of High Impact Data Centers",
@@ -7537,9 +7537,9 @@
           ]
         },
         "result.evidence.statement": {
-          "value": "Yes (NON) Yes, NON 2,972 71.53% No (NON) No, NON 1,183 28.47%",
+          "value": "Yes (NON) Yes, NON 3,019 71.54% No (NON) No, NON 1,201 28.46%",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7547,13 +7547,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://www.livevoterturnout.com/ENR/butlerksenr/4/en/Index_4.html",
               "title": null,
-              "quote": null,
+              "quote": "Yes (NON) Yes, NON 3,019 71.54% No (NON) No, NON 1,201 28.46%",
               "published_at": null
             }
           ]
@@ -7566,7 +7566,7 @@
       "jurisdiction": "Boulder City",
       "title": "Question 1 — Data centers in Eldorado Valley",
       "election_date": "2026-11-03",
-      "captured_at": "2026-11-07",
+      "captured_at": "2026-12-23",
       "effect": "binding",
       "ballot_evidence": {
         "statement": "Should data center facilities be an approved land use within the Eldorado Valley Transfer Area",
@@ -7579,16 +7579,16 @@
         "status": "reported",
         "outcome": "failed",
         "evidence": {
-          "statement": "CITY OF BOULDER CITY QUESTION NUM 1 VOTE FOR 1 Response Graph Votes %/Total YES 2,158 29.27% NO 5,215 70.73%",
+          "statement": "CITY OF BOULDER CITY QUESTION NUM 1 VOTE FOR 1 Response Graph Votes %/Total YES 2,165 29.29% NO 5,227 70.71%",
           "source_url": "https://elections.clarkcountynv.gov/electionresultsTV/",
           "source_title": "Clark County Election Department — general election results",
-          "captured_at": "2026-11-07"
+          "captured_at": "2026-12-23"
         },
         "source_type": "official"
       },
       "related_moratorium_ids": [],
       "related_policy_ids": [],
-      "notes": "Results are reported, not independently verified as certified. Legal effect is described separately from certification. Source check, November 28, 2026: 1 quoted passage not verified in the cited page. Original wording retained pending evidence review.",
+      "notes": "County results page re-read December 23, 2026 (November 7 read: 2,158 yes, 5,215 no). Results are reported, not independently verified as certified. Legal effect is described separately from certification.",
       "field_evidence": {
         "ballot_evidence.statement": {
           "value": "Should data center facilities be an approved land use within the Eldorado Valley Transfer Area",
@@ -7613,9 +7613,9 @@
           ]
         },
         "result.evidence.statement": {
-          "value": "CITY OF BOULDER CITY QUESTION NUM 1 VOTE FOR 1 Response Graph Votes %/Total YES 2,158 29.27% NO 5,215 70.73%",
+          "value": "CITY OF BOULDER CITY QUESTION NUM 1 VOTE FOR 1 Response Graph Votes %/Total YES 2,165 29.29% NO 5,227 70.71%",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7623,13 +7623,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
               "url": "https://elections.clarkcountynv.gov/electionresultsTV/",
               "title": null,
-              "quote": "40,816 59.68% NP-JEEVES, THOMAS 27,581 40.32% Total 68,397 100.00% JUSTICE OF THE PEACE HENDERSON TWNSH DEPARTMENT 4 VOTE FOR 1 Candidate Graph Votes %/Total NP-ALLMON, MICHAEL 54,440 53.02% NP-CORY, JOHN 48,235 46.98% Total 102,675 100.00% STATE QUESTION NUM ",
+              "quote": "CITY OF BOULDER CITY QUESTION NUM 1 VOTE FOR 1 Response Graph Votes %/Total YES 2,165 29.29% NO 5,227 70.71%",
               "published_at": null
             }
           ]
@@ -7744,7 +7744,7 @@
         "sabattus-me-2026-11"
       ],
       "related_policy_ids": [],
-      "notes": "Municipal clerk certified the November 3 annual municipal election return on November 4, 2026; scanned return visually verified. Source check, November 28, 2026: 1 quoted passage could not be rechecked because source text was unreadable. Original wording retained pending evidence review.",
+      "notes": "Municipal clerk certified the November 3 annual municipal election return on November 4, 2026; scanned return visually verified.",
       "field_evidence": {
         "ballot_evidence.statement": {
           "value": "This Temporary Moratorium shall become effective immediately upon its final passage by the Town",
@@ -7771,7 +7771,7 @@
         "result.evidence.statement": {
           "value": "DATA CENTER MORATORIUM *1565 YES 791 NO",
           "status": "unverified",
-          "basis": "unreadable",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -7779,13 +7779,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The source text could not be read. This quotation remains unverified.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked. Read from OCR of a scanned PDF (no text layer) and checked by eye.",
           "sources": [
             {
               "url": "https://storage.googleapis.com/juniper-media-library/571/2026/11/Sabattus%20-%20Clerk%20Return%20of%20Votes%20-%20Municipal%20Election.pdf",
               "title": null,
-              "quote": null,
+              "quote": "DATA CENTER MORATORIUM *1565 YES 791 NO",
               "published_at": null
             }
           ]
