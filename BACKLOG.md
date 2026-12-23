@@ -2108,3 +2108,35 @@ of site notes, country rules newest first, "Date not stated", stat row first.
 - Still paraphrased: MT HB 424 (legislature site unreachable through the proxy), LA Act 730 key_terms[0] (eligibility thresholds; needs the enrolled text), the Hermantown Google claim, NH governor and two election-result statements. NC EO 23 stays as is (PDF extraction drops a letter).
 - Archive: Wayback lookups found no existing snapshot for the last 312 pending pages; Save Page Now failed on 20 of 25 tries (news sites refuse it) and the loop was stopped. Retry later or archive by hand.
 - UI: Tribal level shows only on Moratoriums and resets to All when you leave. The Moratorium Trends toggle (All/Federal/State/Local) has no Tribal button; add one if tribal records grow past one.
+
+## Browser pass, 2026-12-23 (third PR)
+
+Pages that refuse scripted fetches were read in Pranava's Chrome (Claude in
+Chrome: `get_page_text`, or `javascript_tool` with a normalised
+`textContent.includes`). Decisions are in `notes/refresh/2026-12-23-browser-fixes-*.json`;
+`apply_quote_fixes.py` takes `"browser_checked": true` for words confirmed that way.
+
+- **Done:** Raleigh UDO FAQ, Memphis mayor's order, Fayetteville GA (the answer is
+  at `/m/faq?cat=46`, not on the cited page's collapsed list), NY EO 62 (three
+  paraphrased terms made verbatim), CA AB 1577, Talen, Axios (OpenAI, Polis, Sanders),
+  Blackstone, Real Estate NJ, AJC (the quotes sit in the page's embedded JSON, not
+  the visible body, so use `textContent`), the Texas candidate pages, NHPR, Google
+  Hermantown (now Minnesota Power's own press release, which the city posts),
+  Montana HB 424 (enrolled text from the legislature's API:
+  `bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424`,
+  readable from the sandbox) and Wisconsin AB 840 (the passed text is Assembly
+  Substitute Amendment 1, which carries the 100 MW / 20 GWh threshold the
+  introduced bill lacks).
+- **Tallies moved:** Trenton OH, El Dorado KS, Boulder City NV and Alhambra CA
+  county pages now show later counts than the November snapshots; the records
+  carry the new counts with the old ones in `notes`.
+- **Not on the cited page (read in the browser):** the two xAI Mayo claims
+  (`xai-southaven-*-mayo-2026`) are absent from the Mississippi Today article and
+  from a web search; the Daily Memphian profile is paywalled. They stay flagged.
+- **Still unreadable:** the Kentucky EO 2026-494 PDF is a Xerox scan with no text
+  layer (5 key terms need a human transcription); Chrome's PDF viewer exposes no
+  text for the PDFs (Licking and Ashtabula OH results, Maine town returns, PA PUC,
+  NV PUC), so those need a different route (download, OCR, or the clerk's HTML).
+  x.ai/memphis now redirects to spacex.com.
+- **Left alone:** Facebook posts (Seminole, Kickapoo) need a signed-in account;
+  TH, KR, IN have no adequate official English text.
