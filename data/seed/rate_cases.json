@@ -434,7 +434,7 @@
       "next_milestone_date": null,
       "related_tariff_id": "ferc-talen-amazon-susquehanna-isa",
       "related_project_ids": null,
-      "summary": "In December 2025 FERC found PJM's tariff unjust and unreasonable for lacking clear rules on co-located load — data centers sited at generators — and ordered transparent rules, the question first raised by the rejected Talen/Amazon Susquehanna amended ISA. In April 2026 FERC partially accepted PJM's compliance filing, keeping interconnection-pathway clarity while rejecting PJM's attempt to redefine 'Co-Located Load' and to alter behind-the-meter application requirements. On June 18, 2026 FERC issued its order on rehearing, clarification, compliance and the paper hearing (195 FERC ¶ 61,209; Docket Nos. EL25-49-002 et al.), setting rates and terms for the new Interim NITS, Firm Contract Demand and Non-Firm Contract Demand services (NITS-based rates, a 50 MW behind-the-meter netting threshold applied to load rather than generator nameplate, a curtailment hierarchy and operational penalties) and directing a further compliance filing within 60 days. On August 14, 2026 FERC extended to November 16, 2026 the deadline for PJM and the PJM transmission owners to comply with certain directives of the June 18 Co-Located Load Order. On November 16, 2026 PJM filed tariff revisions in Docket ER27-522-000 that, among other things, address the Co-Located Load Order's directive for an annual report on the new transmission services, proposing an effective date of January 16, 2027; in a separate filing the same day PJM proposed a March 16, 2027 effective date for the new transmission products for Large Loads.",
+      "summary": "In December 2025 FERC found PJM's tariff unjust and unreasonable for lacking clear rules on co-located load — data centers sited at generators — and ordered transparent rules, the question first raised by the rejected Talen/Amazon Susquehanna amended ISA. In April 2026 FERC partially accepted PJM's compliance filing, keeping interconnection-pathway clarity while rejecting PJM's attempt to redefine 'Co-Located Load' and to alter behind-the-meter application requirements. On June 18, 2026 FERC issued its order on rehearing, clarification, compliance and the paper hearing (195 FERC ¶ 61,209; Docket Nos. EL25-49-002 et al.), setting rates and terms for the new Interim NITS, Firm Contract Demand and Non-Firm Contract Demand services (NITS-based rates, a 50 MW behind-the-meter netting threshold applied to load rather than generator nameplate, a curtailment hierarchy and operational penalties) and directing a further compliance filing within 60 days. On August 14, 2026 FERC extended to November 16, 2026 the deadline for PJM and the PJM transmission owners to comply with certain directives of the June 18 Co-Located Load Order. On November 16, 2026 PJM filed tariff revisions in Docket ER27-522-000 that, among other things, address the Co-Located Load Order's directive for an annual report on the new transmission services, proposing an effective date of January 16, 2027; in a separate filing the same day PJM proposed a March 16, 2027 effective date for the new transmission products for Large Loads. On December 17, 2026 FERC issued an order on rehearing, clarification and compliance filing (197 FERC ¶ 61,193; Docket Nos. EL25-49-003 et al.) that granted in part the requests for clarification of the June 2026 Order and found that PJM's Third Compliance Filing complies, accepting the proposed tariff revisions effective April 16, 2026. The order notes the Bipartisan American Affordability and Jobs Act of 2026 and says the Commission will further evaluate the appropriate rates for transmission services in future orders, including in ruling on the filings made in compliance with the June 2026 Order.",
       "source_url": "https://www.ferc.gov/news-events/news/ferc-act-large-load-interconnection-docket-june-2026",
       "source_title": "FERC — April 2026 release recapping the December 2025 PJM co-located-load order",
       "resources": [
@@ -461,9 +461,13 @@
         {
           "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261116-er27-522-000.pdf",
           "title": "PJM — Docket ER27-522-000 transmittal letter, Nov. 16, 2026 (large computational load requirements; annual transmission service report)"
+        },
+        {
+          "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+          "title": "FERC — Order on rehearing, clarification, and compliance filing, EL25-49-003 et al., Dec. 17, 2026 (197 FERC ¶ 61,193)"
         }
       ],
-      "captured_at": "2026-11-19"
+      "captured_at": "2026-12-23"
     },
     {
       "id": "pa-puc-large-load-cost-allocation-2026",
