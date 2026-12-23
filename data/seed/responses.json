@@ -2761,6 +2761,17 @@
       "source_url": "https://ktul.com/news/local/google-confirmed-as-end-user-of-tulsa-countys-project-clydesdale-data-center-campus",
       "source_title": "KTUL — Google confirmed as end user of Tulsa County's Project Clydesdale data center campus (Aug 19 2026)",
       "single_source": true
+    },
+    {
+      "id": "resp-amazon-canton-madison-supervisors-valuation-2026",
+      "project_id": "amazon-canton-ms",
+      "date": "2026-08-17",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "At an August 17, 2026 meeting the Madison County Board of Supervisors adopted the tax assessor's valuation of about $292 million for each of the five active Amazon data center buildings in Canton, rejecting Amazon's appeal for a much lower value; the assessor's office estimated the lower value would have cost the county $5.8 million in tax revenue this fiscal year.",
+      "source_url": "https://www.mississippifreepress.org/madison-county-denies-amazons-valuation-appeal-for-canton-data-centers-preserving-millions-in-tax-revenue/",
+      "source_title": "Mississippi Free Press — Madison County Denies Amazon’s Valuation Appeal for Canton Data Centers (Aug 19, 2026)",
+      "single_source": false
     }
   ]
 }
