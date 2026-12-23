@@ -980,7 +980,8 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
         key=lambda p: p.date, default=None,
     )
     # BAAJA: what a federal law directs agencies to do by a date, and how
-    # many of those steps the agencies have recorded taking (the whole law).
+    # many of those steps the agencies have recorded taking (its data-center
+    # deadlines only; owner, 2026-12-23).
     # Same rule as the BAAJA sub-tab (federalLaws() in app.js).
     fed_laws = sorted((p for p in policies if p.scope == "federal" and p.deadlines),
                       key=lambda p: p.date or date.min, reverse=True)
@@ -992,7 +993,6 @@ def _build_toplines(payloads, today: date, upcoming: list[dict]) -> dict:
     return {
         "federal": {
             "laws": min(len(fed_laws), 1),
-            "parts": len(fed_law.parts or []) if fed_law else 0,
             "duties": len(fed_law.duties or []) if fed_law else 0,
             # Records whose own text cites the law ("Where it shows up").
             "cited": sum(e["relation"] == "authorizes" for e in graph.get(f"policy:{fed_law.id}", [])) if fed_law else 0,
@@ -1214,7 +1214,7 @@ VIEW_GUIDE = {
     "benefits": ("Community agreements", "Signed benefit agreements and their terms, draft plans for four kinds of host community, and side-by-side comparison of agreements or tariffs."),
     "updates": ("Updates", "Dated actions and material changes to published records."),
     "elections": ("Elections", "Incoming and prior officeholders' data-center policies, proposed changes, and local ballot measures."),
-    "ratepayer": ("Pledge and BAAJA", "Two sub-tabs. Ratepayer Pledge: the White House Ratepayer Protection Pledge (its five commitments, quoted; every signatory; a per-site scorecard). BAAJA: the Bipartisan American Affordability and Jobs Act of 2026, what each title does, the dated actions it requires of federal agencies and grid operators, and which have been taken."),
+    "ratepayer": ("Pledge and BAAJA", "Two sub-tabs. Ratepayer Pledge: the White House Ratepayer Protection Pledge (its five commitments, quoted; every signatory; a per-site scorecard). BAAJA: the Bipartisan American Affordability and Jobs Act of 2026, its data-center deadlines for FERC, EIA and DOE, and which have been taken."),
     "policies": ("Laws and orders", "Federal, state and local laws, bills, executive orders, regulations and rules, by topic."),
     "moratoriums": ("Moratoriums", "Enacted, proposed, lifted and failed restrictions, with a searchable directory, map and trends."),
     "tariffs": ("Tariffs and rate cases", "Large-load electricity tariff terms, source documents and related rate cases."),

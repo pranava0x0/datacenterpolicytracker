@@ -60,48 +60,24 @@ def test_status_line_is_taken_over_all_required(page: Page, base_url: str) -> No
     counts = page.evaluate(
         """() => { const l = federalLaws()[0]; return [l.deadlines.filter(d => d.action).length, l.deadlines.length]; }"""
     )
-    assert counts[1] == 53
+    assert counts[1] == 4
     status = page.locator("#baaja-status")
-    expect(status).to_contain_text(f"{counts[0]} of {counts[1]} required actions taken.")
+    expect(status).to_contain_text(f"{counts[0]} of {counts[1]} data-center actions taken.")
     expect(status).to_contain_text("Next due")
     # Home shows the same figure, without ratepayer wording.
     page.goto(base_url + "/#overview")
     line = page.locator('[data-line-for="pledge"]')
-    expect(line).to_contain_text(f"{counts[0]} of {counts[1]} BAAJA required actions taken")
+    expect(line).to_contain_text(f"{counts[0]} of {counts[1]} BAAJA data-center actions taken")
     assert "ratepayer" not in line.inner_text().lower()
 
 
-def test_actions_search_and_agency_filter(page: Page, base_url: str) -> None:
+def test_lists_every_data_center_deadline_without_controls(page: Page, base_url: str) -> None:
     page.goto(base_url + "/#baaja")
     _ready(page)
-    assert page.locator("#baaja-actions .fc-step").count() == 15
-    expect(page.locator("#baaja-actions-more")).to_be_visible()
-    page.click("#baaja-actions-more")
-    assert page.locator("#baaja-actions .fc-step").count() == 35
-    # Agency options come from the data, one per distinct authority.
-    options = page.evaluate("[...document.querySelectorAll('#baaja-agency option')].slice(1).map(o => o.value)")
-    assert options == sorted(set(options), key=str.casefold)
-    assert set(options) == set(page.evaluate("federalLaws()[0].deadlines.map(d => d.authority)"))
-    page.select_option("#baaja-agency", "FERC")
-    expect(page.locator("#baaja-actions .fc-step").first).to_contain_text("FERC")
-    for meta in page.locator("#baaja-actions .fc-step .fc-meta").all_inner_texts():
-        assert meta.startswith("FERC")
-    page.select_option("#baaja-agency", "")
-    page.fill("#baaja-q", "zzzz-no-such-action")
-    expect(page.locator("#baaja-actions-shown")).to_have_text("No actions match.")
-
-
-def test_parts_rows_fold_their_sections(page: Page, base_url: str) -> None:
-    page.goto(base_url + "/#baaja")
-    _ready(page)
-    rows = page.locator("#baaja-parts .baaja-part")
-    assert rows.count() == 16
-    first = rows.first
-    expect(first.locator("details.baaja-sections")).not_to_have_attribute("open", "")
-    expect(first).to_contain_text("Division A, Title I")
-    expect(first.locator("blockquote")).not_to_be_empty()
-    # Data-center sections are rows in the list like any other: no callout.
-    assert page.locator("#subpane-pb-baaja [class*='highlight'], #subpane-pb-baaja [class*='callout']").count() == 0
+    assert page.locator("#baaja-actions .fc-step").count() == 4
+    # Four rows need no search, agency filter, paging or a part-by-part list.
+    for sel in ("#baaja-q", "#baaja-agency", "#baaja-actions-more", "#baaja-parts"):
+        assert page.locator(sel).count() == 0, sel
 
 
 def test_where_it_shows_up_says_none_recorded(page: Page, base_url: str) -> None:

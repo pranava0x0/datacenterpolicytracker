@@ -74,10 +74,9 @@ APP_JS = ROOT / "docs" / "app.js"
 # unattended routine adds only from English-language sources there; the rest
 # become BACKLOG leads (owner decision 2026-10-19, SPEC_INTERNATIONAL.md).
 # federal: the agency and White House watch units in data/federal_watch.json
-# (FERC, DOE, EIA, CEQ, EPA, Army Corps, FWS/NMFS, NRC, Interior/BLM and
-# Agriculture, GAO, executive actions: the agencies BAAJA's 53 dated actions
-# direct, listed under each unit's `covers`). Monthly, because those clocks
-# run between state reviews.
+# (FERC, DOE, EIA and executive actions: the agencies BAAJA's data-center
+# deadlines direct, listed under each unit's `covers`). Monthly, because those
+# clocks run between state reviews.
 TARGET_DAYS = {"site": 90, "state": 120, "company": 30, "country": 120, "federal": 30}
 # A unit parked with `--mark KEY --blocked` (dead source, nothing citable) drops out of
 # run_plan for this long, so one stuck unit cannot take the front of every run.
