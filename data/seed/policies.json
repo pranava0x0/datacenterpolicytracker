@@ -5946,13 +5946,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "Extends the qualified data center construction window to 2037",
-        "Revises ownership requirements for qualifying data center property",
-        "Adds qualifying on-site generation and storage equipment to the Class 17 property category",
-        "Preserves 10-year Class 17 tax treatment (0.9% taxable valuation rate) for qualified dedicated communications infrastructure",
-        "Applies retroactively to tax years beginning after December 31, 2024"
+        "EXTENDING THE TIMEFRAME IN WHICH THE DATA CENTER PROPERTY MUST BE BUILT",
+        "REVISING OWNERSHIP REQUIREMENTS",
+        "REVISING PROPERTY INCLUDED IN CLASS SEVENTEEN AS DATA CENTER PROPERTY",
+        "If electrical power produced by a generator owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed the cost of production.",
+        "PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A RETROACTIVE APPLICABILITY DATE"
       ],
-      "summary": "Montana's HB 424, signed by Gov. Gianforte May 13, 2025, extends and revises the state's Class 17 reduced-valuation property tax treatment for qualified data centers — pushing the construction-window deadline to 2037, broadening eligible on-site generation/storage equipment, and applying retroactively to 2025. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Montana's HB 424, signed by Gov. Gianforte May 13, 2025, revises Class 17 data center property tax treatment: it extends the timeframe in which the property must be built, revises ownership requirements, provides that school equalization mills must be paid on Class 17 property in a tax-increment-financing district, caps the price at which a qualified data center's generator may sell power to a public utility or electric cooperative at the cost of production, and applies retroactively.",
       "source_url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
       "source_title": "Montana Free Press — Capitol Tracker 2025, HB 424",
       "resources": [
@@ -5967,9 +5967,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "Extends the qualified data center construction window to 2037",
+          "value": "EXTENDING THE TIMEFRAME IN WHICH THE DATA CENTER PROPERTY MUST BE BUILT",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -5977,21 +5977,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "EXTENDING THE TIMEFRAME IN WHICH THE DATA CENTER PROPERTY MUST BE BUILT",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Revises ownership requirements for qualifying data center property",
+          "value": "REVISING OWNERSHIP REQUIREMENTS",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -5999,21 +5999,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "REVISING OWNERSHIP REQUIREMENTS",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "Adds qualifying on-site generation and storage equipment to the Class 17 property category",
+          "value": "REVISING PROPERTY INCLUDED IN CLASS SEVENTEEN AS DATA CENTER PROPERTY",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6021,21 +6021,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "REVISING PROPERTY INCLUDED IN CLASS SEVENTEEN AS DATA CENTER PROPERTY",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "Preserves 10-year Class 17 tax treatment (0.9% taxable valuation rate) for qualified dedicated communications infrastructure",
+          "value": "If electrical power produced by a generator owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed the cost of production.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6043,21 +6043,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": "House Bill 424: Revise taxes for class 17 data center property | 2025 MTFP Capitol Tracker 2025 Capitol Tracker The lawmakers, bills and votes of the 69th Montana Legislature A digital guide by | Support this work Last update: 2:49 PM Jan 28, 2026 🗂 All bills ",
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "If electrical power produced by a generator owned by a qualified data center is sold to a public utility or an electric cooperative, the price may not exceed the cost of production.",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "Applies retroactively to tax years beginning after December 31, 2024",
+          "value": "PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A RETROACTIVE APPLICABILITY DATE",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -6065,13 +6065,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://projects.montanafreepress.org/capitol-tracker-2025/bills/hb-424/",
-              "title": "Montana Free Press — Capitol Tracker 2025, HB 424",
-              "quote": null,
+              "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+              "title": "Montana Legislature — HB 424 enrolled bill text",
+              "quote": "PROVIDING AN IMMEDIATE EFFECTIVE DATE AND A RETROACTIVE APPLICABILITY DATE",
               "published_at": null
             }
           ]
@@ -9849,13 +9849,13 @@
       ],
       "community_benefits_framework": false,
       "key_terms": [
-        "100 MW / 20 GWh large-data-center threshold",
-        "Closed-loop cooling or another system using no more water than a closed-loop system required",
-        "annual DNR water-use reporting",
-        "renewable generation must be co-located with the data center it serves",
-        "reclamation bonds for abandoned projects"
+        "The facility has an information-technology load of more than 20 gigawatt-hours in electricity consumption or 100 megawatts of electrical demand.",
+        "Water used by a large data center for cooling purposes must be contained in a closed-loop cooling system or any other system that uses an amount of water equal to or less than the amount that a closed-loop cooling system would use.",
+        "The operator of a large data center must annually report to the Department of Natural Resources the total amount of water used by the large data center for the 12-month period prior to submitting the report.",
+        "Any renewable energy facility that primarily serves the load of a large data center must be located at the site of the large data center.",
+        "A person may not operate a large data center unless they file with DNR a bond or other security in an amount sufficient to cover the estimated cost of fulfilling any required reclamation."
       ],
-      "summary": "Wisconsin AB 840 (2025-2026 session), introduced January 9, 2026 by a group of GOP legislators, would have directed the Public Service Commission to ensure new electric infrastructure costs for a data center are borne by that facility rather than other ratepayers, required data centers above 100 MW demand or 20 GWh consumption to use closed-loop cooling or another system using no more water than a closed-loop system and report annual water use to the DNR, required any renewable generation facility primarily serving a data center's load to be sited at the data center itself, and required reclamation bonds for abandoned projects. The Assembly passed the bill 53-44 on January 20, 2026, but the Senate failed to concur on March 23, 2026, and it did not become law. Source check, November 28, 2026: 5 quoted passages not verified in the cited page. Original wording retained pending evidence review.",
+      "summary": "Wisconsin AB 840 (2025-2026 session), introduced January 9, 2026 by a group of GOP legislators, would have directed the Public Service Commission to ensure new electric infrastructure costs for a data center are borne by that facility rather than other ratepayers, required data centers above 100 MW demand or 20 GWh consumption to use closed-loop cooling or another system using no more water than a closed-loop system and report annual water use to the DNR, required any renewable generation facility primarily serving a data center's load to be sited at the data center itself, and required reclamation bonds for abandoned projects. The Assembly passed the bill 53-44 on January 20, 2026, but the Senate failed to concur on March 23, 2026, and it did not become law.",
       "source_url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
       "source_title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
       "resources": [
@@ -9876,9 +9876,9 @@
       ],
       "field_evidence": {
         "key_terms[0]": {
-          "value": "100 MW / 20 GWh large-data-center threshold",
+          "value": "The facility has an information-technology load of more than 20 gigawatt-hours in electricity consumption or 100 megawatts of electrical demand.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9886,21 +9886,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": "2025-2026 Wisconsin Legislature Assembly Bill 840 An Act to create 196.20 (10), 196.492 and 299.70 of the statutes; Relating to: certain requirements related to data centers.",
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "The facility has an information-technology load of more than 20 gigawatt-hours in electricity consumption or 100 megawatts of electrical demand.",
               "published_at": null
             }
           ]
         },
         "key_terms[1]": {
-          "value": "Closed-loop cooling or another system using no more water than a closed-loop system required",
+          "value": "Water used by a large data center for cooling purposes must be contained in a closed-loop cooling system or any other system that uses an amount of water equal to or less than the amount that a closed-loop cooling system would use.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9908,21 +9908,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": "Rules Indices Miscellaneous Archives Home Bill, Rule, and Appointment Histories Senators Representatives Committees Text of Introduced Proposals Amendment Text Acts Veto Messages Enrolled Bills Drafting Files Votes Assembly and Senate Floor Calendars Schedule ",
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "Water used by a large data center for cooling purposes must be contained in a closed-loop cooling system or any other system that uses an amount of water equal to or less than the amount that a closed-loop cooling system would use.",
               "published_at": null
             }
           ]
         },
         "key_terms[2]": {
-          "value": "annual DNR water-use reporting",
+          "value": "The operator of a large data center must annually report to the Department of Natural Resources the total amount of water used by the large data center for the 12-month period prior to submitting the report.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9930,21 +9930,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": null,
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "The operator of a large data center must annually report to the Department of Natural Resources the total amount of water used by the large data center for the 12-month period prior to submitting the report.",
               "published_at": null
             }
           ]
         },
         "key_terms[3]": {
-          "value": "renewable generation must be co-located with the data center it serves",
+          "value": "Any renewable energy facility that primarily serves the load of a large data center must be located at the site of the large data center.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9952,21 +9952,21 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": "2025-2026 Wisconsin Legislature Assembly Bill 840 An Act to create 196.20 (10), 196.492 and 299.70 of the statutes; Relating to: certain requirements related to data centers.",
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "Any renewable energy facility that primarily serves the load of a large data center must be located at the site of the large data center.",
               "published_at": null
             }
           ]
         },
         "key_terms[4]": {
-          "value": "reclamation bonds for abandoned projects",
+          "value": "A person may not operate a large data center unless they file with DNR a bond or other security in an amount sufficient to cover the estimated cost of fulfilling any required reclamation.",
           "status": "unverified",
-          "basis": "unmatched",
+          "basis": "text_match",
           "scope": null,
           "unit": null,
           "source_unit": null,
@@ -9974,13 +9974,13 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The complete quotation was not found in the source text checked. The excerpt below does not verify it.",
+          "checked_at": "2026-12-23",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
           "sources": [
             {
-              "url": "https://docs.legis.wisconsin.gov/2025/proposals/ab840",
-              "title": "Wisconsin Legislature — 2025 Assembly Bill 840 legislative history",
-              "quote": null,
+              "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+              "title": "Wisconsin Legislature — Assembly Substitute Amendment 1 to 2025 Assembly Bill 840 (as passed by the Assembly)",
+              "quote": "A person may not operate a large data center unless they file with DNR a bond or other security in an amount sufficient to cover the estimated cost of fulfilling any required reclamation.",
               "published_at": null
             }
           ]
