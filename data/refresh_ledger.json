@@ -85,8 +85,8 @@
         "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
-        "date": "2026-12-22",
-        "summary": "R-4333-2026: English press (BNN Bloomberg/CP Dec 15; CTV on Google's argument) covers only the hearing's last week; no Régie decision or announced decision date found. Record unchanged; Jan 12 follow-up stands."
+        "date": "2026-12-23",
+        "summary": "R-4333-2026: Régie docket (Dec 23) still ends at A-0074 (Dec 17 transcript, filed Dec 18); no merits decision filed; Régie closed Dec 23–Jan 3. Record unchanged; Jan 12 follow-up stands."
       },
       "follow_ups": [
         {
@@ -124,6 +124,10 @@
     "site:amazon-caddo-parish-la": {
       "last_reviewed": "2026-10-30",
       "summary": "2026-10-30: BIZ Magazine Oct 22 expansion to $18B / third Resilient Technology Park campus added to notes; status construction unchanged"
+    },
+    "site:amazon-canton-ms": {
+      "last_reviewed": "2026-12-23",
+      "summary": "Re-fetched Amazon's Apr 9 page (live; Canton recycled-wastewater 2027 commitment still stated). Added Madison County supervisors' Aug 17 decision upholding the assessor's ~$292M-per-building valuation over Amazon's appeal (Mississippi Free Press). Status kept construction; Mississippi Today (June 9, five buildings operational) 403'd, not verified. No December news found beyond an unconfirmed Baxtel/KBRA sale item."
     },
     "site:amazon-falls-twp-pa": {
       "last_reviewed": "2026-10-31",
@@ -634,8 +638,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-22",
-        "summary": "Added Town of Pagosa Springs moratorium (Ordinance 1037, second reading Aug 18 2026, six months; Pagosa Springs Sun Sept 2). Archuleta: still no Pagosa Sun story or fetchable BoCC record of a December extension; record unchanged."
+        "date": "2026-12-23",
+        "summary": "Archuleta: Dec 23 search again finds no extension, lapse notice or permanent rule from a citable source (only the June Pagosa Sun story). Record unchanged; Jan 6 follow-up stands."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -783,20 +787,20 @@
     },
     "state:MN": {
       "last_check": {
-        "date": "2026-12-18",
-        "summary": "Minneapolis: city data-centers page still says council 'is expected to consider it on Dec. 17'; only secondary outlets (MinneapoliMedia, ByteWire) report a 12-0 Dec 17 vote. No change."
+        "date": "2026-12-23",
+        "summary": "Minneapolis: MPR News (Dec 17) reports the council unanimously approved revised data center rules Thursday Dec 17 (downtown existing buildings, size cap); next stop the mayor. Moratorium record updated. Mayor's action not yet reported."
       },
       "follow_ups": [
         {
-          "due": "2026-12-23",
-          "what": "Minneapolis: confirm Dec 17 council vote on the revised data center ordinance and mayoral action from the city's page or MPR/Star Tribune"
+          "due": "2027-01-06",
+          "what": "Minneapolis: did Mayor Frey sign or veto the revised data center ordinance passed Dec 17? (MPR / city data-centers page)"
         }
       ]
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-22",
-        "summary": "Jackson County: 180-day moratorium from June 22 2026 ran to about Dec 19. Searches (KSHB, KCTV5, Fox 4) found no December extension, lapse notice or adopting ordinance; KSHB (undated, ~Oct 1) says only that the legislature has until mid-December to evaluate regulation. Record unchanged."
+        "date": "2026-12-23",
+        "summary": "Jackson County: search (Dec 23) still finds no December extension, lapse notice or replacement ordinance; only June coverage of the 180-day ordinance. Record unchanged; Jan 5 follow-up stands."
       },
       "follow_ups": [
         {
@@ -808,10 +812,6 @@
     "state:NC": {
       "follow_ups": [
         {
-          "due": "2026-12-23",
-          "what": "Vance County (vance-county-nc-2026-09): Dec 7 text-amendment outcome and whether the moratorium lapsed Dec 13 or was extended; check WIZS and Dec minutes"
-        },
-        {
           "due": "2027-06-16",
           "what": "Cumberland County (cumberland-county-nc-2026-06): moratorium ends June 15 2027 unless regulations adopted sooner; lapsed, extended or replaced by an ordinance?"
         },
@@ -821,8 +821,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-22",
-        "summary": "Vance County: no WIZS or county record of a further extension after Dec 13; Dec 7 UDO Article 5 adoption already recorded. lifted_date not set because no source states the date the moratorium ended (it was written to end on adoption of the amendment). Record unchanged."
+        "date": "2026-12-23",
+        "summary": "Vance County: record already carries the Dec 7 unanimous adoption of UDO Article 5 (Daily Dispatch Dec 10), which the moratorium's terms tie to its end; WIZS search (Dec 23) shows no later extension story. No lifted_date set: no source states the effective end date. Record unchanged."
       },
       "last_reviewed": "2026-11-19",
       "summary": "Checked Duke DEC rate case (NCUC order reported Nov 17 by WFAE/WUNC; order doc not fetched, status held pending), Pitt County hearing, Cumberland moratorium term. Updated nc-ncuc-duke-settlement-2026; 3 leads added.",

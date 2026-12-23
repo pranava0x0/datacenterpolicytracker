@@ -1689,16 +1689,16 @@
       "enacted_date": "2026-05-21",
       "effective_date": "2026-05-21",
       "duration_months": 6,
-      "duration_description": "Ended November 21, 2026; six-month pause. The council failed to override the mayor’s veto of replacement regulations on November 20 and took a procedural step toward a new December 17 vote.",
+      "duration_description": "Ended November 21, 2026; six-month pause. The council failed to override the mayor’s veto of replacement regulations on November 20 and unanimously approved revised regulations on December 17, which went to the mayor.",
       "power_threshold_mw": null,
       "key_reasons": [
         "transparency",
         "energy"
       ],
-      "summary": "Minneapolis enacted a six-month pause on new data center permits in May 2026. It ended on November 21, 2026. The council failed to override the mayor’s veto of replacement regulations on November 20, then took a procedural step allowing another proposal to reach a vote by December 17. No replacement regulations are recorded here as adopted.",
-      "source_url": "https://www.cbsnews.com/minnesota/news/minneapolis-city-council-fails-to-override-mayor-frey-vetoes-police-chief-data-centers/",
-      "source_title": "CBS Minnesota — Minneapolis council fails to override veto, November 20, 2026",
-      "captured_at": "2026-11-28",
+      "summary": "Minneapolis enacted a six-month pause on new data center permits in May 2026. It ended on November 21, 2026. The council failed to override the mayor’s veto of replacement regulations on November 20. On December 17 it unanimously approved revised rules limiting new data centers to existing buildings downtown and capping their size; the mayor’s action on them is not yet recorded here.",
+      "source_url": "https://www.mprnews.org/story/2026/12/17/minneapolis-city-council-votes-on-data-center-regulations-after-frey-veto",
+      "source_title": "MPR News — Minneapolis council unanimously passes revised data center regulations, December 17, 2026",
+      "captured_at": "2026-12-23",
       "resources": [
         {
           "url": "https://datacenterbans.com/",
@@ -1727,6 +1727,10 @@
         {
           "url": "https://www.cbsnews.com/minnesota/news/minneapolis-city-council-fails-to-override-mayor-frey-vetoes-police-chief-data-centers/",
           "title": "CBS Minnesota — council fails to override Frey's vetoes, moves to fast-track new data center rules"
+        },
+        {
+          "url": "https://www.mprnews.org/story/2026/12/17/minneapolis-city-council-votes-on-data-center-regulations-after-frey-veto",
+          "title": "MPR News — Minneapolis council unanimously passes revised data center regulations, December 17, 2026"
         }
       ],
       "state_code": "MN",
