@@ -1,0 +1,76 @@
+[
+ {
+  "id": "raleigh-nc-major-data-center-special-use-zoning",
+  "path": "key_terms[0]",
+  "browser_checked": true,
+  "new": "A Special Use Permit is required for Major Utility data centers (those exceeding Minor Utility thresholds) to locate in Industrial Mixed Use (IX) or Heavy Industrial (IH) zoning districts."
+ },
+ {
+  "id": "raleigh-nc-major-data-center-special-use-zoning",
+  "path": "key_terms[1]",
+  "browser_checked": true,
+  "new": "The permit may be granted by the Board of Adjustment after an evidentiary hearing. This is when the applicant must demonstrate compliance with zoning regulations and compatibility with surrounding uses. The permit must be granted by law if all required UDO standards, detailed in the next question, are met."
+ },
+ {
+  "id": "raleigh-nc-major-data-center-special-use-zoning",
+  "path": "key_terms[2]",
+  "browser_checked": true,
+  "new": "these small facilities are 10,000 square feet or less with low peak electrical demand and water use. They have minimal impact and are allowed in all zoning districts."
+ },
+ {
+  "id": "raleigh-nc-major-data-center-special-use-zoning",
+  "path": "key_terms[3]",
+  "browser_checked": true,
+  "new": "BOA meetings are open to the public and typically occur on the second Monday of each month. Meeting dates and agendas are posted on the City’s Boards and Commissions website. Properties within 100 feet of the proposed site receive mailed notice of the application."
+ },
+ {
+  "browser_checked": true,
+  "id": "memphis-tn-mayor-eo-data-center-review-2026-10",
+  "path": "key_terms[0]",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "memphis-tn-mayor-eo-data-center-review-2026-10",
+  "path": "key_terms[1]",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "memphis-tn-mayor-eo-data-center-review-2026-10",
+  "path": "key_terms[2]",
+  "action": "restamp"
+ },
+ {
+  "browser_checked": true,
+  "id": "fayetteville-ga-data-center-zoning-prohibition-2026",
+  "path": "key_terms[0]",
+  "url": "https://www.fayetteville-ga.gov/m/faq?cat=46",
+  "new": "As of March 5, 2026, new data centers are prohibited in every City of Fayetteville zoning district."
+ },
+ {
+  "browser_checked": true,
+  "id": "fayetteville-ga-data-center-zoning-prohibition-2026",
+  "path": "key_terms[1]",
+  "url": "https://www.fayetteville-ga.gov/m/faq?cat=46",
+  "new": "This prohibition was enacted by the Fayetteville City Council when they adopted Ordinance 26-0-12, which updated chapters 200 and 400 of the City’s Unified Development Ordinance."
+ },
+ {
+  "browser_checked": true,
+  "id": "ny-eo62-data-center-review-community-framework-2026",
+  "path": "key_terms[0]",
+  "new": "Until DPS submits its report of the final Generic Environmental Impact Statement and associated findings statement, the Department of Environmental Conservation (DEC), consistent with its obligations under SEQRA, is directed to hold in abeyance all applications for any discretionary permit, approval, license, or similar form of permission for the construction or expansion of a data center that (1) are or may hereafter be pending before DEC and (2) have not been determined to be complete by DEC before the date of this Executive Order."
+ },
+ {
+  "browser_checked": true,
+  "id": "ny-eo62-data-center-review-community-framework-2026",
+  "path": "key_terms[1]",
+  "new": "consume or can consume 50 megawatts of energy or more."
+ },
+ {
+  "browser_checked": true,
+  "id": "ny-eo62-data-center-review-community-framework-2026",
+  "path": "key_terms[2]",
+  "new": "Empire State Development (ESD) is directed, within 60 days of this Executive Order, to consider feedback on and create and post on its website a Community Investment Framework."
+ }
+]
