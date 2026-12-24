@@ -2400,6 +2400,17 @@
       "single_source": false
     },
     {
+      "id": "resp-amazon-montgomery-city-mo-residents-construction-2026-10",
+      "project_id": "amazon-montgomery-city-mo",
+      "date": "2026-10-22",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "At the Oct 22 county commission meeting where Amazon introduced a possible expansion near Danville, residents Brenda Buechele, Sharon Ridgley and Bob Ridgley objected to construction noise and power lines from the existing build; Bob Ridgley said: \"People call this construction. I call it destruction.\"",
+      "source_url": "https://abc17news.com/news/2026/10/22/amazon-plans-to-expand-montgomery-county-data-center-site/",
+      "source_title": "ABC 17 News — Amazon plans to expand Montgomery County data center sites (Oct 22 2026)",
+      "single_source": true
+    },
+    {
       "id": "resp-brookfield-paducah-ky-beshear",
       "project_id": "brookfield-paducah-ky",
       "date": "2026-07-29",

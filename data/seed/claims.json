@@ -9862,6 +9862,76 @@
       }
     },
     {
+      "id": "openai-community-compact-energy-full-cost-2026",
+      "company_slug": "openai",
+      "project_id": null,
+      "theme": "energy",
+      "statement": "We’ll pay the full cost of the electricity we use and the infrastructure needed to serve us.",
+      "source_url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
+      "source_title": "OpenAI — Setting a new standard for responsible AI infrastructure (Nov 5 2026)",
+      "captured_at": "2026-12-24",
+      "published_at": "2026-11-05",
+      "field_evidence": {
+        "statement": {
+          "value": "We’ll pay the full cost of the electricity we use and the infrastructure needed to serve us.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-24",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
+              "title": "OpenAI — Setting a new standard for responsible AI infrastructure (Nov 5 2026)",
+              "quote": "We’ll pay the full cost of the electricity we use and the infrastructure needed to serve us.",
+              "published_at": "2026-11-05"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "openai-community-compact-local-compact-2026",
+      "company_slug": "openai",
+      "project_id": null,
+      "theme": "engagement",
+      "statement": "Every future compute campus OpenAI owns and operates will have its own local compact.",
+      "source_url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
+      "source_title": "OpenAI — Setting a new standard for responsible AI infrastructure (Nov 5 2026)",
+      "captured_at": "2026-12-24",
+      "published_at": "2026-11-05",
+      "field_evidence": {
+        "statement": {
+          "value": "Every future compute campus OpenAI owns and operates will have its own local compact.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-24",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
+              "title": "OpenAI — Setting a new standard for responsible AI infrastructure (Nov 5 2026)",
+              "quote": "Every future compute campus OpenAI owns and operates will have its own local compact.",
+              "published_at": "2026-11-05"
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "openai-port-washington-wi-infra-175m-2026",
       "company_slug": "openai",
       "project_id": "openai-port-washington-wi",

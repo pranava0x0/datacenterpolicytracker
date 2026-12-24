@@ -1757,15 +1757,15 @@
       "country": "US",
       "lat": 38.9728,
       "lon": -91.503,
-      "status": "announced",
+      "status": "construction",
       "announced_year": 2026,
       "announced_date": "2026-06-15",
       "claimed_investment_usd": 10000000000,
       "claimed_jobs": 400,
-      "notes": "$10B AWS data center campus on ~1,000 acres north of I-70 and east of New Florence in Montgomery County, near the Missouri 19 interchange — announced June 15, 2026 alongside Gov. Mike Kehoe and County Presiding Commissioner Ryan Poston. 400 full-time operational jobs plus thousands of construction jobs (electricians, pipefitters). Sits near the separately developed Google New Florence campus (google-new-florence-mo) in the same county. Amazon says it worked with Ameren Missouri so infrastructure costs are not passed to other ratepayers, and is partnering with Arable Labs on farm irrigation efficiency projected to reduce regional water use by ~100 million gallons. A lawsuit filed February 2026 challenges the county approval process; a Missouri Rural Crisis Center voter survey (June 2026) found ~85% of respondents opposed the project (see amazon-montgomery-city-mo community response). Also reported (PR Newswire, Jun 15 2026): $1M+ for a gathering space at the Montgomery County Fairgrounds, part of the same community-investment package.",
-      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
-      "source_title": "Amazon — Amazon announces multibillion-dollar data center investment in Missouri",
-      "captured_at": "2026-10-19",
+      "notes": "$10B AWS data center campus on ~1,000 acres north of I-70 and east of New Florence in Montgomery County, near the Missouri 19 interchange — announced June 15, 2026 alongside Gov. Mike Kehoe and County Presiding Commissioner Ryan Poston. 400 full-time operational jobs plus thousands of construction jobs (electricians, pipefitters). Sits near the separately developed Google New Florence campus (google-new-florence-mo) in the same county. Amazon says it worked with Ameren Missouri so infrastructure costs are not passed to other ratepayers, and is partnering with Arable Labs on farm irrigation efficiency projected to reduce regional water use by ~100 million gallons. A lawsuit filed February 2026 challenges the county approval process; a Missouri Rural Crisis Center voter survey (June 2026) found ~85% of respondents opposed the project (see amazon-montgomery-city-mo community response). Also reported (PR Newswire, Jun 15 2026): $1M+ for a gathering space at the Montgomery County Fairgrounds, part of the same community-investment package. Oct 22 2026: at a county commission meeting Amazon introduced a possible expansion of up to 15 buildings on up to 890 acres closer to Danville; the land purchase had not closed (ABC 17).",
+      "source_url": "https://ded.mo.gov/press-room/amazon-investing-10-billion-montgomery-county",
+      "source_title": "Missouri Department of Economic Development — Amazon Investing $10 Billion in Montgomery County (Jun 15 2026)",
+      "captured_at": "2026-12-24",
       "project_page_url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-missouri-new-jobs",
       "acreage": 1000,
       "offtaker": "AWS",
@@ -5366,17 +5366,27 @@
       "country": "US",
       "lat": 32.3415,
       "lon": -90.3218,
-      "status": "announced",
+      "status": "construction",
       "announced_year": 2026,
       "claimed_investment_usd": 1000000000,
       "claimed_jobs": 100,
       "notes": "Retrofit of the former Delphi/Aptiv manufacturing plant in Clinton, MS into an AWS data center; $1B and 100 jobs announced April 9 2026 as part of AWS's broader $25B Mississippi commitment. Reuses existing industrial infrastructure. Amazon’s cost statement covers its Mississippi campuses collectively. A reported regional cost estimate has not been verified for this site.",
-      "source_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
-      "source_title": "Amazon — $25 billion Mississippi data center expansion (Apr 9 2026)",
-      "captured_at": "2026-10-19",
+      "source_url": "https://clintonms.org/awsdatacenter/",
+      "source_title": "City of Clinton — AWS data center announcement (June 9 2026)",
+      "captured_at": "2026-12-24",
       "project_page_url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
       "offtaker": "AWS",
-      "ratepayer": null,
+      "ratepayer": {
+        "status": "pledge_only",
+        "summary": "Amazon is a pledge signatory and this site was announced after it signed; Amazon's statement that it pays 100% of the costs of its new Mississippi campuses covers them collectively, and the City of Clinton's statement that Entergy Mississippi ensures the company pays all costs of serving the facility is the city's, so the site is covered by the national signature.",
+        "assessed_at": "2026-12-24",
+        "principles": {
+          "delivery_infra": {
+            "status": "partial",
+            "note": "The City of Clinton says Entergy Mississippi \"has worked with Amazon to ensure the company pays all costs associated with serving the facility\"; no Amazon-published Clinton-specific commitment captured."
+          }
+        }
+      },
       "announced_date": "2026-03-06",
       "at_a_glance": {
         "jobs": "$1B / 100 direct jobs",
@@ -7463,10 +7473,10 @@
       "announced_year": 2025,
       "claimed_investment_usd": 10000000000,
       "claimed_jobs": 500,
-      "notes": "800-acre, $10B build at Energy Way Industrial Park. 20 buildings ~200-225K sq ft each. Largest single capital project in NC history. Duke Smith Energy Complex's 2,200 MW gas-fired adjacent capacity supports the load. Numeric source check, November 28, 2026: jobs, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
-      "source_url": "https://www.datacenterdynamics.com/en/news/amazon-breaks-ground-on-10bn-data-center-complex-in-richmond-county-north-carolina/",
-      "source_title": "Data Center Dynamics — Amazon breaks ground on $10bn Richmond County NC complex",
-      "captured_at": "2026-10-19",
+      "notes": "800-acre, $10B build at Energy Way Industrial Park. 20 buildings ~200-225K sq ft each. Largest single capital project in NC history. Duke Smith Energy Complex's 2,200 MW gas-fired adjacent capacity supports the load. Numeric source check, November 28, 2026: jobs, acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations. Sept 16 2026: WUNC reports the campus \"is expected to start some operations early next year\".",
+      "source_url": "https://www.wsoctv.com/news/local/10-billion-amazon-project-takes-shape-richmond-county/I3CRV5TRNVH6XJHSXJ6MGBRR6I/",
+      "source_title": "WSOC-TV — $10 billion Amazon project takes shape in Richmond County (Oct 30 2025)",
+      "captured_at": "2026-12-24",
       "acreage": 800,
       "offtaker": "AWS",
       "at_a_glance": {
@@ -7474,6 +7484,16 @@
         "education": "AI Academy workforce training for NC"
       },
       "updates": [
+        {
+          "date": "2026-07-30",
+          "kind": "hearing",
+          "title": "Public hearing on the campus's air permits at the Old Richmond County Courthouse",
+          "summary": "Over 200 people attended.",
+          "authority": "N.C. Department of Environmental Quality",
+          "upcoming": false,
+          "source_url": "https://www.wunc.org/environment/2026-09-16/richmond-county-amazon-data-center-air-pollution",
+          "source_title": "WUNC — Richmond County Amazon data center air pollution"
+        },
         {
           "date": "2026-09-16",
           "kind": "news",

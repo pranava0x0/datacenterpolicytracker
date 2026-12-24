@@ -52,8 +52,8 @@
       "summary": "Nscale press-releases page 404s; no new US site found in searches. Added to Monarch (WV) notes: TNW Aug 26 2026 reports Anthropic's $45B six-year deal for ~460 MW at Nscale's flagship West Virginia development. Ward County and Madison unchanged."
     },
     "company:openai": {
-      "last_reviewed": "2026-11-15",
-      "summary": "Newsroom RSS checked: no new sites since Effingham. New Nov 5 National Community Compact not yet recorded; openai.com + Wayback blocked, coverage paraphrases only. BACKLOG lead (high). last_reviewed bumped."
+      "last_reviewed": "2026-12-24",
+      "summary": "Read OpenAI's Nov 5 2026 'Setting a new standard for responsible AI infrastructure' via WebFetch; added 2 company-level Claims (energy full cost, local compact per campus). Water/NDA/assurance sentences and company_plan Policy left as leads."
     },
     "company:oracle": {
       "last_reviewed": "2026-11-16",
@@ -117,6 +117,10 @@
       "last_reviewed": "2026-12-23",
       "summary": "Federal Register API (FERC, since Nov 1): Dec 15 Sunshine notice for the Dec 17 meeting listed EL25-49-003 as E-1. Read the Dec 17 order (197 FERC ¶ 61,193): clarification granted in part, Third Compliance Filing accepted effective Apr 16 2026; rates to be addressed in future orders. Updated ferc-pjm-colocated-el25-49. No BAAJA NOPR or RM26-4 order found."
     },
+    "federal:white-house": {
+      "last_reviewed": "2026-12-24",
+      "summary": "Checked whitehouse.gov presidential actions (Dec 10–23) and Federal Register EOP documents for 'data center': none newer than the Mar 9 2026 Ratepayer Protection Pledge. No records changed; two older EOs filed as leads."
+    },
     "site:amazon-boardman-or": {
       "last_reviewed": "2026-11-26",
       "summary": "GeekWire source re-read (now loads); added Johnson Economics 16-20 bldg / $8-12B / 1 GW estimates and Amazon 'plans not final' quote to notes; no 2026 county decision or news found (OPB Sept 10 not site-specific); county file ACM-155-25 lead added"
@@ -133,6 +137,10 @@
       "last_reviewed": "2026-12-23",
       "summary": "Re-fetched Amazon's Apr 9 page (live; Canton recycled-wastewater 2027 commitment still stated). Added Madison County supervisors' Aug 17 decision upholding the assessor's ~$292M-per-building valuation over Amazon's appeal (Mississippi Free Press). Status kept construction; Mississippi Today (June 9, five buildings operational) 403'd, not verified. No December news found beyond an unconfirmed Baxtel/KBRA sale item."
     },
+    "site:amazon-clinton-ms": {
+      "last_reviewed": "2026-12-24",
+      "summary": "Fetched City of Clinton Jun 9 page, OurTupelo Jun 9, aboutamazon Apr 9; repointed source_url to city page (B, 100+ jobs), status announced→construction, attached ratepayer pledge_only; no news since Oct 19 found."
+    },
     "site:amazon-falls-twp-pa": {
       "last_reviewed": "2026-10-31",
       "summary": "Status announced->construction per Fox29 Jul 14 2026; DEP meeting and supervisors updates already present"
@@ -144,6 +152,14 @@
     "site:amazon-fort-stockton-tx": {
       "last_reviewed": "2026-12-07",
       "summary": "Amazon statement page live (200). Read TDLR TABS: Buildings A/B/C ($300M each, Review Complete) and new Building L ($16M CAB, Jan-Sept 2027, Project Registered); DCK Aug 17 on grid-connection exploration (no ERCOT request disclosed). Notes updated; status left announced (no construction source); captured_at bumped."
+    },
+    "site:amazon-montgomery-city-mo": {
+      "last_reviewed": "2026-12-24",
+      "summary": "Fetched MO DED Jun 15 release, aboutamazon Jun 15, ABC 17 Oct 22; repointed source_url to DED ($10B, 400 jobs), status announced→construction, added Oct 22 commission-meeting update (expansion near Danville) and a named-residents negative response. Sunshine-suit link still unresolved."
+    },
+    "site:amazon-richmond-county-nc": {
+      "last_reviewed": "2026-12-24",
+      "summary": "Fetched WSOC Oct 30 2025 and WUNC Sep 16 2026; repointed source_url from blocked DCD to WSOC, added Jul 30 2026 air-permit hearing update, operations-expected note, and a named-resident negative response. Acreage/jobs still unverified."
     },
     "site:amazon-shreveport-la": {
       "last_reviewed": "2026-12-08",
@@ -642,8 +658,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-23",
-        "summary": "Archuleta: Dec 23 search again finds no extension, lapse notice or permanent rule from a citable source (only the June Pagosa Sun story). Record unchanged; Jan 6 follow-up stands."
+        "date": "2026-12-24",
+        "summary": "Archuleta: Dec 24 search again finds no extension, lapse notice or permanent rule (only June coverage of Res. 2026-47). Record unchanged; Jan 6 follow-up stands."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -803,8 +819,8 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-23",
-        "summary": "Jackson County: search (Dec 23) still finds no December extension, lapse notice or replacement ordinance; only June coverage of the 180-day ordinance. Record unchanged; Jan 5 follow-up stands."
+        "date": "2026-12-24",
+        "summary": "Jackson County: Dec 24 search and KCTV5 Oct 1 story find no extension, lapse notice or replacement ordinance (Oct 1: county 'does not yet know what its standards will be'). Record unchanged; Jan 5 follow-up stands."
       },
       "follow_ups": [
         {
