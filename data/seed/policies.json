@@ -14049,6 +14049,174 @@
       }
     },
     {
+      "id": "ny-responsible-data-center-development-act-2026",
+      "title": "New York Responsible Data Center Development Act — permit pause, separate rates and host community benefits",
+      "instrument": "legislation",
+      "status": "in_effect",
+      "scope": "state",
+      "jurisdiction": "New York",
+      "state_code": "NY",
+      "identifier": "S10642 / A11560 (Chapter 595 of 2026)",
+      "date": "2026-12-23",
+      "benefit_themes": [
+        "energy",
+        "water",
+        "infrastructure",
+        "jobs"
+      ],
+      "principles": [
+        "environmental_review",
+        "pay_own_way",
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "key_terms": [
+        "Establishes a moratorium on issuing permits to data centers for one year, requires hearings prior to data center permit issuances",
+        "requires utilities to establish an independent classification of service for large data centers",
+        "Requires data centers, including within the Long Island Power Authority service territory, to provide their host communities with benefits including residential energy technologies and community infrastructure as well as prevent adverse impacts on local waters.",
+        "Establishes labor standards for the construction of data centers, including prevailing wage and apprenticeship requirements."
+      ],
+      "summary": "Signed December 23, 2026 and effective immediately. The act pauses state environmental permits for data centers of 20 MW or more for one year, requires separate utility and water rate classes that assign them their own costs, and directs the Public Service Commission to set up a program under which new data centers of 20 MW or more, and existing ones adding 20 MW or more, fund home energy upgrades, infrastructure and water protections in host communities. Data centers of 5 MW or more must show that at least 90% of their electricity is renewable from 2040, with lower steps from 2030. Governor Hochul also announced amendments agreed with legislative leaders. They would move the pause to data centers of 36 MW or more and run it until six months after the state finishes its environmental review, which the administration describes as through 2027. Those changes need a further bill, expected in January 2027, and are not law. The amendments would also set a 70% renewable requirement by 2040 and end state sales tax breaks and New York Power Authority incentives for data centers of 20 MW or more. At 36 MW or more they would require two public hearings in each host community, a binding benefits agreement before state permits, and a community fund contribution of at least $1 million per megawatt.",
+      "source_url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "source_title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text",
+      "resources": [
+        {
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+          "title": "Governor Hochul — Signs Nation's Strongest Data Center Protections into Law (December 24, 2026)"
+        },
+        {
+          "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/",
+          "title": "FingerLakes1 — Hochul signs data center law: what it protects, and what it leaves open (December 24, 2026)"
+        }
+      ],
+      "related_moratorium_id": "ny-state-2026-06",
+      "deadlines": [
+        {
+          "date": "2027-03-23",
+          "title": "Open a proceeding on the host community benefits program",
+          "authority": "New York PSC",
+          "section": "Sec. 8",
+          "quote": "The public service commission shall, within ninety days from"
+        },
+        {
+          "date": "2027-12-23",
+          "title": "Set energy efficiency goals for data center design and operation",
+          "authority": "NYSERDA",
+          "section": "Sec. 6",
+          "quote": "year after the effective date of this section, the authority, in"
+        },
+        {
+          "date": "2028-06-23",
+          "title": "Issue the final environmental impact report on data centers",
+          "authority": "New York DEC",
+          "section": "Sec. 2",
+          "quote": "eighteen months after this article shall have become a law"
+        },
+        {
+          "date": "2030-06-01",
+          "title": "Fully implement separate rate classes for large data centers",
+          "authority": "New York PSC",
+          "section": "Sec. 5",
+          "quote": "June first, two thousand thirty"
+        }
+      ],
+      "topic_notes": {
+        "pay_own_way": "Utilities must put data centers of 20 MW or more in their own rate class and assign them the costs of serving them.",
+        "community_benefits": "New data centers of 20 MW or more, and existing ones adding 20 MW or more, must fund home energy upgrades, infrastructure and water protections in host communities."
+      },
+      "captured_at": "2026-12-25",
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "Establishes a moratorium on issuing permits to data centers for one year, requires hearings prior to data center permit issuances",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+              "title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text",
+              "quote": "Establishes a moratorium on issuing permits to data centers for one year, requires hearings prior to data center permit issuances",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "requires utilities to establish an independent classification of service for large data centers",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+              "title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text",
+              "quote": "requires utilities to establish an independent classification of service for large data centers",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[2]": {
+          "value": "Requires data centers, including within the Long Island Power Authority service territory, to provide their host communities with benefits including residential energy technologies and community infrastructure as well as prevent adverse impacts on local waters.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+              "title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text",
+              "quote": "Requires data centers, including within the Long Island Power Authority service territory, to provide their host communities with benefits including residential energy technologies and community infrastructure as well as prevent adverse impacts on local waters.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[3]": {
+          "value": "Establishes labor standards for the construction of data centers, including prevailing wage and apprenticeship requirements.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+              "title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text",
+              "quote": "Establishes labor standards for the construction of data centers, including prevailing wage and apprenticeship requirements.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "tx-data-center-audit-permit-directives-2026",
       "title": "Texas data-center audit and permit directives",
       "instrument": "government_framework",

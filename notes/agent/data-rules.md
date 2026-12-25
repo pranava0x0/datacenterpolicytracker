@@ -248,8 +248,14 @@ NY carries **two** moratorium records and they must not be conflated:
   "Community Investment Framework" within 60 days. Primary source is the `.gov` EO text.
 - `ny-state-2026-06` — the **legislature's bill**: the Responsible Data Center
   Development Act, **S10642 / A11560** (**20 MW**, 1 year), passed both chambers
-  2026-06-04 and **still unsigned** as of 2026-07-26; Hochul issued the EO instead.
-  Stays `proposed`.
+  2026-06-04; Hochul issued the EO first, then **signed the bill 2026-12-23**
+  (Chapter 595, approval memo 110, effective immediately). `enacted`. The law in
+  force is 20 MW for one year. The 36 MW / through-2027 terms in the governor's
+  release are a chapter amendment still to be voted on: don't change the
+  threshold or duration until that bill is signed. Its rate, renewable and host
+  community terms are `ny-responsible-data-center-development-act-2026` in
+  policies.json. nysenate.gov and governor.ny.gov refuse scripted fetches; the
+  Assembly bill page (`assembly.state.ny.us/leg/?bn=A11560...`) does not.
   **Corrected 2026-07-26:** this section, and the record's own summary, previously
   cited "S7992/A7234". **S7992 is an unrelated New York labor-relations bill** —
   same failure shape as the Oregon HB4016 record (a real bill number attached to
