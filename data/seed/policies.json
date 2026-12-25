@@ -14076,7 +14076,7 @@
         "Requires data centers, including within the Long Island Power Authority service territory, to provide their host communities with benefits including residential energy technologies and community infrastructure as well as prevent adverse impacts on local waters.",
         "Establishes labor standards for the construction of data centers, including prevailing wage and apprenticeship requirements."
       ],
-      "summary": "Signed December 23, 2026 and effective immediately. The act pauses state environmental permits for data centers of 20 MW or more for one year, requires separate utility and water rate classes that assign them their own costs, and directs the Public Service Commission to set up a program under which they fund home energy upgrades, infrastructure and water protections in host communities. Data centers of 5 MW or more must show that at least 90% of their electricity is renewable from 2040, with lower steps from 2030. Governor Hochul also announced amendments agreed with legislative leaders. They would move the pause to data centers of 36 MW or more and run it until six months after the state finishes its environmental review, which the administration describes as through 2027. Those changes need a further bill, expected in January 2027, and are not law. The amendments would also set a 70% renewable requirement for data centers of 20 MW or more by 2040 and a community fund contribution of at least $1 million per megawatt at 36 MW or more.",
+      "summary": "Signed December 23, 2026 and effective immediately. The act pauses state environmental permits for data centers of 20 MW or more for one year, requires separate utility and water rate classes that assign them their own costs, and directs the Public Service Commission to set up a program under which new data centers of 20 MW or more, and existing ones adding 20 MW or more, fund home energy upgrades, infrastructure and water protections in host communities. Data centers of 5 MW or more must show that at least 90% of their electricity is renewable from 2040, with lower steps from 2030. Governor Hochul also announced amendments agreed with legislative leaders. They would move the pause to data centers of 36 MW or more and run it until six months after the state finishes its environmental review, which the administration describes as through 2027. Those changes need a further bill, expected in January 2027, and are not law. The amendments would also set a 70% renewable requirement by 2040 and end state sales tax breaks and New York Power Authority incentives for data centers of 20 MW or more. At 36 MW or more they would require two public hearings in each host community, a binding benefits agreement before state permits, and a community fund contribution of at least $1 million per megawatt.",
       "source_url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
       "source_title": "New York State Assembly — A11560 (same as S10642): actions, memo and bill text",
       "resources": [
@@ -14099,6 +14099,13 @@
           "quote": "The public service commission shall, within ninety days from"
         },
         {
+          "date": "2027-12-23",
+          "title": "Set energy efficiency goals for data center design and operation",
+          "authority": "NYSERDA",
+          "section": "Sec. 6",
+          "quote": "year after the effective date of this section, the authority, in"
+        },
+        {
           "date": "2028-06-23",
           "title": "Issue the final environmental impact report on data centers",
           "authority": "New York DEC",
@@ -14115,7 +14122,7 @@
       ],
       "topic_notes": {
         "pay_own_way": "Utilities must put data centers of 20 MW or more in their own rate class and assign them the costs of serving them.",
-        "community_benefits": "Data centers of 20 MW or more must fund home energy upgrades, infrastructure and water protections in host communities."
+        "community_benefits": "New data centers of 20 MW or more, and existing ones adding 20 MW or more, must fund home energy upgrades, infrastructure and water protections in host communities."
       },
       "captured_at": "2026-12-25",
       "field_evidence": {
