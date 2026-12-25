@@ -2783,6 +2783,72 @@
       "source_url": "https://www.mississippifreepress.org/madison-county-denies-amazons-valuation-appeal-for-canton-data-centers-preserving-millions-in-tax-revenue/",
       "source_title": "Mississippi Free Press — Madison County Denies Amazon’s Valuation Appeal for Canton Data Centers (Aug 19, 2026)",
       "single_source": false
+    },
+    {
+      "id": "resp-amazon-wheatfield-commissioners-approve-2026",
+      "project_id": "amazon-wheatfield-in",
+      "date": "2026-06-15",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Jasper County commissioners unanimously approved development agreements for the campus on June 15, 2026. The agreements include $98 million in upfront funding and $23 million a year for 10 years from AWS.",
+      "source_url": "https://www.inkfreenews.com/2026/06/22/jasper-county-approves-agreements-for-7b-aws-data-center-campus/",
+      "source_title": "InkFreeNews — Jasper County approves agreements for $7B AWS data center campus (June 22, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-amazon-wheatfield-jtnwi-air-permit-2026",
+      "project_id": "amazon-wheatfield-in",
+      "date": "2026-11-10",
+      "stance": "negative",
+      "constituency": "ngo",
+      "summary": "Just Transition NWI urged residents to testify against the draft state air permit at the November 10, 2026 hearing, objecting to about 384 backup diesel generators near homes.",
+      "source_url": "https://www.jtnwi.org/events/amazon-permit-hearing",
+      "source_title": "Just Transition NWI — Virtual public hearing: Amazon Jasper County data center air permit",
+      "single_source": true
+    },
+    {
+      "id": "resp-anthropic-hawesville-judge-executive-2026",
+      "project_id": "anthropic-hawesville-ky",
+      "date": "2026-08-13",
+      "stance": "positive",
+      "constituency": "local_government",
+      "summary": "Hancock County Judge-Executive Johnny Roberts wrote to state regulators that TeraWulf had shown transparency, open communication and community engagement.",
+      "source_url": "https://kentuckylantern.com/2026/08/21/a-data-center-developer-says-it-is-committing-to-beshearsthe-governors-data-center-requirements/",
+      "source_title": "Kentucky Lantern — A data center developer says it is committing to Beshear’s data center requirements (Aug 21, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-anthropic-hawesville-krc-comment-2026",
+      "project_id": "anthropic-hawesville-ky",
+      "date": "2026-08-07",
+      "stance": "mixed",
+      "constituency": "ngo",
+      "summary": "The Kentucky Resources Council, also for Kentuckians for the Commonwealth, told the Public Service Commission that no independent economic analysis had been done and asked it to examine whether other ratepayers would pay for transmission upgrades. It took no position on approval.",
+      "source_url": "https://kentuckylantern.com/2026/08/21/a-data-center-developer-says-it-is-committing-to-beshearsthe-governors-data-center-requirements/",
+      "source_title": "Kentucky Lantern — A data center developer says it is committing to Beshear’s data center requirements (Aug 21, 2026)",
+      "single_source": true
+    },
+    {
+      "id": "resp-oracle-port-community-center-2026",
+      "project_id": "oracle-port-washington-wi",
+      "date": "2026-11-20",
+      "stance": "positive",
+      "constituency": "local_government",
+      "summary": "Port Washington Mayor Ted Neitzke said a $27 million community center paid for by Vantage and Oracle addresses one of the city’s most pressing needs and fulfills a strategic-plan goal for senior citizens.",
+      "source_url": "https://www.ozaukeepress.com/content/27m-gift-pay-port-community-center",
+      "source_title": "Ozaukee Press — $27M gift to pay for Port community center (Nov 24, 2026)",
+      "single_source": false
+    },
+    {
+      "id": "resp-oracle-dona-ana-commission-work-session-2026",
+      "project_id": "oracle-dona-ana-nm",
+      "date": "2026-12-01",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Doña Ana County commissioners questioned electricity costs, water rights and legal safeguards in Oracle’s offer of $592 million in added benefits tied to a grid connection, and took no action at the December 1, 2026 work session.",
+      "source_url": "https://www.organmountainnews.com/project-jupiter-oracle-grid-benefits-proposal-2026/",
+      "source_title": "Organ Mountain News — Oracle offers $592 million in new benefits as Project Jupiter seeks power grid access (Dec 5, 2026)",
+      "single_source": false
     }
   ]
 }

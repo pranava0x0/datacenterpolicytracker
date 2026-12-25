@@ -14881,6 +14881,75 @@
           ]
         }
       }
+    },
+    {
+      "id": "amazon-wheatfield-water-access-2026",
+      "company_slug": "amazon",
+      "project_id": "amazon-wheatfield-in",
+      "theme": "water",
+      "statement": "Its data centers in the region will use water for cooling less than 2% of the time, and Amazon is investing $25 million to expand water access in Wheatfield Township.",
+      "source_url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "source_title": "Amazon — Jasper County update",
+      "captured_at": "2026-12-25",
+      "country": "US",
+      "field_evidence": {
+        "statement": {
+          "value": "Its data centers in the region will use water for cooling less than 2% of the time, and Amazon is investing $25 million to expand water access in Wheatfield Township.",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Amazon data centers in Northwest Indiana; Wheatfield Township water access",
+          "unit": "text",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+              "title": "Amazon — Jasper County update",
+              "quote": "Its data centers in the region will use water for cooling less than 2% of the time, and Amazon is investing $25 million to expand water access in Wheatfield Township.",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "oracle-energy-pay-own-way-2026",
+      "company_slug": "oracle",
+      "theme": "energy",
+      "statement": "Oracle is committed to paying our own way on energy. We’re funding new onsite transmission lines, battery storage, and dedicated substations to maintain energy reliability and ensure these costs are not passed on to ratepayers.",
+      "source_url": "https://www.oracle.com/news/announcement/blog/oracle-ai-infrastructure-in-2026-and-our-commitment-to-local-communities-2026-01-26/",
+      "source_title": "Oracle — Oracle AI Infrastructure in 2026 and Our Commitment to Local Communities (Jan 26, 2026)",
+      "captured_at": "2026-12-25",
+      "published_at": "2026-01-26",
+      "field_evidence": {
+        "statement": {
+          "value": "Oracle is committed to paying our own way on energy. We’re funding new onsite transmission lines, battery storage, and dedicated substations to maintain energy reliability and ensure these costs are not passed on to ratepayers.",
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Oracle AI data centers, company-wide",
+          "unit": "text",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://www.oracle.com/news/announcement/blog/oracle-ai-infrastructure-in-2026-and-our-commitment-to-local-communities-2026-01-26/",
+              "title": "Oracle — Oracle AI Infrastructure in 2026 and Our Commitment to Local Communities (Jan 26, 2026)",
+              "quote": "Oracle is committed to paying our own way on energy. We’re funding new onsite transmission lines, battery storage, and dedicated substations to maintain energy reliability and ensure these costs are not passed on to ratepayers.",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }
