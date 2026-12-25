@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-25",
   "sources": [
     {
       "url": "http://legislaturaqueretaro.gob.mx/comparecio-el-titular-de-la-secretaria-de-desarrollo-sustentable-marco-antonio-del-prete-tercero-ante-diputados-locales-de-la-lx-legislatura/",
@@ -54,6 +54,13 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261013030140/https://abc11.com/post/cary-approves-18-month-moratorium-data-centers-amid-growth-concerns/19748618/",
       "snapshot_at": "2026-10-13T03:01:40Z"
+    },
+    {
+      "url": "https://abc17news.com/news/2026/10/22/amazon-plans-to-expand-montgomery-county-data-center-site/",
+      "first_cited_at": "2026-08-03",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://abc3340.com/news/local/alabama-32-billion-ai-data-center-campus-announced-in-brookwood-brookwood-mayor-joe-barger-september-2026",
@@ -335,6 +342,13 @@
       "note": "No snapshot found. Not yet saved."
     },
     {
+      "url": "https://assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Actions=Y&Memo=Y&Text=Y",
+      "first_cited_at": "2026-12-25",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "Save failed: ConnectionError."
+    },
+    {
       "url": "https://atlantafi.com/coweta-county-data-center-proposal-backlash/",
       "first_cited_at": "2026-08-03",
       "status": "failed",
@@ -554,6 +568,13 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261122002432/https://baxtel.com/news/mason-county-approves-40-year-tax-deal-for-meta-s-400mw-kentucky-campus",
       "snapshot_at": "2026-11-22T00:24:32Z"
+    },
+    {
+      "url": "https://bearbeta.legmt.gov/docs/v1/documents/getBillText?legislatureOrdinal=69&sessionOrdinal=20251&billType=HB&billNumber=424",
+      "first_cited_at": "2026-09-23",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://beatricedailysun.com/news/local/government-politics/article_00ada8f4-0b3a-4f12-bc8d-42b0c231655f.html",
@@ -1164,6 +1185,14 @@
       "status": "pending",
       "checked_at": "2026-12-22",
       "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://clintonms.org/awsdatacenter/",
+      "first_cited_at": "2026-12-24",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261103124336/https://clintonms.org/awsdatacenter/",
+      "snapshot_at": "2026-11-03T12:43:36Z"
     },
     {
       "url": "https://cms2.revize.com/revize/butlercountyboe/2026/November/NovemberBallotList.pdf",
@@ -2473,6 +2502,14 @@
       "snapshot_at": "2026-10-16T16:53:18Z"
     },
     {
+      "url": "https://ded.mo.gov/press-room/amazon-investing-10-billion-montgomery-county",
+      "first_cited_at": "2026-12-24",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20260811054237/https://ded.mo.gov/press-room/amazon-investing-10-billion-montgomery-county",
+      "snapshot_at": "2026-08-11T05:42:37Z"
+    },
+    {
       "url": "https://deltacountymi.gov/wp-content/uploads/2026/08/boc-minutes-21-July-2026.pdf",
       "first_cited_at": "2026-11-07",
       "status": "pending",
@@ -2570,6 +2607,13 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260810183937/https://docs.legis.wisconsin.gov/2025/proposals/sb1061",
       "snapshot_at": "2026-08-10T18:39:37Z"
+    },
+    {
+      "url": "https://docs.legis.wisconsin.gov/2025/related/amendments/ab840/asa1_ab840",
+      "first_cited_at": "2026-11-07",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://docs.legis.wisconsin.gov/document/acts/2023/19",
@@ -3429,6 +3473,14 @@
       "snapshot_at": "2026-11-06T01:20:44Z"
     },
     {
+      "url": "https://hermantownmn.com/wp-content/uploads/2026/03/PressRelease03032026.pdf",
+      "first_cited_at": "2026-06-01",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20260319211617/https://hermantownmn.com/wp-content/uploads/2026/03/PressRelease03032026.pdf",
+      "snapshot_at": "2026-03-19T21:16:17Z"
+    },
+    {
       "url": "https://hernandoclerk.com/wp-content/uploads/_Documents/Historical%20Ordinances/2026/Ordinance%20No.%202026-15.pdf",
       "first_cited_at": "2026-10-18",
       "status": "archived",
@@ -3773,6 +3825,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260826231118/https://kentuckylantern.com/2026/08/06/beshear-to-issue-executive-order-to-protect-against-harmful-impacts-of-data-centers/",
       "snapshot_at": "2026-08-26T23:11:18Z"
+    },
+    {
+      "url": "https://kentuckylantern.com/2026/08/21/a-data-center-developer-says-it-is-committing-to-beshearsthe-governors-data-center-requirements/",
+      "first_cited_at": "2026-08-03",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20260822062449/https://kentuckylantern.com/2026/08/21/a-data-center-developer-says-it-is-committing-to-beshearsthe-governors-data-center-requirements/",
+      "snapshot_at": "2026-08-22T06:24:49Z"
     },
     {
       "url": "https://kesq.com/news/2026/08/25/coachella-city-council-passes-permanent-ban-on-data-centers/",
@@ -5119,13 +5179,6 @@
       "snapshot_at": "2026-07-17T20:07:20Z"
     },
     {
-      "url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=A11560&term=2025&Summary=Y&Text=Y",
-      "first_cited_at": "2026-11-06",
-      "status": "pending",
-      "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
-    },
-    {
       "url": "https://oaklandside.org/2026/09/23/oakland-data-center-moratorium-committee-appoval/",
       "first_cited_at": "2026-11-21",
       "status": "archived",
@@ -5254,6 +5307,14 @@
       "snapshot_at": "2026-11-05T10:19:20Z"
     },
     {
+      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
+      "first_cited_at": "2026-12-24",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261216091650/https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/",
+      "snapshot_at": "2026-12-16T09:16:50Z"
+    },
+    {
       "url": "https://openai.com/index/stargate-community/",
       "first_cited_at": "2026-05-16",
       "status": "archived",
@@ -5347,6 +5408,13 @@
       "checked_at": "2026-12-22",
       "wayback_url": "https://web.archive.org/web/20260514110601/https://peoplepower21.org/solidarity/2022267",
       "snapshot_at": "2026-05-14T11:06:01Z"
+    },
+    {
+      "url": "https://permits.air.idem.in.gov/50413d.pdf",
+      "first_cited_at": "2026-12-25",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://pgccouncil.us/m/newsflash/home/detail/2073",
@@ -6210,6 +6278,14 @@
       "snapshot_at": "2026-12-13T01:46:59Z"
     },
     {
+      "url": "https://southernmarylandchronicle.com/2026/12/16/calvert-extends-data-center-moratorium-august-2028/",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261224003706/https://southernmarylandchronicle.com/2026/12/16/calvert-extends-data-center-moratorium-august-2028/",
+      "snapshot_at": "2026-12-24T00:37:06Z"
+    },
+    {
       "url": "https://spectrumlocalnews.com/nys/buffalo/news/2026/10/06/west-seneca-passes-one-year-moratorium-on-data-centers",
       "first_cited_at": "2026-11-11",
       "status": "archived",
@@ -6686,6 +6762,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260524150047/https://tulsaflyer.org/2026/04/22/news/post/meta-east-tulsa-data-center/",
       "snapshot_at": "2026-05-24T15:00:47Z"
+    },
+    {
+      "url": "https://tulsaflyer.org/2026/12/02/government/post/tulsa-data-center-moratorium-likely-extension-through-2027/",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261203085715/https://tulsaflyer.org/2026/12/02/government/post/tulsa-data-center-moratorium-likely-extension-through-2027/",
+      "snapshot_at": "2026-12-03T08:57:15Z"
     },
     {
       "url": "https://unioncountyiowa.gov/wp-content/uploads/2026/04/2026-03-25.pdf",
@@ -8661,6 +8745,14 @@
       "snapshot_at": "2026-01-13T02:40:54Z"
     },
     {
+      "url": "https://www.calvertcountymd.gov/3880/Data-Centers",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20260704015032/https://www.calvertcountymd.gov/3880/Data-Centers",
+      "snapshot_at": "2026-07-04T01:50:32Z"
+    },
+    {
       "url": "https://www.calvertcountymd.gov/Archive.aspx?ADID=2969",
       "first_cited_at": "2026-11-07",
       "status": "pending",
@@ -9740,13 +9832,6 @@
       "snapshot_at": "2026-04-22T21:14:15Z"
     },
     {
-      "url": "https://www.dec.ny.gov/energy/data-center-impact-study",
-      "first_cited_at": "2026-11-06",
-      "status": "pending",
-      "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
-    },
-    {
       "url": "https://www.decaturish.com/news/dekalb/dekalb-extends-data-center-moratorium-through-early-2027/article_22c7d964-ee2f-49f5-a879-9abaabbd6b45.html",
       "first_cited_at": "2026-09-25",
       "status": "archived",
@@ -10256,6 +10341,14 @@
       "note": "No snapshot found. Not yet saved."
     },
     {
+      "url": "https://www.fayetteville-ga.gov/m/faq?cat=46",
+      "first_cited_at": "2026-11-06",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20260525045058/https://www.fayetteville-ga.gov/m/faq?cat=46",
+      "snapshot_at": "2026-05-25T04:50:58Z"
+    },
+    {
       "url": "https://www.federalregister.gov/documents/2025/07/28/2025-14212/accelerating-federal-permitting-of-data-center-infrastructure",
       "first_cited_at": "2026-11-16",
       "status": "archived",
@@ -10301,6 +10394,21 @@
       "checked_at": "2026-12-22",
       "wayback_url": "https://web.archive.org/web/20261110003016/https://www.ferc.gov/sites/default/files/2024-11/20241101-3061_ER24-2172-000.pdf",
       "snapshot_at": "2026-11-10T00:30:16Z"
+    },
+    {
+      "url": "https://www.ferc.gov/sites/default/files/2026-12/EL25-49-003.pdf",
+      "first_cited_at": "2026-12-23",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
+      "url": "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261224211335/https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/",
+      "snapshot_at": "2026-12-24T21:13:35Z"
     },
     {
       "url": "https://www.fingrid.fi/en/news/news/2026/fingrid-groups-half-year-report-1.1.30.6.2026/",
@@ -10864,6 +10972,22 @@
       "snapshot_at": "2026-11-05T19:59:21Z"
     },
     {
+      "url": "https://www.governor.ny.gov/news/governor-hochul-announces-strongest-community-investment-framework-nation-protect-communities",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261021122243/https://www.governor.ny.gov/news/governor-hochul-announces-strongest-community-investment-framework-nation-protect-communities",
+      "snapshot_at": "2026-10-21T12:22:43Z"
+    },
+    {
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261225141434/https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "snapshot_at": "2026-12-25T14:14:34Z"
+    },
+    {
       "url": "https://www.governor.state.nm.us/newsroom/release-governor-announces-partnership-with-borderplex-digital-100001479",
       "first_cited_at": "2026-11-05",
       "status": "archived",
@@ -11368,6 +11492,14 @@
       "snapshot_at": "2026-09-06T01:33:04Z"
     },
     {
+      "url": "https://www.inkfreenews.com/2026/06/22/jasper-county-approves-agreements-for-7b-aws-data-center-campus/",
+      "first_cited_at": "2026-08-03",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261026211704/https://www.inkfreenews.com/2026/06/22/jasper-county-approves-agreements-for-7b-aws-data-center-campus/",
+      "snapshot_at": "2026-10-26T21:17:04Z"
+    },
+    {
       "url": "https://www.insideindianabusiness.com/articles/amazon-web-services-plans-11b-data-center-campus-near-south-bend",
       "first_cited_at": "2026-12-16",
       "status": "archived",
@@ -11494,6 +11626,13 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260615120351/https://www.jtirregulars.com/2026/05/microsofts-mount-pleasant-data-center.html",
       "snapshot_at": "2026-06-15T12:03:51Z"
+    },
+    {
+      "url": "https://www.jtnwi.org/events/amazon-permit-hearing",
+      "first_cited_at": "2026-08-03",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "No snapshot found. Not yet saved."
     },
     {
       "url": "https://www.kait8.com/2025/10/02/google-breaks-ground-4b-data-center-west-memphis",
@@ -12755,6 +12894,14 @@
       "snapshot_at": "2026-09-07T03:51:22Z"
     },
     {
+      "url": "https://www.mississippifreepress.org/madison-county-denies-amazons-valuation-appeal-for-canton-data-centers-preserving-millions-in-tax-revenue/",
+      "first_cited_at": "2026-08-03",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20260902052210/https://www.mississippifreepress.org/madison-county-denies-amazons-valuation-appeal-for-canton-data-centers-preserving-millions-in-tax-revenue/",
+      "snapshot_at": "2026-09-02T05:22:10Z"
+    },
+    {
       "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1006/",
       "first_cited_at": "2026-10-19",
       "status": "archived",
@@ -12856,6 +13003,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20261123102530/https://www.mprnews.org/story/2026/11/13/minneapolis-city-council-votes-to-require-casebycase-approval-of-new-data-centers",
       "snapshot_at": "2026-11-23T10:25:30Z"
+    },
+    {
+      "url": "https://www.mprnews.org/story/2026/12/17/minneapolis-city-council-votes-on-data-center-regulations-after-frey-veto",
+      "first_cited_at": "2026-12-23",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261222105402/https://www.mprnews.org/story/2026/12/17/minneapolis-city-council-votes-on-data-center-regulations-after-frey-veto",
+      "snapshot_at": "2026-12-22T10:54:02Z"
     },
     {
       "url": "https://www.msn.com/en-us/news/other/kenilworth-data-center-land-split-approved-despite-public-concerns/gm-GM10CB25DC",
@@ -13040,6 +13195,14 @@
       "snapshot_at": "2026-11-12T21:11:10Z"
     },
     {
+      "url": "https://www.newsbug.info/kankakee_valley_post_news/news/amazon-breaks-ground-on-7-billion-data-center-campus-in-jasper-county/article_e0430b89-de90-4224-89a1-962f1e80e05e.html",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261118130114/https://www.newsbug.info/kankakee_valley_post_news/news/amazon-breaks-ground-on-7-billion-data-center-campus-in-jasper-county/article_e0430b89-de90-4224-89a1-962f1e80e05e.html",
+      "snapshot_at": "2026-11-18T13:01:14Z"
+    },
+    {
       "url": "https://www.newser.com/story/387356/lawsuit-communities-at-risk-from-xais-illegal-toxins.html",
       "first_cited_at": "2026-10-27",
       "status": "archived",
@@ -13054,6 +13217,14 @@
       "checked_at": "2026-12-19",
       "wayback_url": "https://web.archive.org/web/20260828134650/https://www.newslaundry.com/2026/04/16/in-bengalurus-water-stressed-areas-sit-most-of-its-data-centres",
       "snapshot_at": "2026-08-28T13:46:50Z"
+    },
+    {
+      "url": "https://www.newson6.com/tulsa-oklahoma-news/tulsa-data-center-moratorium-retail-pet-sale-ban",
+      "first_cited_at": "2026-12-25",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261211091528/https://www.newson6.com/tulsa-oklahoma-news/tulsa-data-center-moratorium-retail-pet-sale-ban",
+      "snapshot_at": "2026-12-11T09:15:28Z"
     },
     {
       "url": "https://www.newson6.com/tulsa-oklahoma-news/tulsa-meta-data-center-project-announcement",
@@ -13706,6 +13877,22 @@
       "snapshot_at": "2026-06-28T09:21:38Z"
     },
     {
+      "url": "https://www.organmountainnews.com/dona-ana-county-project-jupiter-payments-2026/",
+      "first_cited_at": "2026-11-24",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261220133426/https://www.organmountainnews.com/dona-ana-county-project-jupiter-payments-2026/",
+      "snapshot_at": "2026-12-20T13:34:26Z"
+    },
+    {
+      "url": "https://www.organmountainnews.com/project-jupiter-oracle-grid-benefits-proposal-2026/",
+      "first_cited_at": "2026-08-03",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261206101259/https://www.organmountainnews.com/project-jupiter-oracle-grid-benefits-proposal-2026/",
+      "snapshot_at": "2026-12-06T10:12:59Z"
+    },
+    {
       "url": "https://www.orrick.com/en/Insights/2026/07/FERC-Show-Cause-Orders-Signal-Broad-Reform-to-Large-Load-Interconnection-Policies",
       "first_cited_at": "2026-09-25",
       "status": "pending",
@@ -13719,6 +13906,14 @@
       "checked_at": "2026-12-22",
       "wayback_url": "https://web.archive.org/web/20260617071015/https://www.outlookbusiness.com/news/sify-jackson-get-land-for-data-centres-near-noida-airport-rs-1757-crore-investment-in-offing",
       "snapshot_at": "2026-06-17T07:10:15Z"
+    },
+    {
+      "url": "https://www.ozaukeepress.com/content/27m-gift-pay-port-community-center",
+      "first_cited_at": "2026-08-03",
+      "status": "archived",
+      "checked_at": "2026-12-25",
+      "wayback_url": "https://web.archive.org/web/20261126083313/https://ozaukeepress.com/content/27m-gift-pay-port-community-center",
+      "snapshot_at": "2026-11-26T08:33:13Z"
     },
     {
       "url": "https://www.ozaukeepress.com/content/pw-s-school-foundation-gets-big-boost-tech-giants",
@@ -14525,6 +14720,13 @@
       "snapshot_at": "2025-03-23T04:33:13Z"
     },
     {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026071671/wulf-20260930.htm",
+      "first_cited_at": "2026-12-25",
+      "status": "pending",
+      "checked_at": "2026-12-25",
+      "note": "No snapshot found. Not yet saved."
+    },
+    {
       "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041150/spacexagreementfwp.htm",
       "first_cited_at": "2026-11-15",
       "status": "pending",
@@ -14657,13 +14859,6 @@
     {
       "url": "https://www.shreveportbossieradvocate.com/business/staack-and-aws-to-host-first-data-center-meeting-for-caddo-parish/article_7824f681-e203-475e-ab4b-71ab2835a5ad.html",
       "first_cited_at": "2026-10-30",
-      "status": "pending",
-      "checked_at": "2026-12-22",
-      "note": "No snapshot found. Not yet saved."
-    },
-    {
-      "url": "https://www.sierraclub.org/new-york/news/2026/06-data-center-moratorium",
-      "first_cited_at": "2026-11-06",
       "status": "pending",
       "checked_at": "2026-12-22",
       "note": "No snapshot found. Not yet saved."

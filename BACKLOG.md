@@ -747,6 +747,12 @@ come first, then locations, companies and sites.
   docket (puc-onbase.nv.gov).
 
 #### state:NY — New York
+- **high (2026-12-25):** Chapter amendment to S10642/A11560 (signed as Ch. 595,
+  Dec 23) expected in January 2027: 36 MW threshold, pause until six months
+  after the state's environmental review, 70% renewable by 2040, $1M per MW
+  community fund. When its bill is signed, update `ny-state-2026-06` and
+  `ny-responsible-data-center-development-act-2026`. Approval memo 110's text
+  was not reachable; read it if published.
 - Policy: A9086 is still in committee. EO 62 and S10642/A11560 are
   moratoriums, already tracked.
 
