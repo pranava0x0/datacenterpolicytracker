@@ -1613,7 +1613,7 @@ async function fetchRecordPayload(dataset) {
         ? Array.isArray(v) ? v.map(stable) : Object.fromEntries(Object.keys(v).sort().map((k) => [k, stable(v[k])])) : v;
       record.field_evidence[path] = JSON.stringify(stable(value)) === JSON.stringify(stable(evidence.value)) ? evidence : {
         ...evidence, value, value_as_stated: null, status: "unverified", basis: "unmatched", scope: null,
-        source_unit: null, as_of: null, event_date: null, checked_at: null,
+        unit: null, source_unit: null, currency: null, job_category: null, as_of: null, event_date: null, checked_at: null,
         limitation: "Previous evidence describes a different stored value. This field has not been verified against the current value.",
       };
     }

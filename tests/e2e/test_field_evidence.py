@@ -163,3 +163,38 @@ def test_pledge_has_no_assessment_or_contested_top_line(page, base_url):
     text=page.locator('#rp-status').inner_text().lower()
     assert 'signers' in text
     assert all(word not in text for word in ('assessed','contested','awaiting'))
+
+
+def test_changed_money_currency_cannot_keep_previous_review_units(page, base_url):
+    def change(route):
+        payload = json.loads(route.fetch().text())
+        record = next(r for r in payload['projects'] if r['id'] == 'ca-google-beauharnois')
+        record['claimed_investment'] = {'amount': 600000000, 'currency': 'CAD', 'as_stated': 'C$600 million'}
+        route.fulfill(json=payload)
+    page.route('**/data/international.json', change)
+    page.goto(base_url + '/#country/CA')
+    card = page.locator('[data-id="ca-google-beauharnois"]').first
+    expect(card).to_be_visible()
+    result = page.evaluate('''() => {
+      const record = state.intl.projects.find(p => p.id === 'ca-google-beauharnois');
+      return {field: record.field_evidence.claimed_investment,
+        rows: _fieldEvidenceModule.fieldEvidenceRows(record)};
+    }''')
+    assert result['field']['status'] == 'unverified'
+    assert result['field']['value']['currency'] == 'CAD'
+    assert result['field']['currency'] is None
+    assert result['field']['unit'] is None
+    money = next(row for row in result['rows'] if row['field_path'] == 'claimed_investment')
+    assert money['currency'] == money['unit'] == 'Not stated'
+    card.locator(':scope > details > summary').click()
+    panel = card.locator('.field-evidence').first
+    panel.locator('summary').click()
+    section = panel.locator('.field-evidence-item').filter(
+        has=page.get_by_role('heading', name='Claimed investment', exact=True))
+    expect(section.get_by_text('Recorded unit', exact=True).locator('xpath=following-sibling::dd[1]')).to_have_text('Not stated')
+    with page.expect_download() as event:
+        panel.get_by_role('button', name='Export field sources (CSV)').click()
+    exported = list(csv.DictReader(io.StringIO(event.value.path().read_text())))
+    row = next(row for row in exported if row['field_path'] == 'claimed_investment')
+    assert row['currency'] == row['unit'] == 'Not stated'
+    assert 'CAD' in row['value']
