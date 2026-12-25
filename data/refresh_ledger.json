@@ -56,8 +56,8 @@
       "summary": "Read OpenAI's Nov 5 2026 'Setting a new standard for responsible AI infrastructure' via WebFetch; added 2 company-level Claims (energy full cost, local compact per campus). Water/NDA/assurance sentences and company_plan Policy left as leads."
     },
     "company:oracle": {
-      "last_reviewed": "2026-11-16",
-      "summary": "Checked for new sites (Stargate sites tracked under openai) and the Jan 26 2026 community blog (live at /news/announcement/blog/...; old 404 lead resolved). Verified 'paying our own way on energy' claim; held in BACKLOG (claims payload budget). Bumped last_reviewed."
+      "last_reviewed": "2026-12-25",
+      "summary": "Added the Jan 26 pay-our-own-way energy claim, the $27M Port Washington community center (Nov 20), the $592M Project Jupiter offer (Dec 1, no action) and the $17.2M county payment (Dec 17). Oracle newsroom index returns 403."
     },
     "company:prologis": {
       "last_reviewed": "2026-11-22",
@@ -85,8 +85,8 @@
         "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
-        "date": "2026-12-23",
-        "summary": "R-4333-2026: Régie docket (Dec 23) still ends at A-0074 (Dec 17 transcript, filed Dec 18); no merits decision filed; Régie closed Dec 23–Jan 3. Record unchanged; Jan 12 follow-up stands."
+        "date": "2026-12-25",
+        "summary": "R-4333-2026: Régie letter A-0075 (Dec 22, French) takes the file under deliberation from Dec 17; no merits decision. Record unchanged; Jan 12 follow-up stands."
       },
       "follow_ups": [
         {
@@ -169,6 +169,20 @@
       "last_reviewed": "2026-11-28",
       "summary": "Confirmed claimed_jobs 200 on Amazon's Nov 20 2025 Warren County release; no new news found; announced_date/source_url mismatch filed as a curated lead."
     },
+    "site:amazon-wheatfield-in": {
+      "last_reviewed": "2026-12-25",
+      "summary": "Status to construction (groundbreaking Nov 12), 250 permanent jobs, 304 acres; added commissioners' June 15 approval, IDEM draft air permit hearing Nov 10, one NGO response, one water claim. No final IDEM permit found.",
+      "follow_ups": [
+        {
+          "due": "2027-01-25",
+          "what": "IDEM Part 70 permit T 073-50413-00077 (Amazon Data Services, Wheatfield): final decision issued? Check permits.air.idem.in.gov/50413f.pdf"
+        }
+      ]
+    },
+    "site:anthropic-hawesville-ky": {
+      "last_reviewed": "2026-12-25",
+      "summary": "10-Q (Sept 30 2026) confirms 401 MW critical IT load, delivery H2 2027 to H1 2028, Fluor EPC signed October; still announced (no source states construction has begun). Added judge-executive and Kentucky Resources Council responses; the Aug 21 PSC approval was already on the record."
+    },
     "site:anthropic-xai-infrastructure-partnership": {
       "last_reviewed": "2026-11-29",
       "summary": "Re-fetched TechCrunch source (terms confirmed: $1.25B/month through May 2029, Colossus 1 near Memphis). Fetched SpaceXSI/xAI first-party announcement (May 6, 2026); set gpu_count 220000 ('over 220,000 NVIDIA GPUs') with supported field evidence. No Nov 2026 update found; Colossus 2 booking (June) reported only by secondary outlets — not recorded."
@@ -176,6 +190,10 @@
     "site:aws-boling-tx": {
       "last_reviewed": "2026-12-08",
       "summary": "Checked TDLR filings, news, DCD source (403). Notes now list TDLR Buildings A-D (start 8/1/2026) and five later filings E/F/G/J/K (start 9/1/2026, completion 9/1/2027), all $300M/189,060 sq ft by Amazon Data Services; resolved the start-date lead. Status kept announced pending a fetched construction report; no new news since Sept."
+    },
+    "site:aws-calvert-cliffs-md": {
+      "last_reviewed": "2026-12-25",
+      "summary": "Still withdrawn; no new AWS filing found. Staff said Dec 15 that no site plans are under review. County moratorium extended to Aug 28, 2028 (state:MD)."
     },
     "site:aws-caroline-va": {
       "last_reviewed": "2026-12-08",
@@ -658,8 +676,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-24",
-        "summary": "Archuleta: Dec 24 search again finds no extension, lapse notice or permanent rule (only June coverage of Res. 2026-47). Record unchanged; Jan 6 follow-up stands."
+        "date": "2026-12-25",
+        "summary": "Archuleta: Dec 25 search again finds no extension, lapse notice or permanent rule. Record unchanged; Jan 6 follow-up stands."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -763,6 +781,18 @@
         "summary": "Prosperity One re-checked 2026-11-18: coverage still names no data center, customer or offtaker; not a site record."
       }
     },
+    "state:MD": {
+      "last_check": {
+        "date": "2026-12-25",
+        "summary": "Calvert County: commissioners voted Dec 15, 2026 to extend the moratorium to two years, through Aug 28, 2028 (county page); record updated. Text Amendment 26-31 (ban in every zone) pending."
+      },
+      "follow_ups": [
+        {
+          "due": "2027-01-27",
+          "what": "Calvert County MD: Text Amendment 26-31 (data centers prohibited in every zoning district): planning commission recommendation or commissioners' vote?"
+        }
+      ]
+    },
     "state:ME": {
       "last_check": {
         "date": "2026-12-22",
@@ -819,8 +849,8 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-24",
-        "summary": "Jackson County: Dec 24 search and KCTV5 Oct 1 story find no extension, lapse notice or replacement ordinance (Oct 1: county 'does not yet know what its standards will be'). Record unchanged; Jan 5 follow-up stands."
+        "date": "2026-12-25",
+        "summary": "Jackson County: Dec 25 search finds nothing after the Oct 1 KCTV5 story. Record unchanged; Jan 5 follow-up stands."
       },
       "follow_ups": [
         {
@@ -905,8 +935,8 @@
     },
     "state:OK": {
       "last_check": {
-        "date": "2026-12-17",
-        "summary": "2026-12-17: Luther: OKC Fox (Nov 16) says 'The moratorium will end on December 31st' and it had not been extended; no later report found. Edmond: council extended its moratorium 5-0 on Mon Nov 9, 2026 through June 30, 2027 (OKC Fox, Nov 10); record updated."
+        "date": "2026-12-25",
+        "summary": "Tulsa: council voted unanimously Dec 2, 2026 to extend the moratorium through March 31, 2027 (News On 6, Tulsa Flyer); record updated. Zoning amendments go to council after the new year."
       },
       "follow_ups": [
         {
@@ -916,6 +946,10 @@
         {
           "due": "2027-01-15",
           "what": "OG&E large-load tariff: OCC cause number and any hearing/order (search reports a Jan 12 commission meeting; unverified)"
+        },
+        {
+          "due": "2027-04-01",
+          "what": "Tulsa (tulsa-city-2026-03): extension runs through March 31 2027; lapsed, extended again, or replaced by the data-center zoning amendments?"
         },
         {
           "due": "2027-07-01",

@@ -5526,6 +5526,16 @@
           "upcoming": false,
           "source_url": "https://www.abqjournal.com/news/project-jupiter-air-permit-faces-new-delay/3157572",
           "source_title": "Albuquerque Journal — Project Jupiter air permit faces new delay (Nov 6 2026)"
+        },
+        {
+          "date": "2026-12-17",
+          "kind": "agreement",
+          "title": "County receives about $17.2 million in Project Jupiter payments",
+          "summary": "The payments meet year-end commitments under the community benefits and industrial revenue bond agreements, two weeks before the December 31 deadline.",
+          "authority": "Doña Ana County",
+          "upcoming": false,
+          "source_url": "https://www.organmountainnews.com/dona-ana-county-project-jupiter-payments-2026/",
+          "source_title": "Organ Mountain News — Doña Ana County receives $17.2 million in Project Jupiter payments (Dec 19, 2026)"
         }
       ],
       "field_evidence": {
@@ -9504,15 +9514,15 @@
       "country": "US",
       "lat": 41.194,
       "lon": -87.062,
-      "status": "announced",
+      "status": "construction",
       "announced_year": 2026,
       "claimed_investment_usd": 7000000000,
-      "claimed_jobs": null,
-      "notes": "Nine-building data center campus in Jasper County, Indiana. Reported by Data Center Dynamics June 3, 2026. No investment, MW, or jobs figures disclosed at announcement.",
+      "claimed_jobs": 250,
+      "notes": "Data center campus (\"Project Rise\") on 304 acres of former NIPSCO property near the Schahfer Generating Station in Jasper County, Indiana. Data Center Dynamics reported nine buildings on June 3, 2026, without investment, MW or jobs figures. $7 billion investment and 250 permanent jobs reported after county approval in June 2026. Nov 12 2026: groundbreaking ceremony held, with construction under way (Kankakee Valley Post News, Nov 17). Amazon Data Services applied to IDEM for a new source construction and Part 70 operating air permit (T 073-50413-00077); IDEM scheduled a public hearing on the draft for Nov 10 2026.",
       "source_url": "https://www.datacenterdynamics.com/en/news/amazon-plans-nine-building-data-center-campus-in-wheatfield-indiana/",
       "source_title": "Data Center Dynamics — Amazon plans nine-building data center campus in Wheatfield, Indiana",
-      "captured_at": "2026-10-19",
-      "acreage": null,
+      "captured_at": "2026-12-25",
+      "acreage": 304,
       "power_mw": null,
       "gpu_count": null,
       "offtaker": "AWS",
@@ -9559,6 +9569,26 @@
           "upcoming": false,
           "source_url": "https://nwindianabusiness.com/ql0r",
           "source_title": "Northwest Indiana Business — Officials approve Jasper County Amazon data center"
+        },
+        {
+          "date": "2026-11-10",
+          "kind": "hearing",
+          "title": "State schedules hearing on draft air permit for the Amazon campus",
+          "summary": "IDEM scheduled a virtual public hearing on the draft construction and Part 70 operating permit after a written hearing request and several public comments.",
+          "authority": "Indiana Department of Environmental Management",
+          "upcoming": false,
+          "source_url": "https://permits.air.idem.in.gov/50413d.pdf",
+          "source_title": "IDEM — Notice of public hearing and draft permit, Amazon Data Services, Inc., T 073-50413-00077"
+        },
+        {
+          "date": "2026-11-12",
+          "kind": "construction",
+          "title": "Amazon breaks ground on the Wheatfield campus",
+          "summary": "Amazon and Jasper County officials held a groundbreaking at the 304-acre site; construction was already under way.",
+          "authority": null,
+          "upcoming": false,
+          "source_url": "https://www.newsbug.info/kankakee_valley_post_news/news/amazon-breaks-ground-on-7-billion-data-center-campus-in-jasper-county/article_e0430b89-de90-4224-89a1-962f1e80e05e.html",
+          "source_title": "Kankakee Valley Post News — Amazon breaks ground on $7 billion data center campus in Jasper County (Nov 17, 2026)"
         }
       ],
       "field_evidence": {
@@ -9581,6 +9611,50 @@
               "title": null,
               "quote": null,
               "published_at": null
+            }
+          ]
+        },
+        "claimed_jobs": {
+          "value": 250,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Permanent jobs expected at the Wheatfield campus",
+          "unit": "jobs",
+          "source_unit": null,
+          "currency": null,
+          "job_category": "permanent",
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://www.newsbug.info/kankakee_valley_post_news/news/amazon-breaks-ground-on-7-billion-data-center-campus-in-jasper-county/article_e0430b89-de90-4224-89a1-962f1e80e05e.html",
+              "title": "Kankakee Valley Post News — Amazon breaks ground on $7 billion data center campus in Jasper County (Nov 17, 2026)",
+              "quote": "That commitment is expected to create 2,100 new jobs across Indiana, with 250 permanent jobs expected at the Wheatfield center.",
+              "published_at": "2026-11-17"
+            }
+          ]
+        },
+        "acreage": {
+          "value": 304,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Wheatfield campus site",
+          "unit": "acres",
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-25",
+          "limitation": null,
+          "sources": [
+            {
+              "url": "https://www.inkfreenews.com/2026/06/22/jasper-county-approves-agreements-for-7b-aws-data-center-campus/",
+              "title": "InkFreeNews — Jasper County approves agreements for $7B AWS data center campus (June 22, 2026)",
+              "quote": "The facility is planned for a 304-acre site owned by NIPSCO near the R.M. Schahfer Generating Station in Wheatfield.",
+              "published_at": "2026-06-22"
             }
           ]
         }
@@ -10355,7 +10429,7 @@
       "notes": "Proposed AWS campus on ~2,050 acres (a 965-acre northern parcel and a 1,085-acre southern parcel) adjacent to Constellation Energy's Calvert Cliffs nuclear plant at 1650 Calvert Cliffs Parkway, Lusby. The concept calls for up to eight data center buildings (266,000-332,000 sq ft each) across three campuses, ~2.46M sq ft total. AWS publicly introduced the project at a Calvert County community meeting on March 31, 2026 and filed a concept site plan application on May 4, 2026; no construction permits have been issued. Air-cooled design (cited as ~96% of the year); reported at ~1.5 GW, a figure AWS has not officially disclosed. The proposal drew local opposition, and county commissioners voted against a pause on data centers. On Aug 4, 2026 a Calvert County government news release reported that AWS is abandoning its plans for the campus; Constellation said AWS has withdrawn its plans (WTOP). Its pledge assessment was removed when the site was withdrawn: there is no longer a site to assess. Numeric source check, November 28, 2026: acreage not verified at the stated site scope and unit. Previously recorded figures are retained as unverified observations.",
       "source_url": "https://southernmarylandchronicle.com/2026/05/27/aws-calvert-technology-center-site-plan-filed/",
       "source_title": "Southern Maryland Chronicle - AWS Calvert Technology Center site plan filed (May 2026)",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-25",
       "project_page_url": null,
       "acreage": 2050,
       "power_mw": null,
@@ -11721,10 +11795,10 @@
       "announced_date": "2026-07-06",
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "20-year, $19B compute LEASE (not capex) on a 790-acre former aluminum smelting site TeraWulf acquired (the 'Justified Data' campus). claimed_investment_usd left null: the $19B is Anthropic's lease-payment commitment, not capex, and TeraWulf's own capex ($3-4B, undisclosed precisely as a single figure) isn't a tracked-company field here since TeraWulf isn't one of the companies this dashboard tracks as an operator (same pattern as oracle-abilene-tx leaving investment null when the operator's capex isn't disclosed). Initial capacity targeted H2 2027, full 401 MW operational in 2028. Uses closed-loop cooling (propylene glycol-water mixture, recycled rather than drawn from local water sources). TeraWulf CEO Paul Prager: 'When we announced the Justified Data campus acquisition in February, we told investors that we expected to secure a major customer commitment by around the end of the second quarter of 2026.' Same week, TeraWulf sold its 50.1% stake in a separate Abernathy, TX facility to Fluidstack for $450M.",
+      "notes": "20-year, $19B compute LEASE (not capex) on a 790-acre former aluminum smelting site TeraWulf acquired (the 'Justified Data' campus). claimed_investment_usd left null: the $19B is Anthropic's lease-payment commitment, not capex, and TeraWulf's own capex ($3-4B, undisclosed precisely as a single figure) isn't a tracked-company field here since TeraWulf isn't one of the companies this dashboard tracks as an operator (same pattern as oracle-abilene-tx leaving investment null when the operator's capex isn't disclosed). Initial capacity targeted H2 2027, full 401 MW operational in 2028. Uses closed-loop cooling (propylene glycol-water mixture, recycled rather than drawn from local water sources). TeraWulf CEO Paul Prager: 'When we announced the Justified Data campus acquisition in February, we told investors that we expected to secure a major customer commitment by around the end of the second quarter of 2026.' Same week, TeraWulf sold its 50.1% stake in a separate Abernathy, TX facility to Fluidstack for $450M. October 2026: TeraWulf signed an engineering, procurement and construction agreement with Fluor for three data center buildings; its 10-Q for the quarter ended Sept 30 2026 expects initial capacity in the second half of 2027 and all 401 MW of critical IT load in the first half of 2028.",
       "source_url": "https://siliconangle.com/2026/07/06/anthropic-inks-19b-ai-data-center-lease-terawulf/",
       "source_title": "SiliconANGLE — Anthropic inks $19B AI data center lease with TeraWulf",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-25",
       "acreage": 790,
       "power_mw": 401,
       "offtaker": null,
@@ -11747,22 +11821,22 @@
       "field_evidence": {
         "power_mw": {
           "value": 401,
-          "status": "unverified",
-          "basis": "number_match",
-          "scope": null,
+          "status": "supported",
+          "basis": "source_review",
+          "scope": "Critical IT load leased to Anthropic",
           "unit": "MW",
           "source_unit": null,
           "currency": null,
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
-          "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
+          "checked_at": "2026-12-25",
+          "limitation": null,
           "sources": [
             {
-              "url": "https://siliconangle.com/2026/07/06/anthropic-inks-19b-ai-data-center-lease-terawulf/",
-              "title": "SiliconANGLE — Anthropic inks $19B AI data center lease with TeraWulf",
-              "quote": null,
+              "url": "https://www.sec.gov/Archives/edgar/data/0001083301/000162828026071671/wulf-20260930.htm",
+              "title": "TeraWulf Inc. — Form 10-Q for the quarter ended September 30, 2026",
+              "quote": "Under the Anthropic HPC Leases, the Company agreed to provide Anthropic with approximately 401 MW of critical IT load at the Justified Data Campus.",
               "published_at": null
             }
           ]
