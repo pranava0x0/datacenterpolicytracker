@@ -2974,7 +2974,7 @@
       "enacted_date": "2026-03-25",
       "effective_date": null,
       "duration_months": 12,
-      "duration_description": "Originally through December 31, 2026, or until the City Council updates zoning rules. On Wednesday, December 2, 2026 the council voted unanimously to extend it through March 31, 2027 (News On 6; Tulsa Flyer). Pauses processing and approval of new building permits for data centers; Project Anthem phases 1 and 2 exempted.",
+      "duration_description": "Through March 31, 2027, or sooner. The council packet provides for automatic expiry when revised data-center zoning regulations take effect, if earlier; the linked ordinance copy has blank adoption and approval blocks, so a definite end date is not recorded. History: Originally through December 31, 2026, or until the City Council updates zoning rules. On Wednesday, December 2, 2026 the council voted unanimously to extend it through March 31, 2027 (News On 6; Tulsa Flyer). Pauses processing and approval of new building permits for data centers; Project Anthem phases 1 and 2 exempted.",
       "power_threshold_mw": null,
       "key_reasons": [
         "energy",
@@ -3001,6 +3001,18 @@
         {
           "url": "https://tulsaflyer.org/2026/12/02/government/post/tulsa-data-center-moratorium-likely-extension-through-2027/",
           "title": "Tulsa Flyer — Tulsa data center moratorium likely to be extended through 2027 (updated after the Dec. 2 vote)"
+        },
+        {
+          "url": "https://www.cityoftulsa.org/apps/COTDisplayDocument/?DocumentIdentifiers=33030&DocumentType=Agenda",
+          "title": "Tulsa Council agenda, December 2, 2026 — item 26-998-2"
+        },
+        {
+          "url": "https://www.cityoftulsa.org/apps/CouncilDocuments?item=50783",
+          "title": "Tulsa Council — supporting ordinance packet 26-998-2"
+        },
+        {
+          "url": "https://www.cityoftulsa.org/apps/COTDisplayDocument?DocumentType=CouncilDocument&DocumentIdentifiers=7065",
+          "title": "Tulsa — extension ordinance text, automatic earlier expiration; unsigned linked copy"
         }
       ]
     },
@@ -8129,7 +8141,7 @@
       "source_title": "Calvert County — Data-center moratorium adoption record, 2026-08-18",
       "captured_at": "2026-12-25",
       "summary": "Calvert County adopted a data-center moratorium on August 18, 2026. The county pauses site-plan approvals and acceptance of new site-plan applications for data-center projects. On December 15, 2026 the Board of County Commissioners voted to extend it from six months to two years, through August 28, 2028. A separate zoning text amendment that would prohibit data centers in every zoning district still needs a final commissioners’ vote.",
-      "duration_description": "Originally six months from the August 28, 2026 effective date; on December 15, 2026 the commissioners voted to extend it to two years, through August 28, 2028.",
+      "duration_description": "Through August 28, 2028, unless lifted earlier. The board may terminate the site-plan application and approval pause earlier by resolution; this is not an all-zone prohibition. History: Originally six months from the August 28, 2026 effective date; on December 15, 2026 the commissioners voted to extend it to two years, through August 28, 2028.",
       "key_reasons": [],
       "resources": [
         {
@@ -8139,8 +8151,13 @@
         {
           "url": "https://southernmarylandchronicle.com/2026/12/16/calvert-extends-data-center-moratorium-august-2028/",
           "title": "SoMD Chronicle — Calvert extends data center moratorium to August 2028"
+        },
+        {
+          "url": "https://www.calvertcountymd.gov/DocumentCenter/View/57985/Ordinance---Extension-of-a-Temporary-Moratorium-on-Data-Centers",
+          "title": "Calvert County — amended Ordinance 42-26, moratorium period and earlier termination by resolution"
         }
-      ]
+      ],
+      "ends_on": "2028-08-28"
     },
     {
       "id": "worcester-county-md-2026-07",

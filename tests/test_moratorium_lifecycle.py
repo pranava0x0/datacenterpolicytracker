@@ -48,3 +48,18 @@ def test_enacted_record_cannot_be_captured_before_enactment():
 
 def test_tribal_jurisdiction_type_is_accepted():
     assert _try(jurisdiction_type="tribal").jurisdiction_type == "tribal"
+
+
+def test_calvert_curated_extension_boundary_and_tulsa_conditional_end():
+    import json
+    from pathlib import Path
+    rows = {r['id']: Moratorium.model_validate(r) for r in json.loads(
+        (Path(__file__).resolve().parents[1] / 'data/seed/moratoriums.json').read_text())['moratoriums']}
+    calvert = rows['calvert-county-md-2026-08']
+    assert calvert.ends_on == date(2028, 8, 28)
+    assert refresh.moratorium_in_force(calvert, date(2028, 8, 27))
+    assert refresh.moratorium_in_force(calvert, date(2028, 8, 28))
+    assert not refresh.moratorium_in_force(calvert, date(2028, 8, 29))
+    tulsa = rows['tulsa-city-2026-03']
+    assert tulsa.ends_on is None  # Agenda/unsigned packet is not a definite adopted endpoint.
+    assert 'or sooner' in tulsa.duration_description
