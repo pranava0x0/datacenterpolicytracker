@@ -7,7 +7,7 @@ Ratepayer Protection Pledge, and the commitments operators have published
 for their host communities — with how those commitments are playing out at
 real sites. Every record links to its source.
 
-→ **Live dashboard:** <https://pranava0x0.github.io/datacenterpolicytracker/>
+→ **Live dashboard:** <https://pranava0x0.github.io/datacenterpolicy/>
 
 ---
 

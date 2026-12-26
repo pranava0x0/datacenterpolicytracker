@@ -38,7 +38,7 @@ def test_plans_and_editable_download_work_without_html_fetch(page: Page, tmp_pat
     with page.expect_download() as download:
         page.locator("#ben-plans article").first.get_by_role("button", name="draft (.txt)", exact=False).click()
     text = Path(download.value.path()).read_text()
-    assert "https://pranava0x0.github.io/datacenterpolicytracker/community-benefits.html#rural" in text
+    assert "https://pranava0x0.github.io/datacenterpolicy/community-benefits.html#rural" in text
     assert "https://" in text
     assert not page.evaluate("document.documentElement.scrollWidth > innerWidth")
 

@@ -116,7 +116,7 @@ def test_blueprint_share_links_and_complete_downloads(page, base_url, width, tmp
         assert article.locator("h3").first.inner_text() in draft
         assert article.locator("h2").inner_text() in draft
         assert all(s in draft for s in ("Sample agreement", "If your community has a moratorium", "Sources"))
-        assert "https://pranava0x0.github.io/datacenterpolicytracker/index.html?" in draft
+        assert "https://pranava0x0.github.io/datacenterpolicy/index.html?" in draft
         assert "(.txt)" not in draft and "Payment and inspection record" in draft
         article.get_by_role("link", name="Choose another draft").click()
     assert not page.evaluate("document.documentElement.scrollWidth > innerWidth")
@@ -210,5 +210,5 @@ def test_inline_plans_offer_pdf_and_text_downloads(page, base_url, tmp_path):
     assert event.value.suggested_filename == "rural-community-benefits-draft.txt"
     assert all(s in draft for s in ("Sample agreement", "If your community has a moratorium", "Sources"))
     assert "community-benefits.html#rural" in draft
-    assert "https://pranava0x0.github.io/datacenterpolicytracker/index.html" in draft
+    assert "https://pranava0x0.github.io/datacenterpolicy/index.html" in draft
     expect(article.get_by_role("link", name="(PDF)", exact=False)).to_have_attribute("href", "plans/rural-community-benefits.pdf")
