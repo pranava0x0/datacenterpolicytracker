@@ -5817,7 +5817,7 @@ function loadBenefitsPane(key) {
 
 // Same controls the standalone page builds after </main> (Codex on #150):
 // each draft gets its PDF, an editable .txt and a way back to the picker.
-const PLANS_PAGE_URL = "https://pranava0x0.github.io/datacenterpolicytracker/community-benefits.html";
+const PLANS_PAGE_URL = "https://pranava0x0.github.io/datacenterpolicy/community-benefits.html";
 function planDraftText(section) {
   return Array.from(section.querySelectorAll("h2, h3, p:not(.bp-actions), dt, dd, li"), (node) => {
     const copy = node.cloneNode(true);

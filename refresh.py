@@ -1204,7 +1204,7 @@ def _write_home(payloads, *, pretty: bool) -> int:
     return len(text.encode("utf-8"))
 
 
-SITE_URL = "https://pranava0x0.github.io/datacenterpolicytracker/"
+SITE_URL = "https://pranava0x0.github.io/datacenterpolicy/"
 
 # Each tab's hash and one plain line on what it holds. llms.txt reads from
 # this, so a new view needs one entry here (test_agent_files_cover_every_view
@@ -1260,7 +1260,7 @@ def _write_agent_files(payloads, *, today: date) -> None:
         "",
         "## Optional",
         "",
-        "- [Source code and methodology](https://github.com/pranava0x0/datacenterpolicytracker)",
+        "- [Source code and methodology](https://github.com/pranava0x0/datacenterpolicy)",
         "",
     ]
     _write_atomic((docs / "llms.txt"), "\n".join(lines))
