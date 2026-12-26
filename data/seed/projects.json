@@ -4580,10 +4580,10 @@
       "announced_year": 2025,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "notes": "AI HPC campus leased from Applied Digital (additional 150 MW finalized in 2025 on top of original lease). Designed to harness North Dakota renewable power and cool-climate free cooling; CoreWeave projects ~$2.7B in lifecycle TCO savings over 30 years. Primary community-impact framing on this site is environmental (sustainable cooling + renewables) rather than community grants.",
+      "notes": "AI HPC campus leased from Applied Digital (additional 150 MW finalized in 2025 on top of original lease). Designed to harness North Dakota renewable power and cool-climate free cooling; CoreWeave projects ~$2.7B in lifecycle TCO savings over 30 years. Primary community-impact framing on this site is environmental (sustainable cooling + renewables) rather than community grants. DCD reports the 150 MW second building is complete, bringing the campus to 250 MW of a planned 400 MW, all leased to CoreWeave.",
       "source_url": "https://ir.applieddigital.com/news-events/press-releases/detail/128/applied-digital-finalizes-additional-150mw-lease-with",
       "source_title": "Applied Digital Finalizes Additional 150MW Lease with CoreWeave in North Dakota",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-26",
       "project_page_url": null,
       "acreage": null,
       "power_mw": 150,
@@ -13948,10 +13948,10 @@
       "claimed_jobs": null,
       "acreage": 1100.0,
       "offtaker": "Amazon Web Services",
-      "notes": "Amazon Web Services filed a preliminary land development plan for 36 data centers with ancillary office and storage space on approximately 1,100 acres of the Homer City Energy Campus (Center and Blacklick townships, Indiana County), the former coal plant site. The Indiana County Planning Commission accepted the application for review on Oct 14, 2026. Coordinates are Homer City borough's, not the parcel's (Indiana Gazette).",
+      "notes": "Amazon Web Services filed a preliminary land development plan for 36 data centers with ancillary office and storage space on approximately 1,100 acres of the Homer City Energy Campus (Center and Blacklick townships, Indiana County), the former coal plant site. The Indiana County Planning Commission accepted the application for review on Oct 14, 2026. Coordinates are Homer City borough's, not the parcel's (Indiana Gazette). DCD reports the plan estimates 1,500-2,000 jobs once operational, four construction phases from December 2026 with completion by June 2036, and power from the 4.5 GW gas plant Homer City Redevelopment is building on the site. The county planning commission gave preliminary approval 8-1 on Dec 9, 2026; construction cannot begin until it approves a final application.",
       "source_url": "https://www.indianagazette.com/local_news/county-planners-accept-for-review-amazons-plan-for-data-centers/article_85741b71-0d0d-47a4-ba93-39df1a2ba748.html",
       "source_title": "Indiana Gazette — County planners accept for review Amazon's plan for data centers",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-26",
       "updates": [
         {
           "date": "2026-10-14",
@@ -13961,6 +13961,16 @@
           "upcoming": false,
           "source_url": "https://www.indianagazette.com/local_news/county-planners-accept-for-review-amazons-plan-for-data-centers/article_85741b71-0d0d-47a4-ba93-39df1a2ba748.html",
           "source_title": "Indiana Gazette — County planners accept for review Amazon's plan for data centers",
+          "authority": "Indiana County Planning Commission"
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "vote",
+          "title": "Indiana County Planning Commission approves AWS preliminary plan, 8-1",
+          "summary": "The approval is conditional. The plan must meet environmental requirements before final approval, and construction cannot begin until then.",
+          "upcoming": false,
+          "source_url": "https://www.wdadradio.com/2026/12/09/indiana-county-planning-commission-grants-conditional-approval-to-preliminary-aws-data-center-project/",
+          "source_title": "WDAD — Indiana County Planning Commission grants conditional approval to preliminary AWS data center project",
           "authority": "Indiana County Planning Commission"
         }
       ],
@@ -13987,6 +13997,11 @@
             }
           ]
         }
+      },
+      "ratepayer": {
+        "status": "pledge_only",
+        "summary": "Amazon is a pledge signatory and this site was announced after it signed. No site-specific Amazon statement about paying its own power or grid costs was found, so the site is covered by the national signature.",
+        "assessed_at": "2026-12-26"
       }
     },
     {
@@ -14004,10 +14019,10 @@
       "claimed_investment_usd": 6000000000,
       "claimed_jobs": 100,
       "offtaker": "Amazon Web Services",
-      "notes": "The King George County Board of Supervisors and AWS reached a mutual agreement on AWS's planned $6 billion data center investment, expected to create more than 100 new jobs. AWS made a binding commitment not to construct data center buildings on land adjacent to the Rappahannock River. The agreement is not a permit. Coordinates are the county seat's (County of King George).",
+      "notes": "The King George County Board of Supervisors and AWS reached a mutual agreement on AWS's planned $6 billion data center investment, expected to create more than 100 new jobs. AWS made a binding commitment not to construct data center buildings on land adjacent to the Rappahannock River. The agreement is not a permit. Coordinates are the county seat's (County of King George). AWS committed $10 million to the county's career and technical education school. The county chair said Oct 6, 2026 that a water agreement, the final performance agreement and tax revenue figures were still being negotiated. 7News reported Nov 23, 2026 that the county was negotiating with Amazon over sharing its permitted Rappahannock River intake (up to 6.6 million gallons a day).",
       "source_url": "https://www.king-george.va.us/m/newsflash/home/detail/2251",
       "source_title": "County of King George, VA — Agreement Reached on Data Center Campus",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-26",
       "updates": [
         {
           "date": "2026-09-29",
@@ -14018,6 +14033,16 @@
           "source_url": "https://www.king-george.va.us/m/newsflash/home/detail/2251",
           "source_title": "County of King George, VA — Agreement Reached on Data Center Campus",
           "authority": "King George County Board of Supervisors"
+        },
+        {
+          "date": "2026-11-23",
+          "kind": "news",
+          "title": "King George County negotiating with Amazon over its Rappahannock water intake",
+          "summary": "Amazon holds a state permit to draw up to 6.6 million gallons a day from the river.",
+          "authority": "King George County",
+          "upcoming": false,
+          "source_url": "https://wjla.com/features/i-team/king-george-county-data-center-fight-turns-into-a-battle-over-water",
+          "source_title": "7News I-Team — King George County data center fight turns into a battle over water"
         }
       ],
       "field_evidence": {
@@ -14065,6 +14090,11 @@
             }
           ]
         }
+      },
+      "ratepayer": {
+        "status": "pledge_only",
+        "summary": "Amazon is a pledge signatory and this site was announced after it signed. No site-specific Amazon statement about paying its own power or grid costs is recorded, so the site is covered by the national signature.",
+        "assessed_at": "2026-12-26"
       }
     },
     {
@@ -14080,12 +14110,12 @@
       "announced_year": 2026,
       "claimed_investment_usd": null,
       "claimed_jobs": null,
-      "acreage": 350.0,
+      "acreage": 380.0,
       "offtaker": "Amazon Web Services",
-      "notes": "Kline Township supervisors approved an Amazon data center campus in Schuylkill County at a special meeting on Wednesday, Sept 30, 2026; the campus would cover 350 acres of clear-cut woodland. Amazon must still present a zoning permit before breaking ground. Coordinates are the township's centroid.",
+      "notes": "Kline Township supervisors approved an Amazon data center campus in Schuylkill County at a special meeting on Wednesday, Sept 30, 2026; press reports put the campus at 350 acres. Amazon must still present a zoning permit before breaking ground. Coordinates are the township's centroid. The Dec 4, 2026 consent order with the Pennsylvania DEP puts the campus at 380 acres and about two million square feet, with projected peak demand of 496 MW at full operation by Dec 31, 2030 and up to 620 MW of backup generation; commercial operations are not anticipated before 2028.",
       "source_url": "https://www.yahoo.com/news/articles/kline-township-supervisors-vote-approve-024412471.html",
       "source_title": "Yahoo News (syndicated) — Kline Township supervisors vote to approve Amazon data center project",
-      "captured_at": "2026-10-19",
+      "captured_at": "2026-12-26",
       "updates": [
         {
           "date": "2026-09-30",
@@ -14096,11 +14126,41 @@
           "source_url": "https://www.yahoo.com/news/articles/kline-township-supervisors-vote-approve-024412471.html",
           "source_title": "Yahoo News (syndicated) — Kline Township supervisors vote to approve Amazon data center project",
           "authority": "Kline Township Board of Supervisors"
+        },
+        {
+          "date": "2026-11-09",
+          "kind": "agreement",
+          "title": "Kline Township approves a community benefits agreement with Amazon",
+          "summary": "Amazon will make up to $12.5 million in payments to the township.",
+          "authority": "Kline Township Board of Supervisors",
+          "upcoming": false,
+          "source_url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+          "source_title": "Pennsylvania DEP — Consent Order and Agreement with Amazon Data Services, Kline Township (Dec 4, 2026)"
+        },
+        {
+          "date": "2026-11-25",
+          "kind": "agreement",
+          "title": "Schuylkill County commissioners adopt Amazon benefits and tax-payment agreements",
+          "summary": "The unanimous votes cover a $9 million community benefits agreement and a $6.5 million payment in lieu of taxes agreement.",
+          "authority": "Schuylkill County Board of Commissioners",
+          "upcoming": false,
+          "source_url": "https://www.yahoo.com/news/articles/commissioners-ok-15-5m-amazon-234600322.html",
+          "source_title": "Yahoo News (syndicated) — Commissioners OK $15.5M Amazon agreements"
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "agreement",
+          "title": "Pennsylvania DEP and Amazon enter a consent order for the Kline Township campus",
+          "summary": "The order sets terms for coordinated state permit review under Executive Order 2026-05. It is not itself a construction permit.",
+          "authority": "Pennsylvania Department of Environmental Protection",
+          "upcoming": false,
+          "source_url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+          "source_title": "Pennsylvania DEP — Consent Order and Agreement with Amazon Data Services, Kline Township (Dec 4, 2026)"
         }
       ],
       "field_evidence": {
         "acreage": {
-          "value": 350.0,
+          "value": 380.0,
           "status": "unverified",
           "basis": "number_match",
           "scope": null,
@@ -14110,16 +14170,29 @@
           "job_category": null,
           "as_of": null,
           "event_date": null,
-          "checked_at": "2026-11-28",
+          "checked_at": "2026-12-26",
           "limitation": "The number appears in the source text. Its scope, units and date have not been checked.",
           "sources": [
             {
-              "url": "https://www.yahoo.com/news/articles/kline-township-supervisors-vote-approve-024412471.html",
-              "title": "Yahoo News (syndicated) — Kline Township supervisors vote to approve Amazon data center project",
-              "quote": null,
+              "url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+              "title": "Pennsylvania DEP — Consent Order and Agreement with Amazon Data Services, Kline Township (Dec 4, 2026)",
+              "quote": "380 acres",
               "published_at": null
             }
           ]
+        }
+      },
+      "power_mw": 496,
+      "serving_utility": "PPL Electric Utilities",
+      "ratepayer": {
+        "status": "pledge_only",
+        "summary": "Amazon is a pledge signatory and this site was announced after it signed. The state's December 4, 2026 consent order binds Amazon to pay costs caused by the project's electric service; no Amazon-published statement for this site is recorded, so it is covered by the national signature.",
+        "assessed_at": "2026-12-26",
+        "principles": {
+          "delivery_infra": {
+            "status": "partial",
+            "note": "The Pennsylvania DEP consent order says Amazon \"shall pay, through base rates, surcharges or other ratemaking mechanisms, costs caused in whole or in part by the interconnection, service, or load\" of the project, including transmission and distribution upgrades."
+          }
         }
       }
     },
@@ -17187,10 +17260,10 @@
       "status": "construction",
       "announced_year": 2026,
       "announced_date": "2026-07-01",
-      "notes": "Jefferson County. ABC 3340 identified QTS as the company behind Project Marvel on July 1, 2026, and an Oct. 27 follow-up showed site construction and a 5-7 year buildout. Map pin is the city center, not the parcel.",
+      "notes": "Jefferson County. ABC 3340 identified QTS as the company behind Project Marvel on July 1, 2026, and an Oct. 27 follow-up showed site construction and a 5-7 year buildout. Map pin is the city center, not the parcel. QTS said on Dec. 18, 2026 that the city had approved blasting permits, allowing blasting from 9 a.m. to 5 p.m. Monday through Saturday.",
       "source_url": "https://abc3340.com/news/local/qts-data-centers-behind-bessemer-project-marvel-plans",
       "source_title": "ABC 3340 — QTS Data Centers behind Bessemer Project Marvel plans",
-      "captured_at": "2026-11-11",
+      "captured_at": "2026-12-26",
       "ratepayer": {
         "status": "affirmed",
         "summary": "QTS's statement on the Bessemer project says its energy approach is designed so project-related costs are not passed on to local utility ratepayers.",

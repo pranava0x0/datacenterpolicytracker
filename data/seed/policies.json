@@ -17221,6 +17221,279 @@
           ]
         }
       }
+    },
+    {
+      "id": "kline-township-pa-amazon-cba-2026",
+      "title": "Kline Township, PA — Amazon community benefits agreement",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "city",
+      "jurisdiction": "Kline Township, PA",
+      "state_code": "PA",
+      "date": "2026-11-09",
+      "company_slugs": [
+        "amazon"
+      ],
+      "counterparties": [
+        "Kline Township",
+        "Amazon Data Services, Inc."
+      ],
+      "benefit_themes": [
+        "community_grants",
+        "infrastructure"
+      ],
+      "principles": [
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "value_usd": 12500000,
+      "key_terms": [
+        "ADSI or its affiliate will make up to $12.5 million in payments to Kline Township",
+        "funds released from the Escrow Account shall be used solely for public purposes that benefit the community or minimize impacts that may be perceived as associated with the"
+      ],
+      "summary": "Kline Township approved a community benefits agreement with Amazon on November 9, 2026 worth up to $12.5 million. The first $5.5 million is due within 60 days of the parties' development agreement; later payments follow as data center buildings open. The copy attached to the state's December 4 consent order is unsigned.",
+      "source_url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+      "source_title": "Pennsylvania DEP — Consent Order and Agreement with Amazon Data Services, Kline Township (Dec 4, 2026)",
+      "related_project_ids": [
+        "aws-kline-township-pa"
+      ],
+      "captured_at": "2026-12-26",
+      "agreement_features": [
+        "dollar_commitment"
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "ADSI or its affiliate will make up to $12.5 million in payments to Kline Township",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-26",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+              "title": "Pennsylvania DEP — Consent Order and Agreement with Amazon Data Services, Kline Township (Dec 4, 2026)",
+              "quote": "ADSI or its affiliate will make up to $12.5 million in payments to Kline Township",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "funds released from the Escrow Account shall be used solely for public purposes that benefit the community or minimize impacts that may be perceived as associated with the",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-26",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+              "title": "Pennsylvania DEP — Consent Order and Agreement with Amazon Data Services, Kline Township (Dec 4, 2026)",
+              "quote": "funds released from the Escrow Account shall be used solely for public purposes that benefit the community or minimize impacts that may be perceived as associated with the",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "schuylkill-county-pa-amazon-cba-2026",
+      "title": "Schuylkill County, PA — Amazon community benefits and PILOT agreements",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "Schuylkill County, PA",
+      "state_code": "PA",
+      "date": "2026-11-25",
+      "company_slugs": [
+        "amazon"
+      ],
+      "counterparties": [
+        "Schuylkill County",
+        "Amazon Data Services, Inc."
+      ],
+      "benefit_themes": [
+        "community_grants",
+        "tax_revenue"
+      ],
+      "principles": [
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "value_usd": 15500000,
+      "key_terms": [
+        "The board voted unanimously to adopt both a $9 million community benefits agreement and a $6.5 million Payment in Lieu of Taxes agreement tied to Amazon's planned data center campus in Kline Twp.",
+        "Amazon will pay the county $5 million in 2027, $3 million in 2029 and $1 million in 2030"
+      ],
+      "summary": "Schuylkill County commissioners unanimously adopted two agreements with Amazon on November 25, 2026: $9 million in community benefits payments and $6.5 million in payments in lieu of taxes through 2038. The tax payments partly offset a 10-year abatement approved in 2022 for a warehouse project on the site.",
+      "source_url": "https://www.yahoo.com/news/articles/commissioners-ok-15-5m-amazon-234600322.html",
+      "source_title": "Yahoo News (syndicated) — Commissioners OK $15.5M Amazon agreements",
+      "related_project_ids": [
+        "aws-kline-township-pa"
+      ],
+      "captured_at": "2026-12-26",
+      "agreement_features": [
+        "dollar_commitment"
+      ],
+      "resources": [
+        {
+          "url": "https://files.dep.state.pa.us/RegionalResources/NERO/NEROPortalFiles/CommunityInformation/DataCenters/AmazonDCKlineTwp/Final_Signed_AWS_Kline_Township_COA.pdf",
+          "title": "Pennsylvania DEP — Consent Order and Agreement with Amazon Data Services, Kline Township (Dec 4, 2026)"
+        },
+        {
+          "url": "https://www.tnonline.com/20261124/kline-data-developer-to-pay-15-5m-in-schuylkill/",
+          "title": "Times News — Kline data developer to pay $15.5M in Schuylkill"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "The board voted unanimously to adopt both a $9 million community benefits agreement and a $6.5 million Payment in Lieu of Taxes agreement tied to Amazon's planned data center campus in Kline Twp.",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-26",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.yahoo.com/news/articles/commissioners-ok-15-5m-amazon-234600322.html",
+              "title": "Yahoo News (syndicated) — Commissioners OK $15.5M Amazon agreements",
+              "quote": "The board voted unanimously to adopt both a $9 million community benefits agreement and a $6.5 million Payment in Lieu of Taxes agreement tied to Amazon's planned data center campus in Kline Twp.",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "Amazon will pay the county $5 million in 2027, $3 million in 2029 and $1 million in 2030",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-26",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.yahoo.com/news/articles/commissioners-ok-15-5m-amazon-234600322.html",
+              "title": "Yahoo News (syndicated) — Commissioners OK $15.5M Amazon agreements",
+              "quote": "Amazon will pay the county $5 million in 2027, $3 million in 2029 and $1 million in 2030",
+              "published_at": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "king-george-county-va-aws-settlement-2026",
+      "title": "King George County, VA — AWS settlement agreement (Birchwood campus)",
+      "instrument": "benefit_agreement",
+      "status": "in_effect",
+      "scope": "county",
+      "jurisdiction": "King George County, VA",
+      "state_code": "VA",
+      "date": "2026-09-29",
+      "company_slugs": [
+        "amazon"
+      ],
+      "counterparties": [
+        "King George County",
+        "Amazon Web Services, Inc."
+      ],
+      "benefit_themes": [
+        "education"
+      ],
+      "principles": [
+        "community_benefits"
+      ],
+      "community_benefits_framework": true,
+      "value_usd": 10000000,
+      "key_terms": [
+        "AWS made a binding commitment to not construct data center buildings on land adjacent to the Rappahannock River",
+        "a $10 million contribution to the new King George County Career and Technical Education (CTE) School"
+      ],
+      "summary": "King George County and AWS settled a zoning lawsuit, announced September 29, 2026. The county recognized AWS's vested rights to build on the former Birchwood power plant property; AWS committed $10 million to a county career and technical school and agreed not to build data centers beside the Rappahannock River.",
+      "source_url": "https://www.king-george.va.us/CivicAlerts.aspx?AID=2251",
+      "source_title": "County of King George, VA — Agreement Reached on Data Center Campus",
+      "related_project_ids": [
+        "aws-king-george-va"
+      ],
+      "captured_at": "2026-12-26",
+      "agreement_features": [
+        "dollar_commitment"
+      ],
+      "resources": [
+        {
+          "url": "https://www.fredericksburgfreepress.com/2026/10/07/king-george-board-of-supervisors-defends-its-settlement-with-amazon/",
+          "title": "Fredericksburg Free Press — King George Board of Supervisors defends settlement with Amazon"
+        }
+      ],
+      "field_evidence": {
+        "key_terms[0]": {
+          "value": "AWS made a binding commitment to not construct data center buildings on land adjacent to the Rappahannock River",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-26",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.king-george.va.us/CivicAlerts.aspx?AID=2251",
+              "title": "County of King George, VA — Agreement Reached on Data Center Campus",
+              "quote": "AWS made a binding commitment to not construct data center buildings on land adjacent to the Rappahannock River",
+              "published_at": null
+            }
+          ]
+        },
+        "key_terms[1]": {
+          "value": "a $10 million contribution to the new King George County Career and Technical Education (CTE) School",
+          "status": "unverified",
+          "basis": "text_match",
+          "scope": null,
+          "unit": null,
+          "source_unit": null,
+          "currency": null,
+          "job_category": null,
+          "as_of": null,
+          "event_date": null,
+          "checked_at": "2026-12-26",
+          "limitation": "The words match the source text. Scope and meaning have not been checked.",
+          "sources": [
+            {
+              "url": "https://www.king-george.va.us/CivicAlerts.aspx?AID=2251",
+              "title": "County of King George, VA — Agreement Reached on Data Center Campus",
+              "quote": "a $10 million contribution to the new King George County Career and Technical Education (CTE) School",
+              "published_at": null
+            }
+          ]
+        }
+      }
     }
   ]
 }

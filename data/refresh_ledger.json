@@ -64,8 +64,8 @@
       "summary": "Newsroom/commitments page 403. Added Project Mila, Trenton OH (prologis-trenton-oh, construction, 250 MW) from WCPO Nov 16: Nov 12 federal suit over Issue 17 and residents' Nov 9 revoke demand. Yorkville Project Steel already tracked as prologis-yorkville-il."
     },
     "company:qts": {
-      "last_reviewed": "2026-11-16",
-      "summary": "Checked q.com/news: the six latest items (Maricopa partnership, Fayette $14M weatherization, Station 93, Lancium Turkey, Towaliga, co-CEO interview) are all already in the seed. Fetched the Jul 23 2026 statement (Eagle Mountain road claim added under that site). 24-campus lead in BACKLOG left open."
+      "last_reviewed": "2026-12-26",
+      "summary": "q.com/news: new items since Nov 16 are tree planting (Irving, New Albany), a Maricopa donation, meals and a grid explainer; no new site. Bessemer updated. Fayetteville Eastwood and Clinton IA ordinance left as leads."
     },
     "company:sb-energy": {
       "last_reviewed": "2026-12-22",
@@ -85,8 +85,8 @@
         "reason": "Québec R-4333-2026: Régie docket (French) still 'En cours'; hearing part 2 ran Dec 7-18 (A-0056 calendar), HQD argumentation B-0131 filed Dec 15, transcripts through Dec 17; no merits decision or decision date. No English source found this run (CBC 403). Unblock with an English report of the decision or of a deliberation date; French-only finding is a lead per the English-sources rule."
       },
       "last_check": {
-        "date": "2026-12-25",
-        "summary": "R-4333-2026: Régie letter A-0075 (Dec 22, French) takes the file under deliberation from Dec 17; no merits decision. Record unchanged; Jan 12 follow-up stands."
+        "date": "2026-12-26",
+        "summary": "R-4333-2026: Dec 26 search finds no decision; last English coverage is Dec 17 (Google's argument). Record unchanged; Jan 12 follow-up stands."
       },
       "follow_ups": [
         {
@@ -203,6 +203,24 @@
       "last_reviewed": "2026-12-16",
       "summary": "Re-fetched source_url (aboutamazon PA investment, 200) and project_page_url (200, JS-rendered). Search found no news, permits or community responses since Nov 15. No data change; captured_at bumped. 0B-scope lead closed (already scoped statewide)."
     },
+    "site:aws-homer-city-pa": {
+      "last_reviewed": "2026-12-26",
+      "summary": "Fetched WJAC, WDAD, DCD and Indiana Gazette. Planning commission approved the preliminary plan 8-1 on Dec 9; added the vote, a response, job/phase/power notes and pledge_only. Status stays announced.",
+      "follow_ups": [
+        {
+          "due": "2027-02-10",
+          "what": "Homer City: has AWS filed its final land development application with the Indiana County Planning Commission?"
+        }
+      ]
+    },
+    "site:aws-king-george-va": {
+      "last_reviewed": "2026-12-26",
+      "summary": "Fetched the county release, Free Press (Sep 29, Oct 7) and 7News (Nov 23). Added the $10M settlement agreement, water-intake talks, a supervisor response, pledge_only. Status stays announced."
+    },
+    "site:aws-kline-township-pa": {
+      "last_reviewed": "2026-12-26",
+      "summary": "Fetched the DEP consent order (Dec 4), Yahoo/Republican Herald, Times News, FOX56, WILK. Added 496 MW, 380 acres, PPL, two agreements ($12.5M township; $15.5M county), one response, pledge_only. Status stays announced."
+    },
     "site:aws-loudoun-va": {
       "last_reviewed": "2026-12-16",
       "summary": "Re-fetched source_url (AWS regions page) and project_page_url (aboutamazon Virginia commitment), both 200. Search found no new site-level news since Sept; Oct 2026 GWU preliminary agreement belongs to aws-ashburn-gwu-va. No data change; captured_at bumped."
@@ -218,6 +236,10 @@
     "site:aws-umatilla-or": {
       "last_reviewed": "2026-12-08",
       "summary": "Re-fetched Amazon's Oregon economic-impact post: $15.6B (2012-2021) and 1,800+ FTE field evidence now supported, scoped to Morrow+Umatilla combined. No Nov-Dec 2026 news found; Hermiston annexation (OPB Sept 2025) and Boardman land purchase not added."
+    },
+    "site:coreweave-ellendale-nd": {
+      "last_reviewed": "2026-12-26",
+      "summary": "Fetched DCD: second building complete, 250 of 400 MW live. No local news after summer 2026 found. Status stays construction."
     },
     "site:coreweave-hammond-in": {
       "last_reviewed": "2026-10-29",
@@ -526,6 +548,10 @@
       "last_reviewed": "2026-11-28",
       "summary": "Re-fetched Sentinel source and Colorado Sun 2023; re-cited acreage/4 buildings/177 MW/160 MW peak/$28M lines/tax breaks to Colorado Sun; dropped unsourced construction-progress and 4x-DIA lines; noted Aug 10 moratorium rejection. CPR/Axios 403; generator permit unverified."
     },
+    "site:qts-bessemer-al": {
+      "last_reviewed": "2026-12-26",
+      "summary": "Fetched WBRC (Oct 20, Dec 22), WVTM, ABC 33/40. Added the Oct 19 cease letter and the neighbors' objections as responses and the blasting permits to the notes. Status stays construction."
+    },
     "site:qts-cedar-rapids-ia": {
       "last_reviewed": "2026-11-01",
       "summary": "Checked Epoch + search; appended note on QTS late-2026 phase-1 target vs record's late-2028; status unchanged."
@@ -637,6 +663,14 @@
           "what": "Hayward (hayward-ca-2026-10): extension length and new expiration from the Dec 1 extension ordinance (Legistar ID 7400268); Dublin moratorium vote date"
         },
         {
+          "due": "2027-01-06",
+          "what": "San Luis Obispo County: outcome of the Jan 5, 2027 reconsideration vote"
+        },
+        {
+          "due": "2027-01-16",
+          "what": "Dublin (dublin-ca-2026-12): 45-day moratorium from Dec 1, 2026 extended or lapsed?"
+        },
+        {
           "due": "2027-08-23",
           "what": "Escondido extension expires Aug 22 2027: extended, replaced or lapsed?"
         },
@@ -654,8 +688,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-18",
-        "summary": "Hayward: city page says council extended the moratorium on Dec 1 2026; length/new end not stated (Legistar 403). Record updated. Dublin not reached."
+        "date": "2026-12-26",
+        "summary": "Added Dublin (Dec 1, 45 days) and San Luis Obispo County (proposed). Hayward question still open."
       },
       "last_reviewed": "2026-11-23",
       "summary": "Checked new CA local moratoriums since Nov 9: added San Jose (Nov 17 unanimous, lapses when standards take effect; San José Spotlight). Pittsburg (no meeting date), Moreno Valley and Dixon (blocked/aggregator) filed as leads. CA bills already recorded in_effect; resolved stale Oakland/Escondido and SB lead."
@@ -676,8 +710,8 @@
         }
       ],
       "last_check": {
-        "date": "2026-12-25",
-        "summary": "Archuleta: Dec 25 search again finds no extension, lapse notice or permanent rule. Record unchanged; Jan 6 follow-up stands."
+        "date": "2026-12-26",
+        "summary": "Archuleta: Dec 26 search finds no extension, lapse notice or permanent rule; record unchanged, Jan 6 follow-up stands. Added Adams County's nine-month moratorium (Dec 15)."
       },
       "blocked": {
         "date": "2026-12-22",
@@ -849,8 +883,8 @@
     },
     "state:MO": {
       "last_check": {
-        "date": "2026-12-25",
-        "summary": "Jackson County: Dec 25 search finds nothing after the Oct 1 KCTV5 story. Record unchanged; Jan 5 follow-up stands."
+        "date": "2026-12-26",
+        "summary": "Jackson County: Dec 26 search finds nothing after the Oct 1 KCTV5 story. Record unchanged; Jan 5 follow-up stands."
       },
       "follow_ups": [
         {
@@ -902,6 +936,18 @@
         "date": "2026-11-18",
         "summary": "Grant County one-year moratorium dated: enacted Thu Oct 22, 2026, 4-1 (Albuquerque Journal, published that day); record added."
       }
+    },
+    "state:NY": {
+      "last_check": {
+        "date": "2026-12-26",
+        "summary": "Added Buffalo's two-year ban (council vote Dec 22) as proposed pending the mayor's action."
+      },
+      "follow_ups": [
+        {
+          "due": "2027-01-12",
+          "what": "Buffalo (buffalo-ny-2026-12): was the two-year local law signed, vetoed or filed?"
+        }
+      ]
     },
     "state:OH": {
       "follow_ups": [
@@ -989,13 +1035,17 @@
     },
     "state:TN": {
       "last_check": {
-        "date": "2026-12-15",
-        "summary": "2026-12-15: Shelby County Commission passed the unincorporated-area moratorium 9-3 on Mon Dec 14 and sent it to third reading (WREG via Yahoo, Dec 15); added shelby-county-tn-2026-12 as proposed."
+        "date": "2026-12-26",
+        "summary": "Added Elizabethton (first reading Dec 10) as proposed."
       },
       "follow_ups": [
         {
           "due": "2027-01-12",
           "what": "Shelby County (shelby-county-tn-2026-12): third and final reading outcome; flip to enacted with date and vote if passed."
+        },
+        {
+          "due": "2027-01-15",
+          "what": "Elizabethton: second reading of the one-year moratorium held?"
         }
       ]
     },

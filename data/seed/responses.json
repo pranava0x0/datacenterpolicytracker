@@ -2849,6 +2849,61 @@
       "source_url": "https://www.organmountainnews.com/project-jupiter-oracle-grid-benefits-proposal-2026/",
       "source_title": "Organ Mountain News — Oracle offers $592 million in new benefits as Project Jupiter seeks power grid access (Dec 5, 2026)",
       "single_source": false
+    },
+    {
+      "id": "resp-aws-homer-city-planning-preliminary-2026",
+      "project_id": "aws-homer-city-pa",
+      "date": "2026-12-09",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "The Indiana County Planning Commission approved AWS's preliminary plan 8-1 with conditions after negotiating larger setbacks and lower sound limits. AWS must win approval of a final application before construction can begin.",
+      "source_url": "https://wjactv.com/news/local/homer-city-aws-campus-plan-advances-wednesday-as-indiana-county-panel-votes-1-against",
+      "source_title": "WJAC — Indiana County advances preliminary plans for massive AWS campus at Homer City site",
+      "single_source": false
+    },
+    {
+      "id": "resp-qts-bessemer-mayor-cease-letter-2026",
+      "project_id": "qts-bessemer-al",
+      "date": "2026-10-19",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Bessemer Mayor Louise Alexander sent QTS a cease letter and asked for work to stop while the city reviews the project. She said the city has no development contract with QTS, only a nondisclosure agreement; QTS said it had all the appropriate permits.",
+      "source_url": "https://www.wvtm13.com/article/bessemer-cease-letter-qts-data-center-mayor/74197104",
+      "source_title": "WVTM 13 — Bessemer mayor sends cease letter to QTS data center",
+      "single_source": false
+    },
+    {
+      "id": "resp-qts-bessemer-blasting-neighbors-2026",
+      "project_id": "qts-bessemer-al",
+      "date": "2026-12-22",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "Neighbors Andrea Boykins and Janice Sanders objected after blasting permits were approved next to their homes. Neighbors said the mayor had told them permits would not be approved without community input; the mayor said an agreement made by the previous administration required approval.",
+      "source_url": "https://www.wbrc.com/2026/12/22/bessemer-neighbors-frustrated-with-blasting-permits-given-project-marvel-data-center/",
+      "source_title": "WBRC — Bessemer neighbors frustrated with blasting permits given for Project Marvel data center",
+      "single_source": true
+    },
+    {
+      "id": "resp-aws-king-george-binder-water-2026",
+      "project_id": "aws-king-george-va",
+      "date": "2026-10-06",
+      "stance": "mixed",
+      "constituency": "local_government",
+      "summary": "Supervisors defended the county's settlement with Amazon. Chair David Sullins said the county gained $10 million and a promise not to build data centers on the river side; Supervisor Cathy Binder said water remains \"a bone of contention for me.\"",
+      "source_url": "https://www.fredericksburgfreepress.com/2026/10/07/king-george-board-of-supervisors-defends-its-settlement-with-amazon/",
+      "source_title": "Fredericksburg Free Press — King George Board of Supervisors defends settlement with Amazon",
+      "single_source": true
+    },
+    {
+      "id": "resp-aws-kline-residents-noise-2026",
+      "project_id": "aws-kline-township-pa",
+      "date": "2026-09-28",
+      "stance": "negative",
+      "constituency": "residents",
+      "summary": "At the planning commission's fourth hearing, resident Jerry Joyce objected to around-the-clock noise and Tina Romanowski questioned the state's earlier fast-track review. The commission voted 3-0 to recommend conditions, including third-party noise monitoring.",
+      "source_url": "https://fox56.com/data-centers/kline-township-planning-commission-recommends-conditions-for-amazon-data-center",
+      "source_title": "FOX56 — Kline Township Planning Commission recommends conditions for Amazon Data Center",
+      "single_source": true
     }
   ]
 }
